@@ -1,13 +1,10 @@
 name: CI
 
-# Automatic push / pull_request triggers are commented out while greatliontech/git-go
-# remains private; uncomment them alongside release.yaml's workflow_run trigger when
-# transitioning to public visibility.
 on:
-  # push:
-  #   branches:
-  #     - main
-  # pull_request:
+  push:
+    branches:
+      - main
+  pull_request:
   workflow_dispatch:
 
 # Successive PR pushes supersede (per-ref group); main is keyed per-event and
