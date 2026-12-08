@@ -1,0 +1,14 @@
+github.com/greatliontech/git-go v0.3.2 h1:20GE9rO5Axen7OXljgLgM+evhgGfTdZWhRvCJUnq4+o=
+github.com/greatliontech/git-go v0.3.2/go.mod h1:wzXaTHbOOxVQbMb3dMpB6vEvCC1OR8Ejyir54atVjvQ=
+github.com/greatliontech/glob v0.3.0 h1:g0igML8qpf1gom0KVef4Jf1hFmD+O2WAAKexQNLk/kc=
+github.com/greatliontech/glob v0.3.0/go.mod h1:2GCLEmzSHTM+1L3ZxH7gr4CEAOwPM1N1SEyk8R25Ke0=
+github.com/greatliontech/stipulator/stipulate v0.1.0 h1:HZ4MnlDswQDa9T8Je+m+avajnHVA4iCWDEKJMEGcarc=
+github.com/greatliontech/stipulator/stipulate v0.1.0/go.mod h1:j7D1PnMS8A/9b/eUB8tzuz0LpKtndcO7KRA64PzbYB4=
+github.com/klauspost/cpuid/v2 v2.3.0 h1:S4CRMLnYUhGeDFDqkGriYKdfoFlDnMtqTiI/sFzhA9Y=
+github.com/klauspost/cpuid/v2 v2.3.0/go.mod h1:hqwkgyIinND0mEev00jJYCxPNVRVXFQeu1XKlok6oO0=
+github.com/pjbgf/sha1cd v0.6.0 h1:3WJ8Wz8gvDz29quX1OcEmkAlUg9diU4GxJHqs0/XiwU=
+github.com/pjbgf/sha1cd v0.6.0/go.mod h1:lhpGlyHLpQZoxMv8HcgXvZEhcGs0PG/vsZnEJ7H0iCM=
+golang.org/x/sys v0.48.0 h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo=
+golang.org/x/sys v0.48.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+pgregory.net/rapid v1.3.0 h1:vBvO0VSqti75J1jjYqpgPNBLKMd1+gxa9fYo7vk/Exc=
+pgregory.net/rapid v1.3.0/go.mod h1:dPlE4OBBxgXPqkP79flB6sJL1dx5azpI7HQ9MY9Z7uk=
