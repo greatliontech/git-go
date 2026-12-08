@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"testing"
@@ -336,8 +337,8 @@ func TestFilesStoreRestoreCoordinationAndLockDiscovery(t *testing.T) {
 	})
 
 	t.Run("packed and loose delete preserves reflog and packed-refs when loose unlink fails", func(t *testing.T) {
-		if os.Geteuid() == 0 {
-			t.Skip("root bypasses directory write permissions")
+		if runtime.GOOS == "windows" || os.Geteuid() == 0 {
+			t.Skip("POSIX directory write permissions are not enforced on Windows or when running as root")
 		}
 		t.Parallel()
 		root := t.TempDir()

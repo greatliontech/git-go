@@ -564,3 +564,43 @@ func slicesClone(in []string) []string {
 	copy(out, in)
 	return out
 }
+
+func TestResolveGitDirMappingWindowsDrivePaths(t *testing.T) {
+	t.Parallel()
+
+	view := submodule.ViewPaths{
+		WorktreeRoot: "/C:/work/super",
+		GitDir:       "/C:/work/super/.git",
+	}
+	for _, tc := range []struct {
+		mapping string
+		want    string
+	}{
+		{`C:/ext/modules/sub`, "/C:/ext/modules/sub"},
+		{`C:\ext\modules\sub`, "/C:/ext/modules/sub"},
+		{`C:/ext/../other/sub`, "/C:/other/sub"},
+		{`C:/ext/../../other`, "/C:/other"},
+		{`C:/`, "/C:/"},
+		{`c:/modules/sub`, "/c:/modules/sub"},
+	} {
+		got, err := submodule.ResolveGitDirMapping(tc.mapping, view)
+		if err != nil {
+			t.Fatalf("ResolveGitDirMapping(%q): %v", tc.mapping, err)
+		}
+		if got != tc.want {
+			t.Fatalf("ResolveGitDirMapping(%q) = %q, want %q", tc.mapping, got, tc.want)
+		}
+	}
+
+	// ValidateConfiguredGitDir must reject backslashes in the leaf after "/modules/"
+	// so Windows backslash normalization cannot traverse outside /modules/<leaf>.
+	for _, bad := range []string{
+		`C:/repo/.git/modules/x\..\..\hooks`,
+		`C:/ext/modules/a\b`,
+		`C:/ext/modules/sub\`,
+	} {
+		if err := submodule.ValidateConfiguredGitDir("sub", "submodule.sub.gitdir", bad); !errors.Is(err, submodule.ErrLifecycleRefused) {
+			t.Fatalf("ValidateConfiguredGitDir(%q) = %v, want ErrLifecycleRefused", bad, err)
+		}
+	}
+}

@@ -1156,7 +1156,7 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 	}
 	escapeLeaf := filepath.Join(admittedDir, "sym-escape", "missing")
 	boundGit := filepath.Join(boundBase, "bound.git")
-	createMinimalGitDir(t, boundGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+escapeLeaf+"\n")
+	createMinimalGitDir(t, boundGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(escapeLeaf, `\`, `\\`)+"\n")
 
 	// (a) Custom TreeSupplier refusal runs BEFORE checkPayloadWithinAccessBoundary probes host OS!
 	supplierErr := errors.New("supplier rejected before host OS probe")
@@ -1229,7 +1229,7 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 		t.Fatalf("OSTreeSupplier(symlink cycle) = %v, want filetree.ErrOutsideRoot", err)
 	}
 	loopGit := filepath.Join(boundBase, "loop-payload.git")
-	createMinimalGitDir(t, loopGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+loopA+"\n")
+	createMinimalGitDir(t, loopGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(loopA, `\`, `\\`)+"\n")
 	loopOpts := gitdir.DefaultOpenOptions()
 	loopOpts.URLPolicy = urlpolicy.AllowAll()
 	loopOpts.TreeSupplier = gitdir.OSTreeSupplier(fsio.SharedPerm{})

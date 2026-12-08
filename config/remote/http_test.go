@@ -139,7 +139,7 @@ func TestTranslateSchemePolicyCookiesAndHTTPSettings(t *testing.T) {
 	httpView := mustSingleView(t, config.ScopeLocal, `
 [http]
 	sslBackend = schannel
-	cookieFile = `+cookiePath+`
+	cookieFile = `+strings.ReplaceAll(cookiePath, `\`, `\\`)+`
 	saveCookies = true
 	userAgent = base-agent
 	extraHeader = X-Global: 1

@@ -211,6 +211,7 @@ func TestTranslateCredentialConfigHelperSelectionStoreFilesTLSAndSSHKeys(t *test
 	if err != nil {
 		t.Fatalf("OpenCredentialFileStore: %v", err)
 	}
+	defer func() { _ = cStore.Close() }()
 	gotCred, found, err := cStore.Get(ctx, credential.Request{Destination: dest})
 	if err != nil || !found || gotCred.Username() != "xdguser" {
 		t.Fatalf("cStore.Get = (%+v, %v, %v)", gotCred, found, err)

@@ -8,6 +8,8 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"runtime"
+	"strconv"
 	"strings"
 	"testing"
 
@@ -661,7 +663,7 @@ func TestInitMatrixConfigCapabilitiesInitialRefsAndAlternates(t *testing.T) {
 					if err != nil {
 						t.Fatalf("Lstat hook: %v", err)
 					}
-					if hookFI.Mode().Perm()&0o111 == 0 {
+					if runtime.GOOS != "windows" && hookFI.Mode().Perm()&0o111 == 0 {
 						t.Fatalf("expected executable hook mode, got %v", hookFI.Mode())
 					}
 					descRaw, err := os.ReadFile(filepath.Join(finalGitDir, "description"))
@@ -1001,7 +1003,7 @@ func TestInitAtomicRenamePrecheckConcurrentOccupantCleanupFailureAndLateCancel(t
 	}); !errors.Is(renameErr, ErrStorageFailure) {
 		t.Fatalf("Init(EXDEV rename precheck) = %v, want ErrStorageFailure", renameErr)
 	}
-	if !strings.Contains(renameErr.Error(), filepath.Dir(noRenameTarget)) || !strings.Contains(renameErr.Error(), noRenameTarget) {
+	if !strings.Contains(renameErr.Error(), strconv.Quote(filepath.Dir(noRenameTarget))) || !strings.Contains(renameErr.Error(), strconv.Quote(noRenameTarget)) {
 		t.Fatalf("probeAtomicDirRenameCapability error %q missing stagingParent or finalDst", renameErr.Error())
 	}
 	if populateRan {

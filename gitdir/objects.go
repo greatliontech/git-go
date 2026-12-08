@@ -106,6 +106,8 @@ type ObjectStore struct {
 	locker       *gc.MaintenanceLocker
 	fenceEpoch   atomic.Uint64
 	inventoryGen atomic.Uint64
+	altOps       atomic.Int64
+	retiredCount atomic.Int64
 
 	mu                sync.RWMutex
 	closed            bool
@@ -328,7 +330,7 @@ func OpenObjects(ctx context.Context, objectsDir string, format object.Format, o
 	s.shallowStore = shBrick
 	s.initRepackHost()
 
-	if err := s.reloadAlternatesLocked(ctx); err != nil {
+	if err := s.reloadAlternates(ctx); err != nil {
 		_ = s.Close()
 		return nil, err
 	}
@@ -477,6 +479,7 @@ func (s *ObjectStore) Close() error {
 	s.readTiers = s.localTiers
 	retiredAlts := s.retiredAlternates
 	s.retiredAlternates = nil
+	s.retiredCount.Store(0)
 	s.mu.Unlock()
 
 	var firstErr error
@@ -524,6 +527,8 @@ func (s *ObjectStore) InvalidateCache() {
 	if s == nil {
 		return
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if s.midxStore != nil {
 		s.midxStore.InvalidateCache()
 	}
@@ -604,7 +609,11 @@ func (s *ObjectStore) PromisorConfigured() bool {
 // in-flight maintenance writers detect store invalidation.
 func (s *ObjectStore) InvalidateMaintenanceFence() { s.fenceEpoch.Add(1) }
 
-// Union returns a [multi.Union] over s and its resolved alternates.
+// Union returns a [multi.Union] over a snapshot of s and its currently
+// resolved alternates. Callers must not use the returned static snapshot
+// concurrently with [ObjectStore.EditAlternates] or [ObjectStore.Dissociate],
+// which close detached alternate stores once in-flight ObjectStore operations
+// drain.
 func (s *ObjectStore) Union() (*multi.Union, error) {
 	alts := s.alternatesList()
 	tiers := make([]multi.Tier, 0, 1+len(alts))
@@ -617,7 +626,10 @@ func (s *ObjectStore) Union() (*multi.Union, error) {
 	return multi.NewDynamicUnion(s.format, multi.StaticTiers(tiers...), multi.UnionOptions{MinPrefixHexLen: s.minPrefixHexLen})
 }
 
-// MemberReaders implements [object.MemberReaderProvider].
+// MemberReaders implements [object.MemberReaderProvider], returning a snapshot
+// of local and currently resolved alternate readers. Callers holding returned
+// alternate readers directly must not overlap their use with
+// [ObjectStore.EditAlternates] or [ObjectStore.Dissociate].
 func (s *ObjectStore) MemberReaders() []object.Reader {
 	alts := s.alternatesList()
 	out := make([]object.Reader, 0, 3+len(alts))
@@ -636,6 +648,56 @@ func (s *ObjectStore) MemberReaders() []object.Reader {
 		}
 	}
 	return out
+}
+
+func (s *ObjectStore) beginAltOp() {
+	if s == nil {
+		return
+	}
+	s.mu.RLock()
+	s.altOps.Add(1)
+	s.mu.RUnlock()
+}
+
+func (s *ObjectStore) endAltOp() {
+	if s == nil {
+		return
+	}
+	if s.altOps.Add(-1) == 0 && s.retiredCount.Load() > 0 {
+		s.drainRetired()
+	}
+}
+
+func (s *ObjectStore) drainRetired() {
+	s.mu.Lock()
+	retiredCG, retiredAlts := s.takeRetiredIfQuiescentLocked()
+	s.mu.Unlock()
+	closeRetiredObjectHandles(retiredCG, retiredAlts)
+}
+
+func (s *ObjectStore) takeRetiredIfQuiescentLocked() ([]*objcommitgraph.Store, []*ObjectStore) {
+	if s.altOps.Load() != 0 || (len(s.retiredCGStores) == 0 && len(s.retiredAlternates) == 0) {
+		return nil, nil
+	}
+	retiredCG := s.retiredCGStores
+	s.retiredCGStores = nil
+	retiredAlts := s.retiredAlternates
+	s.retiredAlternates = nil
+	s.retiredCount.Store(0)
+	return retiredCG, retiredAlts
+}
+
+func closeRetiredObjectHandles(retiredCG []*objcommitgraph.Store, retiredAlts []*ObjectStore) {
+	for _, rcg := range retiredCG {
+		if rcg != nil {
+			_ = rcg.Close()
+		}
+	}
+	for _, ralt := range retiredAlts {
+		if ralt != nil {
+			_ = ralt.Close()
+		}
+	}
 }
 
 func (s *ObjectStore) alternatesList() []*ObjectStore {

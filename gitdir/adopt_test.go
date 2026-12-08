@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"testing"
@@ -949,7 +950,11 @@ func TestDefaultAdoptionOptionsAndChunkedAlternatesStreaming(t *testing.T) {
 	_ = altRepo.Close()
 	altObjectsDir := filepath.Join(altRepoDir, "objects")
 
-	altRepo2Dir := filepath.Join(root, "alt repo \"quoted\".git")
+	altRepo2Name := `alt repo "quoted".git`
+	if runtime.GOOS == "windows" {
+		altRepo2Name = "alt repo 'quoted'.git"
+	}
+	altRepo2Dir := filepath.Join(root, altRepo2Name)
 	alt2Opts := DefaultInitOptions()
 	alt2Opts.Bare = true
 	altRepo2, err := Init(ctx, altRepo2Dir, alt2Opts)
@@ -1027,6 +1032,7 @@ func TestDefaultAdoptionOptionsAndChunkedAlternatesStreaming(t *testing.T) {
 	if err := os.Chmod(roLoosePath, 0o444); err != nil {
 		t.Fatal(err)
 	}
+	t.Cleanup(func() { _ = os.Chmod(roLoosePath, 0o644) })
 	backupLoose, err := os.ReadFile(roLoosePath)
 	if err != nil {
 		t.Fatal(err)

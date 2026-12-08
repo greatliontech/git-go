@@ -221,6 +221,8 @@ func (a *commitGraphStoreAdapter) CommitterTime(ctx context.Context, id object.I
 	if err := object.AdmitLookup(ctx, a.Format(), id); err != nil {
 		return 0, false, err
 	}
+	a.s.beginAltOp()
+	defer a.s.endAltOp()
 	cg, err := a.s.ensureCommitGraphStore(ctx)
 	if err != nil {
 		return 0, false, object.AttachSourceErrorID(id, err)
@@ -235,6 +237,8 @@ func (a *commitGraphStoreAdapter) CommitGeneration(ctx context.Context, id objec
 	if err := object.AdmitLookup(ctx, a.Format(), id); err != nil {
 		return 0, 0, false, err
 	}
+	a.s.beginAltOp()
+	defer a.s.endAltOp()
 	cg, err := a.s.ensureCommitGraphStore(ctx)
 	if err != nil {
 		return 0, 0, false, object.AttachSourceErrorID(id, err)
@@ -249,6 +253,8 @@ func (a *commitGraphStoreAdapter) MayContainChangedPath(ctx context.Context, id 
 	if err := object.AdmitLookup(ctx, a.Format(), id); err != nil {
 		return true, err
 	}
+	a.s.beginAltOp()
+	defer a.s.endAltOp()
 	cg, err := a.s.ensureCommitGraphStore(ctx)
 	if err != nil {
 		return true, object.AttachSourceErrorID(id, err)
@@ -263,6 +269,8 @@ func (a *commitGraphStoreAdapter) CommitGraph(ctx context.Context) (commitgraph.
 	if err := checkContext(ctx); err != nil {
 		return nil, err
 	}
+	a.s.beginAltOp()
+	defer a.s.endAltOp()
 	cg, err := a.s.ensureCommitGraphStore(ctx)
 	if err != nil {
 		return nil, err
@@ -385,6 +393,8 @@ func (s *ObjectStore) discoverBitmapFamily(ctx context.Context, damage bitmap.Da
 		fam.BindInventoryReader(s, isLive)
 		fam.BindInventoryReader(&s.authView, isLive)
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	alts := s.alternatesList()
 	sources := make([]*ObjectStore, 0, 1+len(alts))
 	sources = append(sources, s)
@@ -551,8 +561,12 @@ func (s *ObjectStore) openCommitGraphBrickWith(
 	)
 }
 
-// CommitGraphStore returns the active commit-graph store brick when
-// [ObjectOptions.ReadCommitGraph] is enabled on s, or nil when disabled.
+// CommitGraphStore returns a snapshot of the active commit-graph store brick
+// when [ObjectOptions.ReadCommitGraph] is enabled on s, or nil when disabled.
+// Concurrent [ObjectStore.EditAlternates] or [ObjectStore.Dissociate] calls
+// replace and close detached commit-graph bricks once in-flight ObjectStore
+// operations drain; callers holding the returned brick directly must not
+// overlap its use with alternate reloads.
 func (s *ObjectStore) CommitGraphStore() *objcommitgraph.Store {
 	if s == nil || !s.readCommitGraph {
 		return nil
@@ -575,6 +589,8 @@ func (s *ObjectStore) WriteCommitGraph(
 	if err := s.checkClosed(objcommitgraph.SingleGraphPath); err != nil {
 		return objcommitgraph.WriteResult{}, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if cg := s.currentCommitGraphStore(); cg != nil {
 		return cg.Write(ctx, opts)
 	}
@@ -613,6 +629,8 @@ func (s *ObjectStore) VerifyCommitGraph(
 	if err := s.checkClosed(objcommitgraph.SingleGraphPath); err != nil {
 		return commitgraph.VerifyReport{}, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if cg := s.currentCommitGraphStore(); cg != nil {
 		return cg.Verify(ctx, opts)
 	}
@@ -637,6 +655,8 @@ func (s *ObjectStore) verifyLocalCommitGraph(
 	if err := s.checkClosed(objcommitgraph.SingleGraphPath); err != nil {
 		return commitgraph.VerifyReport{}, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if cg := s.currentCommitGraphStore(); cg != nil {
 		return cg.VerifyLocal(ctx, opts)
 	}
@@ -667,6 +687,8 @@ func (s *ObjectStore) VerifyBitmaps(ctx context.Context) (bitmap.VerifyReport, e
 	if _, err := os.Stat(s.objectsDir); err != nil {
 		return bitmap.VerifyReport{}, &object.StorageFailureError{Location: s.objectsDir, Cause: err}
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 
 	auth := &s.authView
 	var examined []string
@@ -719,6 +741,8 @@ func (s *ObjectStore) ExpireCommitGraph(
 	if err := s.checkClosed(objcommitgraph.SingleGraphPath); err != nil {
 		return objcommitgraph.ExpireSummary{}, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if cg := s.currentCommitGraphStore(); cg != nil {
 		return cg.Expire(ctx, opts)
 	}

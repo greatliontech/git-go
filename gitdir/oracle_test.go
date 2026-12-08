@@ -268,7 +268,7 @@ func TestFSStoreMIDXGitOracleInterop(t *testing.T) {
 			repoDir := t.TempDir()
 			oracle.Run(ctx, repoDir, "init", "--bare", "--object-format="+format.String(), repoDir)
 			objectsDir := filepath.Join(repoDir, "objects")
-			store, err := openTestObjects(context.Background(), objectsDir, format)
+			store, err := openTestObjects(t, context.Background(), objectsDir, format)
 			if err != nil {
 				t.Fatalf("NewObjectStore: %v", err)
 			}
@@ -307,7 +307,7 @@ func TestFSStoreMIDXGitOracleInterop(t *testing.T) {
 			dupRepoDir := t.TempDir()
 			oracle.Run(ctx, dupRepoDir, "init", "--bare", "--object-format="+format.String(), dupRepoDir)
 			dupObjDir := filepath.Join(dupRepoDir, "objects")
-			dupStore, err := openTestObjects(context.Background(), dupObjDir, format)
+			dupStore, err := openTestObjects(t, context.Background(), dupObjDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -384,7 +384,7 @@ func TestFSStoreMIDXGitOracleInterop(t *testing.T) {
 			expRepoDir := t.TempDir()
 			oracle.Run(ctx, expRepoDir, "init", "--bare", "--object-format="+format.String(), expRepoDir)
 			expObjDir := filepath.Join(expRepoDir, "objects")
-			expStore, err := openTestObjects(context.Background(), expObjDir, format)
+			expStore, err := openTestObjects(t, context.Background(), expObjDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -496,11 +496,11 @@ func TestFSStoreRemovalGitOracleInterop(t *testing.T) {
 			oracle.Run(ctx, localRepoDir, "init", "--bare", "--object-format="+format.String(), localRepoDir)
 
 			altObjectsDir := filepath.Join(altRepoDir, "objects")
-			altStore, err := openTestObjects(context.Background(), altObjectsDir, format)
+			altStore, err := openTestObjects(t, context.Background(), altObjectsDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
-			localStore, err := openTestObjects(context.Background(), filepath.Join(localRepoDir, "objects"), format)
+			localStore, err := openTestObjects(t, context.Background(), filepath.Join(localRepoDir, "objects"), format)
 			if err != nil {
 				t.Fatal(err)
 			}

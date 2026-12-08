@@ -20,7 +20,7 @@ import (
 func TestFSStorePhysicalVerificationAndMeasurements(t *testing.T) {
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore: %v", err)
 	}
@@ -179,12 +179,12 @@ func TestFSStorePhysicalVerificationAndMeasurements(t *testing.T) {
 	a1Dir := filepath.Join(topoRoot, "a1")
 	a2Dir := filepath.Join(topoRoot, "a2")
 	rDir := filepath.Join(topoRoot, "r")
-	a1St, err := openTestObjects(context.Background(), a1Dir, object.SHA1)
+	a1St, err := openTestObjects(t, context.Background(), a1Dir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
 	defer func() { _ = a1St.Close() }()
-	a2St, err := openTestObjects(context.Background(), a2Dir, object.SHA1)
+	a2St, err := openTestObjects(t, context.Background(), a2Dir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -201,7 +201,7 @@ func TestFSStorePhysicalVerificationAndMeasurements(t *testing.T) {
 	_ = os.MkdirAll(filepath.Join(rDir, "info"), 0o755)
 	_ = os.WriteFile(filepath.Join(rDir, "info", "alternates"), []byte(a1Dir+"\n"+a2Dir+"\n"), 0o644)
 
-	rSt, err := openTestObjects(context.Background(), rDir, object.SHA1)
+	rSt, err := openTestObjects(t, context.Background(), rDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -220,7 +220,7 @@ func TestFSStorePhysicalVerificationAndMeasurements(t *testing.T) {
 	// Real pack .bitmap + commit-graph + loose object remain readable & verifiable even when
 	// both a corrupt sibling .idx (pack-000...) and an orphaned sibling .idx (pack-fff...) exist on disk.
 	isoDir := filepath.Join(t.TempDir(), "objects")
-	isoStore, err := openTestObjects(context.Background(), isoDir, object.SHA1)
+	isoStore, err := openTestObjects(t, context.Background(), isoDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -285,7 +285,7 @@ func TestCountLooseUpToMeasureUncoveredSourcesAndInspectPackInventory(t *testing
 
 	lenderDir := filepath.Join(t.TempDir(), "lender")
 	borrowDir := filepath.Join(t.TempDir(), "borrower")
-	lender, err := openTestObjects(context.Background(), filepath.Join(lenderDir, "objects"), object.SHA1)
+	lender, err := openTestObjects(t, context.Background(), filepath.Join(lenderDir, "objects"), object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -308,7 +308,7 @@ func TestCountLooseUpToMeasureUncoveredSourcesAndInspectPackInventory(t *testing
 	if err := os.WriteFile(filepath.Join(borrowDir, "objects", "info", "alternates"), []byte(filepath.Join(lenderDir, "objects")+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	borrower, err := openTestObjects(context.Background(), filepath.Join(borrowDir, "objects"), object.SHA1)
+	borrower, err := openTestObjects(t, context.Background(), filepath.Join(borrowDir, "objects"), object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}

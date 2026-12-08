@@ -5,6 +5,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"testing"
@@ -370,5 +371,43 @@ func TestCanonicalizeAndJoinSubmoduleHostPathProperty(t *testing.T) {
 	err := gitdir.RelocateSubmoduleGitDir(context.Background(), srcGitDir, dstViaSym, fsio.SharedPerm{})
 	if !errors.Is(err, filetree.ErrOutsideRoot) || !strings.Contains(err.Error(), "submodule git directory") {
 		t.Fatalf("RelocateSubmoduleGitDir(symlinked ancestor) = %v, want OutsideRootError naming submodule git directory", err)
+	}
+}
+
+func TestFromAndToPOSIXAbsPath(t *testing.T) {
+	t.Parallel()
+
+	if got := gitdir.FromPOSIXAbsPath(""); got != "" {
+		t.Fatalf("FromPOSIXAbsPath(\"\") = %q, want empty", got)
+	}
+
+	root := realTempDir(t)
+	hostPath := filepath.Join(root, "modules", "vendor", "sub")
+	posixPath, err := gitdir.ToPOSIXAbsPath(hostPath)
+	if err != nil {
+		t.Fatalf("ToPOSIXAbsPath(%q): %v", hostPath, err)
+	}
+	if !strings.HasPrefix(posixPath, "/") {
+		t.Fatalf("ToPOSIXAbsPath(%q) = %q, want leading '/'", hostPath, posixPath)
+	}
+	if got := gitdir.FromPOSIXAbsPath(posixPath); got != filepath.Clean(hostPath) {
+		t.Fatalf("FromPOSIXAbsPath(%q) = %q, want %q", posixPath, got, filepath.Clean(hostPath))
+	}
+
+	if runtime.GOOS == "windows" {
+		if got := gitdir.FromPOSIXAbsPath("/C:/Users/alice/repo/.git/modules/sub"); got != `C:\Users\alice\repo\.git\modules\sub` {
+			t.Fatalf("FromPOSIXAbsPath(Windows drive) = %q", got)
+		}
+		if got := gitdir.FromPOSIXAbsPath("/c:/"); got != `c:\` {
+			t.Fatalf("FromPOSIXAbsPath(Windows drive root) = %q", got)
+		}
+	} else {
+		if got := gitdir.FromPOSIXAbsPath("/srv/repo/.git/modules/sub"); got != "/srv/repo/.git/modules/sub" {
+			t.Fatalf("FromPOSIXAbsPath(Unix) = %q", got)
+		}
+		// Leading /C:/ is preserved literally on non-Windows platforms.
+		if got := gitdir.FromPOSIXAbsPath("/C:/literal"); got != "/C:/literal" {
+			t.Fatalf("FromPOSIXAbsPath(/C:/literal on Unix) = %q", got)
+		}
 	}
 }

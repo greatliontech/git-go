@@ -9,6 +9,7 @@ import (
 	"os"
 	"path"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"time"
@@ -452,6 +453,26 @@ func ToPOSIXAbsPath(hostPath string) (string, error) {
 		slashed = "/" + slashed
 	}
 	return path.Clean(slashed), nil
+}
+
+// FromPOSIXAbsPath converts a `/`-separated POSIX path produced by
+// [ToPOSIXAbsPath] or `rules/submodule` view calculations back to a host
+// filesystem path. On Windows it removes the leading `/` prefix from encoded
+// drive-letter paths (`/C:/...` -> `C:\...`); on non-Windows platforms it
+// converts separators with [filepath.FromSlash].
+func FromPOSIXAbsPath(posixPath string) string {
+	if posixPath == "" {
+		return ""
+	}
+	if runtime.GOOS == "windows" && len(posixPath) >= 3 && posixPath[0] == '/' &&
+		((posixPath[1] >= 'a' && posixPath[1] <= 'z') || (posixPath[1] >= 'A' && posixPath[1] <= 'Z')) &&
+		posixPath[2] == ':' && (len(posixPath) == 3 || posixPath[3] == '/') {
+		if len(posixPath) == 3 {
+			return posixPath[1:] + `\`
+		}
+		return filepath.FromSlash(posixPath[1:])
+	}
+	return filepath.FromSlash(posixPath)
 }
 
 // JoinSubmoduleHostPath joins a host root path with a slash-separated relative

@@ -6,6 +6,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"sync"
@@ -21,15 +22,25 @@ import (
 	"github.com/greatliontech/git-go/stores/object/loose"
 )
 
-func openInternalTestObjects(ctx context.Context, objectsDir string, format object.Format) (*ObjectStore, error) {
+func openInternalTestObjects(t testing.TB, ctx context.Context, objectsDir string, format object.Format) (*ObjectStore, error) {
+	t.Helper()
 	opts := DefaultObjectOptions()
 	opts.CreateDirs = true
-	return OpenObjects(ctx, objectsDir, format, opts)
+	st, err := OpenObjects(ctx, objectsDir, format, opts)
+	if err == nil {
+		t.Cleanup(func() { _ = st.Close() })
+	}
+	return st, err
 }
 
-func openInternalTestObjectsWithOptions(ctx context.Context, objectsDir string, format object.Format, opts ObjectOptions) (*ObjectStore, error) {
+func openInternalTestObjectsWithOptions(t testing.TB, ctx context.Context, objectsDir string, format object.Format, opts ObjectOptions) (*ObjectStore, error) {
+	t.Helper()
 	opts.CreateDirs = true
-	return OpenObjects(ctx, objectsDir, format, opts)
+	st, err := OpenObjects(ctx, objectsDir, format, opts)
+	if err == nil {
+		t.Cleanup(func() { _ = st.Close() })
+	}
+	return st, err
 }
 
 func TestFSStoreAlternatesAdoptionAndTips(t *testing.T) {
@@ -43,7 +54,7 @@ func TestFSStoreAlternatesAdoptionAndTips(t *testing.T) {
 	_ = os.MkdirAll(altRefsHeads, 0o777)
 	_ = os.MkdirAll(altRefsTags, 0o777)
 
-	altStore, err := openInternalTestObjects(context.Background(), altObjectsDir, object.SHA1)
+	altStore, err := openInternalTestObjects(t, context.Background(), altObjectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewObjectStore alt: %v", err)
 	}
@@ -56,7 +67,7 @@ func TestFSStoreAlternatesAdoptionAndTips(t *testing.T) {
 
 	// Create borrower store and edit alternates (REQ-object-directory-alternates-edit).
 	borrowerDir := filepath.Join(t.TempDir(), "borrower", "objects")
-	borrower, err := openInternalTestObjects(context.Background(), borrowerDir, object.SHA1)
+	borrower, err := openInternalTestObjects(t, context.Background(), borrowerDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewObjectStore borrower: %v", err)
 	}
@@ -92,7 +103,7 @@ func TestAlternatesUTF8AndCommentQuoting(t *testing.T) {
 	// 1. UTF-8 alternate path without control/quote/comment bytes must be written
 	// literally without core.quotePath octal escapes (REQ-object-directory-alternates-write).
 	utf8AltObjects := filepath.Join(root, "alt-café", "objects")
-	utf8AltStore, err := openInternalTestObjects(context.Background(), utf8AltObjects, object.SHA1)
+	utf8AltStore, err := openInternalTestObjects(t, context.Background(), utf8AltObjects, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewObjectStore utf8Alt: %v", err)
 	}
@@ -102,7 +113,7 @@ func TestAlternatesUTF8AndCommentQuoting(t *testing.T) {
 	}
 
 	borrowerDir := filepath.Join(root, "borrower", "objects")
-	borrower, err := openInternalTestObjects(context.Background(), borrowerDir, object.SHA1)
+	borrower, err := openInternalTestObjects(t, context.Background(), borrowerDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewObjectStore borrower: %v", err)
 	}
@@ -117,8 +128,12 @@ func TestAlternatesUTF8AndCommentQuoting(t *testing.T) {
 	if err != nil {
 		t.Fatalf("ReadFile alternates: %v", err)
 	}
-	if got, want := string(rawBytes), utf8AltObjects+"\n"; got != want {
-		t.Fatalf("on-disk UTF-8 alternates = %q, want unescaped %q", got, want)
+	wantUTF8Line := multi.QuoteAlternatePath(utf8AltObjects)
+	if got, want := string(rawBytes), wantUTF8Line+"\n"; got != want {
+		t.Fatalf("on-disk UTF-8 alternates = %q, want %q", got, want)
+	}
+	if !strings.Contains(string(rawBytes), "alt-café") {
+		t.Fatalf("on-disk UTF-8 alternates escaped UTF-8 bytes: %q", string(rawBytes))
 	}
 	if has, err := borrower.Has(ctx, utf8Blob.ID()); err != nil || !has {
 		t.Fatalf("borrower.Has(utf8Blob) = (%v, %v), want (true, nil)", has, err)
@@ -128,7 +143,7 @@ func TestAlternatesUTF8AndCommentQuoting(t *testing.T) {
 	// 2. Relative alternate starting with '#' plus UTF-8 bytes must C-quote for '#'
 	// without octal-escaping UTF-8 bytes.
 	hashRelObjects := filepath.Join(borrowerDir, "#hash-café", "objects")
-	if _, err := openInternalTestObjects(context.Background(), hashRelObjects, object.SHA1); err != nil {
+	if _, err := openInternalTestObjects(t, context.Background(), hashRelObjects, object.SHA1); err != nil {
 		t.Fatalf("NewObjectStore hashRel: %v", err)
 	}
 	borrower2, err := OpenObjects(ctx, borrowerDir, object.SHA1, ObjectOptions{})
@@ -144,7 +159,7 @@ func TestAlternatesUTF8AndCommentQuoting(t *testing.T) {
 	if err != nil {
 		t.Fatalf("ReadFile alternates 2: %v", err)
 	}
-	wantRaw2 := utf8AltObjects + "\n\"#hash-café/objects\"\n"
+	wantRaw2 := wantUTF8Line + "\n\"#hash-café/objects\"\n"
 	if string(rawBytes2) != wantRaw2 {
 		t.Fatalf("on-disk #hash UTF-8 alternates = %q, want %q", string(rawBytes2), wantRaw2)
 	}
@@ -155,11 +170,11 @@ func TestAlternatesUTF8AndCommentQuoting(t *testing.T) {
 	// (REQ-object-directory-alternates-quoted, REQ-object-directory-alternates-literal).
 	altCommented1 := filepath.Join(root, "alt-comment-1", "objects")
 	altCommented2 := filepath.Join(root, "alt-comment-2", "objects")
-	st1, err := openInternalTestObjects(context.Background(), altCommented1, object.SHA1)
+	st1, err := openInternalTestObjects(t, context.Background(), altCommented1, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
-	st2, err := openInternalTestObjects(context.Background(), altCommented2, object.SHA1)
+	st2, err := openInternalTestObjects(t, context.Background(), altCommented2, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -233,11 +248,11 @@ func TestFSStoreDissociateAndConcurrentRoundAbandonment(t *testing.T) {
 
 	altObjectsDir := filepath.Join(altRepoDir, "objects")
 	localObjectsDir := filepath.Join(localRepoDir, "objects")
-	altStore, err := openInternalTestObjects(context.Background(), altObjectsDir, object.SHA1)
+	altStore, err := openInternalTestObjects(t, context.Background(), altObjectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
-	localStore, err := openInternalTestObjects(context.Background(), localObjectsDir, object.SHA1)
+	localStore, err := openInternalTestObjects(t, context.Background(), localObjectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -277,7 +292,7 @@ func TestFSStoreDissociateAndConcurrentRoundAbandonment(t *testing.T) {
 	}
 	// Restore single alternate entry and run clean Dissociate on a fresh store pair so alternate-only import is exercised cleanly.
 	localRepoDir2 := t.TempDir()
-	localStore2, err := openInternalTestObjects(context.Background(), filepath.Join(localRepoDir2, "objects"), object.SHA1)
+	localStore2, err := openInternalTestObjects(t, context.Background(), filepath.Join(localRepoDir2, "objects"), object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -292,6 +307,22 @@ func TestFSStoreDissociateAndConcurrentRoundAbandonment(t *testing.T) {
 	}
 	if len(dissocRes.ImportedObjects) != 2 || len(dissocRes.RemovedEntries) == 0 {
 		t.Fatalf("unexpected DissociateResult: %+v", dissocRes)
+	}
+	// Quiescent retirement closes detached alternate handles on localStore2 immediately
+	// without waiting for localStore2.Close(). Close only the separate test stores that
+	// still reference altRepoDir before deleting altRepoDir.
+	localStore2.mu.RLock()
+	retCG := len(localStore2.retiredCGStores)
+	retAlt := len(localStore2.retiredAlternates)
+	localStore2.mu.RUnlock()
+	if retCG != 0 || retAlt != 0 || localStore2.retiredCount.Load() != 0 {
+		t.Fatalf("expected quiescent Dissociate to drain retired handles, got cg=%d alt=%d count=%d", retCG, retAlt, localStore2.retiredCount.Load())
+	}
+	if err := altStore.Close(); err != nil {
+		t.Fatal(err)
+	}
+	if err := localStore.Close(); err != nil {
+		t.Fatal(err)
 	}
 	// Verify localStore2 still holds both objects locally with promisor mark preserved even after deleting altRepoDir! (REQ-object-directory-dissociate).
 	if err := os.RemoveAll(altRepoDir); err != nil {
@@ -341,7 +372,7 @@ func TestCompanionPIDAcrossAlternatesShallowMIDXAndTranslated(t *testing.T) {
 		}
 	}
 	altObjectsDir := filepath.Join(t.TempDir(), "alt", "objects")
-	if _, err := openInternalTestObjects(context.Background(), altObjectsDir, object.SHA1); err != nil {
+	if _, err := openInternalTestObjects(t, context.Background(), altObjectsDir, object.SHA1); err != nil {
 		t.Fatalf("openInternalTestObjects(context.Background(), alt): %v", err)
 	}
 
@@ -458,7 +489,7 @@ func TestUnusableAlternateDoesNotRecurseIntoTransitiveAlternates(t *testing.T) {
 
 	rootDir := t.TempDir()
 	grandchildDir := filepath.Join(rootDir, "grandchild", "objects")
-	grandchild, err := openInternalTestObjects(context.Background(), grandchildDir, object.SHA1)
+	grandchild, err := openInternalTestObjects(t, context.Background(), grandchildDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -497,7 +528,7 @@ func TestUnusableAlternateDoesNotRecurseIntoTransitiveAlternates(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	borrower, err := openInternalTestObjects(context.Background(), borrowerDir, object.SHA1)
+	borrower, err := openInternalTestObjects(t, context.Background(), borrowerDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("openInternalTestObjects(context.Background(), borrower) with unusable alternate failed: %v", err)
 	}
@@ -519,7 +550,7 @@ func TestAlternatesDiamondDFSOrderAndDepth5DiamondSuppression(t *testing.T) {
 	root1 := t.TempDir()
 	mkAlt := func(name string) (string, *ObjectStore) {
 		dir := filepath.Join(root1, name, "objects")
-		st, err := openInternalTestObjects(context.Background(), dir, object.SHA1)
+		st, err := openInternalTestObjects(t, context.Background(), dir, object.SHA1)
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -561,7 +592,7 @@ func TestAlternatesDiamondDFSOrderAndDepth5DiamondSuppression(t *testing.T) {
 	root2 := t.TempDir()
 	mkChainDir := func(name string) (string, *ObjectStore) {
 		dir := filepath.Join(root2, name, "objects")
-		st, err := openInternalTestObjects(context.Background(), dir, object.SHA1)
+		st, err := openInternalTestObjects(t, context.Background(), dir, object.SHA1)
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -624,7 +655,7 @@ func TestFSStoreDissociateCompactionRootClosureAndSyncObjectsDir(t *testing.T) {
 
 	// 1. Clean Dissociate compacts pre-existing local loose objects + imported alternate objects via Phase 2 all-into-one round!
 	altDir1 := filepath.Join(t.TempDir(), "alt1", "objects")
-	altSt1, err := openInternalTestObjects(context.Background(), altDir1, object.SHA1)
+	altSt1, err := openInternalTestObjects(t, context.Background(), altDir1, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -633,7 +664,7 @@ func TestFSStoreDissociateCompactionRootClosureAndSyncObjectsDir(t *testing.T) {
 	_ = altSt1.Persist(ctx, bAlt)
 
 	locDir1 := filepath.Join(t.TempDir(), "loc1", "objects")
-	locSt1, err := openInternalTestObjects(context.Background(), locDir1, object.SHA1)
+	locSt1, err := openInternalTestObjects(t, context.Background(), locDir1, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -657,12 +688,12 @@ func TestFSStoreDissociateCompactionRootClosureAndSyncObjectsDir(t *testing.T) {
 
 	// 2. Root in RootSources updated in beforeEditHook whose tree/blob lives ONLY in alternate fails with ErrMissing and retains info/alternates!
 	altDir2 := filepath.Join(t.TempDir(), "alt2", "objects")
-	altSt2, _ := openInternalTestObjects(context.Background(), altDir2, object.SHA1)
+	altSt2, _ := openInternalTestObjects(t, context.Background(), altDir2, object.SHA1)
 	defer func() { _ = altSt2.Close() }()
 	_ = altSt2.Persist(ctx, bAlt)
 
 	locDir2 := filepath.Join(t.TempDir(), "loc2", "objects")
-	locSt2, _ := openInternalTestObjects(context.Background(), locDir2, object.SHA1)
+	locSt2, _ := openInternalTestObjects(t, context.Background(), locDir2, object.SHA1)
 	defer func() { _ = locSt2.Close() }()
 	_, _ = locSt2.EditAlternates(ctx, nil, []AlternateEdit{{Op: AlternateAdd, Path: altDir2}}, time.Second, time.Second)
 
@@ -695,7 +726,7 @@ func TestFSStoreDissociateCompactionRootClosureAndSyncObjectsDir(t *testing.T) {
 	}
 
 	// 3. Unreadable objectsDir (0o111) during Phase 1 import pack publish fails syncObjectsDirAfterPackPublish with ErrOutcomeUnknown!
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		locDir3 := filepath.Join(t.TempDir(), "loc3", "objects")
 		if err := os.MkdirAll(filepath.Join(locDir3, "pack"), 0o755); err != nil {
 			t.Fatal(err)
@@ -740,14 +771,14 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 	ctx := context.Background()
 
 	alt1Dir := filepath.Join(t.TempDir(), "alt1", "objects")
-	alt1, err := openInternalTestObjects(ctx, alt1Dir, object.SHA1)
+	alt1, err := openInternalTestObjects(t, ctx, alt1Dir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
 	defer func() { _ = alt1.Close() }()
 
 	alt2Dir := filepath.Join(t.TempDir(), "alt2", "objects")
-	alt2, err := openInternalTestObjects(ctx, alt2Dir, object.SHA1)
+	alt2, err := openInternalTestObjects(t, ctx, alt2Dir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -778,7 +809,7 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 	}
 
 	borrowerDir := filepath.Join(t.TempDir(), "borrower", "objects")
-	borrower, err := openInternalTestObjects(ctx, borrowerDir, object.SHA1)
+	borrower, err := openInternalTestObjects(t, ctx, borrowerDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -790,6 +821,7 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 		t.Fatal(err)
 	}
 
+	localConcurrentBlob, _ := object.NewBlob(ctx, object.SHA1, object.NewStringContent("local-concurrent-persist-blob\n"))
 	var stop atomic.Bool
 	var wg sync.WaitGroup
 	errCh := make(chan error, 4)
@@ -817,6 +849,15 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 					errCh <- oErr
 					return
 				}
+				sz, sErr := obj.Size(ctx)
+				if sErr != nil {
+					errCh <- sErr
+					return
+				}
+				if sz != uint64(len(wantBytes)) {
+					errCh <- errors.New("concurrent borrower.Object size mismatch")
+					return
+				}
 				gotBytes, rErr := object.ReadAll(ctx, obj)
 				if rErr != nil {
 					errCh <- rErr
@@ -837,6 +878,14 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 					}
 					if seen < len(alt1Blobs) {
 						errCh <- errors.New("concurrent borrower.Each missed alternate objects")
+						return
+					}
+					if _, pErr := borrower.PromisedIDMap(ctx); pErr != nil {
+						errCh <- pErr
+						return
+					}
+					if pErr := borrower.Persist(ctx, localConcurrentBlob); pErr != nil {
+						errCh <- pErr
 						return
 					}
 				}
@@ -914,9 +963,7 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 	if err := os.MkdirAll(rootAltFile, 0o755); err != nil {
 		t.Fatal(err)
 	}
-	borrower.mu.Lock()
-	reloadErr := borrower.reloadAlternatesLocked(ctx)
-	borrower.mu.Unlock()
+	reloadErr := borrower.reloadAlternates(ctx)
 	if !errors.Is(reloadErr, object.ErrStorageFailure) {
 		t.Fatalf("reloadAlternatesLocked(root directory) = %v, want ErrStorageFailure", reloadErr)
 	}
@@ -924,4 +971,113 @@ func TestConcurrentReadersDuringEditAlternatesAndDissociate(t *testing.T) {
 		t.Fatalf("failed reloadAlternatesLocked wiped active alternates: %v", borrower.Alternates())
 	}
 	_ = os.RemoveAll(rootAltFile)
+}
+
+func TestDeferredQuiescentAlternateRetirementAndClosedReload(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+
+	alt1Dir := filepath.Join(t.TempDir(), "alt1", "objects")
+	alt1, err := openInternalTestObjects(t, ctx, alt1Dir, object.SHA1)
+	if err != nil {
+		t.Fatal(err)
+	}
+	alt1Payload := []byte("deferred-retirement-alt1-payload\n")
+	alt1Blob, _ := object.NewBlob(ctx, object.SHA1, object.NewBytesContent(alt1Payload))
+	if err := alt1.Persist(ctx, alt1Blob); err != nil {
+		t.Fatal(err)
+	}
+
+	alt2Dir := filepath.Join(t.TempDir(), "alt2", "objects")
+	if _, err := openInternalTestObjects(t, ctx, alt2Dir, object.SHA1); err != nil {
+		t.Fatal(err)
+	}
+
+	borrowerDir := filepath.Join(t.TempDir(), "borrower", "objects")
+	borrower, err := openInternalTestObjects(t, ctx, borrowerDir, object.SHA1)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, err := borrower.EditAlternates(ctx, nil, []AlternateEdit{
+		{Op: AlternateAdd, Path: alt1Dir},
+	}, time.Second, time.Second); err != nil {
+		t.Fatal(err)
+	}
+
+	// 1. Holding beginAltOp() across EditAlternates defers closing detached handles until endAltOp().
+	borrower.mu.RLock()
+	if len(borrower.alternates) != 1 {
+		borrower.mu.RUnlock()
+		t.Fatalf("expected 1 active alternate, got %d", len(borrower.alternates))
+	}
+	oldAlt := borrower.alternates[0]
+	borrower.mu.RUnlock()
+
+	borrower.beginAltOp()
+	if _, err := borrower.EditAlternates(ctx, []string{alt1Dir}, []AlternateEdit{
+		{Op: AlternateRemove, Path: alt1Dir},
+	}, time.Second, time.Second); err != nil {
+		borrower.endAltOp()
+		t.Fatal(err)
+	}
+	if borrower.retiredCount.Load() == 0 {
+		borrower.endAltOp()
+		t.Fatal("expected retiredCount > 0 while beginAltOp() is held")
+	}
+	if oldAlt.isClosed() {
+		borrower.endAltOp()
+		t.Fatal("detached alternate store closed prematurely while altOps > 0")
+	}
+	borrower.endAltOp()
+
+	borrower.mu.RLock()
+	retCG := len(borrower.retiredCGStores)
+	retAlt := len(borrower.retiredAlternates)
+	borrower.mu.RUnlock()
+	if retCG != 0 || retAlt != 0 || borrower.retiredCount.Load() != 0 {
+		t.Fatalf("expected endAltOp() to drain retired handles, got cg=%d alt=%d count=%d", retCG, retAlt, borrower.retiredCount.Load())
+	}
+	if !oldAlt.isClosed() {
+		t.Fatal("expected detached alternate store to be closed after endAltOp() drained")
+	}
+
+	// 2. Lazy object acquired BEFORE an unrelated EditAlternates reload remains readable afterward.
+	if _, err := borrower.EditAlternates(ctx, nil, []AlternateEdit{
+		{Op: AlternateAdd, Path: alt1Dir},
+	}, time.Second, time.Second); err != nil {
+		t.Fatal(err)
+	}
+	lazyObj, err := borrower.Object(ctx, alt1Blob.ID())
+	if err != nil {
+		t.Fatalf("Object(alt1Blob): %v", err)
+	}
+	if _, err := borrower.EditAlternates(ctx, []string{alt1Dir}, []AlternateEdit{
+		{Op: AlternateAdd, Path: alt2Dir},
+	}, time.Second, time.Second); err != nil {
+		t.Fatalf("EditAlternates(add alt2): %v", err)
+	}
+	sz, err := lazyObj.Size(ctx)
+	if err != nil || sz != uint64(len(alt1Payload)) {
+		t.Fatalf("lazyObj.Size after EditAlternates = (%d, %v), want (%d, nil)", sz, err, len(alt1Payload))
+	}
+	got, err := object.ReadAll(ctx, lazyObj)
+	if err != nil || !bytes.Equal(got, alt1Payload) {
+		t.Fatalf("lazyObj ReadAll after EditAlternates = (%q, %v), want %q", got, err, alt1Payload)
+	}
+
+	// 3. reloadAlternates on a closed ObjectStore refuses without leaking newly opened handles.
+	if err := borrower.Close(); err != nil {
+		t.Fatalf("borrower.Close: %v", err)
+	}
+	cgAfterClose := borrower.CommitGraphStore()
+	if err := borrower.reloadAlternates(ctx); !errors.Is(err, object.ErrStorageFailure) {
+		t.Fatalf("reloadAlternates on closed store = %v, want ErrStorageFailure", err)
+	}
+	borrower.mu.RLock()
+	leakedAlts := len(borrower.alternates)
+	sameCG := borrower.cgStore == cgAfterClose
+	borrower.mu.RUnlock()
+	if leakedAlts != 0 || !sameCG {
+		t.Fatalf("reloadAlternates on closed store leaked handles: alts=%d sameCG=%v", leakedAlts, sameCG)
+	}
 }

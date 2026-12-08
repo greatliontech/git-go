@@ -14,6 +14,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"sync"
@@ -24,7 +25,7 @@ import (
 func TestFSStorePackInventoryAndSidecars(t *testing.T) {
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore: %v", err)
 	}
@@ -150,7 +151,7 @@ func TestFSStorePackInventoryAndSidecars(t *testing.T) {
 func TestFSStorePublicationBarriersAndRefresh(t *testing.T) {
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore: %v", err)
 	}
@@ -358,8 +359,8 @@ func TestGitdirPackStoreSyncCausalMissingAndTrailingPackBytes(t *testing.T) {
 }
 
 func TestGitdirIngestAndPublishPackSyncObjectsDir(t *testing.T) {
-	if os.Geteuid() == 0 {
-		t.Skip("root bypasses 0o111 directory read permission check")
+	if runtime.GOOS == "windows" || os.Geteuid() == 0 {
+		t.Skip("POSIX 0o111 directory read permission check is not enforced on Windows or when running as root")
 	}
 	ctx := context.Background()
 	repoDir := t.TempDir()
@@ -417,8 +418,8 @@ func TestGitdirIngestAndPublishPackSyncObjectsDir(t *testing.T) {
 }
 
 func TestPersistValidatedAllHeldSyncsCausalDependencies(t *testing.T) {
-	if os.Geteuid() == 0 {
-		t.Skip("root bypasses 0o111 directory read permission check")
+	if runtime.GOOS == "windows" || os.Geteuid() == 0 {
+		t.Skip("POSIX 0o111 directory read permission check is not enforced on Windows or when running as root")
 	}
 	ctx := context.Background()
 	repoDir := t.TempDir()
@@ -462,7 +463,7 @@ func TestUpdateInfoPacksOrderForceLockAndSyncDurability(t *testing.T) {
 	opts := gitdir.DefaultObjectOptions()
 	opts.SharedDir = repoDir
 	opts.CompanionPID = 4242
-	store, err := openTestObjectsWithOptions(context.Background(), objectsDir, object.SHA1, opts)
+	store, err := openTestObjectsWithOptions(t, context.Background(), objectsDir, object.SHA1, opts)
 	if err != nil {
 		t.Fatalf("NewObjectStoreWithOptions: %v", err)
 	}
@@ -576,7 +577,7 @@ func TestObjectStorePackNamesUnit(t *testing.T) {
 	objectsDir := filepath.Join(repoDir, "objects")
 	opts := gitdir.DefaultObjectOptions()
 	opts.SharedDir = repoDir
-	store, err := openTestObjectsWithOptions(context.Background(), objectsDir, object.SHA1, opts)
+	store, err := openTestObjectsWithOptions(t, context.Background(), objectsDir, object.SHA1, opts)
 	if err != nil {
 		t.Fatalf("NewObjectStoreWithOptions: %v", err)
 	}

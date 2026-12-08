@@ -250,6 +250,7 @@ func TestExpireHistoryWorktreePruneRefreshRerereAndRegister(t *testing.T) {
 		t.Fatalf("remaining linked worktree private reflog = %+v (err=%v), want [linked private recent]", remLinkedPriv, err)
 	}
 
+	closeWorktreeWorkspace(linkedWT)
 	if err := os.RemoveAll(wtPath); err != nil {
 		t.Fatalf("RemoveAll(linked-wt): %v", err)
 	}
@@ -678,6 +679,7 @@ func TestForStoresWorktreesParityAndAppendOnlyPrefetch(t *testing.T) {
 		t.Fatalf("expected linked worktree private reflog %q expired via ForStores, got %+v", wtKey, hRec.HistoryResults)
 	}
 
+	closeWorktreeWorkspace(linkedWT)
 	if err := os.RemoveAll(linkedPath); err != nil {
 		t.Fatalf("RemoveAll(linkedPath): %v", err)
 	}

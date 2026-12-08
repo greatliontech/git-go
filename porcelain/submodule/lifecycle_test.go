@@ -9,6 +9,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/greatliontech/git-go/gitdir"
 	"github.com/greatliontech/git-go/index"
 	"github.com/greatliontech/git-go/lib/opt"
 	"github.com/greatliontech/git-go/object"
@@ -58,6 +59,7 @@ func TestAbsorbRemoveAndMoveLifecycles(t *testing.T) {
 	// Create an UNABSORBED in-place child repository directly at `<parent>/sub`!
 	inPlaceChild := newOnDiskRepoFixture(t, filepath.Join(parent.Dir, "sub"), object.SHA1)
 	childC1 := writeRepoFileAndCommit(t, inPlaceChild, "child.txt", "hello\n", "c1")
+	_ = gitdir.Close(inPlaceChild.Repo)
 
 	// 1. Add reuses existing in-place repository WITHOUT absorbing it (`REQ-submodule-add-repository`).
 	addRes, err := submodule.Add(ctx, parent.Target, submodule.AddOptions{

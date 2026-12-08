@@ -5,6 +5,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 	"sync"
@@ -487,8 +488,8 @@ func TestAccessBoundaryFilesystemRootAllowsResolvedSymlink(t *testing.T) {
 }
 
 func TestLockfileStorageFailurePreservesOSCauseWithoutSentinels(t *testing.T) {
-	if os.Geteuid() == 0 {
-		t.Skip("chmod 0o555 permission check is bypassed when running as root")
+	if runtime.GOOS == "windows" || os.Geteuid() == 0 {
+		t.Skip("POSIX directory 0o555 permission check is not enforced on Windows or when running as root")
 	}
 	t.Parallel()
 

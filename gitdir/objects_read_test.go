@@ -29,7 +29,7 @@ func TestFSStoreLooseObjectsAndHeaderOnlyReads(t *testing.T) {
 	for _, format := range []object.Format{object.SHA1, object.SHA256} {
 		t.Run(format.String(), func(t *testing.T) {
 			objectsDir := filepath.Join(t.TempDir(), "objects")
-			store, err := openTestObjects(context.Background(), objectsDir, format)
+			store, err := openTestObjects(t, context.Background(), objectsDir, format)
 			if err != nil {
 				t.Fatalf("NewStore: %v", err)
 			}
@@ -176,7 +176,7 @@ func TestFSStoreResolvePrefixMinPrefixHexLen(t *testing.T) {
 
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
-	storeDefault, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	storeDefault, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore: %v", err)
 	}
@@ -493,7 +493,7 @@ func TestObjectStoreStoredSizeLoosePackMIDXAndMem(t *testing.T) {
 	// 2. On-disk ObjectStore reports exact loose file size, packed entry byte span, and MIDX entry byte span.
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -698,7 +698,7 @@ func TestObjectSingleHeaderValidationAcrossLoosePackAndMIDX(t *testing.T) {
 	ctx := context.Background()
 
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(ctx, objectsDir, object.SHA1)
+	store, err := openTestObjects(t, ctx, objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}

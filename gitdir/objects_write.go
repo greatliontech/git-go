@@ -36,6 +36,8 @@ func (s *ObjectStore) Persist(ctx context.Context, objs ...object.Object) error 
 			return err
 		}
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	return s.compStore.Persist(ctx, objs...)
 }
 
@@ -79,6 +81,8 @@ func (s *ObjectStore) persistObjectsWithValidation(ctx context.Context, objs []o
 			return err
 		}
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	rootSet := make(map[object.ID]bool, len(objs))
 	for _, o := range objs {
 		if o != nil {
@@ -290,6 +294,8 @@ func (s *ObjectStore) notePackWritten() {
 }
 
 func (s *ObjectStore) notePackRemoved() {
+	s.beginAltOp()
+	defer s.endAltOp()
 	if s.midxStore != nil {
 		s.midxStore.InvalidateCache()
 	}

@@ -528,7 +528,7 @@ func (s *Store) CountShard(ctx context.Context, shard string) (int, error) {
 		return 0, &object.StorageFailureError{Location: s.objectsDir, Cause: err}
 	}
 	shardDir := filepath.Join(s.objectsDir, shard)
-	entries, err := os.ReadDir(shardDir)
+	entries, err := fsio.ReadDir(shardDir)
 	if err != nil {
 		if errors.Is(err, os.ErrNotExist) {
 			return 0, nil

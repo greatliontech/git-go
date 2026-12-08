@@ -16,6 +16,7 @@ import (
 	"time"
 
 	"github.com/greatliontech/git-go/lib/filetree"
+	"github.com/greatliontech/git-go/lib/fsio"
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/git-go/object/pack"
 	"github.com/greatliontech/git-go/object/repack"
@@ -966,7 +967,7 @@ func TestPackStoreCloseGuardModTimeReuseAndReaderAtContext(t *testing.T) {
 			t.Fatal(err)
 		}
 		_ = os.Chmod(dstP, 0o644)
-		if err := os.Rename(srcP, dstP); err != nil {
+		if err := fsio.RenameReplace(srcP, dstP); err != nil {
 			t.Fatal(err)
 		}
 	}

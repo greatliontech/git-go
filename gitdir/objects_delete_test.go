@@ -30,7 +30,7 @@ func TestFSStoreDeleteSafetyRefusalsAndRetirementOrder(t *testing.T) {
 	// 1. Refusal when target is in a .keep pack (without unlinking any co-existing loose copy).
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -54,7 +54,7 @@ func TestFSStoreDeleteSafetyRefusalsAndRetirementOrder(t *testing.T) {
 
 	// 2. Refusal when target is in an actively pinned pack (without unlinking loose copy).
 	pinDir := filepath.Join(t.TempDir(), "objects")
-	pinStore, err := openTestObjects(context.Background(), pinDir, object.SHA1)
+	pinStore, err := openTestObjects(t, context.Background(), pinDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -80,7 +80,7 @@ func TestFSStoreDeleteSafetyRefusalsAndRetirementOrder(t *testing.T) {
 
 	// 3. Refusal when target is held in an alternate store (without unlinking local loose copy).
 	altDir := filepath.Join(t.TempDir(), "alt-objects")
-	altStore, err := openTestObjects(context.Background(), altDir, object.SHA1)
+	altStore, err := openTestObjects(t, context.Background(), altDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}

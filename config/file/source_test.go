@@ -6,6 +6,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 
@@ -61,11 +62,13 @@ func TestLoadFileAndLoadTreeFile(t *testing.T) {
 	if err != nil || !found || len(src.Entries) != 0 {
 		t.Fatalf("LoadFile(os.DevNull): found=%v entries=%+v err=%v, want found=true empty nil", found, src.Entries, err)
 	}
-	nullLink := filepath.Join(dir, "gitconfig-null-link")
-	if err := os.Symlink(os.DevNull, nullLink); err == nil {
-		src, found, err = cfgfile.Load(context.Background(), nullLink, config.ScopeGlobal, false)
-		if err != nil || !found || len(src.Entries) != 0 {
-			t.Fatalf("LoadFile(symlink->os.DevNull): found=%v entries=%+v err=%v, want found=true empty nil", found, src.Entries, err)
+	if runtime.GOOS != "windows" {
+		nullLink := filepath.Join(dir, "gitconfig-null-link")
+		if err := os.Symlink(os.DevNull, nullLink); err == nil {
+			src, found, err = cfgfile.Load(context.Background(), nullLink, config.ScopeGlobal, false)
+			if err != nil || !found || len(src.Entries) != 0 {
+				t.Fatalf("LoadFile(symlink->os.DevNull): found=%v entries=%+v err=%v, want found=true empty nil", found, src.Entries, err)
+			}
 		}
 	}
 

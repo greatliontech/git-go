@@ -16,7 +16,7 @@ import (
 // ValidateConfiguredGitDir enforces the lexical module-leaf rule on a
 // configured submodule.<name>.gitdir value: gitDir must contain "/modules/" and
 // the suffix after the final "/modules/" occurrence must be a non-empty single
-// path component other than "." or ".." containing no '/' or NUL bytes.
+// path component other than "." or ".." containing no '/', '\', or NUL bytes.
 func ValidateConfiguredGitDir(subName, key, gitDir string) error {
 	if strings.IndexByte(gitDir, 0) >= 0 {
 		return &LifecycleRefusedError{
@@ -38,7 +38,7 @@ func ValidateConfiguredGitDir(subName, key, gitDir string) error {
 		}
 	}
 	leaf := gitDir[idx+len("/modules/"):]
-	if leaf == "" || leaf == "." || leaf == ".." || strings.IndexByte(leaf, '/') >= 0 {
+	if leaf == "" || leaf == "." || leaf == ".." || strings.ContainsAny(leaf, `/\`) {
 		return &LifecycleRefusedError{
 			Submodule: subName,
 			Check:     "gitdir-validation",
@@ -79,6 +79,10 @@ func ResolveGitDirMapping(mapping string, view ViewPaths) (string, error) {
 	}
 	if strings.HasPrefix(mapping, "/") {
 		return path.Clean(mapping), nil
+	}
+	if isWindowsDriveAbsPath(mapping) {
+		norm := strings.ReplaceAll(mapping, `\`, "/")
+		return "/" + norm[:2] + path.Clean(norm[2:]), nil
 	}
 
 	if view.WorktreeRoot != "" {

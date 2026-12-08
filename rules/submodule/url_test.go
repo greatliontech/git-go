@@ -203,3 +203,42 @@ func TestRapidUpPathAndRelativeURL(t *testing.T) {
 		}
 	})
 }
+
+func TestResolveRelativeURLWindowsDrivePaths(t *testing.T) {
+	t.Parallel()
+
+	for _, tc := range []struct {
+		remote string
+		rel    string
+		want   string
+	}{
+		{`C:\Users\name\super`, "../child.git", "C:/Users/name/child.git"},
+		{`C:/Users/name/super/`, "../child.git", "C:/Users/name/child.git"},
+		{`C:/repo`, "../child.git", "C:/child.git"},
+		{`c:\a\b`, "./sub", "c:/a/b/sub"},
+		{`C:\a\b`, "../", "C:/a"},
+		{`C:\a`, "../", "C:/"},
+		{`D:\work\org\super.git`, "../../other/sub.git", "D:/work/other/sub.git"},
+	} {
+		got, err := submodule.ResolveRelativeURL(tc.remote, tc.rel, "")
+		if err != nil {
+			t.Fatalf("ResolveRelativeURL(%q, %q): %v", tc.remote, tc.rel, err)
+		}
+		if got != tc.want {
+			t.Fatalf("ResolveRelativeURL(%q, %q) = %q, want %q", tc.remote, tc.rel, got, tc.want)
+		}
+	}
+
+	for _, tc := range []struct {
+		remote string
+		rel    string
+	}{
+		{`C:/`, "../child.git"},
+		{`C:\`, "../child.git"},
+		{`C:/repo`, "../../escape.git"},
+	} {
+		if got, err := submodule.ResolveRelativeURL(tc.remote, tc.rel, ""); !errors.Is(err, submodule.ErrLifecycleRefused) {
+			t.Fatalf("ResolveRelativeURL(%q, %q) = (%q, %v), want ErrLifecycleRefused", tc.remote, tc.rel, got, err)
+		}
+	}
+}

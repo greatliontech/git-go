@@ -206,7 +206,7 @@ func migrateRefFormat(
 
 func hasLinkedWorktreeEntriesOnDisk(commonDir string) (bool, error) {
 	wtRoot := filepath.Join(commonDir, "worktrees")
-	entries, err := os.ReadDir(wtRoot)
+	entries, err := fsio.ReadDir(wtRoot)
 	if err != nil {
 		if fsio.IsMissingOrNotDir(err) {
 			return false, nil

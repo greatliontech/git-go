@@ -5,6 +5,8 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
+	"strings"
 	"testing"
 
 	"github.com/greatliontech/git-go/gitdir"
@@ -182,7 +184,7 @@ func TestResolveExactOverridesWorktreeSettingsAndHelpers(t *testing.T) {
 	if err := os.MkdirAll(wtConfiguredRoot, 0o755); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(privGitDir, "config.worktree"), []byte("[core]\n\tbare = false\n\tworktree = "+wtConfiguredRoot+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(privGitDir, "config.worktree"), []byte("[core]\n\tbare = false\n\tworktree = "+strings.ReplaceAll(wtConfiguredRoot, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	lWTConfig, err := gitdir.Resolve(ctx, privGitDir, gitdir.ResolveOptions{
@@ -204,19 +206,26 @@ func TestLayoutReferenceStorageRootProperty(t *testing.T) {
 	t.Parallel()
 	rapid.Check(t, func(rt *rapid.T) {
 		commonDir := "/repo/common"
+		gitDir := "/repo/common/worktrees/wt1"
+		absPrefix := "/ext/"
+		if runtime.GOOS == "windows" {
+			commonDir = `C:\repo\common`
+			gitDir = `C:\repo\common\worktrees\wt1`
+			absPrefix = `C:\ext\`
+		}
 		hasPayload := rapid.Bool().Draw(rt, "hasPayload")
 		isAbs := rapid.Bool().Draw(rt, "isAbs")
 		seg := rapid.StringMatching(`[a-z0-9_-]{0,12}`).Draw(rt, "seg")
 
 		var payload string
 		if isAbs && seg != "" {
-			payload = "/ext/" + seg
+			payload = absPrefix + seg
 		} else {
 			payload = seg
 		}
 
 		l := gitdir.Layout{
-			GitDir:    "/repo/common/worktrees/wt1",
+			GitDir:    gitDir,
 			CommonDir: commonDir,
 			Format: gitdir.RepositoryFormat{
 				HasRefStoragePayload: hasPayload,
@@ -226,8 +235,8 @@ func TestLayoutReferenceStorageRootProperty(t *testing.T) {
 		got := l.ReferenceStorageRoot()
 		switch {
 		case !hasPayload || payload == "":
-			if got != commonDir {
-				rt.Fatalf("ReferenceStorageRoot(%+v) = %q, want %q", l.Format, got, commonDir)
+			if got != filepath.Clean(commonDir) {
+				rt.Fatalf("ReferenceStorageRoot(%+v) = %q, want %q", l.Format, got, filepath.Clean(commonDir))
 			}
 		case filepath.IsAbs(payload):
 			if got != filepath.Clean(payload) {

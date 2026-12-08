@@ -238,9 +238,13 @@ func TestRegistryAddFilesReftablePayloadRelativeAndWorktreeConfig(t *testing.T) 
 				}
 			}
 
-			// 3. Add inferred sanitized ID (`".  weird*..?.lock.lock"` -> `"---weird-.-"`) onto unborn branch!
+			// 3. Add inferred sanitized ID (`".  weird*..?.lock.lock"` / `".  weird^..~.lock.lock"` -> `"---weird-.-"`) onto unborn branch!
 			unbornBranch := reference.MustNewName("refs/heads/unborn-wt")
-			wt1Path := filepath.Join(root, ".  weird*..?.lock.lock")
+			wt1DirName := ".  weird*..?.lock.lock"
+			if runtime.GOOS == "windows" {
+				wt1DirName = ".  weird^..~.lock.lock"
+			}
+			wt1Path := filepath.Join(root, wt1DirName)
 			if err := os.MkdirAll(wt1Path, 0o755); err != nil {
 				t.Fatal(err)
 			} // pre-existing EMPTY destination dir is allowed!
@@ -920,12 +924,18 @@ func TestRegistryRemoveHoldOrderSubmodulesOwnershipOrderingAndResume(t *testing.
 
 	// 5. Removing an unavailable worktree (`REQ-worktree-directory-remove-unavailable`).
 	wtGonePath := filepath.Join(root, "wt-gone")
-	if _, _, err := reg.Add(ctx, AddOptions{
+	wtGone, _, err := reg.Add(ctx, AddOptions{
 		Path:   wtGonePath,
 		ID:     "wt-gone",
 		Commit: emptyCommit.ID(),
-	}); err != nil {
+	})
+	if err != nil {
 		t.Fatal(err)
+	}
+	if c, ok := wtGone.Workspace().(interface{ Close() error }); ok {
+		if err := c.Close(); err != nil {
+			t.Fatal(err)
+		}
 	}
 	if err := os.RemoveAll(wtGonePath); err != nil {
 		t.Fatal(err)
@@ -978,9 +988,9 @@ func TestRegistryPruneCutoffRetainReasonsResidueAndOrder(t *testing.T) {
 	//  3. `wt-recent`: missing storage, index mtime in future -> retained (`PruneRetainNewerThanCutoff`)
 	//  4. `wt-corrupt`: missing storage, corrupt index -> retained (`PruneRetainUnreadable`) + error reported
 	//  5. `wt-stale`: missing storage, old index + symlink inside `<regDir>` -> withdrawn!
-	mkWT := func(id string) (string, Registration) {
+	mkWT := func(id string) (string, Registration, *worktree.Worktree) {
 		p := filepath.Join(root, id)
-		_, r, err := reg.Add(ctx, AddOptions{
+		wt, r, err := reg.Add(ctx, AddOptions{
 			Path:   p,
 			ID:     id,
 			Commit: emptyCommit.ID(),
@@ -988,17 +998,27 @@ func TestRegistryPruneCutoffRetainReasonsResidueAndOrder(t *testing.T) {
 		if err != nil {
 			t.Fatalf("Add(%s): %v", id, err)
 		}
-		return p, r
+		return p, r, wt
 	}
-	_, _ = mkWT("wt-reach")
-	pLocked, _ := mkWT("wt-locked")
+	removeWTDir := func(p string, wt *worktree.Worktree) {
+		if c, ok := wt.Workspace().(interface{ Close() error }); ok {
+			if err := c.Close(); err != nil {
+				t.Fatalf("close workspace %s: %v", p, err)
+			}
+		}
+		if err := os.RemoveAll(p); err != nil {
+			t.Fatalf("RemoveAll(%s): %v", p, err)
+		}
+	}
+	_, _, _ = mkWT("wt-reach")
+	pLocked, _, wtLocked := mkWT("wt-locked")
 	if err := reg.Lock(ctx, worktree.TargetID("wt-locked"), "usb", LockOptions{}); err != nil {
 		t.Fatal(err)
 	}
-	_ = os.RemoveAll(pLocked)
+	removeWTDir(pLocked, wtLocked)
 
-	pRecent, rRecent := mkWT("wt-recent")
-	_ = os.RemoveAll(pRecent)
+	pRecent, rRecent, wtRecent := mkWT("wt-recent")
+	removeWTDir(pRecent, wtRecent)
 	futureTime := time.Now().Add(2 * time.Hour)
 	if err := os.Chtimes(filepath.Join(rRecent.GitDir, "index"), futureTime, futureTime); err != nil {
 		t.Fatal(err)
@@ -1037,8 +1057,8 @@ func TestRegistryPruneCutoffRetainReasonsResidueAndOrder(t *testing.T) {
 		t.Fatalf("expected unavailable worktree index blob in ReachabilityRoots, got %v", liveRoots)
 	}
 
-	pCorrupt, rCorrupt := mkWT("wt-corrupt")
-	_ = os.RemoveAll(pCorrupt)
+	pCorrupt, rCorrupt, wtCorrupt := mkWT("wt-corrupt")
+	removeWTDir(pCorrupt, wtCorrupt)
 	oldTime := time.Now().Add(-2 * time.Hour)
 	if err := os.WriteFile(filepath.Join(rCorrupt.GitDir, "index"), []byte("bad-index"), 0o644); err != nil {
 		t.Fatal(err)
@@ -1047,8 +1067,8 @@ func TestRegistryPruneCutoffRetainReasonsResidueAndOrder(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	pStale, rStale := mkWT("wt-stale")
-	_ = os.RemoveAll(pStale)
+	pStale, rStale, wtStale := mkWT("wt-stale")
+	removeWTDir(pStale, wtStale)
 	if err := os.Chtimes(filepath.Join(rStale.GitDir, "index"), oldTime, oldTime); err != nil {
 		t.Fatal(err)
 	}
@@ -1184,7 +1204,7 @@ func TestRegistryRepairCoordinationAndRapid(t *testing.T) {
 	}
 
 	wtA := filepath.Join(root, "wt-a")
-	_, regA, err := reg.Add(ctx, AddOptions{Path: wtA, ID: "wt-a", Commit: emptyCommit.ID()})
+	wtAObj, regA, err := reg.Add(ctx, AddOptions{Path: wtA, ID: "wt-a", Commit: emptyCommit.ID()})
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1202,6 +1222,11 @@ func TestRegistryRepairCoordinationAndRapid(t *testing.T) {
 	}
 
 	// Manually move `wt-a` externally with `os.Rename` and delete its `.git` file -> Repair restores links!
+	if c, ok := wtAObj.Workspace().(interface{ Close() error }); ok {
+		if err := c.Close(); err != nil {
+			t.Fatal(err)
+		}
+	}
 	manualDst := filepath.Join(root, "wt-a-manual")
 	if err := os.Rename(wtA, manualDst); err != nil {
 		t.Fatal(err)
@@ -1463,6 +1488,7 @@ func TestRegistryHoldOrderIsolationConfinementAndZeroCutoff(t *testing.T) {
 					Old:  reference.ExpectAny(),
 					New:  reference.SetDirect(emptyCommit.ID()),
 				}},
+				LockTimeout: opt.Of(10 * time.Second),
 			}); uErr != nil {
 				migErrCh <- uErr
 				return

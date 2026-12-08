@@ -494,7 +494,7 @@ func (h *osHost) statRegularSize(_ context.Context, rel string) (int64, bool, er
 
 func (h *osHost) readDir(_ context.Context, relDir string) ([]hostEntry, bool, error) {
 	dirPath := h.displayPath(relDir)
-	entries, err := os.ReadDir(dirPath)
+	entries, err := fsio.ReadDir(dirPath)
 	if err != nil {
 		if relDir != "" && fsio.IsMissingOrNotDir(err) {
 			return nil, false, nil

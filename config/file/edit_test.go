@@ -5,6 +5,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"testing"
 	"time"
 
@@ -324,8 +325,8 @@ func TestEditFileRapidRoundTrip(t *testing.T) {
 
 func TestEditFileCancelWithCleanupFailureReportsStorageFailure(t *testing.T) {
 	t.Parallel()
-	if os.Geteuid() == 0 {
-		t.Skip("root bypasses directory 0555 permission check")
+	if runtime.GOOS == "windows" || os.Geteuid() == 0 {
+		t.Skip("POSIX directory 0555 permission check is not enforced on Windows or when running as root")
 	}
 
 	dir := t.TempDir()
@@ -399,8 +400,8 @@ func TestEditFileStaleCompanionPIDPreserved(t *testing.T) {
 
 func TestEditFileNonCommitRollbackFailureReportsStorageFailure(t *testing.T) {
 	t.Parallel()
-	if os.Geteuid() == 0 {
-		t.Skip("root bypasses directory 0555 permission check")
+	if runtime.GOOS == "windows" || os.Geteuid() == 0 {
+		t.Skip("POSIX directory 0555 permission check is not enforced on Windows or when running as root")
 	}
 
 	dir1 := t.TempDir()

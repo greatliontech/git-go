@@ -365,7 +365,7 @@ func TestTranslateFetchPushAndPromisorSettings(t *testing.T) {
 	bundleCreationToken = 98765
 [fetch "fsck"]
 	badTimezone = ignore
-	skipList = `+skipFile+`
+	skipList = `+strings.ReplaceAll(skipFile, `\`, `\\`)+`
 [push]
 	default = upstream
 	followTags = true

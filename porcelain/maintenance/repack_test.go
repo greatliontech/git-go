@@ -1093,13 +1093,14 @@ func TestForStoresWorktreesReachabilityProtectionAndGCPrune(t *testing.T) {
 
 	// Linked worktree 2: deleted on disk so GC over ForStores prunes its registration!
 	wt2Dir := filepath.Join(t.TempDir(), "wt-missing")
-	_, wt2Info, err := repo.AddWorktree(ctx, worktree.AddWorktreeOptions{
+	wt2, wt2Info, err := repo.AddWorktree(ctx, worktree.AddWorktreeOptions{
 		Path:   wt2Dir,
 		Commit: mainCommit.ID(),
 	})
 	if err != nil {
 		t.Fatalf("AddWorktree(wt2): %v", err)
 	}
+	closeWorktreeWorkspace(wt2)
 	if err := os.RemoveAll(wt2Dir); err != nil {
 		t.Fatalf("RemoveAll(wt2Dir): %v", err)
 	}

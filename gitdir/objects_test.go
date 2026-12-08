@@ -30,7 +30,7 @@ func TestNewStoreEmptyPathDoesNotCreateSubdirsInCWD(t *testing.T) {
 	t.Chdir(cwd)
 
 	for _, raw := range []string{"", "   "} {
-		if _, err := openTestObjects(context.Background(), raw, object.SHA1); !errors.Is(err, object.ErrStorageFailure) {
+		if _, err := openTestObjects(t, context.Background(), raw, object.SHA1); !errors.Is(err, object.ErrStorageFailure) {
 			t.Fatalf("NewStore(%q) = %v, want ErrStorageFailure", raw, err)
 		}
 	}
@@ -49,10 +49,10 @@ func TestNewStoreOpenAccessorsAndUnion(t *testing.T) {
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
 
-	if _, err := openTestObjects(context.Background(), "", object.SHA1); err == nil {
+	if _, err := openTestObjects(t, context.Background(), "", object.SHA1); err == nil {
 		t.Fatalf("NewStore(empty) succeeded")
 	}
-	if _, err := openTestObjects(context.Background(), objectsDir, object.Format(0)); err == nil {
+	if _, err := openTestObjects(t, context.Background(), objectsDir, object.Format(0)); err == nil {
 		t.Fatalf("NewStore(invalid format) succeeded")
 	}
 	if err := os.MkdirAll(objectsDir, 0o777); err != nil {
@@ -128,7 +128,7 @@ func TestNewStoreOpenAccessorsAndUnion(t *testing.T) {
 	// Verify MIDX-backed ReadStoredEntry serves from the MIDX's preferred pack (not packStore's first pack)
 	// and falls back through Union to a non-deferred pack when the MIDX-selected pack is deferred.
 	midxDir := filepath.Join(t.TempDir(), "objects")
-	midxStore, err := openTestObjects(context.Background(), midxDir, object.SHA1)
+	midxStore, err := openTestObjects(t, context.Background(), midxDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore(midxDir): %v", err)
 	}

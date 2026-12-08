@@ -3,8 +3,11 @@ package repo_test
 import (
 	"context"
 	"errors"
+	"io"
 	"os"
 	"path/filepath"
+	"runtime"
+	"strings"
 	"testing"
 
 	"github.com/greatliontech/git-go/config"
@@ -14,6 +17,83 @@ import (
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/stipulator/stipulate"
 )
+
+func runMergeHookHelper(mode string) {
+	if mode == "sh" {
+		if len(os.Args) != 3 || os.Args[1] != "-c" {
+			os.Exit(2)
+		}
+		switch os.Args[2] {
+		case "printf hello":
+			_, _ = io.WriteString(os.Stdout, "hello")
+			os.Exit(0)
+		case "printf fail-out; exit 7":
+			_, _ = io.WriteString(os.Stdout, "fail-out")
+			os.Exit(7)
+		default:
+			os.Exit(2)
+		}
+	}
+	appendToArgFile := func(path, text string) {
+		f, err := os.OpenFile(path, os.O_WRONLY|os.O_APPEND|os.O_CREATE, 0o600)
+		if err != nil {
+			os.Exit(2)
+		}
+		_, wErr := io.WriteString(f, text)
+		cErr := f.Close()
+		if wErr != nil || cErr != nil {
+			os.Exit(2)
+		}
+	}
+	name := strings.TrimSuffix(strings.ToLower(filepath.Base(os.Args[0])), ".exe")
+	switch name {
+	case "prepare-commit-msg":
+		if len(os.Args) < 2 {
+			os.Exit(2)
+		}
+		appendToArgFile(os.Args[1], "\nPrepared-by: hook\n")
+		os.Exit(0)
+	case "commit-msg":
+		if len(os.Args) < 2 {
+			os.Exit(2)
+		}
+		data, err := os.ReadFile(os.Args[1])
+		if err != nil || !strings.Contains(string(data), "Prepared-by: hook") {
+			os.Exit(1)
+		}
+		os.Exit(0)
+	case "post-rewrite":
+		in, err := io.ReadAll(os.Stdin)
+		if err != nil {
+			os.Exit(2)
+		}
+		outPath := os.Getenv("GITGO_TEST_MERGE_REWRITE_OUT")
+		if outPath == "" || os.WriteFile(outPath, in, 0o600) != nil {
+			os.Exit(2)
+		}
+		os.Exit(0)
+	case "applypatch-msg":
+		if len(os.Args) < 2 || filepath.Base(os.Args[1]) != "final-commit" {
+			os.Exit(1)
+		}
+		appendToArgFile(os.Args[1], "Acked-by: Hook\n")
+		os.Exit(0)
+	case "pre-applypatch":
+		if len(os.Args) != 1 {
+			os.Exit(1)
+		}
+		_, _ = io.WriteString(os.Stdout, "pre-ok")
+		os.Exit(0)
+	case "post-applypatch":
+		if len(os.Args) != 1 {
+			os.Exit(1)
+		}
+		_, _ = io.WriteString(os.Stdout, "post-ok")
+		os.Exit(0)
+	default:
+		os.Exit(2)
+	}
+}
 
 func TestExternalHookAdaptersAndShellExecRunner(t *testing.T) {
 	t.Parallel()
@@ -33,7 +113,27 @@ func TestExternalHookAdaptersAndShellExecRunner(t *testing.T) {
 	}
 
 	hooksDir := t.TempDir()
+	var testExe string
+	if runtime.GOOS == "windows" {
+		testExe, err = os.Executable()
+		if err != nil {
+			t.Fatalf("os.Executable: %v", err)
+		}
+	}
 	writeScript := func(name, body string) string {
+		if runtime.GOOS == "windows" {
+			p := filepath.Join(hooksDir, name+".exe")
+			if lErr := os.Link(testExe, p); lErr != nil {
+				data, rErr := os.ReadFile(testExe)
+				if rErr != nil {
+					t.Fatal(rErr)
+				}
+				if wErr := os.WriteFile(p, data, 0o755); wErr != nil {
+					t.Fatal(wErr)
+				}
+			}
+			return p
+		}
 		p := filepath.Join(hooksDir, name)
 		if err := os.WriteFile(p, []byte("#!/bin/sh\n"+body+"\n"), 0o755); err != nil {
 			t.Fatal(err)
@@ -72,6 +172,12 @@ func TestExternalHookAdaptersAndShellExecRunner(t *testing.T) {
 		Runner:     host.ExecProgramRunner(),
 		TempDir:    hooksDir,
 	}
+	if runtime.GOOS == "windows" {
+		allowedOpts.Env = append(os.Environ(),
+			mergeHookHelperEnv+"=1",
+			"GITGO_TEST_MERGE_REWRITE_OUT="+rewriteOut,
+		)
+	}
 	prepReq.ProgramPermission = repo.NewMergeProgramPermissionChecker(allowAuth, config.Origin{})
 	prepReq.Hooks.PrepareCommitMsg = repo.NewPrepareCommitMsgHook(prepScript, allowedOpts)
 	prepReq.Hooks.CommitMsg = repo.NewCommitMsgHook(msgScript, allowedOpts)
@@ -101,10 +207,15 @@ func TestExternalHookAdaptersAndShellExecRunner(t *testing.T) {
 	}
 
 	// 4. ShellExecRunner runs sh -c <cmd> and maps non-zero exit to SequenceFuncFailedError.
-	execRunner := repo.NewShellExecRunner(repo.ShellExecOptions{
+	shellOpts := repo.ShellExecOptions{
 		Authorizer: allowAuth,
 		Runner:     host.ExecProgramRunner(),
-	})
+	}
+	if runtime.GOOS == "windows" {
+		shellOpts.ShellProgram = testExe
+		shellOpts.Env = append(os.Environ(), mergeHookHelperEnv+"=sh")
+	}
+	execRunner := repo.NewShellExecRunner(shellOpts)
 	okExec, err := execRunner.RunExec(ctx, merge.ExecRequest{
 		Position:   0,
 		Command:    []byte("printf hello"),

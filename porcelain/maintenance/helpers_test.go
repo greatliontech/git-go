@@ -16,6 +16,7 @@ import (
 	"github.com/greatliontech/git-go/reference"
 	"github.com/greatliontech/git-go/reference/reflog"
 	"github.com/greatliontech/git-go/repository"
+	"github.com/greatliontech/git-go/worktree"
 )
 
 func mustForRepo(t testing.TB, repo *repository.Repository) maintenance.Target {
@@ -83,8 +84,15 @@ func closeRepoStores(repo *repository.Repository) {
 	if repo == nil {
 		return
 	}
-	if osStore, ok := object.UnwrapAs[*gitdir.ObjectStore](repo.RawObjects()); ok && osStore != nil {
-		_ = osStore.Close()
+	_ = gitdir.Close(repo)
+}
+
+func closeWorktreeWorkspace(wt *worktree.Worktree) {
+	if wt == nil {
+		return
+	}
+	if c, ok := wt.Workspace().(interface{ Close() error }); ok {
+		_ = c.Close()
 	}
 }
 

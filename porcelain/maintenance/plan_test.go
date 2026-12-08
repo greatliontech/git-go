@@ -662,9 +662,11 @@ func TestPlanReadOnlyOverNarrowReadersAndForStoresWorktrees(t *testing.T) {
 	mustSetDirectRef(t, repo.References(), "refs/heads/main", c.ID())
 
 	wtDir := filepath.Join(t.TempDir(), "stale-wt")
-	if _, _, err := repo.AddWorktree(ctx, worktree.AddWorktreeOptions{Path: wtDir, Commit: c.ID()}); err != nil {
+	staleWT, _, err := repo.AddWorktree(ctx, worktree.AddWorktreeOptions{Path: wtDir, Commit: c.ID()})
+	if err != nil {
 		t.Fatalf("AddWorktree: %v", err)
 	}
+	closeWorktreeWorkspace(staleWT)
 	if err := os.RemoveAll(wtDir); err != nil {
 		t.Fatalf("RemoveAll: %v", err)
 	}

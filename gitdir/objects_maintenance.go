@@ -643,6 +643,8 @@ func (s *ObjectStore) ImportAlternateObjects(
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return nil, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	alts := s.alternatesList()
 	if len(alts) == 0 || len(ids) == 0 {
 		return nil, nil

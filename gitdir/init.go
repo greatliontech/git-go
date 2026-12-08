@@ -886,7 +886,7 @@ func inspectOwnedDestination(destPath string) (destinationState, error) {
 		return destinationState{}, &repository.ExistsError{Location: clean}
 	}
 
-	entries, dErr := os.ReadDir(clean)
+	entries, dErr := fsio.ReadDir(clean)
 	if dErr != nil {
 		return destinationState{}, &StorageFailureError{Path: clean, Op: "readdir", Cause: dErr}
 	}

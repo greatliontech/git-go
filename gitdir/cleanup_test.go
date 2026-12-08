@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"testing"
 	"time"
@@ -535,7 +536,7 @@ func TestCleanupResidueOwnershipSymlinksDurabilityAndIdempotence(t *testing.T) {
 	}
 
 	// Storage permission failure when non-root populates Report.Failed and ErrStorageFailure.
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		lockedParent := filepath.Join(tmp, "locked-parent")
 		if err := os.MkdirAll(lockedParent, 0o755); err != nil {
 			t.Fatal(err)

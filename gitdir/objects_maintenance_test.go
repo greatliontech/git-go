@@ -289,7 +289,7 @@ func TestMaintenanceHoldSatisfiesReferenceCoordinationHold(t *testing.T) {
 
 	// 2. Real *ObjectStore maintenance hold (fsMaintenanceHold) via reference.WithCoordinationHold + CheckCoordinationHold.
 	repoDir := t.TempDir()
-	store, err := openInternalTestObjectsWithOptions(context.Background(), filepath.Join(repoDir, "objects"), object.SHA1, ObjectOptions{SharedDir: repoDir})
+	store, err := openInternalTestObjectsWithOptions(t, context.Background(), filepath.Join(repoDir, "objects"), object.SHA1, ObjectOptions{SharedDir: repoDir})
 	if err != nil {
 		t.Fatalf("NewObjectStoreWithOptions: %v", err)
 	}
@@ -368,7 +368,7 @@ func TestRebuildPackIndexHeldAndImportAlternateObjects(t *testing.T) {
 
 	lenderDir := filepath.Join(t.TempDir(), "lender")
 	borrowDir := filepath.Join(t.TempDir(), "borrower")
-	lender, err := openInternalTestObjectsWithOptions(context.Background(), filepath.Join(lenderDir, "objects"), object.SHA1, ObjectOptions{
+	lender, err := openInternalTestObjectsWithOptions(t, context.Background(), filepath.Join(lenderDir, "objects"), object.SHA1, ObjectOptions{
 		SharedDir: lenderDir,
 		PIDLock:   lockfile.PIDLockOptions{PID: 1001},
 	})
@@ -392,7 +392,7 @@ func TestRebuildPackIndexHeldAndImportAlternateObjects(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	borrower, err := openInternalTestObjectsWithOptions(context.Background(), filepath.Join(borrowDir, "objects"), object.SHA1, ObjectOptions{
+	borrower, err := openInternalTestObjectsWithOptions(t, context.Background(), filepath.Join(borrowDir, "objects"), object.SHA1, ObjectOptions{
 		SharedDir: borrowDir,
 		PIDLock:   lockfile.PIDLockOptions{PID: 1002},
 	})

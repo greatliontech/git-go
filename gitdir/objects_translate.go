@@ -25,6 +25,8 @@ func (s *ObjectStore) LoadLooseObjectIdx(ctx context.Context) ([]translate.Pair,
 	if err != nil {
 		return nil, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	var combined []translate.Pair
 	for _, st := range append([]*ObjectStore{s}, s.alternatesList()...) {
 		if st.Format() != s.format {
@@ -64,6 +66,8 @@ func (s *ObjectStore) HasPromisorEvidence(ctx context.Context) (string, bool, er
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return "", false, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	for _, st := range append([]*ObjectStore{s}, s.alternatesList()...) {
 		ev, ok, err := st.packStore.HasPromisorEvidence(ctx)
 		if err != nil || ok {

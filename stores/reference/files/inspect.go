@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 
@@ -326,17 +327,17 @@ func resolveSymlinkPathForensic(symlinkPath, linkText string) (resolved string, 
 
 	cur := realBase
 	remaining := linkText
-	if filepath.IsAbs(linkText) {
-		cur = string(filepath.Separator)
-		remaining = strings.TrimLeft(linkText, string(filepath.Separator))
+	if absRoot, absRem, isAbs := splitForensicAbsRoot(linkText, cur); isAbs {
+		cur = absRoot
+		remaining = absRem
 	}
 
 	hops := 0
 	for remaining != "" {
 		var comp, rest string
-		if sep := strings.IndexByte(remaining, filepath.Separator); sep >= 0 {
+		if sep := indexForensicSep(remaining); sep >= 0 {
 			comp = remaining[:sep]
-			rest = strings.TrimLeft(remaining[sep+1:], string(filepath.Separator))
+			rest = trimLeadingForensicSeps(remaining[sep+1:])
 		} else {
 			comp = remaining
 			rest = ""
@@ -396,13 +397,16 @@ func resolveSymlinkPathForensic(symlinkPath, linkText string) (resolved string, 
 				ev := fmt.Sprintf("link=%q empty_hop=%q", linkText, nextPath)
 				return "", fmt.Sprintf("empty symlink target at %q", nextPath), []byte(ev), nil
 			}
-			if filepath.IsAbs(hopText) {
-				cur = string(filepath.Separator)
-				hopTrim := strings.TrimLeft(hopText, string(filepath.Separator))
+			if absRoot, absRem, isAbs := splitForensicAbsRoot(hopText, cur); isAbs {
+				cur = absRoot
 				if rest != "" {
-					remaining = hopTrim + string(filepath.Separator) + rest
+					if absRem != "" {
+						remaining = absRem + string(filepath.Separator) + rest
+					} else {
+						remaining = rest
+					}
 				} else {
-					remaining = hopTrim
+					remaining = absRem
 				}
 			} else {
 				if rest != "" {
@@ -421,7 +425,39 @@ func resolveSymlinkPathForensic(symlinkPath, linkText string) (resolved string, 
 		cur = nextPath
 		remaining = rest
 	}
-	return cur, "", nil, nil
+	return fsio.ExpandShortPath(cur), "", nil, nil
+}
+
+func splitForensicAbsRoot(p, curBase string) (root, rem string, isAbs bool) {
+	sep := string(filepath.Separator)
+	if !filepath.IsAbs(p) {
+		if runtime.GOOS == "windows" && (strings.HasPrefix(p, `\`) || strings.HasPrefix(p, "/")) {
+			if vol := filepath.VolumeName(curBase); vol != "" {
+				return vol + sep, trimLeadingForensicSeps(p), true
+			}
+		}
+		return "", p, false
+	}
+	vol := filepath.VolumeName(p)
+	rest := p[len(vol):]
+	if vol != "" {
+		return vol + sep, trimLeadingForensicSeps(rest), true
+	}
+	return sep, trimLeadingForensicSeps(rest), true
+}
+
+func indexForensicSep(s string) int {
+	if runtime.GOOS == "windows" {
+		return strings.IndexAny(s, `/\`)
+	}
+	return strings.IndexByte(s, filepath.Separator)
+}
+
+func trimLeadingForensicSeps(s string) string {
+	if runtime.GOOS == "windows" {
+		return strings.TrimLeft(s, `/\`)
+	}
+	return strings.TrimLeft(s, string(filepath.Separator))
 }
 
 func (s *Store) walkPackedRefsFile(ctx context.Context, sink physicalVisitSink) error {

@@ -38,7 +38,14 @@ func ResolveRelativeURL(baseURL, relURL, upPath string) (string, error) {
 	}
 	trimmedBase := strings.TrimSuffix(baseURL, "/")
 
-	// 1. Scheme URL (e.g. https://host/a/b, file:///tmp/repo, helper:://host/repo).
+	// 1. Windows absolute drive path (e.g. C:/repo, C:\Users\name\repo) must be
+	// handled before SCP host:path matching so the drive letter is not treated
+	// as an SSH host.
+	if isWindowsDriveAbsPath(baseURL) {
+		return resolveAgainstWindowsDrivePath(baseURL, relURL, up, tail)
+	}
+
+	// 2. Scheme URL (e.g. https://host/a/b, file:///tmp/repo, helper:://host/repo).
 	if hasColonBeforeSlash(baseURL) {
 		if schemeEnd, ok := schemeSeparatorEnd(trimmedBase); ok {
 			return resolveAgainstSchemeURL(trimmedBase, baseURL, relURL, schemeEnd, up, tail)
@@ -46,13 +53,50 @@ func ResolveRelativeURL(baseURL, relURL, upPath string) (string, error) {
 		return resolveAgainstSCPURL(baseURL, relURL, up, tail)
 	}
 
-	// 2. Absolute local path (e.g. /, /srv/git/repo, //host/repo).
+	// 3. Absolute local path (e.g. /, /srv/git/repo, //host/repo).
 	if strings.HasPrefix(baseURL, "/") {
 		return resolveAgainstAbsPath(trimmedBase, baseURL, relURL, up, tail)
 	}
 
-	// 3. Relative local path (e.g. foo, ./foo/bar, ../foo/bar).
+	// 4. Relative local path (e.g. foo, ./foo/bar, ../foo/bar).
 	return resolveAgainstRelPath(trimmedBase, baseURL, relURL, upPath, up, tail)
+}
+
+func isWindowsDriveAbsPath(s string) bool {
+	if len(s) < 3 {
+		return false
+	}
+	c := s[0]
+	isLetter := (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')
+	return isLetter && s[1] == ':' && (s[2] == '/' || s[2] == '\\')
+}
+
+func resolveAgainstWindowsDrivePath(origBase, origRel string, up int, tail string) (string, error) {
+	norm := strings.TrimRight(strings.ReplaceAll(origBase, `\`, "/"), "/")
+	drive := norm[:2]
+	rest := strings.TrimLeft(norm[2:], "/")
+	var segs []string
+	if rest != "" {
+		segs = strings.Split(rest, "/")
+	}
+	if up > len(segs) {
+		return "", &LifecycleRefusedError{
+			Check:  "relative-url",
+			Value:  origRel,
+			Detail: fmt.Sprintf("relative URL traverses above root of %q", origBase),
+		}
+	}
+	segs = segs[:len(segs)-up]
+	if len(segs) == 0 {
+		if tail == "" {
+			return drive + "/", nil
+		}
+		return drive + "/" + tail, nil
+	}
+	if tail == "" {
+		return drive + "/" + strings.Join(segs, "/"), nil
+	}
+	return drive + "/" + strings.Join(segs, "/") + "/" + tail, nil
 }
 
 func resolveAgainstSchemeURL(trimmedBase, origBase, origRel string, schemeEnd, up int, tail string) (string, error) {

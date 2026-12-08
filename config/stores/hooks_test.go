@@ -49,14 +49,15 @@ func TestResolveHooksDirDefaultExpansionRelativeAndOptional(t *testing.T) {
 		_, _ = cfgstores.ResolveHooksDir(nil, nil, host.Environment{}, "/repo/.git")
 	}()
 
-	commonDir := filepath.FromSlash("/repo/.git")
+	base := t.TempDir()
+	commonDir := filepath.Join(base, "repo", ".git")
 	defDir, err := cfgstores.ResolveHooksDir(ctx, nil, host.Environment{}, commonDir)
 	if err != nil || defDir != filepath.Join(filepath.Clean(commonDir), "hooks") {
 		t.Fatalf("ResolveHooksDir(nil) = (%q, %v)", defDir, err)
 	}
 
-	home := filepath.FromSlash("/home/alice")
-	wd := filepath.FromSlash("/work/project")
+	home := filepath.Join(base, "home", "alice")
+	wd := filepath.Join(base, "work", "project")
 	existingOpt := filepath.Join(wd, "opt-hooks")
 
 	e := host.NewEnvironment(host.EnvironmentOptions{

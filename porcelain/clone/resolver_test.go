@@ -236,6 +236,7 @@ func TestCloneLocalAdoptionSharedReferenceDissociateShallowAndSubmodules(t *test
 	superRepo, _ := seedLocalDiskRepo(t, superSrcDir, false, map[string]string{
 		"root.txt": "superproject\n",
 	})
+	t.Cleanup(func() { _ = gitdir.Close(superRepo) })
 	superWT, err := superRepo.Worktree(ctx)
 	if err != nil {
 		t.Fatal(err)

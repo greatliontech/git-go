@@ -556,7 +556,8 @@ func TestUpdateSchemePolicyCancellationAndCredentialProgramUnwrap(t *testing.T) 
 
 	parent := newOnDiskRepoFixture(t, filepath.Join(root, "parent"), object.SHA1)
 	writeRepoFileAndCommit(t, parent, "README.md", "p\n", "p0\n")
-	gm := "[submodule \"subA\"]\n\tpath = subA\n\turl = " + childOrigin.Dir + "\n[submodule \"subB\"]\n\tpath = subB\n\turl = " + childOrigin.Dir + "\n"
+	childOriginURL := filepath.ToSlash(childOrigin.Dir)
+	gm := "[submodule \"subA\"]\n\tpath = subA\n\turl = " + childOriginURL + "\n[submodule \"subB\"]\n\tpath = subB\n\turl = " + childOriginURL + "\n"
 	stageGitlinkAndGitmodules(t, parent, "subA", c1.ID(), gm)
 	stageGitlinkAndGitmodules(t, parent, "subB", c1.ID(), gm)
 

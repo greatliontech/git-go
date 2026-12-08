@@ -3,6 +3,7 @@ package gitdir
 import (
 	"context"
 	"errors"
+	"io"
 	"os"
 	"strings"
 	"time"
@@ -142,6 +143,8 @@ func (s *ObjectStore) Has(ctx context.Context, id object.ID) (bool, error) {
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return false, object.AttachSourceErrorID(id, err)
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	gen0 := s.currentInventoryGen(false)
 	ok, err := s.dynUnion.Has(ctx, id)
 	if !ok && (err == nil || isRetryableInventoryMiss(err)) && ctx.Err() == nil && s.currentInventoryGen(false) != gen0 {
@@ -222,6 +225,8 @@ func (s *ObjectStore) Object(ctx context.Context, id object.ID) (object.Object, 
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return nil, object.AttachSourceErrorID(id, err)
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if s.readCommitGraph {
 		cg, err := s.ensureCommitGraphStore(ctx)
 		if err != nil {
@@ -242,6 +247,29 @@ func (s *ObjectStore) readRawObject(ctx context.Context, id object.ID) (object.O
 	return s.readRawObjectBoundTo(ctx, id, s)
 }
 
+type altOpGuardedContent struct {
+	s     *ObjectStore
+	inner object.Object
+}
+
+func (c *altOpGuardedContent) Size(ctx context.Context) (uint64, error) {
+	c.s.beginAltOp()
+	defer c.s.endAltOp()
+	return c.inner.Size(ctx)
+}
+
+func (c *altOpGuardedContent) Open(ctx context.Context) (io.ReadCloser, error) {
+	c.s.beginAltOp()
+	defer c.s.endAltOp()
+	return c.inner.Open(ctx)
+}
+
+func (c *altOpGuardedContent) OpenSized(ctx context.Context) (io.ReadCloser, uint64, error) {
+	c.s.beginAltOp()
+	defer c.s.endAltOp()
+	return object.OpenContentSized(ctx, c.inner)
+}
+
 func (s *ObjectStore) readRawObjectBoundTo(ctx context.Context, id object.ID, bound object.Reader) (object.Object, error) {
 	if s == nil {
 		if ctx == nil {
@@ -258,6 +286,8 @@ func (s *ObjectStore) readRawObjectBoundTo(ctx context.Context, id object.ID, bo
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return nil, object.AttachSourceErrorID(id, err)
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	gen0 := s.currentInventoryGen(false)
 	uObj, err := object.ReadObjectBoundTo(ctx, s.classifiedReader, id, bound)
 	if err != nil && isRetryableInventoryMiss(err) && ctx.Err() == nil && s.currentInventoryGen(false) != gen0 {
@@ -271,7 +301,11 @@ func (s *ObjectStore) readRawObjectBoundTo(ctx context.Context, id object.ID, bo
 		}
 		return nil, object.AttachSourceErrorID(id, err)
 	}
-	return uObj, nil
+	lazyObj, wrapErr := object.NewLazyObject(uObj.ID(), uObj.Kind(), &altOpGuardedContent{s: s, inner: uObj}, bound)
+	if wrapErr != nil {
+		return nil, object.AttachSourceErrorID(id, wrapErr)
+	}
+	return lazyObj, nil
 }
 
 // ReadStoredEntry opens a raw pack-reusable stored entry for id when backed by
@@ -283,6 +317,8 @@ func (s *ObjectStore) ReadStoredEntry(ctx context.Context, id object.ID) (corepa
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return corepack.StoredEntry{}, false, object.AttachSourceErrorID(id, err)
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	gen0 := s.currentInventoryGen(false)
 	entry, available, err := corepack.ReadStoredEntry(ctx, s.classifiedReader, id)
 	if !available && (err == nil || isRetryableInventoryMiss(err)) && ctx.Err() == nil && s.currentInventoryGen(false) != gen0 {
@@ -359,6 +395,8 @@ func (s *ObjectStore) StoredSize(ctx context.Context, id object.ID) (uint64, err
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return 0, object.AttachSourceErrorID(id, err)
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	gen0 := s.currentInventoryGen(false)
 	sz, err := object.StoredSize(ctx, s.classifiedReader, id)
 	if err != nil && isRetryableInventoryMiss(err) && ctx.Err() == nil && s.currentInventoryGen(false) != gen0 {
@@ -378,6 +416,8 @@ func (s *ObjectStore) ResolvePrefix(ctx context.Context, hexPrefix string) (obje
 	if _, err := object.AdmitResolvePrefix(ctx, s.format, s.minPrefixHexLen, hexPrefix); err != nil {
 		return object.ID{}, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if err := s.prepareReadInventory(ctx, false); err != nil {
 		return object.ID{}, err
 	}
@@ -390,6 +430,8 @@ func (s *ObjectStore) Each(ctx context.Context, fn func(object.ID) error) error 
 	if fn == nil {
 		panic("gitdir: nil Each callback is misuse")
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	if err := s.prepareReadInventory(ctx, false); err != nil {
 		return err
 	}
@@ -409,6 +451,10 @@ func (s *ObjectStore) LocalEach(ctx context.Context, fn func(object.ID) error) e
 }
 
 func (s *ObjectStore) collectAllIDs(ctx context.Context, includeAlternates bool) ([]object.ID, error) {
+	if includeAlternates {
+		s.beginAltOp()
+		defer s.endAltOp()
+	}
 	if err := s.prepareReadInventory(ctx, !includeAlternates); err != nil {
 		return nil, err
 	}

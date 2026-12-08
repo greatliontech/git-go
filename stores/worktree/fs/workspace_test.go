@@ -7,6 +7,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 	"time"
@@ -277,7 +278,7 @@ func TestWorkspaceDifferentialRapid(t *testing.T) {
 		}
 		osWS, err := wtfs.Open(context.Background(), osRoot, wtfs.Options{
 			SupportsSymlinks:   true,
-			SupportsExecutable: true,
+			SupportsExecutable: runtime.GOOS != "windows",
 			HasStatIdentity:    true,
 		})
 		if err != nil {
@@ -381,8 +382,13 @@ func TestWorkspaceDifferentialRapid(t *testing.T) {
 						if entries[0].Kind != entries[i].Kind || entries[0].Name != entries[i].Name || entries[0].Path != entries[i].Path {
 							rt.Fatalf("step %d Lstat(%q) mismatch: tree=%+v vs %s=%+v", step, p, entries[0], all[i].name, entries[i])
 						}
-						if entries[0].Kind != worktree.KindDirectory && (entries[0].Size != entries[i].Size || entries[0].Executable != entries[i].Executable) {
-							rt.Fatalf("step %d Lstat(%q) size/exec mismatch: tree=%+v vs %s=%+v", step, p, entries[0], all[i].name, entries[i])
+						if entries[0].Kind != worktree.KindDirectory {
+							if entries[0].Size != entries[i].Size {
+								rt.Fatalf("step %d Lstat(%q) size mismatch: tree=%+v vs %s=%+v", step, p, entries[0], all[i].name, entries[i])
+							}
+							if (i != 2 || runtime.GOOS != "windows") && entries[0].Executable != entries[i].Executable {
+								rt.Fatalf("step %d Lstat(%q) exec mismatch: tree=%+v vs %s=%+v", step, p, entries[0], all[i].name, entries[i])
+							}
 						}
 					}
 				}

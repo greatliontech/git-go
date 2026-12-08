@@ -4,6 +4,7 @@ import (
 	"context"
 	"fmt"
 	"io"
+	"path"
 	"path/filepath"
 	"strings"
 	"sync/atomic"
@@ -618,11 +619,15 @@ func resolveConfinedDownloadPath(returnedPath, stagingHostDir string) (string, b
 		}
 		return slash, true
 	}
-	if filepath.IsAbs(returnedPath) {
+	if filepath.IsAbs(returnedPath) || filepath.VolumeName(returnedPath) != "" {
 		return "", false
 	}
 	slash := filepath.ToSlash(returnedPath)
-	if slash == "." || slash == ".." || strings.HasPrefix(slash, "../") {
+	if strings.HasPrefix(slash, "/") {
+		return "", false
+	}
+	cleaned := path.Clean(slash)
+	if cleaned == "." || cleaned == ".." || strings.HasPrefix(cleaned, "../") {
 		return "", false
 	}
 	return slash, true

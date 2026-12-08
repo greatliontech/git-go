@@ -226,7 +226,7 @@ func TestAcceleratorOptionsValidationAndNilSafety(t *testing.T) {
 		},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
-			if _, err := openTestObjectsWithOptions(context.Background(), absentDir, object.SHA1, tc.opts); !errors.Is(err, tc.kind) {
+			if _, err := openTestObjectsWithOptions(t, context.Background(), absentDir, object.SHA1, tc.opts); !errors.Is(err, tc.kind) {
 				t.Fatalf("NewObjectStoreWithOptions(context.Background(), %s) = %v, want %v", tc.name, err, tc.kind)
 			}
 			if _, stErr := os.Stat(filepath.Dir(absentDir)); !errors.Is(stErr, os.ErrNotExist) {
@@ -299,7 +299,7 @@ func TestCommitGraphWiringRawBypassTruncatedTimeAndAlternates(t *testing.T) {
 		t.Run(format.String(), func(t *testing.T) {
 			t.Parallel()
 			objectsDir := filepath.Join(t.TempDir(), "objects")
-			store, err := openTestObjects(context.Background(), objectsDir, format)
+			store, err := openTestObjects(t, context.Background(), objectsDir, format)
 			if err != nil {
 				t.Fatalf("NewObjectStore: %v", err)
 			}
@@ -489,7 +489,7 @@ func TestCommitGraphWiringRawBypassTruncatedTimeAndAlternates(t *testing.T) {
 			// 34-bit truncated committer timestamp (>= 2^34): native-checksum profile serves
 			// truncated 34-bit timestamp whereas verified profile falls back or errors!
 			truncDir := filepath.Join(t.TempDir(), "objects")
-			truncStore, err := openTestObjects(context.Background(), truncDir, format)
+			truncStore, err := openTestObjects(t, context.Background(), truncDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -537,7 +537,7 @@ func TestCommitGraphWiringRawBypassTruncatedTimeAndAlternates(t *testing.T) {
 
 			// Alternates split commit-graph layer resolution + EditAlternates dynamic reload.
 			altDir := filepath.Join(t.TempDir(), "alt-objects")
-			altStore, err := openTestObjects(context.Background(), altDir, format)
+			altStore, err := openTestObjects(t, context.Background(), altDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -551,7 +551,7 @@ func TestCommitGraphWiringRawBypassTruncatedTimeAndAlternates(t *testing.T) {
 			}
 
 			borrowDir := filepath.Join(t.TempDir(), "borrow-objects")
-			borrowStore, err := openTestObjects(context.Background(), borrowDir, format)
+			borrowStore, err := openTestObjects(t, context.Background(), borrowDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -741,7 +741,7 @@ func TestBitmapDiscoveryPrecedenceDisableMIDXAlternatesAndPromisor(t *testing.T)
 
 			// 1. Local MIDX .bitmap preferred over local pack .bitmap, and DisableMultiPackIndex skips MIDX .bitmap.
 			localDir := filepath.Join(t.TempDir(), "local-objects")
-			localStore, err := openTestObjects(context.Background(), localDir, format)
+			localStore, err := openTestObjects(t, context.Background(), localDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -868,7 +868,7 @@ func TestBitmapDiscoveryPrecedenceDisableMIDXAlternatesAndPromisor(t *testing.T)
 			//    - Once borrower writes a local pack .bitmap, borrower stops at local pack .bitmap
 			//      rather than using alternate's MIDX .bitmap!
 			altBMDir := filepath.Join(t.TempDir(), "alt-bm-objects")
-			altBMStore, err := openTestObjects(context.Background(), altBMDir, format)
+			altBMStore, err := openTestObjects(t, context.Background(), altBMDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -888,7 +888,7 @@ func TestBitmapDiscoveryPrecedenceDisableMIDXAlternatesAndPromisor(t *testing.T)
 			}
 
 			borrowBMDir := filepath.Join(t.TempDir(), "borrow-bm-objects")
-			borrowBMStore, err := openTestObjects(context.Background(), borrowBMDir, format)
+			borrowBMStore, err := openTestObjects(t, context.Background(), borrowBMDir, format)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -1288,7 +1288,7 @@ func TestAcceleratedObjectStoreEquivalenceProperties(t *testing.T) {
 		altDir := filepath.Join(baseTmp, "alt")
 		localDir := filepath.Join(baseTmp, "local")
 
-		altStore, err := openTestObjects(context.Background(), altDir, format)
+		altStore, err := openTestObjects(t, context.Background(), altDir, format)
 		if err != nil {
 			rt.Fatal(err)
 		}
@@ -1338,7 +1338,7 @@ func TestAcceleratedObjectStoreEquivalenceProperties(t *testing.T) {
 		}
 
 		// Build local store borrowing from altStore.
-		writerStore, err := openTestObjects(context.Background(), localDir, format)
+		writerStore, err := openTestObjects(t, context.Background(), localDir, format)
 		if err != nil {
 			rt.Fatal(err)
 		}
@@ -1585,7 +1585,7 @@ func TestDisabledReadCommitGraphMaintenanceCloseAlternatesDamageAndExportPacks(t
 	// 1. ReadCommitGraph == false: cancelled context, malformed .git/shallow, and DamageError.
 	gitDir := t.TempDir()
 	objectsDir := filepath.Join(gitDir, "objects")
-	seedStore, err := openTestObjectsWithOptions(context.Background(), objectsDir, object.SHA1, gitdir.ObjectOptions{
+	seedStore, err := openTestObjectsWithOptions(t, context.Background(), objectsDir, object.SHA1, gitdir.ObjectOptions{
 		SharedDir:       gitDir,
 		ReadCommitGraph: true,
 		CommitGraph:     gitdir.DefaultCommitGraphOptions(),
@@ -1706,7 +1706,7 @@ func TestDisabledReadCommitGraphMaintenanceCloseAlternatesDamageAndExportPacks(t
 	// 2. EditAlternates with corrupt alternate commit-graph under DamageError preserves alternates
 	//    and enforces DamageError until repaired, plus Close() lifecycle on ReadCommitGraph == true.
 	alt1Dir := filepath.Join(t.TempDir(), "alt1-objects")
-	alt1Store, err := openTestObjects(context.Background(), alt1Dir, object.SHA1)
+	alt1Store, err := openTestObjects(t, context.Background(), alt1Dir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1714,7 +1714,7 @@ func TestDisabledReadCommitGraphMaintenanceCloseAlternatesDamageAndExportPacks(t
 	cAlt1 := persistTestCommit(t, ctx, alt1Store, 1100, nil, map[string]string{"alt1.txt": "1\n"}, "alt1\n")
 
 	alt2Dir := filepath.Join(t.TempDir(), "alt2-objects")
-	alt2Store, err := openTestObjects(context.Background(), alt2Dir, object.SHA1)
+	alt2Store, err := openTestObjects(t, context.Background(), alt2Dir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1727,7 +1727,7 @@ func TestDisabledReadCommitGraphMaintenanceCloseAlternatesDamageAndExportPacks(t
 	borrowDir := filepath.Join(t.TempDir(), "borrow-objects")
 	borrowOpts := gitdir.DefaultObjectOptions()
 	borrowOpts.CommitGraph.Damage = commitgraph.DamageError
-	borrowStore, err := openTestObjectsWithOptions(context.Background(), borrowDir, object.SHA1, borrowOpts)
+	borrowStore, err := openTestObjectsWithOptions(t, context.Background(), borrowDir, object.SHA1, borrowOpts)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1810,7 +1810,7 @@ func TestDisabledReadCommitGraphMaintenanceCloseAlternatesDamageAndExportPacks(t
 	forgedDir := filepath.Join(t.TempDir(), "forged-objects")
 	forgedOpts := gitdir.DefaultObjectOptions()
 	forgedOpts.CommitGraph.Trust = commitgraph.TrustNativeChecksum
-	forgedStore, err := openTestObjectsWithOptions(context.Background(), forgedDir, object.SHA1, forgedOpts)
+	forgedStore, err := openTestObjectsWithOptions(t, context.Background(), forgedDir, object.SHA1, forgedOpts)
 	if err != nil {
 		t.Fatal(err)
 	}

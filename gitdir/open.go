@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 
@@ -487,6 +488,20 @@ func checkNoRelativeSymlinkTraversal(ctx context.Context, baseDir, rawRel string
 	return verifyRelativeNoSymlinkTraversal(ctx, baseDir, rawRel, "", "reference storage payload root")
 }
 
+func sameResolvedPath(resolved, raw string) bool {
+	resolvedClean := filepath.Clean(resolved)
+	expandedRaw := fsio.ExpandShortPath(filepath.Clean(raw))
+	if resolvedClean == expandedRaw {
+		return true
+	}
+	if runtime.GOOS == "windows" {
+		resVol := filepath.VolumeName(resolvedClean)
+		expVol := filepath.VolumeName(expandedRaw)
+		return strings.EqualFold(resVol, expVol) && resolvedClean[len(resVol):] == expandedRaw[len(expVol):]
+	}
+	return false
+}
+
 func inspectSymlinkFreeTarget(ctx context.Context, rawPath, subject string) (os.FileInfo, error, error) {
 	clean := filepath.Clean(rawPath)
 	resolved, ok, err := fsio.ResolveAncestorSymlinks(ctx, clean, fsio.MissingAnySuffix, fsio.OSSymlinkResolver())
@@ -509,7 +524,7 @@ func inspectSymlinkFreeTarget(ctx context.Context, rawPath, subject string) (os.
 			Reason: "symlink loop in " + subject,
 		}
 	}
-	if ok && filepath.Clean(resolved) != clean {
+	if ok && !sameResolvedPath(resolved, clean) {
 		return nil, nil, &filetree.OutsideRootError{
 			Path:   rawPath,
 			Reason: subject + " traverses symbolic link",
@@ -567,7 +582,7 @@ func verifyExistingSymlinkFreeDir(
 		}
 		return &StorageFailureError{Path: rootPath, Op: "realpath", Cause: evalErr}
 	}
-	if filepath.Clean(eval) != cleanRoot {
+	if !sameResolvedPath(eval, cleanRoot) {
 		return &filetree.OutsideRootError{
 			Path:   rootPath,
 			Reason: subject + " traverses symbolic link",
@@ -1074,7 +1089,7 @@ func openResolvedLayout(ctx context.Context, layout Layout, opts OpenOptions) (*
 						cleanupPayloadTree()
 						return nil, rlErr
 					}
-					if !strings.HasPrefix(linkText, "refs/") {
+					if !strings.HasPrefix(filepath.ToSlash(linkText), "refs/") {
 						closeOpenedRefs()
 						_ = objs.Close()
 						cleanupPayloadTree()

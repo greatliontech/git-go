@@ -151,7 +151,7 @@ func TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine(t *tes
 	}
 	procView := mustSingleView(t, config.ScopeLocal, `
 [core]
-	hooksPath = `+hooksDir+`
+	hooksPath = `+strings.ReplaceAll(hooksDir, `\`, `\\`)+`
 [receive]
 	procReceiveRefs = refs/for/
 `)

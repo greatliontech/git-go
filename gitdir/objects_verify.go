@@ -154,6 +154,8 @@ func (s *ObjectStore) MeasureUncoveredSources(ctx context.Context) ([]UncoveredS
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return nil, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	alts := s.alternatesList()
 	out := make([]UncoveredSourceMeasurement, 0, 1+len(alts))
 	mLocal, err := s.MeasureUncovered(ctx)
@@ -208,6 +210,8 @@ func (s *ObjectStore) InspectPackInventory(ctx context.Context, includeAlternate
 	}
 	stores := []*ObjectStore{s}
 	if includeAlternates {
+		s.beginAltOp()
+		defer s.endAltOp()
 		for _, alt := range s.alternatesList() {
 			if alt != nil {
 				stores = append(stores, alt)

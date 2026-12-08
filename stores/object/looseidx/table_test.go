@@ -6,6 +6,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"testing"
 	"time"
@@ -133,7 +134,7 @@ func TestLooseObjectIdxTableFaultsAndFence(t *testing.T) {
 	_ = os.Remove(lockPath)
 
 	// 2. Pre-commit callback failure when directory is non-writable (non-root) reports lockPath, Cause, and PriorCause.
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		priorBoom := errors.New("callback failure")
 		err = tbl.UpdateLocked(ctx, time.Second, func(context.Context, []translate.Pair) ([]translate.Pair, error) {
 			if chErr := os.Chmod(objectsDir, 0o555); chErr != nil {

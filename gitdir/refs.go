@@ -1260,7 +1260,7 @@ func (s *ReferenceStore) HasDeclaredWorktrees() (bool, error) {
 		return false, nil
 	}
 	worktreesDir := filepath.Join(s.commonDir, "worktrees")
-	entries, err := os.ReadDir(worktreesDir)
+	entries, err := fsio.ReadDir(worktreesDir)
 	if err != nil {
 		if errors.Is(err, os.ErrNotExist) {
 			return false, nil

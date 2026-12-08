@@ -322,7 +322,7 @@ func TestFSStoreRemovalRoundPrecedenceRewritesAndCollection(t *testing.T) {
 func TestFSStoreGeometricFilterPinsKeepRawCopyAndSplit(t *testing.T) {
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1799,7 +1799,7 @@ func FuzzFSRemovalRoundInvariants(f *testing.F) {
 func TestCustomPackSelectorAndFocusedMaintenanceMethods(t *testing.T) {
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1899,7 +1899,7 @@ func TestFSStoreExportPacksPartialPathsPreservedOnMidSplitFailure(t *testing.T) 
 	t.Parallel()
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}

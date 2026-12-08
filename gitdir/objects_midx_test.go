@@ -23,7 +23,7 @@ func TestFSStoreMIDXWriteVerifyFallbackAndChain(t *testing.T) {
 	ctx := context.Background()
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore: %v", err)
 	}
@@ -266,7 +266,7 @@ func TestFSStoreMIDXExpireRepackAndGitInterop(t *testing.T) {
 	ctx := context.Background()
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatalf("NewStore: %v", err)
 	}
@@ -375,7 +375,7 @@ func TestFSStoreMIDXChainLockErrorPropagationOnRetireAndWrite(t *testing.T) {
 	// 1. Contended multi-pack-index-chain.lock propagates ErrLockHeld across Delete, Repack (RetireActive),
 	// Repack with KeepRedundant+WriteMIDX (WriteLocked), and WriteMIDX without unlinking the chain or packs.
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -421,7 +421,7 @@ func TestFSStoreMIDXChainLockErrorPropagationOnRetireAndWrite(t *testing.T) {
 	// 2. Non-ErrNotExist stat failure on multi-pack-index.d/multi-pack-index-chain (e.g. ENOTDIR because
 	// multi-pack-index.d is a regular file) propagates ErrStorageFailure instead of silently skipping chain locking.
 	badDirObjects := filepath.Join(t.TempDir(), "objects")
-	badStore, err := openTestObjects(context.Background(), badDirObjects, object.SHA1)
+	badStore, err := openTestObjects(t, context.Background(), badDirObjects, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -457,7 +457,7 @@ func TestFSStoreMIDXChainLockErrorPropagationOnRetireAndWrite(t *testing.T) {
 func TestFSStoreMIDXLookupFallbackOnCorruptMIDX(t *testing.T) {
 	ctx := context.Background()
 	objectsDir := filepath.Join(t.TempDir(), "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -498,7 +498,7 @@ func TestFSStoreMIDXCompactedPseudoPackOrderSubsequentRevRewriteAndPrecedence(t 
 	ctx := context.Background()
 	repoDir := t.TempDir()
 	objectsDir := filepath.Join(repoDir, "objects")
-	store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+	store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -616,7 +616,7 @@ func TestFSStoreMIDXCompactedPseudoPackOrderSubsequentRevRewriteAndPrecedence(t 
 	// so compacting [0..1] shrinks precedingObjects for layer 2 from 3 to 2 and MUST rewrite layer 2's .rev!
 	dupRepoDir := t.TempDir()
 	dupObjDir := filepath.Join(dupRepoDir, "objects")
-	dupStore, err := openTestObjects(context.Background(), dupObjDir, object.SHA1)
+	dupStore, err := openTestObjects(t, context.Background(), dupObjDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -687,7 +687,7 @@ func TestFSStoreOneLayerIncrementalMIDXExpireRepackAndCorruptDetection(t *testin
 	// 1. ExpireMIDX on a 1-layer incremental MIDX chain expires covered 0-selected packs.
 	expRepoDir := t.TempDir()
 	expObjDir := filepath.Join(expRepoDir, "objects")
-	expStore, err := openTestObjects(context.Background(), expObjDir, object.SHA1)
+	expStore, err := openTestObjects(t, context.Background(), expObjDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -717,7 +717,7 @@ func TestFSStoreOneLayerIncrementalMIDXExpireRepackAndCorruptDetection(t *testin
 	// 2. RepackMIDXBatch (and direct RunRemovalRound RewriteMIDXBatch) on a 1-layer incremental chain repacks >=2 packs,
 	// whereas a >1-layer chain fails with ErrInvalidMIDXOptions on direct RunRemovalRound RewriteMIDXBatch too.
 	repObjDir := filepath.Join(t.TempDir(), "objects")
-	repStore, err := openTestObjects(context.Background(), repObjDir, object.SHA1)
+	repStore, err := openTestObjects(t, context.Background(), repObjDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -752,7 +752,7 @@ func TestFSStoreOneLayerIncrementalMIDXExpireRepackAndCorruptDetection(t *testin
 
 	// 3. Corrupt or missing 1-layer .midx file must fail with ErrCorrupt on ExpireMIDX, RepackMIDXBatch, and RewriteMIDXBatch.
 	corObjDir := filepath.Join(t.TempDir(), "objects")
-	corStore, err := openTestObjects(context.Background(), corObjDir, object.SHA1)
+	corStore, err := openTestObjects(t, context.Background(), corObjDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -786,7 +786,7 @@ func TestFSStoreOneLayerIncrementalMIDXExpireRepackAndCorruptDetection(t *testin
 
 	// 4. Direct RunRemovalRound(RewriteMIDXBatch) validates referenced pack presence and .idx offsets against MIDX.
 	valObjDir := filepath.Join(t.TempDir(), "objects")
-	valStore, err := openTestObjects(context.Background(), valObjDir, object.SHA1)
+	valStore, err := openTestObjects(t, context.Background(), valObjDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -822,7 +822,7 @@ func TestFSStoreOneLayerIncrementalMIDXExpireRepackAndCorruptDetection(t *testin
 	}
 	futureTime := time.Now().Add(5 * time.Minute)
 	_ = os.Chtimes(idxPathA, futureTime, futureTime)
-	valStoreReloaded, err := openTestObjects(context.Background(), valObjDir, object.SHA1)
+	valStoreReloaded, err := openTestObjects(t, context.Background(), valObjDir, object.SHA1)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -855,7 +855,7 @@ func FuzzFSMIDXWriteVerifyAndCompact(f *testing.F) {
 	f.Fuzz(func(t *testing.T, spec []byte) {
 		ctx := context.Background()
 		objectsDir := filepath.Join(t.TempDir(), "objects")
-		store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+		store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 		if err != nil {
 			t.Fatal(err)
 		}

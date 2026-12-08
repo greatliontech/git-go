@@ -26,7 +26,7 @@ func TestStoreStateMachineDifferential(t *testing.T) {
 	rapid.Check(t, func(rt *rapid.T) {
 		ctx := context.Background()
 		objectsDir := filepath.Join(t.TempDir(), "objects")
-		store, err := openTestObjects(context.Background(), objectsDir, object.SHA1)
+		store, err := openTestObjects(t, context.Background(), objectsDir, object.SHA1)
 		if err != nil {
 			rt.Fatal(err)
 		}

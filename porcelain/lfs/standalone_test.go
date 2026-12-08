@@ -467,14 +467,16 @@ func TestOpenLayoutStoreUploadDownloadTransferStandaloneFileAndWireHandler(t *te
 	if badEvtRes.Error == nil || !strings.Contains(badEvtRes.Error.Message, "unsupported standalone-file item event") || factoryInvoked.Load() {
 		t.Fatalf("Transfer(bad Event, canceledCtx) = %+v (factoryInvoked=%v)", badEvtRes.Error, factoryInvoked.Load())
 	}
-	badPathRes, _ := precHandler.Transfer(canceledCtx, lfsagent.ItemRequest{
-		Event: lfsagent.OperationUpload,
-		OID:   realSubPair.OID.Hex(),
-		Size:  realSubPair.Size,
-		Path:  "/outside/root/file.bin",
-	}, nil)
-	if badPathRes.Error == nil || !strings.Contains(badPathRes.Error.Message, "outside confined StagingTree") || factoryInvoked.Load() {
-		t.Fatalf("Transfer(outside Path, canceledCtx) = %+v (factoryInvoked=%v)", badPathRes.Error, factoryInvoked.Load())
+	for _, badPath := range []string{"/outside/root/file.bin", "sub/../../outside.bin"} {
+		badPathRes, _ := precHandler.Transfer(canceledCtx, lfsagent.ItemRequest{
+			Event: lfsagent.OperationUpload,
+			OID:   realSubPair.OID.Hex(),
+			Size:  realSubPair.Size,
+			Path:  badPath,
+		}, nil)
+		if badPathRes.Error == nil || !strings.Contains(badPathRes.Error.Message, "outside confined StagingTree") || factoryInvoked.Load() {
+			t.Fatalf("Transfer(outside Path %q, canceledCtx) = %+v (factoryInvoked=%v)", badPath, badPathRes.Error, factoryInvoked.Load())
+		}
 	}
 
 	// Download reader failing on Close() after PublishStream removes the staged dl-<oid>-<seq> blob from StagingTree.

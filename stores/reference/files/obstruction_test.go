@@ -5,6 +5,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"testing"
 	"time"
 
@@ -135,7 +136,7 @@ func TestStepwiseUpdateObstructionsDeferredLocksAndLogRestore(t *testing.T) {
 	}); err != nil {
 		t.Fatalf("seed foo for restore test: %v", err)
 	}
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		logsHeadsDir := filepath.Join(repoRoot, "logs", "refs", "heads")
 		if err := os.Chmod(logsHeadsDir, 0o555); err != nil {
 			t.Fatal(err)

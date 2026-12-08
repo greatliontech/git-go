@@ -107,7 +107,7 @@ func CheckHeadSignature(path string) (bool, error) {
 				Cause: lErr,
 			}
 		}
-		return strings.HasPrefix(target, "refs/"), nil
+		return strings.HasPrefix(filepath.ToSlash(target), "refs/"), nil
 	}
 	if fi.IsDir() || !fi.Mode().IsRegular() {
 		return false, nil

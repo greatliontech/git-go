@@ -869,12 +869,13 @@ func (s *Store) readLooseEntry(ctx context.Context, rawName string) (reference.S
 		if !rlExists {
 			return reference.SnapshotEntry{}, looseRaceRetry, nil
 		}
-		if s.shared.symlinkTargetMatcher != nil && s.shared.symlinkTargetMatcher(linkText) {
-			if tName, nErr := reference.NewName(linkText); nErr == nil {
+		slashLink := filepath.ToSlash(linkText)
+		if s.shared.symlinkTargetMatcher != nil && s.shared.symlinkTargetMatcher(slashLink) {
+			if tName, nErr := reference.NewName(slashLink); nErr == nil {
 				val, _ := reference.NewSymbolic(tName)
 				se, effErr := reference.EffectiveSnapshotEntry(ctx, rawName, reference.SnapshotEntry{
 					Value:    val,
-					RawBytes: []byte(linkText),
+					RawBytes: []byte(slashLink),
 				}, s.readValidator())
 				if effErr != nil {
 					return reference.SnapshotEntry{}, looseAbsent, effErr

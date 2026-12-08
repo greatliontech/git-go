@@ -7,6 +7,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 
@@ -66,7 +67,7 @@ func TestFileStorePrecedencePermissionsAndTrees(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if st.Mode().Perm() != 0o600 {
+	if runtime.GOOS != "windows" && st.Mode().Perm() != 0o600 {
 		t.Fatalf("xdgFile perm = %#o, want 0600", st.Mode().Perm())
 	}
 
@@ -101,7 +102,7 @@ func TestFileStorePrecedencePermissionsAndTrees(t *testing.T) {
 		t.Fatalf("ReportOutcome(create primary): %v", err)
 	}
 	st2, err := os.Stat(primary)
-	if err != nil || st2.Mode().Perm() != 0o600 {
+	if err != nil || (runtime.GOOS != "windows" && st2.Mode().Perm() != 0o600) {
 		t.Fatalf("primary stat = (%v, %v), want 0600", st2, err)
 	}
 
@@ -130,7 +131,7 @@ func TestFileStorePrecedencePermissionsAndTrees(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if osTreeStat.Mode().Perm() != 0o600 {
+	if runtime.GOOS != "windows" && osTreeStat.Mode().Perm() != 0o600 {
 		t.Fatalf("OpenTrees(OSTree) file perm = %#o, want 0600 even with SharedPerm=0664", osTreeStat.Mode().Perm())
 	}
 	if _, err := os.Stat(filepath.Join(osRoot, "nested", "creds.lock")); !os.IsNotExist(err) {
@@ -314,7 +315,7 @@ func TestCredentialStoreUnreadableSlotRedactionClosedAndTeardown(t *testing.T) {
 	}
 
 	// 2. Non-root 0o000 host credential file is preserved across ReportOutcome failure.
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		roDir := filepath.Join(t.TempDir(), "ro-slot")
 		if err := os.MkdirAll(roDir, 0o700); err != nil {
 			t.Fatal(err)
@@ -333,6 +334,7 @@ func TestCredentialStoreUnreadableSlotRedactionClosedAndTeardown(t *testing.T) {
 		if err != nil {
 			t.Fatal(err)
 		}
+		defer func() { _ = roStore.Close() }()
 		if err := roStore.ReportOutcome(ctx, credential.Outcome{
 			Kind:        credential.OutcomeApproved,
 			Destination: dest,

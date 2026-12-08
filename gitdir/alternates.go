@@ -131,7 +131,22 @@ func (s *ObjectStore) openReadOnlyAlternate(ctx context.Context, resolved string
 	return altStore, true
 }
 
+func (s *ObjectStore) reloadAlternates(ctx context.Context) error {
+	s.mu.Lock()
+	err := s.reloadAlternatesLocked(ctx)
+	retiredCG, retiredAlts := s.takeRetiredIfQuiescentLocked()
+	s.mu.Unlock()
+	closeRetiredObjectHandles(retiredCG, retiredAlts)
+	return err
+}
+
 func (s *ObjectStore) reloadAlternatesLocked(ctx context.Context) error {
+	if s.closed {
+		return &object.StorageFailureError{
+			Location: s.objectsDir,
+			Cause:    errGitdirObjectStoreClosed,
+		}
+	}
 	rootCanon := canonicalizePath(s.objectsDir)
 	dirByCanon := map[string]string{rootCanon: s.objectsDir}
 	childrenByCanon := make(map[string][]string)
@@ -269,14 +284,20 @@ func (s *ObjectStore) reloadAlternatesLocked(ctx context.Context) error {
 			n.Store.rebuildCachedTiersLocked()
 		}
 	}
+	retiredAdded := int64(0)
 	if s.cgStore != nil {
 		s.retiredCGStores = append(s.retiredCGStores, s.cgStore)
 		s.cgStore = nil
+		retiredAdded++
 	}
 	for _, oldAlt := range s.alternates {
 		if oldAlt != nil {
 			s.retiredAlternates = append(s.retiredAlternates, oldAlt)
+			retiredAdded++
 		}
+	}
+	if retiredAdded > 0 {
+		s.retiredCount.Add(retiredAdded)
 	}
 	s.alternatePaths = altPaths
 	if len(alts) > 0 {
@@ -286,7 +307,6 @@ func (s *ObjectStore) reloadAlternatesLocked(ctx context.Context) error {
 	}
 	s.rebuildCachedTiersLocked()
 	s.inventoryGen.Add(1)
-
 	if s.readCommitGraph {
 		cgBrick, cgErr := s.openCommitGraphBrick(ctx, altPaths, s.commitGraphOpts)
 		if cgErr != nil {
@@ -315,9 +335,11 @@ func (s *ObjectStore) LocalObjectSource() object.Reader {
 	return &s.localView
 }
 
-// AlternateObjectSources returns read-only [object.Reader] views for each
-// discovered alternate object directory in resolution order, satisfying
-// [object.SourcePartitionProvider].
+// AlternateObjectSources returns a snapshot of read-only [object.Reader] views
+// for each currently discovered alternate object directory in resolution order,
+// satisfying [object.SourcePartitionProvider]. Callers holding returned views
+// directly must not overlap their use with [ObjectStore.EditAlternates] or
+// [ObjectStore.Dissociate].
 func (s *ObjectStore) AlternateObjectSources() []object.Reader {
 	if s == nil {
 		return nil
@@ -441,10 +463,7 @@ func (l *fsLockedAlternates) Commit(ctx context.Context, encoded []byte) error {
 	if err := fsio.SyncDir(l.s.objectsDir); err != nil {
 		return &object.OutcomeUnknownError{Subject: l.altPath, Cause: err}
 	}
-	l.s.mu.Lock()
-	reloadErr := l.s.reloadAlternatesLocked(context.WithoutCancel(ctx))
-	l.s.mu.Unlock()
-	return reloadErr
+	return l.s.reloadAlternates(context.WithoutCancel(ctx))
 }
 
 func (s *ObjectStore) updateAlternatesLocked(
@@ -657,10 +676,7 @@ func (s *ObjectStore) Dissociate(ctx context.Context, opts DissociateOptions) (D
 		Union:          &s.authView,
 		Local:          &s.localView,
 		Alternates: multi.AlternatesLoaderFunc(func(lockCtx context.Context) ([]object.Checker, []string, error) {
-			s.mu.Lock()
-			rErr := s.reloadAlternatesLocked(lockCtx)
-			s.mu.Unlock()
-			if rErr != nil {
+			if rErr := s.reloadAlternates(lockCtx); rErr != nil {
 				return nil, nil, rErr
 			}
 			rawData, rErr := backend.ReadAlternates(lockCtx)

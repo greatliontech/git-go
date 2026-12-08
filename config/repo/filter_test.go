@@ -27,9 +27,16 @@ import (
 	"github.com/greatliontech/stipulator/stipulate"
 )
 
-const worktreeFilterHelperEnv = "GITGO_WORKTREE_FILTER_HELPER"
+const (
+	worktreeFilterHelperEnv = "GITGO_WORKTREE_FILTER_HELPER"
+	mergeHookHelperEnv      = "GITGO_TEST_MERGE_HOOK"
+)
 
 func TestMain(m *testing.M) {
+	if mode := os.Getenv(mergeHookHelperEnv); mode != "" {
+		runMergeHookHelper(mode)
+		return
+	}
 	switch os.Getenv(worktreeFilterHelperEnv) {
 	case "single":
 		runSingleFilterHelper()
@@ -312,7 +319,7 @@ func TestBuildFilterDriversSingleCommandRefusalSkipSourceErrorAndSubprocess(t *t
 		t.Fatalf("os.Executable: %v", err)
 	}
 	ctx := context.Background()
-	quotedExe := quote.SQQuote(exe)
+	quotedExe := quote.SQQuote(filepath.ToSlash(exe))
 	logFile := filepath.Join(t.TempDir(), "filter.log")
 
 	view := mustParseINIView(t, config.ScopeLocal, ".git/config", fmt.Sprintf(`
@@ -549,7 +556,7 @@ func TestBuildFilterDriversProcessHandshakeCapabilityDelayAndSkip(t *testing.T) 
 		t.Fatalf("os.Executable: %v", err)
 	}
 	ctx := context.Background()
-	quotedExe := quote.SQQuote(exe)
+	quotedExe := quote.SQQuote(filepath.ToSlash(exe))
 	logFile := filepath.Join(t.TempDir(), "proc.log")
 
 	view := mustParseINIView(t, config.ScopeLocal, ".git/config", fmt.Sprintf(`

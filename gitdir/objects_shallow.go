@@ -135,6 +135,8 @@ func (s *ObjectStore) PromisedIDMap(ctx context.Context) (map[object.ID]object.I
 	if err := s.checkClosed(s.objectsDir); err != nil {
 		return nil, err
 	}
+	s.beginAltOp()
+	defer s.endAltOp()
 	return promisor.PromisedIDMap(ctx, s.classifiedReader)
 }
 

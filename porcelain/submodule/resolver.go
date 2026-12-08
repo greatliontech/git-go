@@ -428,7 +428,7 @@ func (r *DirectoryResolver) ResolveSubmodule(ctx context.Context, req ResolveReq
 			continue
 		}
 		if resolvedOther, rErr := rulesub.ResolveGitDirMapping(otherMap, view); rErr == nil {
-			otherCanon[otherName] = gitdir.CanonicalizeSubmodulePath(resolvedOther)
+			otherCanon[otherName] = gitdir.CanonicalizeSubmodulePath(gitdir.FromPOSIXAbsPath(resolvedOther))
 		} else {
 			otherCanon[otherName] = otherMap
 		}
@@ -465,10 +465,11 @@ func (r *DirectoryResolver) ResolveSubmodule(ctx context.Context, req ResolveReq
 			if rErr != nil {
 				return nil, rErr
 			}
-			if bErr := r.checkExternalGitDirBoundary(ctx, req.Name, resolvedMap, req.MappingOrigin); bErr != nil {
+			resolvedHost := gitdir.FromPOSIXAbsPath(resolvedMap)
+			if bErr := r.checkExternalGitDirBoundary(ctx, req.Name, resolvedHost, req.MappingOrigin); bErr != nil {
 				return nil, bErr
 			}
-			canonMap := gitdir.CanonicalizeSubmodulePath(resolvedMap)
+			canonMap := gitdir.CanonicalizeSubmodulePath(resolvedHost)
 			if cErr := rulesub.CheckMappingCollision(req.Name, canonMap, otherCanon, caseFold); cErr != nil {
 				return nil, cErr
 			}
@@ -520,8 +521,8 @@ func (r *DirectoryResolver) ResolveSubmodule(ctx context.Context, req ResolveReq
 			if rErr != nil {
 				return nil, rErr
 			}
-			targetGitDir = resolvedPOSIX
-			moduleArea = path.Dir(resolvedPOSIX)
+			targetGitDir = gitdir.FromPOSIXAbsPath(resolvedPOSIX)
+			moduleArea = gitdir.FromPOSIXAbsPath(path.Dir(resolvedPOSIX))
 			namePart = path.Base(resolvedPOSIX)
 
 			if bErr := r.checkExternalGitDirBoundary(ctx, req.Name, targetGitDir, req.MappingOrigin); bErr != nil {
@@ -616,7 +617,12 @@ func (r *DirectoryResolver) SelectDefaultGitDirMapping(
 			continue
 		}
 		if resV, rErr := rulesub.ResolveGitDirMapping(v, view); rErr == nil {
-			canonExisting[k] = gitdir.CanonicalizeSubmodulePath(resV)
+			canonHost := gitdir.CanonicalizeSubmodulePath(gitdir.FromPOSIXAbsPath(resV))
+			if p, pErr := gitdir.ToPOSIXAbsPath(canonHost); pErr == nil {
+				canonExisting[k] = p
+			} else {
+				canonExisting[k] = resV
+			}
 		} else {
 			canonExisting[k] = v
 		}
@@ -631,17 +637,18 @@ func (r *DirectoryResolver) SelectDefaultGitDirMapping(
 		CaseFold:             effFold,
 	}
 	extraCheck := rulesub.CandidateCheckFunc(func(_ string, candMapping string) error {
-		candResolved, rErr := rulesub.ResolveGitDirMapping(candMapping, view)
+		candPOSIX, rErr := rulesub.ResolveGitDirMapping(candMapping, view)
 		if rErr != nil {
 			return rErr
 		}
+		candHost := gitdir.FromPOSIXAbsPath(candPOSIX)
 		fRep, fErr := gitdir.CheckForeignSubmoduleRepo(
 			ctx,
 			r.opts.ParentRegistry,
 			r.opts.ParentWorktreeID,
 			r.opts.ParentWorktreeRoot,
 			"",
-			candResolved,
+			candHost,
 		)
 		if fErr != nil {
 			return fErr
@@ -652,23 +659,28 @@ func (r *DirectoryResolver) SelectDefaultGitDirMapping(
 				Check:          "foreign-worktree",
 				Key:            "submodule." + subName + ".gitdir",
 				Value:          candMapping,
-				RepositoryPath: candResolved,
+				RepositoryPath: candHost,
 				Path:           fRep.OwnerChildPath,
 				Detail:         "candidate submodule repository belongs to another parent worktree view",
 			}
 		}
-		return rulesub.CheckMappingCollision(subName, gitdir.CanonicalizeSubmodulePath(candResolved), canonExisting, effFold)
+		canonCandHost := gitdir.CanonicalizeSubmodulePath(candHost)
+		canonCandPOSIX := candPOSIX
+		if p, pErr := gitdir.ToPOSIXAbsPath(canonCandHost); pErr == nil {
+			canonCandPOSIX = p
+		}
+		return rulesub.CheckMappingCollision(subName, canonCandPOSIX, canonExisting, effFold)
 	})
 
 	selLeaf, selMap, err := rulesub.SelectDefaultGitDir(subName, format, state, extraCheck)
 	if err != nil {
 		return "", "", "", err
 	}
-	resDir, err := rulesub.ResolveGitDirMapping(selMap, view)
+	resPOSIX, err := rulesub.ResolveGitDirMapping(selMap, view)
 	if err != nil {
 		return "", "", "", err
 	}
-	return selLeaf, selMap, resDir, nil
+	return selLeaf, selMap, gitdir.FromPOSIXAbsPath(resPOSIX), nil
 }
 
 // ScanLegacyModules inspects `<ParentGitDir>/modules` for immediate entries and
@@ -1116,7 +1128,7 @@ func rewriteRelocatedGitDirMappings(
 		if rErr != nil {
 			continue
 		}
-		canonMap := gitdir.CanonicalizeSubmodulePath(resMap)
+		canonMap := gitdir.CanonicalizeSubmodulePath(gitdir.FromPOSIXAbsPath(resMap))
 		mapPOSIX, pErr := gitdir.ToPOSIXAbsPath(canonMap)
 		if pErr != nil || !isWithinCleanPOSIX(mapPOSIX, oldPOSIX) {
 			continue
@@ -1125,7 +1137,13 @@ func rewriteRelocatedGitDirMappings(
 		relocated := newPOSIX + suffix
 		// When relocated lies directly under `<view.GitDir>/modules/<leaf>`, write
 		// canonical `.git/modules/<leaf>` when legal; otherwise write relocated path.
+		// Delegate OS-aware drive-prefix conversion to gitdir.FromPOSIXAbsPath so
+		// Unix absolute paths like "/C:/..." stay verbatim while Windows paths write
+		// slash-separated "C:/..." without INI backslash escaping.
 		newVal := relocated
+		if hostRelocated := gitdir.FromPOSIXAbsPath(relocated); hostRelocated != relocated {
+			newVal = strings.ReplaceAll(hostRelocated, `\`, "/")
+		}
 		if strings.HasPrefix(relocated, view.GitDir+"/modules/") {
 			cand := ".git" + strings.TrimPrefix(relocated, view.GitDir)
 			if rulesub.ValidateConfiguredGitDir(name, "submodule."+name+".gitdir", cand) == nil {
@@ -1225,7 +1243,8 @@ func (h *dirChildHandle) RepairRelocatedDescendants(
 		default:
 			continue
 		}
-		recOK, recErr := gitdir.IsRecognizedGitDir(newDescGitDir, "", "")
+		newDescHost := gitdir.FromPOSIXAbsPath(newDescGitDir)
+		recOK, recErr := gitdir.IsRecognizedGitDir(newDescHost, "", "")
 		if recErr != nil {
 			return repaired, recErr
 		}
@@ -1240,7 +1259,7 @@ func (h *dirChildHandle) RepairRelocatedDescendants(
 		if err := gitdir.WriteSubmoduleGitFile(ctx, h.resolver.opts.ParentWorktreeRoot, fullRel, gfBytes, waitBound, perm); err != nil {
 			return repaired, err
 		}
-		if err := gitdir.SetRepoCoreWorktree(ctx, newDescGitDir, coreWT, false, waitBound, perm); err != nil {
+		if err := gitdir.SetRepoCoreWorktree(ctx, newDescHost, coreWT, false, waitBound, perm); err != nil {
 			return repaired, err
 		}
 		repaired = append(repaired, fullRel)
@@ -1297,7 +1316,7 @@ func (h *dirChildHandle) RepairMovedDescendants(ctx context.Context, newSubPath 
 				rawTargetPOSIX, eRaw := gitdir.ToPOSIXAbsPath(gitdir.CanonicalizeSubmodulePath(d.GitFileRawTarget))
 				// Case 1: absolute `.git` file that pointed inside `oldChildHost` (e.g., an in-place parent's `.git/modules/<desc>`).
 				if e0 == nil && eRaw == nil && isWithinCleanPOSIX(rawTargetPOSIX, oldChildPOSIX) {
-					candMoved := movedPOSIX + strings.TrimPrefix(rawTargetPOSIX, oldChildPOSIX)
+					candMoved := gitdir.FromPOSIXAbsPath(movedPOSIX + strings.TrimPrefix(rawTargetPOSIX, oldChildPOSIX))
 					if okRec, _ := gitdir.IsRecognizedGitDir(candMoved, "", ""); okRec {
 						descGitDir = gitdir.CanonicalizeSubmodulePath(candMoved)
 					}
@@ -1311,7 +1330,7 @@ func (h *dirChildHandle) RepairMovedDescendants(ctx context.Context, newSubPath 
 						oldDescPOSIX, e3 := gitdir.ToPOSIXAbsPath(oldDescHost)
 						if e1 == nil && e2 == nil && e3 == nil {
 							if relTarget, rErr := relativePOSIX(movedDescPOSIX, rawJoinPOSIX); rErr == nil {
-								candOldTarget := path.Clean(oldDescPOSIX + "/" + relTarget)
+								candOldTarget := gitdir.FromPOSIXAbsPath(path.Clean(oldDescPOSIX + "/" + relTarget))
 								if okRec, _ := gitdir.IsRecognizedGitDir(candOldTarget, "", ""); okRec {
 									descGitDir = gitdir.CanonicalizeSubmodulePath(candOldTarget)
 								}

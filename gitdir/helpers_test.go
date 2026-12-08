@@ -81,15 +81,25 @@ func (f *fakeCollidingObject) ID() object.ID         { return f.id }
 func (f *fakeCollidingObject) Format() object.Format { return f.format }
 func (f *fakeCollidingObject) Kind() object.Kind     { return f.kind }
 
-func openTestObjects(ctx context.Context, objectsDir string, format object.Format) (*gitdir.ObjectStore, error) {
+func openTestObjects(t testing.TB, ctx context.Context, objectsDir string, format object.Format) (*gitdir.ObjectStore, error) {
+	t.Helper()
 	opts := gitdir.DefaultObjectOptions()
 	opts.CreateDirs = true
-	return gitdir.OpenObjects(ctx, objectsDir, format, opts)
+	st, err := gitdir.OpenObjects(ctx, objectsDir, format, opts)
+	if err == nil {
+		t.Cleanup(func() { _ = st.Close() })
+	}
+	return st, err
 }
 
-func openTestObjectsWithOptions(ctx context.Context, objectsDir string, format object.Format, opts gitdir.ObjectOptions) (*gitdir.ObjectStore, error) {
+func openTestObjectsWithOptions(t testing.TB, ctx context.Context, objectsDir string, format object.Format, opts gitdir.ObjectOptions) (*gitdir.ObjectStore, error) {
+	t.Helper()
 	opts.CreateDirs = true
-	return gitdir.OpenObjects(ctx, objectsDir, format, opts)
+	st, err := gitdir.OpenObjects(ctx, objectsDir, format, opts)
+	if err == nil {
+		t.Cleanup(func() { _ = st.Close() })
+	}
+	return st, err
 }
 
 func writeTestLooseFile(ctx context.Context, objectsDir string, id object.ID, kind object.Kind, payload []byte, modTime time.Time) (string, error) {
