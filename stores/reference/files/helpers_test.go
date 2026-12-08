@@ -2,6 +2,7 @@ package reffiles_test
 
 import (
 	"context"
+	"io"
 	"os"
 	"strings"
 	"sync"
@@ -9,6 +10,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/greatliontech/git-go/lib/filetree"
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/git-go/reference"
 	"github.com/greatliontech/git-go/reference/partition"
@@ -363,3 +365,178 @@ func (h *fenceSwapHold) ValidateForStore(owner reference.StoreID) error {
 	}
 	return nil
 }
+
+// caseFoldTree wraps an in-memory filetree.Tree with case-preserving,
+// case-insensitive path resolution matching APFS/NTFS semantics on all platforms.
+type caseFoldTree struct {
+	mu  sync.Mutex
+	mem *filetree.MemTree
+}
+
+func newCaseFoldTree() *caseFoldTree {
+	return &caseFoldTree{mem: filetree.NewMem(filetree.MemOptions{})}
+}
+
+// resolveLocked resolves each path component case-insensitively against existing
+// entries in t.mem while preserving the caller's casing for non-existent tails.
+func (t *caseFoldTree) resolveLocked(ctx context.Context, path string) string {
+	if path == "" || path == "." {
+		return path
+	}
+	parts := strings.Split(path, "/")
+	cur := ""
+	for i, comp := range parts {
+		entries, err := t.mem.ReadDir(ctx, cur)
+		if err != nil {
+			rest := strings.Join(parts[i:], "/")
+			if cur == "" {
+				return rest
+			}
+			return cur + "/" + rest
+		}
+		matched := ""
+		for _, ent := range entries {
+			if ent.Name == comp {
+				matched = ent.Name
+				break
+			}
+		}
+		if matched == "" {
+			for _, ent := range entries {
+				if strings.EqualFold(ent.Name, comp) {
+					matched = ent.Name
+					break
+				}
+			}
+		}
+		if matched == "" {
+			rest := strings.Join(parts[i:], "/")
+			if cur == "" {
+				return rest
+			}
+			return cur + "/" + rest
+		}
+		if cur == "" {
+			cur = matched
+		} else {
+			cur = cur + "/" + matched
+		}
+	}
+	return cur
+}
+
+func (t *caseFoldTree) Close() error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.Close()
+}
+
+func (t *caseFoldTree) Open(ctx context.Context, path string) (io.ReadCloser, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.Open(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) Lstat(ctx context.Context, path string) (filetree.EntryInfo, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.Lstat(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) ReadFile(ctx context.Context, path string) ([]byte, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.ReadFile(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) Readlink(ctx context.Context, path string) (string, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.Readlink(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) ReadDir(ctx context.Context, path string) ([]filetree.EntryInfo, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.ReadDir(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) SetModTime(ctx context.Context, path string, modTime time.Time) (time.Time, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.SetModTime(ctx, t.resolveLocked(ctx, path), modTime)
+}
+
+func (t *caseFoldTree) AddFile(ctx context.Context, path string, data []byte, opts filetree.WriteOptions) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.AddFile(ctx, t.resolveLocked(ctx, path), data, opts)
+}
+
+func (t *caseFoldTree) WriteStream(ctx context.Context, path string, r io.Reader, opts filetree.WriteOptions) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.WriteStream(ctx, t.resolveLocked(ctx, path), r, opts)
+}
+
+func (t *caseFoldTree) PublishFile(ctx context.Context, path string, data []byte, opts filetree.WriteOptions) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.PublishFile(ctx, t.resolveLocked(ctx, path), data, opts)
+}
+
+func (t *caseFoldTree) PublishStream(ctx context.Context, path string, r io.Reader, opts filetree.WriteOptions) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.PublishStream(ctx, t.resolveLocked(ctx, path), r, opts)
+}
+
+func (t *caseFoldTree) LockFile(ctx context.Context, path string, opts filetree.LockOptions) (filetree.FileLock, error) {
+	t.mu.Lock()
+	resLock := t.resolveLocked(ctx, path+".lock")
+	target := strings.TrimSuffix(resLock, ".lock")
+	if _, lErr := t.mem.Lstat(ctx, resLock); lErr != nil {
+		// If the lock file does not already exist, resolve the target path itself
+		// so locking Foo while directory foo/ exists triggers ErrEntryExists just
+		// like APFS/NTFS OSTree.
+		resPath := t.resolveLocked(ctx, path)
+		if info, err := t.mem.Lstat(ctx, resPath); err == nil && info.Kind == filetree.KindDirectory {
+			target = resPath
+		}
+	}
+	if opts.WaitBound == 0 {
+		defer t.mu.Unlock()
+		return t.mem.LockFile(ctx, target, opts)
+	}
+	t.mu.Unlock()
+	return t.mem.LockFile(ctx, target, opts)
+}
+
+func (t *caseFoldTree) PutSymlink(ctx context.Context, path, target string, replace bool) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.PutSymlink(ctx, t.resolveLocked(ctx, path), target, replace)
+}
+
+func (t *caseFoldTree) MkdirAll(ctx context.Context, path string) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.MkdirAll(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) Remove(ctx context.Context, path string) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.Remove(ctx, t.resolveLocked(ctx, path))
+}
+
+func (t *caseFoldTree) Rename(ctx context.Context, srcPath, dstPath string, replace bool) error {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return t.mem.Rename(ctx, t.resolveLocked(ctx, srcPath), t.resolveLocked(ctx, dstPath), replace)
+}
+
+var (
+	_ filetree.Tree    = (*caseFoldTree)(nil)
+	_ filetree.Renamer = (*caseFoldTree)(nil)
+)

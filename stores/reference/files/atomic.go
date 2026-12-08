@@ -3,9 +3,12 @@ package reffiles
 import (
 	"cmp"
 	"context"
+	"errors"
+	"os"
 	"strings"
 	"time"
 
+	"github.com/greatliontech/git-go/lib/filetree"
 	"github.com/greatliontech/git-go/lib/lockfile"
 	"github.com/greatliontech/git-go/reference"
 )
@@ -102,6 +105,11 @@ func (s *Store) pruneEmptyDirsUnder(baseRel, leafParentRel string, isLogs bool, 
 		}
 		parent := relParent(cur)
 		if rmErr := s.shared.host.removeEmptyDir(bg, cur); rmErr != nil {
+			if errors.Is(rmErr, os.ErrNotExist) || errors.Is(rmErr, filetree.ErrNoEntry) {
+				delete(syncSet, hostDirKey{host: s.shared.host, relDir: cur})
+				cur = parent
+				continue
+			}
 			return
 		}
 		delete(syncSet, hostDirKey{host: s.shared.host, relDir: cur})

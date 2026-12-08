@@ -995,6 +995,168 @@ func syncTrackedDirs(syncSet map[hostDirKey]struct{}) (string, error) {
 	return "", nil
 }
 
+// hasExactCasePath reports whether relPath exists under host with every
+// '/'-separated path component matching exact bytewise casing in its parent
+// directory listing. This prevents case-insensitive filesystems from aliasing
+// differently-cased siblings when inspecting case-conflicting rename paths.
+func hasExactCasePath(ctx context.Context, host filesHost, relPath string) (bool, error) {
+	if relPath == "" {
+		return true, nil
+	}
+	parts := strings.Split(relPath, "/")
+	parent := ""
+	for i, comp := range parts {
+		entries, exists, err := host.readDir(ctx, parent)
+		if err != nil {
+			if fsio.IsNotDir(err) {
+				return false, nil
+			}
+			return false, err
+		}
+		if !exists {
+			return false, nil
+		}
+		needDir := i < len(parts)-1
+		found := false
+		for _, de := range entries {
+			if de.name == comp {
+				if needDir && !de.isDir() && !de.isSymlink() {
+					return false, nil
+				}
+				found = true
+				break
+			}
+		}
+		if !found {
+			return false, nil
+		}
+		if parent == "" {
+			parent = comp
+		} else {
+			parent = parent + "/" + comp
+		}
+	}
+	return true, nil
+}
+
+// commonExactRelDirPrefix returns the longest component-aligned exact-case
+// directory prefix shared by a and b ("" if the first component differs).
+func commonExactRelDirPrefix(a, b string) string {
+	if a == "" || b == "" {
+		return ""
+	}
+	pa := strings.Split(a, "/")
+	pb := strings.Split(b, "/")
+	n := min(len(pa), len(pb))
+	matched := 0
+	for matched < n && pa[matched] == pb[matched] {
+		matched++
+	}
+	if matched == 0 {
+		return ""
+	}
+	return strings.Join(pa[:matched], "/")
+}
+
+func firstPathComp(rel string) string {
+	if i := strings.IndexByte(rel, '/'); i >= 0 {
+		return rel[:i]
+	}
+	return rel
+}
+
+// childDirUnder returns the immediate child directory of parent along descendant
+// (assuming isStrictRelDescendant(descendant, parent) is true).
+func childDirUnder(parent, descendant string) string {
+	if parent == "" {
+		return firstPathComp(descendant)
+	}
+	rest := strings.TrimPrefix(descendant, parent+"/")
+	return parent + "/" + firstPathComp(rest)
+}
+
+// lockAliasesHeldLock reports whether targetRel+".lock" resolves via OS
+// case-folding to an already-held lock at heldRel+".lock" on the same host,
+// distinguishing true case-aliasing on APFS/NTFS from an independent exact-case
+// lock held by another writer on a case-sensitive filesystem.
+func lockAliasesHeldLock(ctx context.Context, host filesHost, heldRel, targetRel string) (bool, error) {
+	if heldRel == targetRel {
+		return true, nil
+	}
+	if !strings.EqualFold(heldRel, targetRel) {
+		return false, nil
+	}
+	targetLockRel := targetRel + ".lock"
+	_, exists, stErr := host.lstat(ctx, targetLockRel)
+	if stErr != nil || !exists {
+		return false, stErr
+	}
+	exact, exactErr := hasExactCasePath(ctx, host, targetLockRel)
+	if exactErr != nil {
+		return false, exactErr
+	}
+	// If lstat found targetLockRel yet exact-case directory lookup did not,
+	// the filesystem case-folded targetLockRel onto our differently-cased heldRel+".lock".
+	return !exact, nil
+}
+
+// firstNonSourceEntryInDir reports the lexicographically first non-directory
+// entry inside dirRel (verified at exact casing) whose relative path is not in
+// allowedRels. When foldAllowed is true, allowedRels entries are matched
+// case-insensitively (used when a case-insensitive filesystem placed a newly
+// acquired destination lock inside an existing differently-cased directory).
+// It returns "" when dirRel does not exist at exact casing or contains only
+// allowed entries and directories.
+func firstNonSourceEntryInDir(ctx context.Context, host filesHost, dirRel string, foldAllowed bool, allowedRels ...string) (string, error) {
+	if dirRel == "" {
+		return "", nil
+	}
+	exact, err := hasExactCasePath(ctx, host, dirRel)
+	if err != nil || !exact {
+		return "", err
+	}
+	isAllowed := func(childRel string) bool {
+		for _, a := range allowedRels {
+			if childRel == a || (foldAllowed && strings.EqualFold(childRel, a)) {
+				return true
+			}
+		}
+		return false
+	}
+	var walk func(rel string) (string, error)
+	walk = func(rel string) (string, error) {
+		entries, exists, rErr := host.readDir(ctx, rel)
+		if rErr != nil {
+			if fsio.IsNotDir(rErr) {
+				return "", nil
+			}
+			return "", rErr
+		}
+		if !exists {
+			return "", nil
+		}
+		slices.SortFunc(entries, func(a, b hostEntry) int {
+			return strings.Compare(a.name, b.name)
+		})
+		for _, de := range entries {
+			childRel := rel + "/" + de.name
+			if de.isDir() {
+				found, wErr := walk(childRel)
+				if wErr != nil || found != "" {
+					return found, wErr
+				}
+				continue
+			}
+			if isAllowed(childRel) {
+				continue
+			}
+			return childRel, nil
+		}
+		return "", nil
+	}
+	return walk(dirRel)
+}
+
 // hasNonDirAncestorBelowHost reports whether any path component strictly between
 // the store root ("") and relDir is currently a non-directory entry.
 func hasNonDirAncestorBelowHost(host filesHost, relDir string) (string, bool) {
@@ -1020,6 +1182,11 @@ func pruneEmptySubdirsBelowHost(host filesHost, stopRelDir, leafParentRelDir str
 	for isStrictRelDescendant(cur, stopRelDir) {
 		parent := relParent(cur)
 		if rmErr := host.removeEmptyDir(bg, cur); rmErr != nil {
+			if errors.Is(rmErr, os.ErrNotExist) || errors.Is(rmErr, filetree.ErrNoEntry) {
+				delete(syncSet, hostDirKey{host: host, relDir: cur})
+				cur = parent
+				continue
+			}
 			return
 		}
 		delete(syncSet, hostDirKey{host: host, relDir: cur})

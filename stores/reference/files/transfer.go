@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"github.com/greatliontech/git-go/lib/fsio"
+	"github.com/greatliontech/git-go/lib/lockfile"
 	"github.com/greatliontech/git-go/lib/opt"
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/git-go/reference"
@@ -343,18 +344,24 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	syncSet := make(map[hostDirKey]struct{})
 	var createdPreTransferDirs []hostDirKey
 	var createdSymrefDirs []hostDirKey
-	mutatedTransfer := false
 	heldLocks := make(map[lockTargetKey]hostLock)
-	releaseLocks := func() {
+	rollbackLocks := func() {
 		for k, lk := range heldLocks {
 			_ = lk.Rollback()
 			delete(heldLocks, k)
 		}
-		if !mutatedTransfer {
-			_ = removeEmptyCreatedDirs(createdSymrefDirs, nil)
+	}
+	releaseLocks := func() {
+		rollbackLocks()
+		if len(createdSymrefDirs) > 0 || len(createdPreTransferDirs) > 0 {
+			cleanupSync := make(map[hostDirKey]struct{})
+			_ = removeEmptyCreatedDirs(createdSymrefDirs, cleanupSync)
 			createdSymrefDirs = nil
-			_ = removeEmptyCreatedDirs(createdPreTransferDirs, nil)
+			_ = removeEmptyCreatedDirs(createdPreTransferDirs, cleanupSync)
 			createdPreTransferDirs = nil
+			if len(cleanupSync) > 0 {
+				_, _ = syncTrackedDirs(cleanupSync)
+			}
 		}
 	}
 	defer releaseLocks()
@@ -384,6 +391,7 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	})
 
 	sameStore := dstStore.samePhysicalStore(s)
+	fsCaseConflict := isSameStoreCaseConflictRename(req.Copy, s, dstStore, srcStr, dstStr)
 	dstKey := lockTargetKey{storeID: dstStore.StoreIdentity(), name: dstStr}
 	srcKey := lockTargetKey{storeID: s.StoreIdentity(), name: srcStr}
 	var symrefKey lockTargetKey
@@ -392,11 +400,90 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	}
 	symrefOnlyLock := checkSymref && symrefKey != srcKey && symrefKey != dstKey
 	dstLockDeferred := false
+	symrefDeferredForSrcAlias := false
+	symrefAliasedSrcLock := false
+	acquireDeferredSymrefLock := func() error {
+		if !symrefDeferredForSrcAlias || !checkSymref {
+			return nil
+		}
+		symrefDeferredForSrcAlias = false
+		if heldLocks[srcKey] != nil {
+			aliased, aErr := lockAliasesHeldLock(ctx, symrefStore.shared.host, srcLooseRel, symrefLooseRel)
+			if aErr != nil {
+				return mapTreeErrorToReference(aErr, symrefStore.displayLockPath(symrefLooseRel), "lstat-symref-lock")
+			}
+			symrefAliasedSrcLock = aliased
+		}
+		if !symrefAliasedSrcLock {
+			symParentRel := relParent(symrefLooseRel)
+			if _, obstructed := symrefStore.hasNonDirAncestorBelow(symParentRel); obstructed {
+				checkSymref = false
+				return nil
+			}
+			if mkErr := symrefStore.ensureDirTrackingCreated(ctx, symParentRel, syncSet, &createdSymrefDirs); mkErr != nil {
+				return mkErr
+			}
+			lk, acqErr := symrefStore.acquireLockRel(ctx, symrefLooseRel, looseTimeout)
+			if acqErr != nil {
+				return translateAcquireError(acqErr, symrefStore.displayLockPath(symrefLooseRel), retargetSymref)
+			}
+			heldLocks[symrefKey] = lk
+		}
+		return nil
+	}
 	for _, lt := range lockTargets {
 		ltKey := lockTargetKey{storeID: lt.store.StoreIdentity(), name: lt.name}
+		if ltKey == dstKey && fsCaseConflict {
+			dstLockDeferred = true
+			continue
+		}
+		if ltKey == dstKey && symrefOnlyLock && dstStore.samePhysicalStore(symrefStore) && dstStore.shared.caseInsensitive && reference.HasCaseConflict(dstStr, symrefStr) {
+			dstLockDeferred = true
+			continue
+		}
+		if symrefOnlyLock && ltKey == symrefKey && symrefStore.samePhysicalStore(s) && symrefStore.shared.caseInsensitive && strings.EqualFold(symrefStr, srcStr) {
+			if heldLocks[srcKey] != nil {
+				aliased, aErr := lockAliasesHeldLock(ctx, symrefStore.shared.host, srcLooseRel, symrefLooseRel)
+				if aErr != nil {
+					return out, mapTreeErrorToReference(aErr, symrefStore.displayLockPath(symrefLooseRel), "lstat-symref-lock")
+				}
+				if aliased {
+					symrefAliasedSrcLock = true
+					continue
+				}
+			} else {
+				symrefDeferredForSrcAlias = true
+				continue
+			}
+		}
 		lpRel, _ := looseRel(lt.name)
 		parentRel := relParent(lpRel)
 		if ancRel, obstructed := lt.store.hasNonDirAncestorBelow(parentRel); obstructed {
+			if lt.store.shared.caseInsensitive {
+				exactAnc, exactErr := hasExactCasePath(ctx, lt.store.shared.host, ancRel)
+				if exactErr != nil {
+					return out, mapTreeErrorToReference(exactErr, lt.store.displayPath(ancRel), "readdir-ancestor")
+				}
+				if !exactAnc {
+					// Case-aliased non-directory ancestor: defer/skip locking so exact-case
+					// reads and conflict checks report ErrNotExist or ErrCaseConflict rather
+					// than a bogus ErrNameConflict naming a non-existent case spelling.
+					if symrefOnlyLock && ltKey == symrefKey {
+						checkSymref = false
+						continue
+					}
+					if ltKey == dstKey {
+						dstLockDeferred = true
+						continue
+					}
+					if ltKey == srcKey {
+						if err := acquireDeferredSymrefLock(); err != nil {
+							return out, err
+						}
+						continue
+					}
+				}
+			}
 			if symrefOnlyLock && ltKey == symrefKey {
 				checkSymref = false
 				continue
@@ -426,6 +513,14 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 			return out, translateAcquireError(acqErr, lt.store.displayLockPath(lpRel), reference.RawName(lt.name))
 		}
 		heldLocks[ltKey] = lk
+		if ltKey == srcKey {
+			if err := acquireDeferredSymrefLock(); err != nil {
+				return out, err
+			}
+		}
+	}
+	if err := acquireDeferredSymrefLock(); err != nil {
+		return out, err
 	}
 
 	// Read and check Source and Destination under locks.
@@ -433,7 +528,11 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	var srcExists, srcHadLoose bool
 	if !s.isExcludedRaw(srcStr) {
 		var rErr error
-		srcCur, srcExists, srcHadLoose, _, rErr = s.readCurrentAndRawUnderLock(ctx, srcStr, srcLooseRel)
+		if s.shared.caseInsensitive {
+			srcCur, srcExists, srcHadLoose, _, rErr = s.readCurrentAndRawExactCaseUnderLock(ctx, srcStr, srcLooseRel)
+		} else {
+			srcCur, srcExists, srcHadLoose, _, rErr = s.readCurrentAndRawUnderLock(ctx, srcStr, srcLooseRel)
+		}
 		if rErr != nil {
 			return out, rErr
 		}
@@ -449,43 +548,75 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 
 	var dstCur, effDst reference.SnapshotEntry
 	dstExists := false
-	if !dstStore.isExcludedRaw(dstStr) {
-		if !dstLockDeferred {
+	dstHadLogFile := false
+	readDstAndLog := func() error {
+		dstCur, effDst = reference.SnapshotEntry{}, reference.SnapshotEntry{}
+		dstExists = false
+		dstHadLogFile = false
+		if dstStore.isExcludedRaw(dstStr) {
+			return nil
+		}
+		if dstStore.shared.caseInsensitive {
 			var dErr error
-			dstCur, dstExists, _, _, dErr = dstStore.readCurrentAndRawUnderLock(ctx, dstStr, dstLooseRel)
+			dstCur, dstExists, _, _, dErr = dstStore.readCurrentAndRawExactCaseUnderLock(ctx, dstStr, dstLooseRel)
 			if dErr != nil {
-				return out, dErr
+				return dErr
 			}
 			effDst = dstCur
 			if dstExists {
 				var effErr error
 				effDst, effErr = reference.EffectiveSnapshotEntry(ctx, dstStr, dstCur, dstStore.readValidator())
 				if effErr != nil {
-					return out, effErr
+					return effErr
+				}
+			}
+		} else if !dstLockDeferred {
+			var dErr error
+			dstCur, dstExists, _, _, dErr = dstStore.readCurrentAndRawUnderLock(ctx, dstStr, dstLooseRel)
+			if dErr != nil {
+				return dErr
+			}
+			effDst = dstCur
+			if dstExists {
+				var effErr error
+				effDst, effErr = reference.EffectiveSnapshotEntry(ctx, dstStr, dstCur, dstStore.readValidator())
+				if effErr != nil {
+					return effErr
 				}
 			}
 		} else {
 			// Even when loose dst path is deferred (below loose src or obstructed by dir), check packed-refs for dst!
 			rec, ok, pErr := dstStore.lookupPackedRef(ctx, dstStr)
 			if pErr != nil {
-				return out, pErr
+				return pErr
 			}
 			if ok {
 				se, sErr := dstStore.packedSnapshotEntry(ctx, rec)
 				if sErr != nil {
-					return out, sErr
+					return sErr
 				}
 				effDst = se
 				dstExists = true
 			}
 		}
-	}
 
-	dstHadLogFile := false
-	if !dstStore.isExcludedRaw(dstStr) {
-		if lfi, exists, stErr := dstStore.shared.host.lstat(ctx, dstLogRel); stErr == nil && exists && lfi.isRegular() {
-			dstHadLogFile = true
+		checkDstLog := true
+		if dstStore.shared.caseInsensitive {
+			var exactErr error
+			checkDstLog, exactErr = hasExactCasePath(ctx, dstStore.shared.host, dstLogRel)
+			if exactErr != nil {
+				return mapTreeErrorToReference(exactErr, dstStore.displayPath(dstLogRel), "readdir-dest-log")
+			}
 		}
+		if checkDstLog {
+			if lfi, exists, stErr := dstStore.shared.host.lstat(ctx, dstLogRel); stErr == nil && exists && lfi.isRegular() {
+				dstHadLogFile = true
+			}
+		}
+		return nil
+	}
+	if err := readDstAndLog(); err != nil {
+		return out, err
 	}
 
 	baseRes := reflog.Result{
@@ -537,73 +668,89 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 
 	// Check proposed post-transfer state for prefix and case conflicts across the
 	// participating view bricks under locks.
-	extraOperands := []string{srcStr, dstStr}
-	if checkSymref {
-		extraOperands = append(extraOperands, symrefStr)
-	}
-	snap := make(map[string]reference.SnapshotEntry)
-	seenViewStores := make(map[reference.StoreID]bool, 4)
-	for _, vst := range []*Store{s, dstStore, coordSymrefStore, otherStore} {
-		if vst == nil {
-			continue
+	checkDstConflicts := func() error {
+		extraOperands := []string{srcStr, dstStr}
+		if checkSymref {
+			extraOperands = append(extraOperands, symrefStr)
 		}
-		sid := vst.StoreIdentity()
-		if seenViewStores[sid] {
-			continue
+		snap := make(map[string]reference.SnapshotEntry)
+		seenViewStores := make(map[reference.StoreID]bool, 4)
+		for _, vst := range []*Store{s, dstStore, coordSymrefStore, otherStore} {
+			if vst == nil {
+				continue
+			}
+			sid := vst.StoreIdentity()
+			if seenViewStores[sid] {
+				continue
+			}
+			seenViewStores[sid] = true
+			partSnap, _, snapErr := vst.snapshotForUpdate(ctx, extraOperands)
+			if snapErr != nil {
+				return snapErr
+			}
+			for k, v := range partSnap {
+				snap[k] = v
+			}
 		}
-		seenViewStores[sid] = true
-		partSnap, _, snapErr := vst.snapshotForUpdate(ctx, extraOperands)
-		if snapErr != nil {
-			return out, snapErr
+		if !req.Copy {
+			delete(snap, srcStr)
 		}
-		for k, v := range partSnap {
-			snap[k] = v
-		}
-	}
-	if !req.Copy {
-		delete(snap, srcStr)
-	}
-	delete(snap, dstStr)
-	if other, conflict := reference.FindPrefixConflictForName(snap, dstStr); conflict {
-		return out, &reference.NameConflictError{
-			Name:        req.Destination,
-			Conflicting: reference.RawName(other),
-		}
-	}
-	if anyCaseInsensitive {
-		if other, conflict := reference.FindCaseConflictForName(snap, dstStr); conflict {
-			return out, &reference.CaseConflictError{
+		delete(snap, dstStr)
+		if other, conflict := reference.FindPrefixConflictForName(snap, dstStr); conflict {
+			return &reference.NameConflictError{
 				Name:        req.Destination,
 				Conflicting: reference.RawName(other),
 			}
 		}
+		if anyCaseInsensitive {
+			if other, conflict := reference.FindCaseConflictForName(snap, dstStr); conflict {
+				return &reference.CaseConflictError{
+					Name:        req.Destination,
+					Conflicting: reference.RawName(other),
+				}
+			}
+		}
+		return nil
+	}
+	if err := checkDstConflicts(); err != nil {
+		return out, err
 	}
 
 	// Capture checked source history before any mutation.
 	srcLogDisp := s.displayPath(srcLogRel)
 	srcHadLog := false
 	var capturedOldest []reflog.Entry
-	if lfi, exists, stErr := s.shared.host.lstat(ctx, srcLogRel); stErr == nil {
-		if exists {
-			if lfi.isRegular() {
-				rawLog, rExists, readErr := s.shared.host.readFile(ctx, srcLogRel)
-				if readErr != nil {
-					return out, mapTreeErrorToReference(readErr, srcLogDisp, "read-source-log")
-				}
-				if rExists {
-					parsed, pErr := reflog.ParseLogOldestFirst(s.shared.format, srcStr, rawLog)
-					if pErr != nil {
-						return out, pErr
-					}
-					srcHadLog = true
-					capturedOldest = parsed
-				}
-			} else if !lfi.isDir() {
-				return out, &reference.StorageFailureError{Path: srcLogDisp, Op: "lstat-source-log", Err: errors.New("source reflog path is not a regular file")}
-			}
+	checkSrcLog := true
+	if s.shared.caseInsensitive {
+		var exactErr error
+		checkSrcLog, exactErr = hasExactCasePath(ctx, s.shared.host, srcLogRel)
+		if exactErr != nil {
+			return out, mapTreeErrorToReference(exactErr, srcLogDisp, "readdir-source-log")
 		}
-	} else {
-		return out, mapTreeErrorToReference(stErr, srcLogDisp, "lstat-source-log")
+	}
+	if checkSrcLog {
+		if lfi, exists, stErr := s.shared.host.lstat(ctx, srcLogRel); stErr == nil {
+			if exists {
+				if lfi.isRegular() {
+					rawLog, rExists, readErr := s.shared.host.readFile(ctx, srcLogRel)
+					if readErr != nil {
+						return out, mapTreeErrorToReference(readErr, srcLogDisp, "read-source-log")
+					}
+					if rExists {
+						parsed, pErr := reflog.ParseLogOldestFirst(s.shared.format, srcStr, rawLog)
+						if pErr != nil {
+							return out, pErr
+						}
+						srcHadLog = true
+						capturedOldest = parsed
+					}
+				} else if !lfi.isDir() {
+					return out, &reference.StorageFailureError{Path: srcLogDisp, Op: "lstat-source-log", Err: errors.New("source reflog path is not a regular file")}
+				}
+			}
+		} else {
+			return out, mapTreeErrorToReference(stErr, srcLogDisp, "lstat-source-log")
+		}
 	}
 	if req.ExpectedSourceHistory.IsSet() {
 		newestFirst := slices.Clone(capturedOldest)
@@ -618,7 +765,14 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	symrefHadLog := false
 	var prevSymrefLog []byte
 	if checkSymref {
-		symCur, symExists, _, _, hErr := symrefStore.readCurrentAndRawUnderLock(ctx, symrefStr, symrefLooseRel)
+		var symCur reference.SnapshotEntry
+		var symExists bool
+		var hErr error
+		if symrefStore.shared.caseInsensitive {
+			symCur, symExists, _, _, hErr = symrefStore.readCurrentAndRawExactCaseUnderLock(ctx, symrefStr, symrefLooseRel)
+		} else {
+			symCur, symExists, _, _, hErr = symrefStore.readCurrentAndRawUnderLock(ctx, symrefStr, symrefLooseRel)
+		}
 		if hErr != nil {
 			return out, hErr
 		}
@@ -629,17 +783,27 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 			}
 			if !effSym.Broken && effSym.Value.IsSymbolic() && effSym.Value.Target() == req.Source {
 				ownSymrefMatches = true
-				if lfi, exists, stErr := symrefStore.shared.host.lstat(ctx, symrefLogRel); stErr == nil && exists && lfi.isRegular() {
-					hb, rExists, hrErr := symrefStore.shared.host.readFile(ctx, symrefLogRel)
-					if hrErr != nil {
-						return out, mapTreeErrorToReference(hrErr, symrefStore.displayPath(symrefLogRel), "read-symref-log")
+				checkSymLog := true
+				if symrefStore.shared.caseInsensitive {
+					var exactErr error
+					checkSymLog, exactErr = hasExactCasePath(ctx, symrefStore.shared.host, symrefLogRel)
+					if exactErr != nil {
+						return out, mapTreeErrorToReference(exactErr, symrefStore.displayPath(symrefLogRel), "readdir-symref-log")
 					}
-					if rExists {
-						if _, hpErr := reflog.ParseLogOldestFirst(symrefStore.shared.format, symrefStr, hb); hpErr != nil {
-							return out, hpErr
+				}
+				if checkSymLog {
+					if lfi, exists, stErr := symrefStore.shared.host.lstat(ctx, symrefLogRel); stErr == nil && exists && lfi.isRegular() {
+						hb, rExists, hrErr := symrefStore.shared.host.readFile(ctx, symrefLogRel)
+						if hrErr != nil {
+							return out, mapTreeErrorToReference(hrErr, symrefStore.displayPath(symrefLogRel), "read-symref-log")
 						}
-						symrefHadLog = true
-						prevSymrefLog = hb
+						if rExists {
+							if _, hpErr := reflog.ParseLogOldestFirst(symrefStore.shared.format, symrefStr, hb); hpErr != nil {
+								return out, hpErr
+							}
+							symrefHadLog = true
+							prevSymrefLog = hb
+						}
 					}
 				}
 			}
@@ -671,18 +835,92 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	tipID := effSrc.Value.TargetID()
 	logicalPrefixConflict := !req.Copy && reference.HasPrefixPair(srcStr, dstStr)
 	fsPrefixConflict := logicalPrefixConflict && sameStore
+	deleteSourceFirst := logicalPrefixConflict || fsCaseConflict
+
+	acquireDeferredDstLock := func() error {
+		if heldLocks[dstKey] != nil {
+			return nil
+		}
+		if mkErr := dstStore.ensureDirTrackingCreated(ctx, relParent(dstLooseRel), syncSet, &createdPreTransferDirs); mkErr != nil {
+			return mkErr
+		}
+		lk, acqErr := dstStore.acquireLockRel(ctx, dstLooseRel, looseTimeout)
+		if acqErr != nil {
+			return translateAcquireError(acqErr, dstStore.displayLockPath(dstLooseRel), req.Destination)
+		}
+		heldLocks[dstKey] = lk
+		return nil
+	}
+
+	// If destination locking was deferred solely because of an absent RetargetSymref
+	// or case-aliased non-source obstruction (not a source-first conflict), acquire
+	// dstLock and re-verify destination state now before Phase 3 writes any temporary.
+	if dstLockDeferred && !deleteSourceFirst {
+		if acqErr := acquireDeferredDstLock(); acqErr != nil {
+			return out, acqErr
+		}
+		dstLockDeferred = false
+		if err := readDstAndLog(); err != nil {
+			return out, err
+		}
+		baseRes.OldDestRef = effDst.Value
+		baseRes.HadDestRef = dstExists && !effDst.Broken
+		baseRes.NewDestRef = effDst.Value
+		baseRes.HasDestRef = dstExists && !effDst.Broken
+		baseRes.LogExists = dstHadLogFile
+		if err := reference.CheckExpectation(req.Destination, req.OldDestination, effDst, dstExists, dstStore.shared.format, nil, 0); err != nil {
+			return out, err
+		}
+		if dstVal != nil {
+			if vErr := dstVal.Validate(ctx, reference.ValidationRequest{
+				Op:           reference.ValidateOpUpdateTarget,
+				OriginalName: req.Destination,
+				TargetName:   req.Destination,
+				Old:          req.OldDestination,
+				New:          reference.SetValue(effSrc.Value),
+				NoDeref:      true,
+			}); vErr != nil {
+				return out, vErr
+			}
+		}
+		if err := checkDstConflicts(); err != nil {
+			return out, err
+		}
+	}
+
+	// Before deleting source in a directory-case-changing rename, refuse upfront if
+	// a non-source entry (leftover reflog, outside file, etc.) occupies the old-cased
+	// loose or log ancestor directory and would prevent rematerializing destination casing.
+	if fsCaseConflict {
+		allowedLoose := []string{srcLooseRel}
+		if heldLocks[srcKey] != nil {
+			lockRel := srcLooseRel + ".lock"
+			allowedLoose = append(allowedLoose, lockRel)
+			if s.shared.openOpts.CompanionPID > 0 {
+				if compRel, ok := lockfile.CompanionLockPath(lockRel); ok {
+					allowedLoose = append(allowedLoose, compRel)
+				}
+			}
+		}
+		if obsErr := checkCaseChangingDirsUnobstructed(
+			ctx, s, srcLooseRel, dstLooseRel, srcLogRel, dstLogRel,
+			srcHadLog || req.RecordLog, false, allowedLoose, []string{srcLogRel},
+		); obsErr != nil {
+			return out, obsErr
+		}
+	}
 
 	// Phase 3: Durably publish per-transfer recovery temporary in dstStore's logs/refs
-	// (falling back to logs/ only when a custom reference literally named "refs"
-	// occupies <root>/refs or <root>/logs/refs as a non-directory) and
-	// logs/refs/.tmp-renamed-log on same-filesystem prefix-conflicting rename.
-	mutatedTransfer = true
+	// (falling back to logs/ when a reference named "refs" or a case-changing top-level
+	// "refs" path would conflict with logs/refs) and logs/refs/.tmp-renamed-log on
+	// same-filesystem prefix- or case-conflicting rename.
 	dstLogsRefsRel := "logs/refs"
 	allowNativeTemp := true
-	if srcStr == "refs" || dstStr == "refs" || (checkSymref && symrefStr == "refs") || !dstStore.canUseLogsRefsTempDir() {
+	if !canUseLogsRefsForTransfer(dstStore, srcStr, dstStr, symrefStr, checkSymref, fsCaseConflict) {
 		dstLogsRefsRel = "logs"
 		allowNativeTemp = false
 	}
+	useNativeTemp := (fsPrefixConflict || fsCaseConflict) && allowNativeTemp
 	dstLogsRefsDisp := dstStore.displayPath(dstLogsRefsRel)
 	if mkErr := dstStore.ensureDirTracking(ctx, dstLogsRefsRel, syncSet); mkErr != nil {
 		return out, mkErr
@@ -722,7 +960,7 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 	}
 	nativeTempRel := dstLogsRefsRel + "/" + files.NativeTransferTempName
 	nativeTempActive := false
-	if fsPrefixConflict && allowNativeTemp {
+	if useNativeTemp {
 		if _, wErr := dstStore.writeStagedAtomicNoDirSync(ctx, nativeTempRel, capturedFormatted); wErr != nil {
 			_, _ = dstStore.shared.host.removeFile(context.WithoutCancel(ctx), tempRel)
 			return out, wErr
@@ -756,13 +994,23 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 		res.HasSourceRef = false
 		res.CompletedSteps = append(res.CompletedSteps, reflog.Step{Kind: "delete-source-ref", Name: req.Source, Applied: true})
 
-		if lfi, exists, stErr := s.shared.host.lstat(ctx, srcLogRel); stErr == nil && exists && !lfi.isDir() {
-			if _, rmErr := s.shared.host.removeFile(ctx, srcLogRel); rmErr != nil {
-				return &reference.OutcomeUnknownError{Subject: srcLogDisp, Cause: rmErr}
+		removeSrcLog := true
+		if s.shared.caseInsensitive {
+			var exactErr error
+			removeSrcLog, exactErr = hasExactCasePath(ctx, s.shared.host, srcLogRel)
+			if exactErr != nil {
+				return &reference.OutcomeUnknownError{Subject: srcLogDisp, Cause: exactErr}
 			}
-			syncSet[hostDirKey{host: s.shared.host, relDir: relParent(srcLogRel)}] = struct{}{}
-			if srcHadLog {
-				res.CompletedSteps = append(res.CompletedSteps, reflog.Step{Kind: "delete-source-log", Name: req.Source, Applied: true})
+		}
+		if removeSrcLog {
+			if lfi, exists, stErr := s.shared.host.lstat(ctx, srcLogRel); stErr == nil && exists && !lfi.isDir() {
+				if _, rmErr := s.shared.host.removeFile(ctx, srcLogRel); rmErr != nil {
+					return &reference.OutcomeUnknownError{Subject: srcLogDisp, Cause: rmErr}
+				}
+				syncSet[hostDirKey{host: s.shared.host, relDir: relParent(srcLogRel)}] = struct{}{}
+				if srcHadLog {
+					res.CompletedSteps = append(res.CompletedSteps, reflog.Step{Kind: "delete-source-log", Name: req.Source, Applied: true})
+				}
 			}
 		}
 		if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
@@ -825,8 +1073,8 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 				return mapTreeErrorToReference(rmErr, dstLogDisp, "remove-prior-dest-log")
 			}
 			syncSet[hostDirKey{host: dstStore.shared.host, relDir: relParent(dstLogRel)}] = struct{}{}
-			res.LogExists = false
 		}
+		res.LogExists = false
 		if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
 			return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
 		}
@@ -877,67 +1125,38 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 		return nil
 	}
 
-	acquireDeferredDstLock := func() error {
-		if heldLocks[dstKey] != nil {
-			return nil
-		}
-		if mkErr := dstStore.ensureDirTracking(ctx, relParent(dstLooseRel), syncSet); mkErr != nil {
-			return mkErr
-		}
-		lk, acqErr := dstStore.acquireLockRel(ctx, dstLooseRel, looseTimeout)
-		if acqErr != nil {
-			return translateAcquireError(acqErr, dstStore.displayLockPath(dstLooseRel), req.Destination)
-		}
-		heldLocks[dstKey] = lk
-		return nil
-	}
-
 	// Execute ordered phases according to whether source and destination names conflict.
-	if logicalPrefixConflict {
+	if deleteSourceFirst {
 		if stepErr := deleteSourcePhase(); stepErr != nil {
 			out.History = res
 			return out, stepErr
 		}
 
-		if fsPrefixConflict {
-			if strings.HasPrefix(srcStr, dstStr+"/") {
-				// Reverse direction (a/b -> a): release a/b.lock and prune empty dirs under a/
-				// so 'a' can be locked (if deferred) and installed as a file.
-				if lk := heldLocks[srcKey]; lk != nil {
-					_ = lk.Rollback()
-					delete(heldLocks, srcKey)
-				}
-				s.pruneEmptyLooseDirs(relParent(srcLooseRel), syncSet)
-				s.pruneEmptyLogDirs(relParent(srcLogRel), syncSet)
-				if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
-					out.History = res
-					return out, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
-				}
-				clear(syncSet)
-				if dstLockDeferred {
-					if acqErr := acquireDeferredDstLock(); acqErr != nil {
-						out.History = res
-						return out, acqErr
-					}
-				}
-			} else if dstLockDeferred {
-				// Forward direction (a -> a/b): acquire a/b.lock immediately while still holding a.lock.
-				if acqErr := acquireDeferredDstLock(); acqErr != nil {
-					out.History = res
-					return out, acqErr
-				}
-				if srcLk := heldLocks[srcKey]; srcLk != nil {
-					_ = srcLk.Rollback()
-					delete(heldLocks, srcKey)
-				}
+		if fsPrefixConflict && !strings.HasPrefix(srcStr, dstStr+"/") && dstLockDeferred {
+			// Forward direction (a -> a/b): acquire a/b.lock immediately while still holding a.lock.
+			if acqErr := acquireDeferredDstLock(); acqErr != nil {
+				out.History = res
+				return out, acqErr
 			}
-		} else {
 			if srcLk := heldLocks[srcKey]; srcLk != nil {
 				_ = srcLk.Rollback()
 				delete(heldLocks, srcKey)
 			}
-			s.pruneEmptyLooseDirs(relParent(srcLooseRel), syncSet)
-			s.pruneEmptyLogDirs(relParent(srcLogRel), syncSet)
+		} else {
+			// Reverse prefix (a/b -> a), cross-store prefix, or same-store case-conflicting
+			// rename: release source lock and prune emptied source directories (including
+			// case-differing ancestor directories) before acquiring any deferred dst lock.
+			if srcLk := heldLocks[srcKey]; srcLk != nil {
+				_ = srcLk.Rollback()
+				delete(heldLocks, srcKey)
+			}
+			createdPreTransferDirs = removeEmptyCreatedDirs(createdPreTransferDirs, syncSet)
+			if fsCaseConflict {
+				pruneCaseConflictingSourceDirs(ctx, s, srcLooseRel, dstLooseRel, srcLogRel, dstLogRel, syncSet)
+			} else {
+				s.pruneEmptyLooseDirs(relParent(srcLooseRel), syncSet)
+				s.pruneEmptyLogDirs(relParent(srcLogRel), syncSet)
+			}
 			if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
 				out.History = res
 				return out, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
@@ -951,7 +1170,7 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 			}
 		}
 
-		if stepErr := installDestinationHistoryPhase(fsPrefixConflict && allowNativeTemp); stepErr != nil {
+		if stepErr := installDestinationHistoryPhase(useNativeTemp); stepErr != nil {
 			out.History = res
 			return out, stepErr
 		}
@@ -979,11 +1198,14 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 				out.History = res
 				return out, stepErr
 			}
-			if srcLk := heldLocks[srcKey]; srcLk != nil {
-				_ = srcLk.Rollback()
-				delete(heldLocks, srcKey)
+			if !(ownSymrefMatches && symrefAliasedSrcLock) {
+				if srcLk := heldLocks[srcKey]; srcLk != nil {
+					_ = srcLk.Rollback()
+					delete(heldLocks, srcKey)
+				}
+				createdPreTransferDirs = removeEmptyCreatedDirs(createdPreTransferDirs, syncSet)
+				s.pruneEmptyLooseDirs(relParent(srcLooseRel), syncSet)
 			}
-			s.pruneEmptyLooseDirs(relParent(srcLooseRel), syncSet)
 			s.pruneEmptyLogDirs(relParent(srcLogRel), syncSet)
 			if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
 				out.History = res
@@ -1147,8 +1369,125 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 		}
 	}
 
+	// Release locks and clean up any empty lock-scaffolding directories with a
+	// checked parent-directory sync before returning success.
+	rollbackLocks()
+	if len(createdSymrefDirs) > 0 {
+		_ = removeEmptyCreatedDirs(createdSymrefDirs, syncSet)
+		createdSymrefDirs = nil
+	}
+	if len(createdPreTransferDirs) > 0 {
+		_ = removeEmptyCreatedDirs(createdPreTransferDirs, syncSet)
+		createdPreTransferDirs = nil
+	}
+	if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
+		out.History = res
+		return out, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
+	}
+
 	out.History = res
 	return out, nil
+}
+
+func isSameStoreCaseConflictRename(copyRef bool, srcStore, dstStore *Store, srcStr, dstStr string) bool {
+	return !copyRef &&
+		srcStore.samePhysicalStore(dstStore) &&
+		srcStore.shared.caseInsensitive &&
+		reference.HasCaseConflict(srcStr, dstStr)
+}
+
+func canUseLogsRefsForTransfer(dstStore *Store, srcStr, dstStr, symrefStr string, checkSymref, fsCaseConflict bool) bool {
+	if srcStr == "refs" || dstStr == "refs" || (checkSymref && symrefStr == "refs") {
+		return false
+	}
+	if dstStore.shared.caseInsensitive {
+		if strings.EqualFold(srcStr, "refs") || strings.EqualFold(dstStr, "refs") || (checkSymref && strings.EqualFold(symrefStr, "refs")) {
+			return false
+		}
+		if fsCaseConflict {
+			sf, df := firstPathComp(srcStr), firstPathComp(dstStr)
+			if sf != df && (strings.EqualFold(sf, "refs") || strings.EqualFold(df, "refs")) {
+				return false
+			}
+		}
+	}
+	return dstStore.canUseLogsRefsTempDir()
+}
+
+func checkCaseChangingDirsUnobstructed(
+	ctx context.Context,
+	s *Store,
+	srcLooseRel, dstLooseRel, srcLogRel, dstLogRel string,
+	checkLog, foldAllowedLoose bool,
+	allowedLooseRels, allowedLogRels []string,
+) error {
+	srcLooseParent, dstLooseParent := relParent(srcLooseRel), relParent(dstLooseRel)
+	commonLoose := commonExactRelDirPrefix(srcLooseParent, dstLooseParent)
+	if isStrictRelDescendant(srcLooseParent, commonLoose) && isStrictRelDescendant(dstLooseParent, commonLoose) {
+		changingLooseDir := childDirUnder(commonLoose, srcLooseParent)
+		obstructRel, oErr := firstNonSourceEntryInDir(ctx, s.shared.host, changingLooseDir, foldAllowedLoose, allowedLooseRels...)
+		if oErr != nil {
+			return mapTreeErrorToReference(oErr, s.displayPath(changingLooseDir), "readdir-case-dir")
+		}
+		if obstructRel != "" {
+			return &reference.StorageFailureError{Path: s.displayPath(obstructRel), Op: "rename-case-dir", Err: os.ErrExist}
+		}
+	}
+	if checkLog {
+		srcLogParent, dstLogParent := relParent(srcLogRel), relParent(dstLogRel)
+		commonLog := commonExactRelDirPrefix(srcLogParent, dstLogParent)
+		if isStrictRelDescendant(srcLogParent, commonLog) && isStrictRelDescendant(dstLogParent, commonLog) {
+			changingLogDir := childDirUnder(commonLog, srcLogParent)
+			obstructRel, oErr := firstNonSourceEntryInDir(ctx, s.shared.host, changingLogDir, false, allowedLogRels...)
+			if oErr != nil {
+				return mapTreeErrorToReference(oErr, s.displayPath(changingLogDir), "readdir-case-log-dir")
+			}
+			if obstructRel != "" {
+				return &reference.StorageFailureError{Path: s.displayPath(obstructRel), Op: "rename-case-log-dir", Err: os.ErrExist}
+			}
+		}
+	}
+	return nil
+}
+
+func pruneCaseConflictingSourceDirs(
+	ctx context.Context,
+	srcStore *Store,
+	srcLooseRel, dstLooseRel, srcLogRel, dstLogRel string,
+	syncSet map[hostDirKey]struct{},
+) {
+	srcLooseParent := relParent(srcLooseRel)
+	dstLooseParent := relParent(dstLooseRel)
+	srcLogParent := relParent(srcLogRel)
+	dstLogParent := relParent(dstLogRel)
+
+	srcStore.pruneEmptyLooseDirs(srcLooseParent, syncSet)
+	srcStore.pruneEmptyLogDirs(srcLogParent, syncSet)
+
+	// When an ancestor directory component changes case (e.g. refs/heads/a ->
+	// refs/HEADS/a or refs/heads/foo/bar -> refs/heads/Foo), remove emptied
+	// source directories below the common exact-case prefix even if matched by
+	// RetainEmptyDir so case-insensitive filesystems materialize the destination's
+	// requested directory casing.
+	if srcLooseParent != dstLooseParent {
+		commonLoose := commonExactRelDirPrefix(srcLooseParent, dstLooseParent)
+		if isStrictRelDescendant(srcLooseParent, commonLoose) {
+			changingLoose := childDirUnder(commonLoose, srcLooseParent)
+			if exact, err := hasExactCasePath(ctx, srcStore.shared.host, changingLoose); err == nil && exact {
+				_ = removeEmptyDirTreeHost(srcStore.shared.host, changingLoose, syncSet)
+			}
+		}
+		pruneEmptySubdirsBelowHost(srcStore.shared.host, commonLoose, srcLooseParent, syncSet)
+
+		commonLog := commonExactRelDirPrefix(srcLogParent, dstLogParent)
+		if isStrictRelDescendant(srcLogParent, commonLog) {
+			changingLog := childDirUnder(commonLog, srcLogParent)
+			if exact, err := hasExactCasePath(ctx, srcStore.shared.host, changingLog); err == nil && exact {
+				_ = removeEmptyDirTreeHost(srcStore.shared.host, changingLog, syncSet)
+			}
+		}
+		pruneEmptySubdirsBelowHost(srcStore.shared.host, commonLog, srcLogParent, syncSet)
+	}
 }
 
 func (s *Store) canUseLogsRefsTempDir() bool {

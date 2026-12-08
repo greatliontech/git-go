@@ -9,6 +9,8 @@ import (
 	"strings"
 	"time"
 
+	"github.com/greatliontech/git-go/lib/fsio"
+	"github.com/greatliontech/git-go/lib/lockfile"
 	"github.com/greatliontech/git-go/lib/opt"
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/git-go/reference"
@@ -411,13 +413,14 @@ func (s *Store) cleanupSingleTransferTemp(
 	}
 
 	// Acquire recorded reference locks in deterministic lexicographical (Name, orderKey)
-	// order.
+	// order, deferring destination locking on same-store case-conflicting renames so
+	// case-insensitive filesystems do not self-deadlock on case-aliased .lock paths.
+	fsCaseConflict := isSameStoreCaseConflictRename(tmp.copyRef, srcOwner, dstOwner, srcStr, dstStr)
 	lockOrder := []transferLockTarget{
 		{store: srcOwner, name: srcStr},
-		{store: dstOwner, name: dstStr},
 	}
-	if lockOrder[0].store.samePhysicalStore(lockOrder[1].store) && lockOrder[0].name == lockOrder[1].name {
-		lockOrder = lockOrder[:1]
+	if !fsCaseConflict && !(srcOwner.samePhysicalStore(dstOwner) && srcStr == dstStr) {
+		lockOrder = append(lockOrder, transferLockTarget{store: dstOwner, name: dstStr})
 	}
 	slices.SortFunc(lockOrder, func(a, b transferLockTarget) int {
 		if c := strings.Compare(a.name, b.name); c != 0 {
@@ -430,17 +433,41 @@ func (s *Store) cleanupSingleTransferTemp(
 	var srcLock, dstLock hostLock
 	createdLockSync := make(map[hostDirKey]struct{})
 	var createdLockDirList []hostDirKey
-	releaseAll := func() {
-		for _, lk := range acquired {
+	rollbackAcquired := func() {
+		for i, lk := range acquired {
 			if lk != nil {
 				_ = lk.Rollback()
+				acquired[i] = nil
 			}
 		}
+		acquired = nil
+		srcLock = nil
+		dstLock = nil
+		srcLockIdx = -1
+	}
+	finishSuccess := func() error {
+		rollbackAcquired()
+		_ = removeEmptyCreatedDirs(createdLockDirList, createdLockSync)
+		createdLockDirList = nil
+		srcOwner.pruneEmptyLooseDirs(relParent(srcLooseRel), createdLockSync)
+		dstOwner.pruneEmptyLooseDirs(relParent(dstLooseRel), createdLockSync)
+		if fDir, sErr := syncTrackedDirs(createdLockSync); sErr != nil {
+			return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
+		}
+		clear(createdLockSync)
+		return nil
+	}
+	releaseAll := func() {
+		if len(acquired) == 0 && len(createdLockDirList) == 0 && len(createdLockSync) == 0 {
+			return
+		}
+		rollbackAcquired()
 		_ = removeEmptyCreatedDirs(createdLockDirList, createdLockSync)
 		createdLockDirList = nil
 		srcOwner.pruneEmptyLooseDirs(relParent(srcLooseRel), createdLockSync)
 		dstOwner.pruneEmptyLooseDirs(relParent(dstLooseRel), createdLockSync)
 		_, _ = syncTrackedDirs(createdLockSync)
+		clear(createdLockSync)
 	}
 	defer releaseAll()
 
@@ -469,7 +496,14 @@ func (s *Store) cleanupSingleTransferTemp(
 		}
 	}
 
-	srcCur, srcExists, _, _, err := srcOwner.readCurrentAndRawUnderLock(ctx, srcStr, srcLooseRel)
+	var srcCur reference.SnapshotEntry
+	var srcExists bool
+	var err error
+	if srcOwner.shared.caseInsensitive {
+		srcCur, srcExists, _, _, err = srcOwner.readCurrentAndRawExactCaseUnderLock(ctx, srcStr, srcLooseRel)
+	} else {
+		srcCur, srcExists, _, _, err = srcOwner.readCurrentAndRawUnderLock(ctx, srcStr, srcLooseRel)
+	}
 	if err != nil {
 		res.RetainedTemporaries = append(res.RetainedTemporaries, base)
 		return err
@@ -489,71 +523,113 @@ func (s *Store) cleanupSingleTransferTemp(
 		return hErr
 	}
 
-	dstCur, dstExists, _, _, err := dstOwner.readCurrentAndRawUnderLock(ctx, dstStr, dstLooseRel)
-	if err != nil {
-		res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-		return err
-	}
-	if dstExists {
-		var effErr error
-		dstCur, effErr = reference.EffectiveSnapshotEntry(ctx, dstStr, dstCur, dstOwner.readValidator())
-		if effErr != nil {
-			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-			return effErr
-		}
-	}
-	dstProtectsRef := dstExists && !dstCur.Broken && !dstCur.ExcludedFromEach
-	dstHistListed, hErr := dstOwner.isListedHistoryName(ctx, dstStr)
-	if hErr != nil {
-		res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-		return hErr
-	}
-
 	var srcOldest []reflog.Entry
 	if srcProtectsRef && srcHistListed {
-		if b, lExists, lErr := srcOwner.shared.host.readFile(ctx, srcLogRel); lErr == nil {
-			if lExists {
-				parsed, pErr := reflog.ParseLogOldestFirst(srcOwner.shared.format, srcStr, b)
-				if pErr != nil {
-					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-					return pErr
-				}
-				srcOldest = parsed
+		checkSrcLog := true
+		if srcOwner.shared.caseInsensitive {
+			var exactErr error
+			checkSrcLog, exactErr = hasExactCasePath(ctx, srcOwner.shared.host, srcLogRel)
+			if exactErr != nil {
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				return mapTreeErrorToReference(exactErr, srcOwner.displayPath(srcLogRel), "readdir-source-log")
 			}
-		} else {
-			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-			return mapTreeErrorToReference(lErr, srcOwner.displayPath(srcLogRel), "read-source-log")
+		}
+		if checkSrcLog {
+			if b, lExists, lErr := srcOwner.shared.host.readFile(ctx, srcLogRel); lErr == nil {
+				if lExists {
+					parsed, pErr := reflog.ParseLogOldestFirst(srcOwner.shared.format, srcStr, b)
+					if pErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return pErr
+					}
+					srcOldest = parsed
+				}
+			} else {
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				return mapTreeErrorToReference(lErr, srcOwner.displayPath(srcLogRel), "read-source-log")
+			}
 		}
 	}
 
 	dstLogDisp := dstOwner.displayPath(dstLogRel)
-	dstLogFileExists := false
-	var dstLogBytes []byte
-	var dstOldest []reflog.Entry
-	if !dstOwner.isExcludedRaw(dstStr) {
-		if lfi, exists, stErr := dstOwner.shared.host.lstat(ctx, dstLogRel); stErr == nil && exists && lfi.isRegular() {
-			b, lExists, lErr := dstOwner.shared.host.readFile(ctx, dstLogRel)
-			if lErr != nil {
-				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-				return mapTreeErrorToReference(lErr, dstLogDisp, "read-dest-log")
+	var (
+		dstCur           reference.SnapshotEntry
+		dstExists        bool
+		dstProtectsRef   bool
+		dstHistListed    bool
+		dstLogFileExists bool
+		dstLogBytes      []byte
+		dstOldest        []reflog.Entry
+	)
+	readDstState := func() error {
+		dstCur = reference.SnapshotEntry{}
+		dstExists = false
+		dstProtectsRef = false
+		dstHistListed = false
+		dstLogFileExists = false
+		dstLogBytes = nil
+		dstOldest = nil
+
+		var dErr error
+		if dstOwner.shared.caseInsensitive {
+			dstCur, dstExists, _, _, dErr = dstOwner.readCurrentAndRawExactCaseUnderLock(ctx, dstStr, dstLooseRel)
+		} else {
+			dstCur, dstExists, _, _, dErr = dstOwner.readCurrentAndRawUnderLock(ctx, dstStr, dstLooseRel)
+		}
+		if dErr != nil {
+			return dErr
+		}
+		if dstExists {
+			var effErr error
+			dstCur, effErr = reference.EffectiveSnapshotEntry(ctx, dstStr, dstCur, dstOwner.readValidator())
+			if effErr != nil {
+				return effErr
 			}
-			if lExists {
-				parsed, pErr := reflog.ParseLogOldestFirst(dstOwner.shared.format, dstStr, b)
-				if pErr != nil {
-					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-					return pErr
+		}
+		dstProtectsRef = dstExists && !dstCur.Broken && !dstCur.ExcludedFromEach
+		var hlErr error
+		dstHistListed, hlErr = dstOwner.isListedHistoryName(ctx, dstStr)
+		if hlErr != nil {
+			return hlErr
+		}
+		if !dstOwner.isExcludedRaw(dstStr) {
+			checkDstLog := true
+			if dstOwner.shared.caseInsensitive {
+				var exactErr error
+				checkDstLog, exactErr = hasExactCasePath(ctx, dstOwner.shared.host, dstLogRel)
+				if exactErr != nil {
+					return mapTreeErrorToReference(exactErr, dstLogDisp, "readdir-dest-log")
 				}
-				dstLogFileExists = true
-				dstLogBytes = b
-				if dstProtectsRef && dstHistListed {
-					dstOldest = parsed
+			}
+			if checkDstLog {
+				if lfi, exists, stErr := dstOwner.shared.host.lstat(ctx, dstLogRel); stErr == nil && exists && lfi.isRegular() {
+					b, lExists, lErr := dstOwner.shared.host.readFile(ctx, dstLogRel)
+					if lErr != nil {
+						return mapTreeErrorToReference(lErr, dstLogDisp, "read-dest-log")
+					}
+					if lExists {
+						parsed, pErr := reflog.ParseLogOldestFirst(dstOwner.shared.format, dstStr, b)
+						if pErr != nil {
+							return pErr
+						}
+						dstLogFileExists = true
+						dstLogBytes = b
+						if dstProtectsRef && dstHistListed {
+							dstOldest = parsed
+						}
+					}
 				}
 			}
 		}
+		return nil
+	}
+	if dErr := readDstState(); dErr != nil {
+		res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+		return dErr
 	}
 
 	removeThisTemp := func() error {
-		if tmp.prefixConflict {
+		if tmp.prefixConflict || fsCaseConflict {
 			nativeRel := logsRefsRel + "/" + files.NativeTransferTempName
 			if nb, nExists, nrErr := s.shared.host.readFile(ctx, nativeRel); nrErr == nil && nExists && bytes.Equal(nb, tmp.capturedBytes) {
 				_, _ = s.shared.host.removeFile(ctx, nativeRel)
@@ -562,9 +638,9 @@ func (s *Store) cleanupSingleTransferTemp(
 		return s.removeTempFileDurably(ctx, fullTempRel, logsRefsRel)
 	}
 
-	// 1. Both recorded names absent after a prefix-conflicting rename -> roll forward
-	// captured history before protected tip.
-	if tmp.prefixConflict && !tmp.copyRef && !srcExists && !dstExists {
+	// 1. Both recorded names absent after a prefix- or case-conflicting rename ->
+	// roll forward captured history before protected tip.
+	if (tmp.prefixConflict || fsCaseConflict) && !tmp.copyRef && !srcExists && !dstExists {
 		dstOwnerVal := dstOwner.mutationValidator()
 		if vErr := dstOwnerVal.Validate(ctx, reference.ValidationRequest{
 			Op:           reference.ValidateOpUpdateOperand,
@@ -594,14 +670,13 @@ func (s *Store) cleanupSingleTransferTemp(
 				return vErr
 			}
 		}
-		uDummy := reference.Update{Name: tmp.destination, Old: reference.ExpectNoRef(), New: reference.SetDirect(tmp.tip), NoDeref: true}
-		if confErr := dstOwner.recheckCreationConflictsUnderLock(ctx, tmp.destination, uDummy, 0, nil); confErr != nil {
-			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-			return unwrapBatchStepErr(confErr)
-		}
 
-		rfSync := make(map[hostDirKey]struct{})
-		if srcOwner.samePhysicalStore(dstOwner) && strings.HasPrefix(srcStr, dstStr+"/") {
+		rfSync := make(map[hostDirKey]struct{}, len(createdLockSync)+4)
+		for d := range createdLockSync {
+			rfSync[d] = struct{}{}
+		}
+		clear(createdLockSync)
+		if srcOwner.samePhysicalStore(dstOwner) && (strings.HasPrefix(srcStr, dstStr+"/") || fsCaseConflict) {
 			if srcLock != nil {
 				_ = srcLock.Rollback()
 				if srcLockIdx >= 0 && srcLockIdx < len(acquired) {
@@ -610,18 +685,53 @@ func (s *Store) cleanupSingleTransferTemp(
 				srcLock = nil
 			}
 			createdLockDirList = removeEmptyCreatedDirs(createdLockDirList, rfSync)
-			srcOwner.pruneEmptyLooseDirs(relParent(srcLooseRel), rfSync)
-			srcOwner.pruneEmptyLogDirs(relParent(srcLogRel), rfSync)
+			if fsCaseConflict {
+				pruneCaseConflictingSourceDirs(ctx, srcOwner, srcLooseRel, dstLooseRel, srcLogRel, dstLogRel, rfSync)
+			} else {
+				srcOwner.pruneEmptyLooseDirs(relParent(srcLooseRel), rfSync)
+				srcOwner.pruneEmptyLogDirs(relParent(srcLogRel), rfSync)
+			}
+			if fDir, sErr := syncTrackedDirs(rfSync); sErr != nil {
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
+			}
+			clear(rfSync)
 		}
+
 		deadline := time.Now().Add(looseTimeout)
 		backoff := time.Millisecond
-		preserveExistingCopy := dstLogFileExists && bytes.Equal(dstLogBytes, tmp.capturedBytes)
-		if prepErr := dstOwner.prepareLooseAndLogPathsBeforeInstall(ctx, tmp.destination, dstLooseRel, dstLogRel, preserveExistingCopy, uDummy, 0, deadline, &backoff, rfSync, nil); prepErr != nil {
-			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-			return unwrapBatchStepErr(prepErr)
-		}
+		uDummy := reference.Update{Name: tmp.destination, Old: reference.ExpectNoRef(), New: reference.SetDirect(tmp.tip), NoDeref: true}
+		// Acquire dstLock before checking conflicts or mutating destination paths.
 		if dstLock == nil {
-			if mkErr := dstOwner.ensureDirTracking(ctx, relParent(dstLooseRel), rfSync); mkErr != nil {
+			dstParentRel := relParent(dstLooseRel)
+			if ancRel, obstructed := dstOwner.hasNonDirAncestorBelow(dstParentRel); obstructed {
+				if dstOwner.shared.caseInsensitive {
+					exactAnc, exactErr := hasExactCasePath(ctx, dstOwner.shared.host, ancRel)
+					if exactErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return mapTreeErrorToReference(exactErr, dstOwner.displayPath(ancRel), "readdir-ancestor")
+					}
+					if !exactAnc {
+						if confErr := dstOwner.recheckCreationConflictsUnderLock(ctx, tmp.destination, uDummy, 0, nil); confErr != nil {
+							res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+							return unwrapBatchStepErr(confErr)
+						}
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						lpDisp := dstOwner.displayPath(dstLooseRel)
+						return &reference.StorageFailureError{Path: lpDisp, Op: "mkdir", Err: fsio.NotDirError("mkdir", lpDisp)}
+					}
+				}
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				if dstOwner.isMemberPath(ancRel, false) && !dstOwner.isExcludedRaw(ancRel) {
+					return &reference.NameConflictError{
+						Name:        tmp.destination,
+						Conflicting: reference.RawName(ancRel),
+					}
+				}
+				lpDisp := dstOwner.displayPath(dstLooseRel)
+				return &reference.StorageFailureError{Path: lpDisp, Op: "mkdir", Err: fsio.NotDirError("mkdir", lpDisp)}
+			}
+			if mkErr := dstOwner.ensureDirTrackingCreated(ctx, dstParentRel, rfSync, &createdLockDirList); mkErr != nil {
 				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
 				return mkErr
 			}
@@ -632,6 +742,69 @@ func (s *Store) cleanupSingleTransferTemp(
 			}
 			acquired = append(acquired, lk)
 			dstLock = lk
+
+			// Re-read destination under dstLock before rolling forward so a concurrent
+			// writer that created dst in the unlocked window is never clobbered.
+			if dErr := readDstState(); dErr != nil {
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				return dErr
+			}
+			if dstExists {
+				for d := range rfSync {
+					createdLockSync[d] = struct{}{}
+				}
+				clear(rfSync)
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				return finishSuccess()
+			}
+		}
+
+		if confErr := dstOwner.recheckCreationConflictsUnderLock(ctx, tmp.destination, uDummy, 0, nil); confErr != nil {
+			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+			return unwrapBatchStepErr(confErr)
+		}
+
+		// After lock acquisition and conflict checks (preserving ErrLockHeld and
+		// ErrCaseConflict precedence), refuse roll-forward rather than silently
+		// installing into an old-cased directory obstructed by a leftover reflog
+		// or non-member file.
+		if fsCaseConflict {
+			var allowedLoose []string
+			foldAllowedLoose := false
+			if dstLock != nil {
+				dstParentRel := relParent(dstLooseRel)
+				dstParentExact, pErr := hasExactCasePath(ctx, dstOwner.shared.host, dstParentRel)
+				if pErr != nil {
+					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+					return mapTreeErrorToReference(pErr, dstOwner.displayPath(dstParentRel), "readdir-case-dir")
+				}
+				if !dstParentExact {
+					// On a case-insensitive filesystem, dstLock landed inside the
+					// pre-existing old-cased directory; allow our own lock & companion
+					// sidecar so the real obstructing entry is reported.
+					foldAllowedLoose = true
+					lockRel := dstLooseRel + ".lock"
+					allowedLoose = append(allowedLoose, lockRel)
+					if dstOwner.shared.openOpts.CompanionPID > 0 {
+						if compRel, ok := lockfile.CompanionLockPath(lockRel); ok {
+							allowedLoose = append(allowedLoose, compRel)
+						}
+					}
+				}
+			}
+			if obsErr := checkCaseChangingDirsUnobstructed(
+				ctx, srcOwner, srcLooseRel, dstLooseRel, srcLogRel, dstLogRel,
+				tmp.hadSourceLog || len(tmp.capturedOldest) > 0, foldAllowedLoose, allowedLoose, nil,
+			); obsErr != nil {
+				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+				return obsErr
+			}
+		}
+
+		preserveExistingCopy := dstLogFileExists && bytes.Equal(dstLogBytes, tmp.capturedBytes)
+		if prepErr := dstOwner.prepareLooseAndLogPathsBeforeInstall(ctx, tmp.destination, dstLooseRel, dstLogRel, preserveExistingCopy, uDummy, 0, deadline, &backoff, rfSync, nil); prepErr != nil {
+			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+			return unwrapBatchStepErr(prepErr)
 		}
 
 		if tmp.hadSourceLog || len(tmp.capturedOldest) > 0 {
@@ -668,6 +841,7 @@ func (s *Store) cleanupSingleTransferTemp(
 			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
 			return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
 		}
+		clear(rfSync)
 		res.InstalledValues = append(res.InstalledValues, tmp.destination)
 
 		dstNowProtectsRef, dstNowProtectsHist, pErr := dstOwner.protectsInstalledRefAndHistory(ctx, dstStr, tmp.tip)
@@ -677,68 +851,156 @@ func (s *Store) cleanupSingleTransferTemp(
 		}
 		if len(tmp.capturedOldest) > 0 && !dstNowProtectsHist {
 			res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-			return nil
+			return finishSuccess()
 		}
 		if dstNowProtectsRef {
 			if rmErr := removeThisTemp(); rmErr != nil {
 				return rmErr
 			}
 			res.RemovedTemporaries = append(res.RemovedTemporaries, base)
-			return nil
+			return finishSuccess()
 		}
 	} else {
+		ensureDstLock := func() (bool, error) {
+			if dstLock != nil {
+				return false, nil
+			}
+			releasedSrc := false
+			if fsCaseConflict && srcLock != nil && !srcExists {
+				_ = srcLock.Rollback()
+				if srcLockIdx >= 0 && srcLockIdx < len(acquired) {
+					acquired[srcLockIdx] = nil
+				}
+				srcLock = nil
+				releasedSrc = true
+			}
+			if fsCaseConflict && srcLock != nil && strings.EqualFold(srcLooseRel, dstLooseRel) {
+				aliased, aErr := lockAliasesHeldLock(ctx, dstOwner.shared.host, srcLooseRel, dstLooseRel)
+				if aErr != nil {
+					return false, mapTreeErrorToReference(aErr, dstOwner.displayLockPath(dstLooseRel), "lstat-dest-lock")
+				}
+				if aliased {
+					// On a case-insensitive filesystem, srcLock already holds the
+					// case-aliased lock file for dstLooseRel.
+					return false, nil
+				}
+			}
+			parentRel := relParent(dstLooseRel)
+			if _, obstructed := dstOwner.hasNonDirAncestorBelow(parentRel); obstructed {
+				return releasedSrc, nil
+			}
+			if mkErr := dstOwner.ensureDirTrackingCreated(ctx, parentRel, createdLockSync, &createdLockDirList); mkErr != nil {
+				return releasedSrc, mkErr
+			}
+			lk, acqErr := dstOwner.acquireLockRel(ctx, dstLooseRel, looseTimeout)
+			if acqErr != nil {
+				return releasedSrc, translateAcquireError(acqErr, dstOwner.displayLockPath(dstLooseRel), tmp.destination)
+			}
+			acquired = append(acquired, lk)
+			dstLock = lk
+			return true, nil
+		}
+
 		inSource := srcProtectsRef && srcHistListed && hasOldestFirstSubsequence(srcOldest, tmp.capturedOldest)
 		inDest := dstProtectsRef && dstHistListed && hasOldestFirstSubsequence(dstOldest, tmp.capturedOldest)
 
 		if !dstExists && dstLogFileExists && bytes.Equal(dstLogBytes, tmp.capturedBytes) {
 			if !inSource && len(tmp.capturedOldest) > 0 {
 				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-				return nil
+				return finishSuccess()
 			}
-			if _, rmErr := dstOwner.shared.host.removeFile(ctx, dstLogRel); rmErr != nil {
+			acquiredNew, lkErr := ensureDstLock()
+			if lkErr != nil {
 				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-				return mapTreeErrorToReference(rmErr, dstLogDisp, "unlink-orphan-log")
+				return lkErr
 			}
-			dstLogParentRel := relParent(dstLogRel)
-			if sErr := dstOwner.shared.host.syncDir(dstLogParentRel); sErr != nil {
-				return &reference.OutcomeUnknownError{Subject: dstOwner.displayPath(dstLogParentRel), Cause: sErr}
+			if acquiredNew {
+				if dErr := readDstState(); dErr != nil {
+					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+					return dErr
+				}
+				inDest = dstProtectsRef && dstHistListed && hasOldestFirstSubsequence(dstOldest, tmp.capturedOldest)
 			}
-			dstLogFileExists = false
-			dstLogBytes = nil
+			if !dstExists && dstLogFileExists && bytes.Equal(dstLogBytes, tmp.capturedBytes) {
+				if !inSource && len(tmp.capturedOldest) > 0 {
+					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+					return finishSuccess()
+				}
+				if _, rmErr := dstOwner.shared.host.removeFile(ctx, dstLogRel); rmErr != nil {
+					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+					return mapTreeErrorToReference(rmErr, dstLogDisp, "unlink-orphan-log")
+				}
+				unlinkSync := make(map[hostDirKey]struct{}, len(createdLockSync)+1)
+				for d := range createdLockSync {
+					unlinkSync[d] = struct{}{}
+				}
+				clear(createdLockSync)
+				unlinkSync[hostDirKey{host: dstOwner.shared.host, relDir: relParent(dstLogRel)}] = struct{}{}
+				if fDir, sErr := syncTrackedDirs(unlinkSync); sErr != nil {
+					return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
+				}
+				dstLogFileExists = false
+				dstLogBytes = nil
+			}
 		}
 
 		removeSafe := len(tmp.capturedOldest) == 0 || inSource || inDest
 		if !removeSafe {
 			if dstProtectsRef && dstHistListed && dstCur.Value.IsDirect() && dstCur.Value.TargetID() == tmp.tip {
-				combinedOldest := make([]reflog.Entry, 0, len(tmp.capturedOldest)+len(dstOldest))
-				combinedOldest = append(combinedOldest, tmp.capturedOldest...)
-				combinedOldest = append(combinedOldest, dstOldest...)
-				encoded, encErr := reflog.FormatLog(dstOwner.shared.format, tmp.destination, combinedOldest)
-				if encErr != nil {
+				acquiredNew, lkErr := ensureDstLock()
+				if lkErr != nil {
 					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-					return encErr
+					return lkErr
 				}
-				restSync := make(map[hostDirKey]struct{})
-				if mkErr := dstOwner.ensureLogParentDirs(dstLogRel, restSync); mkErr != nil {
-					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-					return mkErr
+				if acquiredNew {
+					if dErr := readDstState(); dErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return dErr
+					}
+					inDest = dstProtectsRef && dstHistListed && hasOldestFirstSubsequence(dstOldest, tmp.capturedOldest)
+					if inDest {
+						removeSafe = true
+					}
 				}
-				if _, wErr := dstOwner.writeStagedAtomicNoDirSync(ctx, dstLogRel, encoded); wErr != nil {
-					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-					return wErr
+				if !removeSafe {
+					if !(dstProtectsRef && dstHistListed && dstCur.Value.IsDirect() && dstCur.Value.TargetID() == tmp.tip) {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return finishSuccess()
+					}
+					combinedOldest := make([]reflog.Entry, 0, len(tmp.capturedOldest)+len(dstOldest))
+					combinedOldest = append(combinedOldest, tmp.capturedOldest...)
+					combinedOldest = append(combinedOldest, dstOldest...)
+					encoded, encErr := reflog.FormatLog(dstOwner.shared.format, tmp.destination, combinedOldest)
+					if encErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return encErr
+					}
+					restSync := make(map[hostDirKey]struct{}, len(createdLockSync)+2)
+					for d := range createdLockSync {
+						restSync[d] = struct{}{}
+					}
+					clear(createdLockSync)
+					if mkErr := dstOwner.ensureLogParentDirs(dstLogRel, restSync); mkErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return mkErr
+					}
+					if _, wErr := dstOwner.writeStagedAtomicNoDirSync(ctx, dstLogRel, encoded); wErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return wErr
+					}
+					restSync[hostDirKey{host: dstOwner.shared.host, relDir: relParent(dstLogRel)}] = struct{}{}
+					if fDir, sErr := syncTrackedDirs(restSync); sErr != nil {
+						res.RetainedTemporaries = append(res.RetainedTemporaries, base)
+						return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
+					}
+					res.RestoredHistories = append(res.RestoredHistories, tmp.destination)
+					dstOldest = combinedOldest
+					inDest = true
+					removeSafe = true
 				}
-				restSync[hostDirKey{host: dstOwner.shared.host, relDir: relParent(dstLogRel)}] = struct{}{}
-				if fDir, sErr := syncTrackedDirs(restSync); sErr != nil {
-					res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-					return &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
-				}
-				res.RestoredHistories = append(res.RestoredHistories, tmp.destination)
-				dstOldest = combinedOldest
-				inDest = true
-				removeSafe = true
 			} else {
 				res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-				return nil
+				return finishSuccess()
 			}
 		}
 
@@ -752,7 +1014,7 @@ func (s *Store) cleanupSingleTransferTemp(
 				return rmErr
 			}
 			res.RemovedTemporaries = append(res.RemovedTemporaries, base)
-			return nil
+			return finishSuccess()
 		}
 	}
 
@@ -781,11 +1043,11 @@ func (s *Store) cleanupSingleTransferTemp(
 			return rmErr
 		}
 		res.RemovedTemporaries = append(res.RemovedTemporaries, base)
-		return nil
+		return finishSuccess()
 	}
 
 	res.RetainedTemporaries = append(res.RetainedTemporaries, base)
-	return nil
+	return finishSuccess()
 }
 
 func (s *Store) removeTempFileDurably(ctx context.Context, fullTempRel, logsRefsRel string) error {

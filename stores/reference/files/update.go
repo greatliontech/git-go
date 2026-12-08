@@ -671,6 +671,37 @@ func (s *Store) readCurrentAndRawUnderLock(
 	return reference.SnapshotEntry{}, false, false, nil, nil
 }
 
+// readCurrentAndRawExactCaseUnderLock behaves like readCurrentAndRawUnderLock,
+// except it verifies exact bytewise on-disk casing before reading loose storage
+// so case-insensitive filesystems do not alias a differently-cased loose sibling.
+func (s *Store) readCurrentAndRawExactCaseUnderLock(
+	ctx context.Context,
+	rawName, lRel string,
+) (cur reference.SnapshotEntry, exists, hadLoose bool, rawLoose []byte, err error) {
+	if s.isExcludedRaw(rawName) {
+		return reference.SnapshotEntry{}, false, false, nil, nil
+	}
+	exactLoose, exactErr := hasExactCasePath(ctx, s.shared.host, lRel)
+	if exactErr != nil {
+		return reference.SnapshotEntry{}, false, false, nil, mapTreeErrorToReference(exactErr, s.displayPath(lRel), "readdir-loose")
+	}
+	if exactLoose {
+		return s.readCurrentAndRawUnderLock(ctx, rawName, lRel)
+	}
+	rec, ok, pErr := s.lookupPackedRef(ctx, rawName)
+	if pErr != nil {
+		return reference.SnapshotEntry{}, false, false, nil, pErr
+	}
+	if ok {
+		se, sErr := s.packedSnapshotEntry(ctx, rec)
+		if sErr != nil {
+			return reference.SnapshotEntry{}, false, false, nil, sErr
+		}
+		return se, true, false, nil, nil
+	}
+	return reference.SnapshotEntry{}, false, false, nil, nil
+}
+
 func (r *batchRouter) recheckStepExpectation(
 	ctx context.Context,
 	tName reference.Name,

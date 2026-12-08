@@ -10,6 +10,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/greatliontech/git-go/lib/filetree"
 	"github.com/greatliontech/git-go/lib/opt"
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/git-go/reference"
@@ -643,4 +644,824 @@ func TestReadUnderLockExcludeNamesTransferCleanupAndErrorKinds(t *testing.T) {
 			t.Fatalf("skip-pack loose file pruned despite ExcludePackedNames: %v", stErr)
 		}
 	})
+}
+
+func TestCaseConflictingRenameOnCaseInsensitiveFS(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+	c1 := oid(t, object.SHA1, '1')
+	c2 := oid(t, object.SHA1, '2')
+
+	type storeHarness struct {
+		name     string
+		open     func(t *testing.T, opts reffiles.Options) (*reffiles.Store, func(rel string, data []byte), func(rel string) bool)
+		realFold bool
+	}
+	harnesses := []storeHarness{
+		{
+			name:     "case_fold_tree",
+			realFold: true,
+			open: func(t *testing.T, opts reffiles.Options) (*reffiles.Store, func(string, []byte), func(string) bool) {
+				t.Helper()
+				tr := newCaseFoldTree()
+				// Seed a directory entry so probeTreeCaseInsensitive can auto-detect
+				// case-insensitivity when CaseSensitivity == CaseSensitivityAuto.
+				if opts.CaseSensitivity == reffiles.CaseSensitivityAuto {
+					if err := tr.PublishFile(ctx, "HEAD", []byte("ref: refs/heads/main\n"), filetree.WriteOptions{}); err != nil {
+						t.Fatal(err)
+					}
+				}
+				s, err := reffiles.OpenTree(ctx, tr, object.SHA1, opts)
+				if err != nil {
+					t.Fatalf("OpenTree: %v", err)
+				}
+				writeRaw := func(rel string, data []byte) {
+					t.Helper()
+					if err := tr.PublishFile(ctx, rel, data, filetree.WriteOptions{CreateParents: true}); err != nil {
+						t.Fatal(err)
+					}
+				}
+				existsRaw := func(rel string) bool {
+					_, err := tr.Lstat(ctx, rel)
+					return err == nil
+				}
+				return s, writeRaw, existsRaw
+			},
+		},
+		{
+			name: "os_case_insensitive",
+			open: func(t *testing.T, opts reffiles.Options) (*reffiles.Store, func(string, []byte), func(string) bool) {
+				t.Helper()
+				root := t.TempDir()
+				opts.CaseSensitivity = reffiles.CaseInsensitive
+				s, err := reffiles.Open(ctx, root, object.SHA1, opts)
+				if err != nil {
+					t.Fatalf("Open: %v", err)
+				}
+				writeRaw := func(rel string, data []byte) {
+					t.Helper()
+					full := filepath.Join(root, filepath.FromSlash(rel))
+					if err := os.MkdirAll(filepath.Dir(full), 0o755); err != nil {
+						t.Fatal(err)
+					}
+					if err := os.WriteFile(full, data, 0o644); err != nil {
+						t.Fatal(err)
+					}
+				}
+				existsRaw := func(rel string) bool {
+					_, err := os.Stat(filepath.Join(root, filepath.FromSlash(rel)))
+					return err == nil
+				}
+				return s, writeRaw, existsRaw
+			},
+		},
+	}
+
+	collectNames := func(t *testing.T, s *reffiles.Store, prefix string) []string {
+		t.Helper()
+		var got []string
+		if err := s.Each(ctx, prefix, func(r reference.Ref) error {
+			got = append(got, r.Name)
+			return nil
+		}); err != nil {
+			t.Fatalf("Each(%q): %v", prefix, err)
+		}
+		return got
+	}
+
+	for _, h := range harnesses {
+		t.Run(h.name, func(t *testing.T) {
+			t.Parallel()
+
+			t.Run("leaf_case_only_rename_both_directions_with_history_and_head", func(t *testing.T) {
+				t.Parallel()
+				head := reference.MustNewName("HEAD")
+				lower := reference.MustNewName("refs/heads/casebranch")
+				upper := reference.MustNewName("refs/heads/CaseBranch")
+
+				s, _, _ := h.open(t, reffiles.Options{EnablePackedRefs: true})
+				if !s.Properties().CaseConflictsPossible {
+					t.Fatalf("expected CaseConflictsPossible=true")
+				}
+				if err := reflog.Apply(ctx, s,
+					reflog.BatchUpdate{Name: head, NoDeref: true, New: reference.SetSymbolic(lower), Log: opt.Of(reflog.Input{Committer: testIdent(10), Message: "checkout"})},
+					reflog.BatchUpdate{Name: lower, New: reference.SetDirect(c1), Log: opt.Of(reflog.Input{Committer: testIdent(10), Message: "seed 1"})},
+				); err != nil {
+					t.Fatal(err)
+				}
+				if _, err := s.UpdateWithLog(ctx, reflog.Batch{
+					TrackedSymref: opt.Of(head),
+					Updates: []reflog.BatchUpdate{{
+						Name: lower,
+						Old:  reference.ExpectID(c1),
+						New:  reference.SetDirect(c2),
+						Log:  opt.Of(reflog.Input{Committer: testIdent(20), Message: "seed 2"}),
+					}},
+				}); err != nil {
+					t.Fatal(err)
+				}
+
+				// Case-only copy must still fail with ErrCaseConflict before mutation.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         lower,
+						Destination:    upper,
+						Copy:           true,
+						OldSource:      reference.ExpectID(c2),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(25),
+					},
+				}); !errors.Is(err, reference.ErrCaseConflict) {
+					t.Fatalf("case-only Copy = %v, want ErrCaseConflict", err)
+				}
+
+				// Wrong-case source (upper -> lower while only lower exists) must fail ErrNotExist.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         upper,
+						Destination:    lower,
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(26),
+					},
+				}); !errors.Is(err, reference.ErrNotExist) {
+					t.Fatalf("wrong-case source rename = %v, want ErrNotExist", err)
+				}
+
+				// Rename lower -> upper (where dst sorts lexicographically before src!).
+				tr1, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:          lower,
+						Destination:     upper,
+						OldSource:       reference.ExpectID(c2),
+						OldDestination:  reference.ExpectNoRef(),
+						Committer:       testIdent(30),
+						Message:         "rename to upper",
+						RetargetSymref:  opt.Of(head),
+						RecordLog:       true,
+						RecordSymrefLog: true,
+					},
+				})
+				if err != nil {
+					t.Fatalf("Transfer(%s -> %s): %v", lower, upper, err)
+				}
+				if !tr1.History.HasDestRef || tr1.History.HasSourceRef || tr1.History.NewDestRef.TargetID() != c2 {
+					t.Fatalf("unexpected Transfer result: %+v", tr1.History)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{upper.String()}) {
+					t.Fatalf("Each(refs/heads/) after lower->upper = %v, want [%s]", got, upper)
+				}
+				if hVal, err := s.Lookup(ctx, head); err != nil || !hVal.IsSymbolic() || hVal.Target() != upper {
+					t.Fatalf("HEAD after rename = (%v, %v), want Symbolic(%s)", hVal, err, upper)
+				}
+				hist1, err := s.History(ctx, upper)
+				if err != nil || len(hist1) != 3 || hist1[0].Message != "rename to upper" || hist1[0].OldID != c2 || hist1[0].NewID != c2 || hist1[2].Message != "seed 1" {
+					t.Fatalf("History(%s) = (%+v, %v), want 3 entries", upper, hist1, err)
+				}
+				hNames1, err := s.HistoryNames(ctx)
+				if err != nil || !slices.Contains(hNames1, upper) || slices.Contains(hNames1, lower) {
+					t.Fatalf("HistoryNames after lower->upper = (%v, %v), want %s without %s", hNames1, err, upper, lower)
+				}
+
+				// Reverse rename: upper -> lower (where src sorts before dst!).
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         upper,
+						Destination:    lower,
+						OldSource:      reference.ExpectID(c2),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(40),
+						Message:        "rename back to lower",
+						RetargetSymref: opt.Of(head),
+						RecordLog:      true,
+					},
+				}); err != nil {
+					t.Fatalf("reverse Transfer(%s -> %s): %v", upper, lower, err)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{lower.String()}) {
+					t.Fatalf("Each(refs/heads/) after upper->lower = %v, want [%s]", got, lower)
+				}
+				if hVal, err := s.Lookup(ctx, head); err != nil || !hVal.IsSymbolic() || hVal.Target() != lower {
+					t.Fatalf("HEAD after reverse rename = (%v, %v), want Symbolic(%s)", hVal, err, lower)
+				}
+				hist2, err := s.History(ctx, lower)
+				if err != nil || len(hist2) != 4 || hist2[0].Message != "rename back to lower" {
+					t.Fatalf("History(%s) = (%+v, %v), want 4 entries", lower, hist2, err)
+				}
+			})
+
+			t.Run("packed_source_case_only_rename_and_preexisting_loose_dst_conflict", func(t *testing.T) {
+				t.Parallel()
+				src := reference.MustNewName("refs/heads/packedcase")
+				dst := reference.MustNewName("refs/heads/PackedCase")
+
+				s, writeRaw, _ := h.open(t, reffiles.Options{EnablePackedRefs: true})
+				if err := reflog.Apply(ctx, s, reflog.BatchUpdate{
+					Name: src,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "packed seed"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				if _, err := s.PackRefs(ctx, reffiles.PackOptions{Prune: true}); err != nil {
+					t.Fatal(err)
+				}
+
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src,
+						Destination:    dst,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						Message:        "packed case rename",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(packed %s -> %s): %v", src, dst, err)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{dst.String()}) {
+					t.Fatalf("Each after packed case rename = %v, want [%s]", got, dst)
+				}
+				hist, err := s.History(ctx, dst)
+				if err != nil || len(hist) != 2 || hist[1].Message != "packed seed" {
+					t.Fatalf("History(%s) = (%+v, %v), want 2 entries", dst, hist, err)
+				}
+
+				// Packed source + preexisting loose destination with ExpectNoRef must fail ErrAlreadyExists.
+				src2 := reference.MustNewName("refs/heads/pcollide")
+				dst2 := reference.MustNewName("refs/heads/PCollide")
+				writeRaw("packed-refs", []byte(c1.String()+" "+src2.String()+"\n"))
+				writeRaw("refs/heads/PCollide", []byte(c2.String()+"\n"))
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src2,
+						Destination:    dst2,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(30),
+					},
+				}); !errors.Is(err, reference.ErrAlreadyExists) {
+					t.Fatalf("packed src + loose dst with ExpectNoRef = %v, want ErrAlreadyExists", err)
+				}
+			})
+
+			t.Run("directory_case_and_case_folded_prefix_renames", func(t *testing.T) {
+				t.Parallel()
+				dirLowerA := reference.MustNewName("refs/heads/dir/a")
+				dirUpperA := reference.MustNewName("refs/heads/DIR/a")
+				dirLowerB := reference.MustNewName("refs/heads/dir/b")
+				dirLowerOther := reference.MustNewName("refs/heads/dir/other")
+
+				s, _, _ := h.open(t, reffiles.Options{
+					RetainEmptyDir: func(rel string) bool { return rel == "refs" || rel == "refs/heads" },
+				})
+				if err := reflog.Apply(ctx, s, reflog.BatchUpdate{
+					Name: dirLowerA,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "dir init"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+
+				// Sibling in refs/heads/dir/ blocks directory-case rename to refs/heads/DIR/a.
+				if err := reference.Apply(ctx, s, reference.Update{Name: dirLowerOther, Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)}); err != nil {
+					t.Fatal(err)
+				}
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirLowerA,
+						Destination:    dirUpperA,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(15),
+					},
+				}); !errors.Is(err, reference.ErrCaseConflict) {
+					t.Fatalf("dir case rename with sibling = %v, want ErrCaseConflict", err)
+				}
+				if err := reference.Apply(ctx, s, reference.Update{Name: dirLowerOther, Old: reference.ExpectID(c2), New: reference.Delete()}); err != nil {
+					t.Fatal(err)
+				}
+
+				// Same leaf under differently-cased dir: refs/heads/dir/a -> refs/heads/DIR/a.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirLowerA,
+						Destination:    dirUpperA,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						Message:        "dir upper",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(dir/a -> DIR/a): %v", err)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{dirUpperA.String()}) {
+					t.Fatalf("Each after dir/a->DIR/a = %v, want [%s]", got, dirUpperA)
+				}
+				if hNames, err := s.HistoryNames(ctx); err != nil || !slices.Contains(hNames, dirUpperA) || slices.Contains(hNames, dirLowerA) {
+					t.Fatalf("HistoryNames after dir/a->DIR/a = (%v, %v), want %s without %s", hNames, err, dirUpperA, dirLowerA)
+				}
+
+				// Different leaf under differently-cased dir: refs/heads/DIR/a -> refs/heads/dir/b.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirUpperA,
+						Destination:    dirLowerB,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(30),
+						Message:        "dir lower b",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(DIR/a -> dir/b): %v", err)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{dirLowerB.String()}) {
+					t.Fatalf("Each after DIR/a->dir/b = %v, want [%s]", got, dirLowerB)
+				}
+				if hNames, err := s.HistoryNames(ctx); err != nil || !slices.Contains(hNames, dirLowerB) || slices.Contains(hNames, dirUpperA) {
+					t.Fatalf("HistoryNames after DIR/a->dir/b = (%v, %v), want %s without %s", hNames, err, dirLowerB, dirUpperA)
+				}
+
+				// Retained dir case change: refs/heads/dir/b -> refs/HEADS/only.
+				headsUpper := reference.MustNewName("refs/HEADS/only")
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirLowerB,
+						Destination:    headsUpper,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(35),
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(refs/heads/dir/b -> refs/HEADS/only): %v", err)
+				}
+				if got := collectNames(t, s, "refs/"); !slices.Equal(got, []string{headsUpper.String()}) {
+					t.Fatalf("Each(refs/) after refs/heads->refs/HEADS = %v, want [%s]", got, headsUpper)
+				}
+
+				// Case-folded prefix rename forward & reverse: refs/heads/CasePre <-> refs/heads/casepre/child.
+				casePre := reference.MustNewName("refs/heads/CasePre")
+				casePreChild := reference.MustNewName("refs/heads/casepre/child")
+				if err := reference.Apply(ctx, s, reference.Update{Name: headsUpper, Old: reference.ExpectID(c1), New: reference.Delete()}); err != nil {
+					t.Fatal(err)
+				}
+				if err := reflog.Apply(ctx, s, reflog.BatchUpdate{
+					Name: casePre,
+					New:  reference.SetDirect(c2),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(40), Message: "pre init"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         casePre,
+						Destination:    casePreChild,
+						OldSource:      reference.ExpectID(c2),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(50),
+						Message:        "to child",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(CasePre -> casepre/child): %v", err)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{casePreChild.String()}) {
+					t.Fatalf("Each after CasePre->casepre/child = %v, want [%s]", got, casePreChild)
+				}
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         casePreChild,
+						Destination:    casePre,
+						OldSource:      reference.ExpectID(c2),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(60),
+						Message:        "back to parent",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(casepre/child -> CasePre): %v", err)
+				}
+				if got := collectNames(t, s, "refs/heads/"); !slices.Equal(got, []string{casePre.String()}) {
+					t.Fatalf("Each after casepre/child->CasePre = %v, want [%s]", got, casePre)
+				}
+				hist, err := s.History(ctx, casePre)
+				if err != nil || len(hist) != 3 || hist[0].Message != "back to parent" || hist[2].Message != "pre init" {
+					t.Fatalf("History(%s) = (%+v, %v), want 3 entries", casePre, hist, err)
+				}
+			})
+
+			t.Run("custom_retarget_symref_case_conflicts_and_failed_transfer_dir_cleanup", func(t *testing.T) {
+				t.Parallel()
+				src := reference.MustNewName("refs/heads/src")
+				sym := reference.MustNewName("refs/heads/SymTarget")
+				symLower := reference.MustNewName("refs/heads/symtarget")
+				srcUpper := reference.MustNewName("refs/heads/SRC")
+				dst := reference.MustNewName("refs/heads/dst")
+
+				s, _, existsRaw := h.open(t, reffiles.Options{})
+				if err := reference.Apply(ctx, s,
+					reference.Update{Name: src, Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+					reference.Update{Name: sym, NoDeref: true, Old: reference.ExpectNoRef(), New: reference.SetSymbolic(src)},
+				); err != nil {
+					t.Fatal(err)
+				}
+
+				// Renaming src -> symLower with RetargetSymref=sym must report ErrCaseConflict, not ErrLockHeld.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src,
+						Destination:    symLower,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(10),
+						RetargetSymref: opt.Of(sym),
+					},
+				}); !errors.Is(err, reference.ErrCaseConflict) {
+					t.Fatalf("Transfer(dst conflicts with RetargetSymref) = %v, want ErrCaseConflict", err)
+				}
+
+				// Failed transfer to a deep nonexistent dst subdir cleans up pre-transfer lock dir.
+				deepDst := reference.MustNewName("refs/heads/cleanme/deep/dst")
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src,
+						Destination:    deepDst,
+						OldSource:      reference.ExpectID(c2), // wrong old -> fails before mutation
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(15),
+					},
+				}); !errors.Is(err, reference.ErrWrongOldValue) {
+					t.Fatalf("Transfer(wrong old) = %v, want ErrWrongOldValue", err)
+				}
+				if existsRaw("refs/heads/cleanme") {
+					t.Fatalf("expected refs/heads/cleanme cleaned up after failed transfer")
+				}
+
+				// Non-existent RetargetSymref matching src's case must not self-deadlock.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src,
+						Destination:    dst,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						RetargetSymref: opt.Of(srcUpper),
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(RetargetSymref case-aliases src) = %v, want nil", err)
+				}
+			})
+
+			t.Run("top_level_refs_case_rename_avoids_logs_refs_self_obstruction", func(t *testing.T) {
+				t.Parallel()
+				s, _, _ := h.open(t, reffiles.Options{})
+				refsFoo := reference.MustNewName("refs/foo")
+				upperRefs := reference.MustNewName("Refs")
+				upperRefsFoo := reference.MustNewName("REFS/foo")
+
+				if err := reflog.Apply(ctx, s, reflog.BatchUpdate{
+					Name: refsFoo,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "refs/foo init"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				// refs/foo -> Refs must store its transfer temporary in logs/ rather than logs/refs/.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         refsFoo,
+						Destination:    upperRefs,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						Message:        "to Refs",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(refs/foo -> Refs): %v", err)
+				}
+				if got := collectNames(t, s, ""); !slices.Contains(got, "Refs") || slices.Contains(got, "refs/foo") {
+					t.Fatalf("Each after refs/foo->Refs = %v", got)
+				}
+				if hNames, err := s.HistoryNames(ctx); err != nil || !slices.Contains(hNames, upperRefs) || slices.Contains(hNames, refsFoo) {
+					t.Fatalf("HistoryNames after refs/foo->Refs = (%v, %v)", hNames, err)
+				}
+
+				// Refs -> refs/foo -> REFS/foo must materialize REFS/foo in both loose and logs/.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         upperRefs,
+						Destination:    refsFoo,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(25),
+						Message:        "back to refs/foo",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(Refs -> refs/foo): %v", err)
+				}
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         refsFoo,
+						Destination:    upperRefsFoo,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(30),
+						Message:        "to REFS/foo",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(refs/foo -> REFS/foo): %v", err)
+				}
+				if got := collectNames(t, s, ""); !slices.Contains(got, "REFS/foo") || slices.Contains(got, "refs/foo") {
+					t.Fatalf("Each after refs/foo->REFS/foo = %v", got)
+				}
+				if hNames, err := s.HistoryNames(ctx); err != nil || !slices.Contains(hNames, upperRefsFoo) || slices.Contains(hNames, refsFoo) {
+					t.Fatalf("HistoryNames after refs/foo->REFS/foo = (%v, %v)", hNames, err)
+				}
+			})
+
+			t.Run("case_aliased_ancestor_and_wrong_case_non_conflict_transfers", func(t *testing.T) {
+				t.Parallel()
+				s, _, _ := h.open(t, reffiles.Options{})
+				casePre := reference.MustNewName("refs/heads/CasePre")
+				casePreChild := reference.MustNewName("refs/heads/casepre/child")
+				src := reference.MustNewName("refs/heads/src")
+				bar := reference.MustNewName("refs/heads/bar")
+				barUpper := reference.MustNewName("refs/heads/Bar")
+
+				if err := reference.Apply(ctx, s,
+					reference.Update{Name: casePre, Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+					reference.Update{Name: src, Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+					reference.Update{Name: barUpper, Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)},
+				); err != nil {
+					t.Fatal(err)
+				}
+				// Absent casepre/child -> CasePre must return ErrNotExist, not ErrNameConflict.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         casePreChild,
+						Destination:    casePre,
+						OldDestination: reference.ExpectID(c1),
+						Committer:      testIdent(10),
+					},
+				}); !errors.Is(err, reference.ErrNotExist) {
+					t.Fatalf("absent casepre/child -> CasePre = %v, want ErrNotExist", err)
+				}
+				// src -> casepre/child with loose CasePre must return ErrCaseConflict, not ErrNameConflict.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src,
+						Destination:    casePreChild,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(15),
+					},
+				}); !errors.Is(err, reference.ErrCaseConflict) {
+					t.Fatalf("src -> casepre/child with loose CasePre = %v, want ErrCaseConflict", err)
+				}
+				// Wrong-case src with non-conflicting dst must fail ErrNotExist (never alias CasePre).
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         reference.MustNewName("refs/heads/casepre"),
+						Destination:    reference.MustNewName("refs/heads/other"),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+					},
+				}); !errors.Is(err, reference.ErrNotExist) {
+					t.Fatalf("wrong-case src -> other = %v, want ErrNotExist", err)
+				}
+				// src -> bar with ExpectNoRef when Bar exists must report ErrCaseConflict, not ErrAlreadyExists.
+				if _, err := s.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         src,
+						Destination:    bar,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(25),
+					},
+				}); !errors.Is(err, reference.ErrCaseConflict) {
+					t.Fatalf("src -> bar when Bar exists = %v, want ErrCaseConflict", err)
+				}
+			})
+
+			t.Run("obstructed_directory_case_rename_fails_before_deleting_source", func(t *testing.T) {
+				t.Parallel()
+				// Subcase A: leftover reflog in logs/refs/heads/dir/ obstructs dir/a -> DIR/a.
+				sA, writeRawA, _ := h.open(t, reffiles.Options{})
+				dirA := reference.MustNewName("refs/heads/dir/a")
+				dirUpperA := reference.MustNewName("refs/heads/DIR/a")
+				if err := reflog.Apply(ctx, sA, reflog.BatchUpdate{
+					Name: dirA,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "dir a"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				writeRawA("logs/refs/heads/dir/oldbranch", []byte{})
+				if _, err := sA.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirA,
+						Destination:    dirUpperA,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+					},
+				}); !errors.Is(err, reference.ErrStorageFailure) {
+					t.Fatalf("dir/a -> DIR/a with leftover reflog = %v, want ErrStorageFailure", err)
+				}
+				if got := collectNames(t, sA, "refs/heads/"); !slices.Equal(got, []string{dirA.String()}) {
+					t.Fatalf("source ref was mutated on obstructed dir-case log rename: %v", got)
+				}
+
+				// Subcase B: non-member file in refs/heads/dir/ obstructs dir/a -> DIR/a.
+				sB, writeRawB, _ := h.open(t, reffiles.Options{})
+				if err := reflog.Apply(ctx, sB, reflog.BatchUpdate{
+					Name: dirA,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "dir a"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				writeRawB("refs/heads/dir/.DS_Store", []byte("junk"))
+				if _, err := sB.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirA,
+						Destination:    dirUpperA,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+					},
+				}); !errors.Is(err, reference.ErrStorageFailure) {
+					t.Fatalf("dir/a -> DIR/a with .DS_Store = %v, want ErrStorageFailure", err)
+				}
+				if got := collectNames(t, sB, "refs/heads/"); !slices.Equal(got, []string{dirA.String()}) {
+					t.Fatalf("source ref was mutated on obstructed dir-case loose rename: %v", got)
+				}
+
+				// Subcase C: CompanionPID > 0 creates <src>~pid.lock while src is locked and
+				// must NOT be treated as an obstruction during directory-case rename.
+				sC, _, _ := h.open(t, reffiles.Options{CompanionPID: os.Getpid()})
+				if err := reflog.Apply(ctx, sC, reflog.BatchUpdate{
+					Name: dirA,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "pid dir a"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				if _, err := sC.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         dirA,
+						Destination:    dirUpperA,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						Message:        "pid dir upper",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(dir/a -> DIR/a with CompanionPID > 0): %v", err)
+				}
+				if got := collectNames(t, sC, "refs/heads/"); !slices.Equal(got, []string{dirUpperA.String()}) {
+					t.Fatalf("Each after CompanionPID dir/a->DIR/a = %v, want [%s]", got, dirUpperA)
+				}
+
+				// Subcase D: descendant-to-parent case-folded rename (foo/bar -> Foo)
+				// must delegate leaf-path directory clearing to prepareLooseAndLogPathsBeforeInstall:
+				// (1) leftover descendant reflog logs/refs/heads/foo/oldbranch is cleared and succeeds;
+				// (2) live descendant lock refs/heads/foo/other.lock on a real case-folding FS
+				//     fails with ErrLockHeld (never ErrStorageFailure).
+				sD1, writeRawD1, _ := h.open(t, reffiles.Options{})
+				foldChild := reference.MustNewName("refs/heads/foldleaf/bar")
+				foldParent := reference.MustNewName("refs/heads/FoldLeaf")
+				if err := reflog.Apply(ctx, sD1, reflog.BatchUpdate{
+					Name: foldChild,
+					New:  reference.SetDirect(c1),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "fold child"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				writeRawD1("logs/refs/heads/foldleaf/oldbranch", []byte{})
+				if _, err := sD1.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         foldChild,
+						Destination:    foldParent,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						Message:        "to FoldLeaf",
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(foldleaf/bar -> FoldLeaf with leftover descendant log): %v", err)
+				}
+				if got := collectNames(t, sD1, "refs/heads/"); !slices.Equal(got, []string{foldParent.String()}) {
+					t.Fatalf("Each after foldleaf/bar->FoldLeaf = %v, want [%s]", got, foldParent)
+				}
+				if hNames, err := sD1.HistoryNames(ctx); err != nil || !slices.Contains(hNames, foldParent) {
+					t.Fatalf("HistoryNames after foldleaf/bar->FoldLeaf = (%v, %v), want %s", hNames, err, foldParent)
+				}
+
+				if h.realFold {
+					sD2, writeRawD2, _ := h.open(t, reffiles.Options{})
+					if err := reflog.Apply(ctx, sD2, reflog.BatchUpdate{
+						Name: foldChild,
+						New:  reference.SetDirect(c1),
+						Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "fold child"}),
+					}); err != nil {
+						t.Fatal(err)
+					}
+					writeRawD2("refs/heads/foldleaf/other.lock", []byte("held descendant lock"))
+					if _, err := sD2.Transfer(ctx, reffiles.TransferOptions{
+						TransferRequest: reflog.TransferRequest{
+							Source:         foldChild,
+							Destination:    foldParent,
+							OldSource:      reference.ExpectID(c1),
+							OldDestination: reference.ExpectNoRef(),
+							Committer:      testIdent(20),
+						},
+					}); !errors.Is(err, reference.ErrLockHeld) {
+						t.Fatalf("Transfer(foldleaf/bar -> FoldLeaf with descendant .lock) = %v, want ErrLockHeld", err)
+					}
+				}
+			})
+
+			t.Run("deferred_symref_dst_lock_checked_before_temp_and_packed_src_symref_retarget_and_no_log_overwrite", func(t *testing.T) {
+				t.Parallel()
+				// Subcase A: dst deferred due to absent RetargetSymref with live dst.lock fails
+				// ErrLockHeld before writing any transfer temporary.
+				sA, writeRawA, existsRawA := h.open(t, reffiles.Options{})
+				srcA := reference.MustNewName("refs/heads/src")
+				dstA := reference.MustNewName("refs/heads/symdst")
+				symA := reference.MustNewName("refs/heads/SymDst")
+				if err := reference.Apply(ctx, sA, reference.Update{Name: srcA, Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)}); err != nil {
+					t.Fatal(err)
+				}
+				writeRawA("refs/heads/symdst.lock", []byte("held"))
+				if _, err := sA.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         srcA,
+						Destination:    dstA,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(10),
+						RetargetSymref: opt.Of(symA),
+					},
+				}); !errors.Is(err, reference.ErrLockHeld) {
+					t.Fatalf("Transfer(deferred dst with held lock) = %v, want ErrLockHeld", err)
+				}
+				if existsRawA("logs/refs") {
+					t.Fatalf("expected no logs/refs transfer temporary written when deferred dst lock was held")
+				}
+
+				// Subcase B: packed-only src + loose RetargetSymref case-aliasing src still retargets!
+				sB, writeRawB, _ := h.open(t, reffiles.Options{EnablePackedRefs: true})
+				srcB := reference.MustNewName("refs/heads/packsrc")
+				symB := reference.MustNewName("refs/heads/PackSrc")
+				dstB := reference.MustNewName("refs/heads/renamed")
+				writeRawB("packed-refs", []byte(c1.String()+" "+srcB.String()+"\n"))
+				writeRawB("refs/heads/PackSrc", []byte("ref: "+srcB.String()+"\n"))
+				if _, err := sB.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         srcB,
+						Destination:    dstB,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectNoRef(),
+						Committer:      testIdent(20),
+						RetargetSymref: opt.Of(symB),
+					},
+				}); err != nil {
+					t.Fatalf("Transfer(packed src with case-aliased loose RetargetSymref): %v", err)
+				}
+				if v, err := sB.Lookup(ctx, symB); err != nil || !v.IsSymbolic() || v.Target() != dstB {
+					t.Fatalf("Lookup(%s) after rename = (%v, %v), want Symbolic(%s)", symB, v, err, dstB)
+				}
+
+				// Subcase C: packed src (no log) overwriting preexisting loose dst (with log)
+				// without RecordLog removes dst log and reports LogExists == false.
+				sC, writeRawC, _ := h.open(t, reffiles.Options{EnablePackedRefs: true})
+				srcC := reference.MustNewName("refs/heads/nolog")
+				dstC := reference.MustNewName("refs/heads/NoLog")
+				if err := reflog.Apply(ctx, sC, reflog.BatchUpdate{
+					Name: dstC,
+					New:  reference.SetDirect(c2),
+					Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "old dst log"}),
+				}); err != nil {
+					t.Fatal(err)
+				}
+				writeRawC("packed-refs", []byte(c1.String()+" "+srcC.String()+"\n"))
+				trC, err := sC.Transfer(ctx, reffiles.TransferOptions{
+					TransferRequest: reflog.TransferRequest{
+						Source:         srcC,
+						Destination:    dstC,
+						OldSource:      reference.ExpectID(c1),
+						OldDestination: reference.ExpectID(c2),
+						Committer:      testIdent(30),
+					},
+				})
+				if err != nil {
+					t.Fatalf("Transfer(packed no-log src overwriting loose dst): %v", err)
+				}
+				if trC.History.LogExists {
+					t.Fatalf("expected LogExists=false when src had no log and RecordLog=false")
+				}
+				if has, err := sC.HasHistory(ctx, dstC); err != nil || has {
+					t.Fatalf("HasHistory(%s) = (%v, %v), want (false, nil)", dstC, has, err)
+				}
+			})
+		})
+	}
 }
