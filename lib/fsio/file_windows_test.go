@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 	"time"
+	"unsafe"
 
 	"golang.org/x/sys/windows"
 )
@@ -118,9 +119,11 @@ func TestWindowsNTPathAndOpenExclDeletePending(t *testing.T) {
 	}
 
 	// Deterministic Windows delete-pending probe and OpenExclNoFollow contention check:
-	// keep a FILE_SHARE_DELETE handle open while unlinking lockPath so NTFS leaves it
-	// delete-pending, verify OpenExclNoFollow reports os.ErrExist, then release the
-	// handle and verify OpenExclNoFollow succeeds.
+	// open a handle with DELETE access and set legacy FileDispositionInfo (without
+	// POSIX unlink semantics, which os.Remove/DeleteFileW uses on newer Windows) so
+	// NTFS leaves lockPath delete-pending until pinH closes. Verify OpenExclNoFollow
+	// reports os.ErrExist while pinned, then release pinH and verify OpenExclNoFollow
+	// succeeds.
 	dir := t.TempDir()
 	lockPath := filepath.Join(dir, "config.lock")
 	if err := os.WriteFile(lockPath, []byte("held"), 0o600); err != nil {
@@ -135,7 +138,7 @@ func TestWindowsNTPathAndOpenExclDeletePending(t *testing.T) {
 		t.Fatal(err)
 	}
 	shareAll := uint32(windows.FILE_SHARE_READ | windows.FILE_SHARE_WRITE | windows.FILE_SHARE_DELETE)
-	pinH, err := windows.CreateFile(p16, windows.GENERIC_READ, shareAll, nil, windows.OPEN_EXISTING, windows.FILE_ATTRIBUTE_NORMAL, 0)
+	pinH, err := windows.CreateFile(p16, windows.GENERIC_READ|windows.DELETE, shareAll, nil, windows.OPEN_EXISTING, windows.FILE_ATTRIBUTE_NORMAL, 0)
 	if err != nil {
 		t.Fatalf("CreateFile pin handle: %v", err)
 	}
@@ -146,8 +149,12 @@ func TestWindowsNTPathAndOpenExclDeletePending(t *testing.T) {
 		}
 	}()
 
-	if err := os.Remove(lockPath); err != nil {
-		t.Fatalf("os.Remove(pinned lockPath): %v", err)
+	disp := struct{ DeleteFile byte }{DeleteFile: 1}
+	if err := windows.SetFileInformationByHandle(pinH, windows.FileDispositionInfo, &disp.DeleteFile, uint32(unsafe.Sizeof(disp))); err != nil {
+		t.Fatalf("SetFileInformationByHandle(FileDispositionInfo): %v", err)
+	}
+	if _, _, stErr := statPathWithIdentity(lockPath, true); !errors.Is(stErr, windows.ERROR_ACCESS_DENIED) {
+		t.Fatalf("statPathWithIdentity(delete-pending) = %v, want ERROR_ACCESS_DENIED", stErr)
 	}
 	if got := ntProbeWinExistingOrDeletePending(lockPath); got != winProbeExists {
 		t.Fatalf("ntProbeWinExistingOrDeletePending(delete-pending) = %v, want winProbeExists", got)
