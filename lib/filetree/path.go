@@ -5,10 +5,22 @@ import (
 	"errors"
 	"io"
 	"os"
+	"path/filepath"
+	"runtime"
 	"strings"
 )
 
 const maxSymlinkHops = 40
+
+func isEscapingSymlinkTarget(target string) bool {
+	if strings.HasPrefix(target, "/") || strings.IndexByte(target, 0) >= 0 || filepath.IsAbs(target) {
+		return true
+	}
+	if runtime.GOOS == "windows" && (strings.HasPrefix(target, `\`) || strings.ContainsRune(target, ':')) {
+		return true
+	}
+	return false
+}
 
 // ValidatePath splits a slash-separated relative tree path into non-empty
 // components, rejecting NUL bytes, empty segments, ".", "..", and (unless
@@ -188,7 +200,7 @@ func walkReadParentPath[T any](
 		if hops > maxSymlinkHops || target == "" {
 			return &NoEntryError{Path: path, Reason: "invalid or looping symbolic link"}
 		}
-		if strings.HasPrefix(target, "/") || strings.IndexByte(target, 0) >= 0 {
+		if isEscapingSymlinkTarget(target) {
 			return &OutsideRootError{Path: path, Reason: "leading symbolic link leaves root"}
 		}
 		queue = appendSlashSegments(qBuf[:0], target)
@@ -223,7 +235,7 @@ func walkReadParentPath[T any](
 			continue
 		} else if hops++; hops > maxSymlinkHops || target == "" {
 			return &NoEntryError{Path: path, Reason: "invalid or looping symbolic link"}
-		} else if strings.HasPrefix(target, "/") || strings.IndexByte(target, 0) >= 0 {
+		} else if isEscapingSymlinkTarget(target) {
 			return &OutsideRootError{Path: path, Reason: "leading symbolic link leaves root"}
 		}
 		queue = append(strings.Split(target, "/"), queue...)
@@ -281,7 +293,7 @@ func walkReadParent[T any](
 			continue
 		} else if hops++; hops > maxSymlinkHops || target == "" {
 			return &NoEntryError{Path: path, Reason: "invalid or looping symbolic link"}
-		} else if strings.HasPrefix(target, "/") || strings.ContainsRune(target, '\x00') {
+		} else if isEscapingSymlinkTarget(target) {
 			return &OutsideRootError{Path: path, Reason: "leading symbolic link leaves root"}
 		}
 		queue = append(strings.Split(target, "/"), queue...)

@@ -1149,7 +1149,16 @@ func (t *OSTree) withReadParent(ctx context.Context, path string, allowRoot bool
 				strings.ContainsRune(rawTarget, '\x00') {
 				return nil, "", false, &OutsideRootError{Path: path, Reason: "leading symbolic link leaves root"}
 			}
-			return nil, filepath.ToSlash(rawTarget), true, nil
+			slashTarget := filepath.ToSlash(rawTarget)
+			for seg := range strings.SplitSeq(slashTarget, "/") {
+				if seg == "" || seg == "." || seg == ".." {
+					continue
+				}
+				if err := validateWinComponent(path, seg); err != nil {
+					return nil, "", false, err
+				}
+			}
+			return nil, slashTarget, true, nil
 		default:
 			return nil, "", false, &NoEntryError{Path: path, Reason: "leading component is not a directory"}
 		}

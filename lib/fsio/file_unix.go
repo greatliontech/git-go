@@ -49,6 +49,13 @@ func IdentityOfPathLstat(path string) (FileIdentity, error) {
 	return id, err
 }
 
+func platformExpandShortPath(path string) string {
+	if path == "" {
+		return ""
+	}
+	return filepath.Clean(path)
+}
+
 func platformStatWithIdentity(path string) (os.FileInfo, FileIdentity, error) {
 	info, err := os.Stat(path)
 	if err != nil {
@@ -167,6 +174,17 @@ func platformOpenRegularNoFollow(path string) (*os.File, error) {
 
 func platformOpenSharedRead(path string) (*os.File, error) {
 	return os.Open(path)
+}
+
+func platformOpenDir(dir string) (*os.File, error) {
+	if dir == "" {
+		return nil, &os.PathError{Op: "open", Path: dir, Err: unix.ENOENT}
+	}
+	fd, err := unix.Open(dir, unix.O_RDONLY|unix.O_DIRECTORY|unix.O_NONBLOCK|unix.O_CLOEXEC, 0)
+	if err != nil {
+		return nil, &os.PathError{Op: "open", Path: dir, Err: err}
+	}
+	return os.NewFile(uintptr(fd), dir), nil
 }
 
 func platformOpenNonBlockRead(path string) (*os.File, error) {

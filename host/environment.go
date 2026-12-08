@@ -181,8 +181,26 @@ func SnapshotHostEnvironment() Environment {
 		}
 	}
 	wd, _ := os.Getwd()
-	home, homeErr := os.UserHomeDir()
-	hasHome := homeErr == nil && home != ""
+	home, hasHome := envMap["HOME"]
+	if (!hasHome || home == "") && runtime.GOOS == "windows" {
+		var matchedKey string
+		for k, v := range envMap {
+			if strings.EqualFold(k, "HOME") && v != "" && (matchedKey == "" || k < matchedKey) {
+				matchedKey = k
+				home = v
+				hasHome = true
+			}
+		}
+	}
+	if !hasHome || home == "" {
+		if h, err := os.UserHomeDir(); err == nil && h != "" {
+			home = h
+			hasHome = true
+		} else {
+			home = ""
+			hasHome = false
+		}
+	}
 	var realHome string
 	var hasRealHome bool
 	if hasHome {

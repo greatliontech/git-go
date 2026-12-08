@@ -5,6 +5,7 @@ package fsio
 import (
 	"errors"
 	"os"
+	"path/filepath"
 	"syscall"
 	"time"
 )
@@ -65,6 +66,30 @@ func platformLstatWithIdentity(path string) (os.FileInfo, FileIdentity, error) {
 		return nil, FileIdentity{}, err
 	}
 	return info, identityOfFileInfo(info), nil
+}
+
+func platformExpandShortPath(path string) string {
+	if path == "" {
+		return ""
+	}
+	return filepath.Clean(path)
+}
+
+func platformOpenDir(dir string) (*os.File, error) {
+	f, err := os.Open(dir)
+	if err != nil {
+		return nil, err
+	}
+	info, stErr := f.Stat()
+	if stErr != nil {
+		_ = f.Close()
+		return nil, stErr
+	}
+	if !info.IsDir() {
+		_ = f.Close()
+		return nil, NotDirError("readdir", dir)
+	}
+	return f, nil
 }
 
 // identityOfFileInfo extracts the file identity from info.

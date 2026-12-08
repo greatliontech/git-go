@@ -7,6 +7,7 @@ import (
 	"os"
 	"path"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"strings"
 )
@@ -38,10 +39,12 @@ type SymlinkResolver struct {
 }
 
 // OSSymlinkResolver returns a [SymlinkResolver] backed by [os.Lstat] and
-// [os.Readlink] so [ResolveAncestorSymlinks] and [CanonicalizeBestEffort]
-// enforce [MaxSymlinkHops] deterministically across platforms.
+// [os.Readlink] (plus [filepath.EvalSymlinks] on Windows for DOS 8.3 short-name
+// and junction normalization) so [ResolveAncestorSymlinks] and
+// [CanonicalizeBestEffort] enforce [MaxSymlinkHops] deterministically across
+// platforms.
 func OSSymlinkResolver() SymlinkResolver {
-	return SymlinkResolver{
+	r := SymlinkResolver{
 		Lstat: func(_ context.Context, p string) (fs.FileInfo, error) {
 			return os.Lstat(p)
 		},
@@ -49,6 +52,12 @@ func OSSymlinkResolver() SymlinkResolver {
 			return os.Readlink(p)
 		},
 	}
+	if runtime.GOOS == "windows" {
+		r.EvalSymlinks = func(_ context.Context, p string) (string, error) {
+			return filepath.EvalSymlinks(p)
+		}
+	}
+	return r
 }
 
 // IsStrictDescendant reports whether cleaned candidate lies strictly beneath
@@ -316,6 +325,19 @@ func ResolveAncestorSymlinks(
 				if isContextTermination(err) {
 					return "", false, err
 				}
+				if fi.Mode()&fs.ModeIrregular != 0 {
+					switch missingPolicy {
+					case MissingDisallowed:
+						return "", false, nil
+					case MissingLeafAllowed:
+						if !errors.Is(err, fs.ErrNotExist) || len(segs) > 0 {
+							return "", false, nil
+						}
+						return filepath.Clean(cur), true, nil
+					case MissingAnySuffix:
+						return joinRawSegments(cur, segs), true, nil
+					}
+				}
 			} else if ep != "" {
 				cur = filepath.Clean(ep)
 			}
@@ -459,14 +481,17 @@ func joinSingleSegment(cur, comp string) string {
 }
 
 // CanonicalizeBestEffort resolves existing symlinks along p up to [MaxSymlinkHops]
-// hops, preserving any non-existent trailing path components when p itself does
-// not yet exist.
+// hops and expands platform short-name aliases on existing components, preserving
+// any non-existent trailing path components when p itself does not yet exist.
 func CanonicalizeBestEffort(p string) string {
 	resolved, ok, _ := ResolveAncestorSymlinks(context.Background(), p, MissingAnySuffix, OSSymlinkResolver())
 	if ok && resolved != "" {
-		return resolved
+		return ExpandShortPath(resolved)
 	}
-	return filepath.Clean(p)
+	if p == "" {
+		return filepath.Clean(p)
+	}
+	return ExpandShortPath(p)
 }
 
 // ResolveWithinRoots resolves targetPath step-by-step within the paired

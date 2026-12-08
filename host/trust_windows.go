@@ -6,6 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
+	"github.com/greatliontech/git-go/lib/fsio"
 	"golang.org/x/sys/windows"
 )
 
@@ -36,8 +37,15 @@ func windowsPathOwnedByCurrentUser(env Environment, path string) (bool, error) {
 	if path == "" {
 		return true, nil
 	}
+	expPath := fsio.ExpandShortPath(path)
 	if home, ok := env.HomeDir(); ok && home != "" {
-		if strings.EqualFold(filepath.Clean(path), filepath.Clean(home)) {
+		if strings.EqualFold(filepath.Clean(path), filepath.Clean(home)) ||
+			strings.EqualFold(expPath, fsio.ExpandShortPath(home)) {
+			return true, nil
+		}
+	}
+	if realHome, ok := env.RealHomeDir(); ok && realHome != "" {
+		if strings.EqualFold(expPath, fsio.ExpandShortPath(realHome)) {
 			return true, nil
 		}
 	}
@@ -82,6 +90,9 @@ func windowsPathOwnedByCurrentUser(env Environment, path string) (bool, error) {
 		}
 		if linked, lErr := tok.GetLinkedToken(); lErr == nil && linked != 0 {
 			defer func() { _ = linked.Close() }()
+			if member, mErr := linked.IsMember(adminSID); mErr == nil && member {
+				return true, nil
+			}
 			var impTok windows.Token
 			if dErr := windows.DuplicateTokenEx(
 				linked,

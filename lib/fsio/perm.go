@@ -3,7 +3,8 @@
 // shared-repository permission calculation, directory creation and permission
 // updates with setgid preservation, single-FD regular-file reads and opens
 // (with or without symlink following), non-blocking read opens, regular-file
-// and directory durability sync, delete-shared read opens, atomic replacing,
+// and directory durability sync, delete-shared read opens and sorted directory
+// reads ([ReadDir]), atomic replacing,
 // exclusive non-overwriting, and empty-directory-replacing renames, no-follow
 // hardlinking, single-handle eager-identity stat/lstat inspection
 // ([StatWithIdentity], [LstatWithIdentity]), inode identity fencing,
@@ -11,7 +12,8 @@
 // [SetPathModTime]), identity-fenced read-only entry unlinking
 // ([UnlinkOwnedOpenFile]), post-order no-follow directory-tree and children
 // removal ([RemoveTreeNoFollow], [RemoveDirChildrenNoFollow]), multi-segment
-// missing-tail path canonicalization ([CanonicalizeBestEffort]), hardlink and
+// missing-tail path canonicalization ([CanonicalizeBestEffort]), non-symlink
+// short-path expansion ([ExpandShortPath]), hardlink and
 // volume device-ID queries, search-access checks, OS errno classification,
 // empty-directory removal, advisory file locking ([LockFileShared],
 // [LockFileExclusive], [UnlockFile]), root-aware path boundary checks, and

@@ -7,6 +7,8 @@ import (
 	"math"
 	"os"
 	"path/filepath"
+	"runtime"
+	"slices"
 	"strings"
 	"syscall"
 	"testing"
@@ -94,10 +96,14 @@ func TestReadRegularAndReadRegularNoFollow(t *testing.T) {
 	if _, gotNull, err := ReadNonDir(os.DevNull); err != nil || len(gotNull) != 0 {
 		t.Fatalf("ReadNonDir(%q) = (%q, %v), want empty nil", os.DevNull, gotNull, err)
 	}
-	devNullLink := filepath.Join(dir, "null-link")
-	if err := os.Symlink(os.DevNull, devNullLink); err == nil {
-		if _, gotLinkNull, err := ReadNonDir(devNullLink); err != nil || len(gotLinkNull) != 0 {
-			t.Fatalf("ReadNonDir(symlink->DevNull) = (%q, %v), want empty nil", gotLinkNull, err)
+	if runtime.GOOS != "windows" {
+		// On Windows os.DevNull is the legacy Win32 DOS device name "NUL", which
+		// cannot be opened through an NTFS symbolic link.
+		devNullLink := filepath.Join(dir, "null-link")
+		if err := os.Symlink(os.DevNull, devNullLink); err == nil {
+			if _, gotLinkNull, err := ReadNonDir(devNullLink); err != nil || len(gotLinkNull) != 0 {
+				t.Fatalf("ReadNonDir(symlink->DevNull) = (%q, %v), want empty nil", gotLinkNull, err)
+			}
 		}
 	}
 }
@@ -1068,4 +1074,111 @@ func TestReadAllSized(t *testing.T) {
 			rt.Fatalf("ReadAllSized mismatch: len(got)=%d want=%d", len(got), len(payload))
 		}
 	})
+}
+
+func TestReadDirAndExpandShortPath(t *testing.T) {
+	t.Parallel()
+
+	dir := t.TempDir()
+	subDir := filepath.Join(dir, "entries")
+	if err := os.MkdirAll(filepath.Join(subDir, "b-dir"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	for _, name := range []string{"z-file", "a-file"} {
+		if err := os.WriteFile(filepath.Join(subDir, name), []byte(name), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+
+	entries, err := ReadDir(subDir)
+	if err != nil {
+		t.Fatalf("ReadDir(%q): %v", subDir, err)
+	}
+	gotNames := make([]string, 0, len(entries))
+	for _, e := range entries {
+		gotNames = append(gotNames, e.Name())
+	}
+	wantNames := []string{"a-file", "b-dir", "z-file"}
+	if !slices.Equal(gotNames, wantNames) {
+		t.Fatalf("ReadDir names = %v, want %v", gotNames, wantNames)
+	}
+
+	// Regular file and descendant under regular file must report IsNotDir and NOT os.ErrNotExist.
+	regFile := filepath.Join(dir, "plain.txt")
+	if err := os.WriteFile(regFile, []byte("plain"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := ReadDir(regFile); !IsNotDir(err) || errors.Is(err, os.ErrNotExist) {
+		t.Fatalf("ReadDir(regular) = %v, want IsNotDir and !os.ErrNotExist", err)
+	}
+	if _, err := ReadDir(regFile + string(os.PathSeparator)); !IsNotDir(err) || errors.Is(err, os.ErrNotExist) {
+		t.Fatalf("ReadDir(regular+sep) = %v, want IsNotDir and !os.ErrNotExist", err)
+	}
+	if _, err := ReadDir(filepath.Join(regFile, "child")); !IsNotDir(err) || errors.Is(err, os.ErrNotExist) {
+		t.Fatalf("ReadDir(regular/child) = %v, want IsNotDir and !os.ErrNotExist", err)
+	}
+
+	// Symlink to directory reads entries; symlink to regular file reports IsNotDir.
+	dirLink := filepath.Join(dir, "dir-link")
+	if err := os.Symlink(subDir, dirLink); err == nil {
+		linkEntries, err := ReadDir(dirLink)
+		if err != nil || len(linkEntries) != len(wantNames) {
+			t.Fatalf("ReadDir(dir-link) = (%d entries, %v), want %d", len(linkEntries), err, len(wantNames))
+		}
+	}
+	fileLink := filepath.Join(dir, "file-link")
+	if err := os.Symlink(regFile, fileLink); err == nil {
+		if _, err := ReadDir(fileLink); !IsNotDir(err) || errors.Is(err, os.ErrNotExist) {
+			t.Fatalf("ReadDir(file-link) = %v, want IsNotDir and !os.ErrNotExist", err)
+		}
+		if _, err := ReadDir(fileLink + string(os.PathSeparator)); !IsNotDir(err) || errors.Is(err, os.ErrNotExist) {
+			t.Fatalf("ReadDir(file-link+sep) = %v, want IsNotDir and !os.ErrNotExist", err)
+		}
+	}
+
+	// RenameReplace over an open 1-character destination name (e.g. single-letter ref "a").
+	oneCharDst := filepath.Join(dir, "a")
+	oneCharSrc := filepath.Join(dir, "a.tmp")
+	if err := WriteFileNoFollow(oneCharDst, []byte("v1"), 0o444); err != nil {
+		t.Fatal(err)
+	}
+	openDst, err := OpenSharedRead(oneCharDst)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer func() { _ = openDst.Close() }()
+	if err := WriteFileNoFollow(oneCharSrc, []byte("v2"), 0o444); err != nil {
+		t.Fatal(err)
+	}
+	if err := RenameReplace(oneCharSrc, oneCharDst); err != nil {
+		t.Fatalf("RenameReplace onto open 1-char destination: %v", err)
+	}
+	if _, got, err := ReadRegular(oneCharDst); err != nil || string(got) != "v2" {
+		t.Fatalf("ReadRegular(1-char dst) = (%q, %v), want \"v2\"", got, err)
+	}
+
+	// Missing directory and empty path report os.ErrNotExist and NOT IsNotDir.
+	for _, missing := range []string{"", filepath.Join(dir, "absent"), filepath.Join(dir, "absent", "nested")} {
+		if _, err := ReadDir(missing); !errors.Is(err, os.ErrNotExist) || IsNotDir(err) {
+			t.Fatalf("ReadDir(%q) = %v, want os.ErrNotExist and !IsNotDir", missing, err)
+		}
+	}
+
+	// ExpandShortPath preserves empty strings, missing suffixes, and does not follow symlinks.
+	if got := ExpandShortPath(""); got != "" {
+		t.Fatalf("ExpandShortPath(\"\") = %q, want empty", got)
+	}
+	if got := ExpandShortPath(filepath.Join("rel", "sub")); got != filepath.Join("rel", "sub") {
+		t.Fatalf("ExpandShortPath(rel/sub) = %q, want %q", got, filepath.Join("rel", "sub"))
+	}
+	expandedBase := ExpandShortPath(dir)
+	missingTail := filepath.Join(dir, "no-such-a", "no-such-b")
+	if got, want := ExpandShortPath(missingTail), filepath.Join(expandedBase, "no-such-a", "no-such-b"); got != want {
+		t.Fatalf("ExpandShortPath(missingTail) = %q, want %q", got, want)
+	}
+	if _, err := os.Lstat(dirLink); err == nil {
+		if got, want := ExpandShortPath(dirLink), filepath.Join(expandedBase, "dir-link"); got != want {
+			t.Fatalf("ExpandShortPath(symlink) followed symlink: got %q, want %q", got, want)
+		}
+	}
 }

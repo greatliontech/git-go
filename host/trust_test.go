@@ -179,16 +179,20 @@ func TestLikeGitOwnershipAndSafeDirectoryTrust(t *testing.T) {
 		t.Fatalf("CheckTrust on prefix directory itself with prefix/* = %v, want ErrUntrusted", err)
 	}
 
-	// Root wildcard "/*" allows any "/"-rooted repository path.
+	// Root wildcard "/*" (or "<vol>/*" on Windows) allows any path rooted on that volume.
+	rootWildcard := "/*"
+	if vol := filepath.VolumeName(root); vol != "" {
+		rootWildcard = vol + "/*"
+	}
 	rootSlashStarView := mustBuildConfigView(t, config.ScopeGlobal,
-		config.Entry{Key: safeDirKey, Value: "/*"},
+		config.Entry{Key: safeDirKey, Value: rootWildcard},
 	)
 	trustRootSlashStar := host.LikeGitOwnershipTrust(host.OwnershipTrustOptions{
 		Environment:   envForeign,
 		ProtectedView: rootSlashStarView,
 	})
 	if err := trustRootSlashStar.CheckTrust(ctx, cand); err != nil {
-		t.Fatalf("CheckTrust with /* exception: %v", err)
+		t.Fatalf("CheckTrust with %s exception: %v", rootWildcard, err)
 	}
 
 	// Valueless reset after prefix/* revokes it again.

@@ -507,9 +507,13 @@ func TestFindHookExecutableUnixAndWindowsRules(t *testing.T) {
 		"/repo/hooks/pre-commit":     {name: "pre-commit", mode: 0o755},
 		"/repo/hooks/non-exec":       {name: "non-exec", mode: 0o644},
 		"/repo/hooks/dir-hook":       {name: "dir-hook", mode: fs.ModeDir | 0o755, isDir: true},
+		"/repo/escape":               {name: "escape", mode: 0o755},
+		"/repo/hooks/sub/hook":       {name: "hook", mode: 0o755},
 		`C:\repo\hooks\update.bat`:   {name: "update.bat", mode: 0o666},
 		`C:\repo\hooks\pre-push`:     {name: "pre-push", mode: 0o666},
 		`C:\repo\hooks\post-receive`: {name: "post-receive", mode: fs.ModeDir | 0o666, isDir: true},
+		`C:\repo\escape`:             {name: "escape", mode: 0o666},
+		`C:\repo\hooks\sub\hook`:     {name: "hook", mode: 0o666},
 	})
 
 	if p, ok := findHookExecutableForOS("linux", "/repo/hooks", "pre-commit", unixStat); !ok || p != "/repo/hooks/pre-commit" {
@@ -532,6 +536,14 @@ func TestFindHookExecutableUnixAndWindowsRules(t *testing.T) {
 	}
 	if p, ok := FindHookExecutable("", "pre-commit"); ok || p != "" {
 		t.Fatalf("FindHookExecutable empty dir = (%q, %v)", p, ok)
+	}
+	for _, badName := range []string{"../escape", `..\escape`, "sub/hook", `sub\hook`, ".", ".."} {
+		if p, ok := findHookExecutableForOS("linux", "/repo/hooks", badName, unixStat); ok || p != "" {
+			t.Fatalf("findHookExecutableForOS(linux, %q) = (%q, %v), want empty/false", badName, p, ok)
+		}
+		if p, ok := findHookExecutableForOS("windows", `C:\repo\hooks`, badName, unixStat); ok || p != "" {
+			t.Fatalf("findHookExecutableForOS(windows, %q) = (%q, %v), want empty/false", badName, p, ok)
+		}
 	}
 	if p, ok := FindHookExecutable("/repo/hooks", "../escape"); ok || p != "" {
 		t.Fatalf("FindHookExecutable path separator = (%q, %v)", p, ok)

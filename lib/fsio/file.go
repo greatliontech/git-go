@@ -8,6 +8,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"syscall"
 	"time"
@@ -20,6 +21,16 @@ import (
 func trimTrailingSeparators(path string) string {
 	if path == "" {
 		return ""
+	}
+	allSep := true
+	for i := range len(path) {
+		if !os.IsPathSeparator(path[i]) && path[i] != '/' {
+			allSep = false
+			break
+		}
+	}
+	if allSep {
+		return path[:1]
 	}
 	vol := filepath.VolumeName(path)
 	rest := path[len(vol):]
@@ -60,6 +71,35 @@ func rejectTrailingSepForRegularOp(op, origPath, trimmed string) error {
 // the read handle on Windows).
 func OpenSharedRead(path string) (*os.File, error) {
 	return platformOpenSharedRead(path)
+}
+
+// ReadDir reads and returns the directory entries of dir sorted by filename,
+// using delete-shared handles on Windows so concurrent directory pruning does
+// not fail readers with sharing violations, avoiding blocking opens on Unix
+// FIFOs, and reporting non-directory targets or ancestors as [IsNotDir] rather
+// than [os.ErrNotExist].
+func ReadDir(dir string) ([]os.DirEntry, error) {
+	f, err := platformOpenDir(dir)
+	if err != nil {
+		return nil, err
+	}
+	defer func() { _ = f.Close() }()
+	entries, err := f.ReadDir(-1)
+	if err != nil {
+		return nil, err
+	}
+	slices.SortFunc(entries, func(a, b os.DirEntry) int {
+		return cmp.Compare(a.Name(), b.Name())
+	})
+	return entries, nil
+}
+
+// ExpandShortPath expands platform short-name aliases (such as Windows DOS 8.3
+// names) in path without resolving symbolic links or NTFS junctions. An empty
+// path returns ""; on non-Windows platforms non-empty paths return
+// filepath.Clean(path).
+func ExpandShortPath(path string) string {
+	return platformExpandShortPath(path)
 }
 
 // OpenRegularNoFollow opens path for reading without following a trailing

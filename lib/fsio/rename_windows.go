@@ -6,12 +6,107 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"strings"
 	"syscall"
+	"unsafe"
 
 	"golang.org/x/sys/windows"
 )
 
+const (
+	ntFileRenameInformationEx           = 65
+	ntFileRenameReplaceIfExists         = 0x00000001
+	ntFileRenamePosixSemantics          = 0x00000002
+	ntFileRenameIgnoreReadonlyAttribute = 0x00000040
+)
+
+type ntFileRenameInfoEx struct {
+	Flags          uint32
+	RootDirectory  windows.Handle
+	FileNameLength uint32
+	FileName       [windows.MAX_PATH]uint16
+}
+
+// ntRenameReplacePath performs a POSIX-semantics atomic rename via
+// NtSetInformationFile(FileRenameInformationEx) so replacing an existing file
+// succeeds even when concurrent readers hold FILE_SHARE_DELETE handles or the
+// target carries FILE_ATTRIBUTE_READONLY.
+func ntRenameReplacePath(oldpath, newpath string) error {
+	if oldpath == "" || newpath == "" ||
+		isWinSlash(oldpath[len(oldpath)-1]) || isWinSlash(newpath[len(newpath)-1]) {
+		return errors.ErrUnsupported
+	}
+	dstBase := filepath.Base(newpath)
+	if dstBase == "" || dstBase == "." || dstBase == ".." ||
+		strings.ContainsAny(dstBase, `/\`) {
+		return errors.ErrUnsupported
+	}
+	dstDir := filepath.Dir(newpath)
+
+	p16, err := windows.UTF16FromString(dstBase)
+	if err != nil {
+		return err
+	}
+	var renameEx ntFileRenameInfoEx
+	if len(p16) > len(renameEx.FileName) {
+		return errors.ErrUnsupported
+	}
+
+	oldp, err := windows.UTF16PtrFromString(winLongPath(oldpath))
+	if err != nil {
+		return err
+	}
+	dstDirp, err := windows.UTF16PtrFromString(winLongPath(dstDir))
+	if err != nil {
+		return err
+	}
+
+	share := uint32(windows.FILE_SHARE_READ | windows.FILE_SHARE_WRITE | windows.FILE_SHARE_DELETE)
+	srcH, err := windows.CreateFile(oldp, windows.DELETE, share, nil, windows.OPEN_EXISTING, windows.FILE_FLAG_BACKUP_SEMANTICS|windows.FILE_FLAG_OPEN_REPARSE_POINT, 0)
+	if err != nil {
+		return err
+	}
+	defer func() { _ = windows.CloseHandle(srcH) }()
+
+	dstDirH, err := windows.CreateFile(dstDirp, windows.FILE_LIST_DIRECTORY, share, nil, windows.OPEN_EXISTING, windows.FILE_FLAG_BACKUP_SEMANTICS, 0)
+	if err != nil {
+		dstDirH, err = windows.CreateFile(dstDirp, 0, share, nil, windows.OPEN_EXISTING, windows.FILE_FLAG_BACKUP_SEMANTICS, 0)
+		if err != nil {
+			return err
+		}
+	}
+	defer func() { _ = windows.CloseHandle(dstDirH) }()
+
+	renameEx.Flags = ntFileRenameReplaceIfExists | ntFileRenamePosixSemantics | ntFileRenameIgnoreReadonlyAttribute
+	renameEx.RootDirectory = dstDirH
+	copy(renameEx.FileName[:], p16)
+	renameEx.FileNameLength = uint32((len(p16) - 1) * 2)
+
+	var iosb windows.IO_STATUS_BLOCK
+	rErr := windows.NtSetInformationFile(
+		srcH,
+		&iosb,
+		(*byte)(unsafe.Pointer(&renameEx)),
+		uint32(unsafe.Sizeof(renameEx)),
+		ntFileRenameInformationEx,
+	)
+	if errors.Is(rErr, windows.STATUS_INVALID_PARAMETER) {
+		renameEx.Flags = ntFileRenameReplaceIfExists | ntFileRenamePosixSemantics
+		rErr = windows.NtSetInformationFile(
+			srcH,
+			&iosb,
+			(*byte)(unsafe.Pointer(&renameEx)),
+			uint32(unsafe.Sizeof(renameEx)),
+			ntFileRenameInformationEx,
+		)
+	}
+	return rErr
+}
+
 func moveFileReplaceRaw(oldpath, newpath string) error {
+	if err := ntRenameReplacePath(oldpath, newpath); err == nil {
+		return nil
+	}
 	oldp, err := windows.UTF16PtrFromString(winLongPath(oldpath))
 	if err != nil {
 		return &os.LinkError{Op: "rename", Old: oldpath, New: newpath, Err: err}
@@ -123,7 +218,7 @@ func platformRenameDirReplaceEmpty(oldpath, newpath string) error {
 		} else if oldpath == newpath {
 			return nil
 		}
-		entries, rErr := os.ReadDir(winLongPath(newpath))
+		entries, rErr := ReadDir(newpath)
 		if rErr != nil {
 			return &os.LinkError{Op: "rename", Old: oldpath, New: newpath, Err: rErr}
 		}

@@ -11,7 +11,11 @@ import (
 )
 
 func platformIsNotDir(err error) bool {
-	return errors.Is(err, windows.ERROR_DIRECTORY) || errors.Is(err, syscall.ENOTDIR)
+	// Do not match syscall.ENOTDIR on Windows: Go's syscall package aliases
+	// ENOTDIR to ERROR_PATH_NOT_FOUND (errno 3), which also reports ordinary
+	// missing parent directories. Non-directory obstructions are translated to
+	// windows.ERROR_DIRECTORY (errno 267).
+	return errors.Is(err, windows.ERROR_DIRECTORY)
 }
 
 func platformIsSymlinkLoop(err error) bool {
@@ -73,7 +77,7 @@ func platformCrossDeviceErr() error { return windows.ERROR_NOT_SAME_DEVICE }
 func platformRemoveEmptyDir(path string) error {
 	p, err := windows.UTF16PtrFromString(winLongPath(path))
 	if err != nil {
-		return &os.PathError{Op: "rmdir", Path: path, Err: err}
+		return disambiguateWinPathNotFound("rmdir", path, err)
 	}
 	err = windows.RemoveDirectory(p)
 	if err == nil {
@@ -89,7 +93,7 @@ func platformRemoveEmptyDir(path string) error {
 			}
 		}
 	}
-	return &os.PathError{Op: "rmdir", Path: path, Err: err}
+	return disambiguateWinPathNotFound("rmdir", path, err)
 }
 
 func platformMakeFIFO(path string, _ os.FileMode) error {

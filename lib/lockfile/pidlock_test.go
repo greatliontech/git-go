@@ -75,10 +75,11 @@ func TestPIDLockFencingAndStaleRecovery(t *testing.T) {
 		t.Fatal("fenced pl1.Release() must not delete pl2's gc.pid")
 	}
 
-	if err := os.Remove(pidPath); err != nil {
+	altPath := filepath.Join(dir, "gc.pid.replacement")
+	if err := os.WriteFile(altPath, []byte("2002 host-a\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(pidPath, []byte("2002 host-a\n"), 0o644); err != nil {
+	if err := fsio.RenameReplace(altPath, pidPath); err != nil {
 		t.Fatal(err)
 	}
 	if pl2.Valid() {

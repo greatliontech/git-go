@@ -7,6 +7,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"sync"
 	"sync/atomic"
@@ -348,8 +349,11 @@ func TestReadOnlyAtomicReplacementAndPrivateModTimeRefresh(t *testing.T) {
 		if err != nil {
 			t.Fatal(err)
 		}
-		if stPriv.Mode().Perm()&0o077 != 0 {
+		if runtime.GOOS != "windows" && stPriv.Mode().Perm()&0o077 != 0 {
 			t.Fatalf("UpdateFileModTimePrivate widened %04o permissions to %04o", privMode, stPriv.Mode().Perm())
+		}
+		if (stPriv.Mode().Perm()&0o200 != 0) != (privMode&0o200 != 0) {
+			t.Fatalf("UpdateFileModTimePrivate changed owner-write bit for %04o: got %04o", privMode, stPriv.Mode().Perm())
 		}
 	}
 }

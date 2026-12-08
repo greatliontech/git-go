@@ -23,7 +23,7 @@ func openAndSyncRegular(path string, noFollow bool) error {
 	}
 	pathp, err := windows.UTF16PtrFromString(winLongPath(path))
 	if err != nil {
-		return &os.PathError{Op: "open", Path: path, Err: err}
+		return disambiguateWinPathNotFound("open", path, err)
 	}
 	shareMode := uint32(windows.FILE_SHARE_READ | windows.FILE_SHARE_WRITE | windows.FILE_SHARE_DELETE)
 	flags := uint32(windows.FILE_FLAG_BACKUP_SEMANTICS)
@@ -42,7 +42,7 @@ func openAndSyncRegular(path string, noFollow bool) error {
 		h, err = windows.CreateFile(pathp, windows.GENERIC_READ, shareMode, nil, windows.OPEN_EXISTING, flags, 0)
 	}
 	if err != nil {
-		return &os.PathError{Op: "open", Path: path, Err: err}
+		return disambiguateWinPathNotFound("open", path, err)
 	}
 	f := os.NewFile(uintptr(h), path)
 

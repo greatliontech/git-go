@@ -35,7 +35,7 @@ func TestSyncRegularNoFollowAndTrailingSlashSymlink(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	f, err := OpenSharedRead(rwPath)
+	f, err := os.OpenFile(rwPath, os.O_RDWR, 0)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -44,6 +44,16 @@ func TestSyncRegularNoFollowAndTrailingSlashSymlink(t *testing.T) {
 		t.Fatalf("SyncFile: %v", err)
 	}
 	_ = f.Close()
+
+	rwReadOnly, err := OpenSharedRead(rwPath)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := SyncReadOnlyFile(rwReadOnly); err != nil {
+		_ = rwReadOnly.Close()
+		t.Fatalf("SyncReadOnlyFile(rwPath): %v", err)
+	}
+	_ = rwReadOnly.Close()
 
 	roFile, err := OpenSharedRead(roPath)
 	if err != nil {

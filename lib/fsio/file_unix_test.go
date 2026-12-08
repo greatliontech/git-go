@@ -49,6 +49,9 @@ func TestUnixUmaskEnsureDirAndFDHelpers(t *testing.T) {
 	if _, _, err := ReadRegularNoFollow(fifoPath); !errors.Is(err, os.ErrInvalid) {
 		t.Fatalf("ReadRegularNoFollow(FIFO) = %v, want os.ErrInvalid", err)
 	}
+	if _, err := ReadDir(fifoPath); !IsNotDir(err) || errors.Is(err, os.ErrNotExist) {
+		t.Fatalf("ReadDir(FIFO) = %v, want IsNotDir and !os.ErrNotExist", err)
+	}
 	var fifoWG sync.WaitGroup
 	fifoWG.Add(1)
 	defer fifoWG.Wait()

@@ -5,6 +5,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"sync"
 	"sync/atomic"
 	"testing"
@@ -131,32 +132,35 @@ func TestRenameDirReplaceEmptySelfMoveAndSymlinkSafety(t *testing.T) {
 			t.Fatalf("symDir altered: (%v, %v)", lInfo, err)
 		}
 
-		// Lexical "sym/../target" resolving through a symlink to a distinct directory must NOT be treated as a self-move.
-		dirAB := filepath.Join(dir, "a", "b")
-		stagedATarget := filepath.Join(dir, "a", "target")
-		rootTarget := filepath.Join(dir, "target")
-		if err := EnsureDir(dirAB, SharedPerm{}); err != nil {
-			t.Fatal(err)
-		}
-		if err := EnsureDir(stagedATarget, SharedPerm{}); err != nil {
-			t.Fatal(err)
-		}
-		if err := os.WriteFile(filepath.Join(stagedATarget, "moved.txt"), []byte("ok"), 0o644); err != nil {
-			t.Fatal(err)
-		}
-		if err := EnsureDir(rootTarget, SharedPerm{}); err != nil {
-			t.Fatal(err)
-		}
-		symAB := filepath.Join(dir, "sym-ab")
-		if err := os.Symlink(dirAB, symAB); err != nil {
-			t.Fatal(err)
-		}
-		viaSymParent := symAB + string(os.PathSeparator) + ".." + string(os.PathSeparator) + "target"
-		if err := RenameDirReplaceEmpty(viaSymParent, rootTarget); err != nil {
-			t.Fatalf("RenameDirReplaceEmpty(sym/../target, target): %v", err)
-		}
-		if _, gotMoved, err := ReadRegular(filepath.Join(rootTarget, "moved.txt")); err != nil || string(gotMoved) != "ok" {
-			t.Fatalf("ReadRegular(target/moved.txt) = (%q, %v), want \"ok\"", gotMoved, err)
+		// POSIX resolves sym-ab before ".." so "sym-ab/../target" refers to a/target rather
+		// than dir/target; Win32 lexically collapses ".." before following symlinks.
+		if runtime.GOOS != "windows" {
+			dirAB := filepath.Join(dir, "a", "b")
+			stagedATarget := filepath.Join(dir, "a", "target")
+			rootTarget := filepath.Join(dir, "target")
+			if err := EnsureDir(dirAB, SharedPerm{}); err != nil {
+				t.Fatal(err)
+			}
+			if err := EnsureDir(stagedATarget, SharedPerm{}); err != nil {
+				t.Fatal(err)
+			}
+			if err := os.WriteFile(filepath.Join(stagedATarget, "moved.txt"), []byte("ok"), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			if err := EnsureDir(rootTarget, SharedPerm{}); err != nil {
+				t.Fatal(err)
+			}
+			symAB := filepath.Join(dir, "sym-ab")
+			if err := os.Symlink(dirAB, symAB); err != nil {
+				t.Fatal(err)
+			}
+			viaSymParent := symAB + string(os.PathSeparator) + ".." + string(os.PathSeparator) + "target"
+			if err := RenameDirReplaceEmpty(viaSymParent, rootTarget); err != nil {
+				t.Fatalf("RenameDirReplaceEmpty(sym/../target, target): %v", err)
+			}
+			if _, gotMoved, err := ReadRegular(filepath.Join(rootTarget, "moved.txt")); err != nil || string(gotMoved) != "ok" {
+				t.Fatalf("ReadRegular(target/moved.txt) = (%q, %v), want \"ok\"", gotMoved, err)
+			}
 		}
 
 		// RenameReplace self-move on a directory symlink succeeds as a no-op without disturbing the symlink or target directory.

@@ -372,12 +372,13 @@ func findHookExecutableForOS(
 	statFile func(string) (os.FileInfo, error),
 ) (string, bool) {
 	if hooksDir == "" || hookName == "" || statFile == nil ||
+		hookName == "." || hookName == ".." ||
+		strings.ContainsAny(hookName, `/\`) ||
 		strings.IndexByte(hooksDir, 0) >= 0 || strings.IndexByte(hookName, 0) >= 0 {
 		return "", false
 	}
 	base := joinPathForOS(goos, hooksDir, hookName)
 	if goos != "windows" {
-		base = filepath.Join(hooksDir, hookName)
 		fi, err := statFile(base)
 		if err != nil || !fi.Mode().IsRegular() || fi.Mode().Perm()&0o111 == 0 {
 			return "", false
