@@ -10,9 +10,33 @@ import (
 	"runtime"
 	"slices"
 	"strings"
+	"time"
 
 	"github.com/greatliontech/git-go/lib/quote"
 )
+
+const maxTextFileBusyRetries = 10
+
+func retryOnTextFileBusy(ctx context.Context, attempt func() (started bool, err error)) error {
+	for i := range maxTextFileBusyRetries {
+		if err := ctx.Err(); err != nil {
+			return err
+		}
+		started, err := attempt()
+		if err == nil || started || !isTextFileBusy(err) || i+1 == maxTextFileBusyRetries {
+			return err
+		}
+		delay := time.Duration(1<<min(i, 4)) * time.Millisecond
+		timer := time.NewTimer(delay)
+		select {
+		case <-ctx.Done():
+			timer.Stop()
+			return ctx.Err()
+		case <-timer.C:
+		}
+	}
+	return nil
+}
 
 func isExecNotFound(err error) bool {
 	return errors.Is(err, exec.ErrNotFound)

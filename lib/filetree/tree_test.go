@@ -67,13 +67,47 @@ func TestPutSymlinkReplaceAtomicAndCleanup(t *testing.T) {
 				t.Fatalf("Readlink after cancelled replace = (%q, %v), want target-b", got, err)
 			}
 
+			// Symlink Lstat and ReadDir Size must match target byte length identically across MemTree and OSTree.
+			symCases := map[string]string{
+				"link1":       "target-b",
+				"link_up":     "../outside",
+				"link_abs":    "/abs/target",
+				"link_nested": "a/f1",
+			}
+			for name, target := range symCases {
+				if name == "link1" {
+					continue
+				}
+				if err := tr.PutSymlink(ctx, name, target, false); err != nil {
+					t.Fatalf("PutSymlink(%q -> %q): %v", name, target, err)
+				}
+			}
+			for name, target := range symCases {
+				info, lErr := tr.Lstat(ctx, name)
+				if lErr != nil {
+					t.Fatalf("Lstat(%q): %v", name, lErr)
+				}
+				if info.Kind != KindSymlink || info.Size != uint64(len(target)) {
+					t.Fatalf("Lstat(%q) = (Kind=%v Size=%d), want (KindSymlink, %d)", name, info.Kind, info.Size, len(target))
+				}
+			}
+
 			entries, err := tr.ReadDir(ctx, "")
 			if err != nil {
 				t.Fatalf("ReadDir root: %v", err)
 			}
+			seenSyms := make(map[string]uint64, len(symCases))
 			for _, e := range entries {
 				if bytes.HasPrefix([]byte(e.Name), []byte(".tmp_")) {
 					t.Fatalf("leaked temporary staging entry %q", e.Name)
+				}
+				if _, ok := symCases[e.Name]; ok {
+					seenSyms[e.Name] = e.Size
+				}
+			}
+			for name, target := range symCases {
+				if got, ok := seenSyms[name]; !ok || got != uint64(len(target)) {
+					t.Fatalf("ReadDir symlink %q = (present=%v Size=%d), want (true, %d)", name, ok, got, len(target))
 				}
 			}
 		})

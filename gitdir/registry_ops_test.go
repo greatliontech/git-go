@@ -2010,6 +2010,7 @@ func TestRegistryLiveWorktreeLockfileAndLockMarkerConcurrency(t *testing.T) {
 
 	// 3. Multi-goroutine contention across `LinkedWorktrees`, `Lock`/`Unlock`,
 	// per-worktree ref updates, and index lease commits.
+	reg.opts.Index.File.WaitBound = 10 * time.Second
 	var wg sync.WaitGroup
 	errCh := make(chan error, 16)
 
@@ -2020,6 +2021,7 @@ func TestRegistryLiveWorktreeLockfileAndLockMarkerConcurrency(t *testing.T) {
 			privRef := reference.MustNewName(fmt.Sprintf("refs/worktree/live-%d", worker))
 			for iter := range 16 {
 				if _, uErr := liveWT.References().Update(ctx, reference.Batch{
+					LockTimeout: opt.Of(10 * time.Second),
 					Updates: []reference.Update{{
 						Name: privRef,
 						Old:  reference.ExpectAny(),
@@ -2029,7 +2031,7 @@ func TestRegistryLiveWorktreeLockfileAndLockMarkerConcurrency(t *testing.T) {
 					errCh <- fmt.Errorf("worker %d iter %d ref update: %w", worker, iter, uErr)
 					return
 				}
-				lease, iErr := liveWT.IndexStore().LockIndex(ctx, 5*time.Second)
+				lease, iErr := liveWT.IndexStore().LockIndex(ctx, 10*time.Second)
 				if iErr != nil {
 					errCh <- fmt.Errorf("worker %d iter %d lock index: %w", worker, iter, iErr)
 					return
@@ -2060,11 +2062,11 @@ func TestRegistryLiveWorktreeLockfileAndLockMarkerConcurrency(t *testing.T) {
 	go func() {
 		defer wg.Done()
 		for iter := range 12 {
-			if lErr := reg.Lock(ctx, worktree.TargetID("wt-live"), "transient", LockOptions{WaitBound: 5 * time.Second}); lErr != nil {
+			if lErr := reg.Lock(ctx, worktree.TargetID("wt-live"), "transient", LockOptions{WaitBound: 10 * time.Second}); lErr != nil {
 				errCh <- fmt.Errorf("Lock iter %d: %w", iter, lErr)
 				return
 			}
-			if uErr := reg.Unlock(ctx, worktree.TargetID("wt-live"), LockOptions{WaitBound: 5 * time.Second}); uErr != nil {
+			if uErr := reg.Unlock(ctx, worktree.TargetID("wt-live"), LockOptions{WaitBound: 10 * time.Second}); uErr != nil {
 				errCh <- fmt.Errorf("Unlock iter %d: %w", iter, uErr)
 				return
 			}

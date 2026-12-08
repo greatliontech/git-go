@@ -450,6 +450,10 @@ func ntOpenAtNoFollow(dirH windows.Handle, name string, access, createOpts uint3
 }
 
 func statHandle(name, fullPath string, h windows.Handle) (EntryInfo, error) {
+	return statHandleCore(name, fullPath, h, false)
+}
+
+func statHandleCore(name, fullPath string, h windows.Handle, includeSymlinkSize bool) (EntryInfo, error) {
 	var d windows.ByHandleFileInformation
 	if err := windows.GetFileInformationByHandle(h, &d); err != nil {
 		return EntryInfo{}, err
@@ -502,7 +506,16 @@ func statHandle(name, fullPath string, h windows.Handle) (EntryInfo, error) {
 	}
 
 	size := (uint64(d.FileSizeHigh) << 32) | uint64(d.FileSizeLow)
-	if kind != KindRegular {
+	switch kind {
+	case KindRegular:
+	case KindSymlink:
+		size = 0
+		if includeSymlinkSize {
+			if target, rErr := readlinkHandle(h, fullPath); rErr == nil {
+				size = uint64(len(target))
+			}
+		}
+	default:
 		size = 0
 	}
 	return EntryInfo{
@@ -524,6 +537,14 @@ func statHandle(name, fullPath string, h windows.Handle) (EntryInfo, error) {
 }
 
 func lstatAtRoot(r *os.Root, name, fullPath string) (EntryInfo, error) {
+	return lstatAtRootCore(r, name, fullPath, false)
+}
+
+func lstatAtRootWithSize(r *os.Root, name, fullPath string) (EntryInfo, error) {
+	return lstatAtRootCore(r, name, fullPath, true)
+}
+
+func lstatAtRootCore(r *os.Root, name, fullPath string, includeSymlinkSize bool) (EntryInfo, error) {
 	dirFile, dirH, err := openRootDirHandle(r)
 	if err != nil {
 		return EntryInfo{}, mapEntryErr(fullPath, "openat-parent", err)
@@ -537,7 +558,7 @@ func lstatAtRoot(r *os.Root, name, fullPath string) (EntryInfo, error) {
 	}
 	defer func() { _ = windows.CloseHandle(h) }()
 
-	info, stErr := statHandle(name, fullPath, h)
+	info, stErr := statHandleCore(name, fullPath, h, includeSymlinkSize)
 	if stErr != nil {
 		return EntryInfo{}, &StorageFailureError{Path: fullPath, Op: "stat-handle", Err: stErr}
 	}
@@ -1011,28 +1032,7 @@ func normalizeWinNTLinkPath(raw string, isRel bool) string {
 	return raw
 }
 
-func readlinkAtRoot(r *os.Root, name, fullPath string) (string, error) {
-	dirFile, dirH, err := openRootDirHandle(r)
-	if err != nil {
-		return "", mapEntryErr(fullPath, "openat-parent", err)
-	}
-	defer func() { _ = dirFile.Close() }()
-
-	h, oErr := ntOpenAtNoFollow(dirH, name, windows.FILE_READ_ATTRIBUTES, windows.FILE_OPEN_REPARSE_POINT)
-	runtime.KeepAlive(dirFile)
-	if oErr != nil {
-		return "", mapEntryErr(fullPath, "readlinkat", oErr)
-	}
-	defer func() { _ = windows.CloseHandle(h) }()
-
-	info, stErr := statHandle(name, fullPath, h)
-	if stErr != nil {
-		return "", &StorageFailureError{Path: fullPath, Op: "stat-handle", Err: stErr}
-	}
-	if info.Kind != KindSymlink {
-		return "", &NoEntryError{Path: fullPath, Reason: "entry is not a symbolic link"}
-	}
-
+func readlinkHandle(h windows.Handle, fullPath string) (string, error) {
 	buf := make([]byte, windows.MAXIMUM_REPARSE_DATA_BUFFER_SIZE)
 	var bytesReturned uint32
 	if ioErr := windows.DeviceIoControl(
@@ -1051,6 +1051,30 @@ func readlinkAtRoot(r *os.Root, name, fullPath string) (string, error) {
 		return "", &StorageFailureError{Path: fullPath, Op: "readlinkat", Err: syscall.EINVAL}
 	}
 	return decodeWinSymlinkReparseBuffer(buf[:bytesReturned], fullPath)
+}
+
+func readlinkAtRoot(r *os.Root, name, fullPath string) (string, error) {
+	dirFile, dirH, err := openRootDirHandle(r)
+	if err != nil {
+		return "", mapEntryErr(fullPath, "openat-parent", err)
+	}
+	defer func() { _ = dirFile.Close() }()
+
+	h, oErr := ntOpenAtNoFollow(dirH, name, windows.FILE_READ_ATTRIBUTES, windows.FILE_OPEN_REPARSE_POINT)
+	runtime.KeepAlive(dirFile)
+	if oErr != nil {
+		return "", mapEntryErr(fullPath, "readlinkat", oErr)
+	}
+	defer func() { _ = windows.CloseHandle(h) }()
+
+	info, stErr := statHandleCore(name, fullPath, h, false)
+	if stErr != nil {
+		return "", &StorageFailureError{Path: fullPath, Op: "stat-handle", Err: stErr}
+	}
+	if info.Kind != KindSymlink {
+		return "", &NoEntryError{Path: fullPath, Reason: "entry is not a symbolic link"}
+	}
+	return readlinkHandle(h, fullPath)
 }
 
 func (t *OSTree) targetResolvesToDirWithinTree(parentParts []string, target string) bool {
@@ -1332,7 +1356,7 @@ func (t *OSTree) withWriteParentParts(path string, parts []string, createParents
 func (t *OSTree) Lstat(ctx context.Context, path string) (info EntryInfo, err error) {
 	return info, t.withReadParent(ctx, path, true, func(parentRoot *os.Root, base string) error {
 		var stErr error
-		info, stErr = lstatAtRoot(parentRoot, base, path)
+		info, stErr = lstatAtRootWithSize(parentRoot, base, path)
 		return stErr
 	})
 }
@@ -1428,7 +1452,7 @@ func (t *OSTree) ReadDir(ctx context.Context, path string) (out []EntryInfo, err
 			if isRootDir && t.isExcludedTopLevel(n) {
 				continue
 			}
-			info, stErr := lstatAtRoot(dirRoot, n, joinRelPath(path, n))
+			info, stErr := lstatAtRootWithSize(dirRoot, n, joinRelPath(path, n))
 			if stErr == nil {
 				out = append(out, info)
 			} else if !errors.Is(stErr, ErrNoEntry) {
@@ -2197,7 +2221,7 @@ func lstatHostEntryIdentity(absPath string) (EntryInfo, bool) {
 	}
 	defer func() { _ = windows.CloseHandle(h) }()
 
-	info, stErr := statHandle("", absPath, h)
+	info, stErr := statHandleCore("", absPath, h, true)
 	if stErr != nil {
 		return EntryInfo{}, false
 	}

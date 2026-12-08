@@ -170,27 +170,38 @@ func ExecProgramRunner() ProgramRunner {
 		if err := ctx.Err(); err != nil {
 			return ProgramResult{}, err
 		}
-		cmd, err := buildExecCommand(ctx, req)
-		if err != nil {
-			return ProgramResult{ExitCode: -1}, err
-		}
-		if req.Stdin != nil {
-			cmd.Stdin = req.Stdin
-		}
-		var stdout, stderr bytes.Buffer
-		cmd.Stdout = &stdout
-		cmd.Stderr = &stderr
-		err = cmd.Run()
-		res := ProgramResult{
-			Stdout: stdout.Bytes(),
-			Stderr: stderr.Bytes(),
-		}
-		if cmd.ProcessState != nil {
-			res.ExitCode = cmd.ProcessState.ExitCode()
-		} else if err != nil {
-			res.ExitCode = -1
-		}
-		return res, err
+		var (
+			stdout, stderr bytes.Buffer
+			exitCode       = -1
+		)
+		err := retryOnTextFileBusy(ctx, func() (bool, error) {
+			cmd, bErr := buildExecCommand(ctx, req)
+			if bErr != nil {
+				exitCode = -1
+				return false, bErr
+			}
+			stdout.Reset()
+			stderr.Reset()
+			if req.Stdin != nil {
+				cmd.Stdin = req.Stdin
+			}
+			cmd.Stdout = &stdout
+			cmd.Stderr = &stderr
+			rErr := cmd.Run()
+			if cmd.ProcessState != nil {
+				exitCode = cmd.ProcessState.ExitCode()
+			} else if rErr != nil {
+				exitCode = -1
+			} else {
+				exitCode = 0
+			}
+			return cmd.Process != nil, rErr
+		})
+		return ProgramResult{
+			Stdout:   stdout.Bytes(),
+			Stderr:   stderr.Bytes(),
+			ExitCode: exitCode,
+		}, err
 	})
 }
 

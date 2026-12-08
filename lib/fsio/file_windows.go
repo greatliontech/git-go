@@ -11,6 +11,7 @@ import (
 	"syscall"
 	"time"
 	"unicode/utf16"
+	"unsafe"
 
 	"golang.org/x/sys/windows"
 )
@@ -268,6 +269,107 @@ func identityOfFileInfo(info os.FileInfo) FileIdentity {
 	return FileIdentity{info: info, valid: true}
 }
 
+type winPathProbe uint8
+
+const (
+	winProbeUnknown winPathProbe = iota
+	winProbeExists
+	winProbeMissing
+)
+
+const maxWinDeletePendingRetries = 4
+
+func winNTPath(trimmed string) (string, bool) {
+	if trimmed == "" {
+		return "", false
+	}
+	if strings.HasPrefix(trimmed, `\??\`) {
+		return trimmed, true
+	}
+	// Only exact backslash `\\?\` disables Win32 normalization verbatim;
+	// reject `\\.\`, `//./`, and slash-prefixed `//?/` so callers fall back
+	// to Win32 statPathWithIdentity.
+	if hasWinExtendedOrDevicePrefix(trimmed) && !strings.HasPrefix(trimmed, `\\?\`) {
+		return "", false
+	}
+	var abs string
+	if strings.HasPrefix(trimmed, `\\?\`) {
+		abs = trimmed
+	} else {
+		var err error
+		abs, err = windows.FullPath(trimmed)
+		if err != nil || abs == "" {
+			return "", false
+		}
+	}
+	switch {
+	case len(abs) >= 8 && strings.EqualFold(abs[:8], `\\?\UNC\`):
+		return `\??\UNC\` + abs[8:], true
+	case strings.HasPrefix(abs, `\\?\`):
+		return `\??\` + abs[4:], true
+	case strings.HasPrefix(abs, `\\`):
+		return `\??\UNC\` + abs[2:], true
+	default:
+		return `\??\` + abs, true
+	}
+}
+
+func ntProbeWinExistingOrDeletePending(trimmed string) winPathProbe {
+	ntPath, ok := winNTPath(trimmed)
+	if !ok {
+		return winProbeUnknown
+	}
+	uStr, err := windows.NewNTUnicodeString(ntPath)
+	if err != nil {
+		return winProbeUnknown
+	}
+	objAttrs := windows.OBJECT_ATTRIBUTES{
+		ObjectName: uStr,
+		Attributes: windows.OBJ_CASE_INSENSITIVE,
+	}
+	objAttrs.Length = uint32(unsafe.Sizeof(objAttrs))
+
+	var h windows.Handle
+	var iosb windows.IO_STATUS_BLOCK
+	share := uint32(windows.FILE_SHARE_READ | windows.FILE_SHARE_WRITE | windows.FILE_SHARE_DELETE)
+	opts := uint32(windows.FILE_OPEN_FOR_BACKUP_INTENT | windows.FILE_OPEN_REPARSE_POINT)
+	err = windows.NtCreateFile(
+		&h,
+		windows.FILE_READ_ATTRIBUTES,
+		&objAttrs,
+		&iosb,
+		nil,
+		0,
+		share,
+		windows.FILE_OPEN,
+		opts,
+		0,
+		0,
+	)
+	if err == nil {
+		_ = windows.CloseHandle(h)
+		return winProbeExists
+	}
+	switch {
+	case errors.Is(err, windows.STATUS_DELETE_PENDING),
+		errors.Is(err, windows.STATUS_SHARING_VIOLATION),
+		errors.Is(err, windows.STATUS_LOCK_NOT_GRANTED):
+		return winProbeExists
+	case errors.Is(err, windows.STATUS_OBJECT_NAME_NOT_FOUND):
+		return winProbeMissing
+	default:
+		return winProbeUnknown
+	}
+}
+
+func isWinExclContendedErr(err error) bool {
+	return errors.Is(err, windows.ERROR_FILE_EXISTS) ||
+		errors.Is(err, windows.ERROR_ALREADY_EXISTS) ||
+		errors.Is(err, windows.ERROR_SHARING_VIOLATION) ||
+		errors.Is(err, windows.ERROR_LOCK_VIOLATION) ||
+		errors.Is(err, windows.ERROR_DELETE_PENDING)
+}
+
 // OpenExclNoFollow exclusively creates a new regular file at path without
 // following a trailing symlink or reparse point.
 func OpenExclNoFollow(path string, mode os.FileMode) (*os.File, error) {
@@ -290,19 +392,37 @@ func OpenExclNoFollow(path string, mode os.FileMode) (*os.File, error) {
 		attrs = uint32(windows.FILE_ATTRIBUTE_READONLY | windows.FILE_FLAG_OPEN_REPARSE_POINT)
 	}
 	shareMode := uint32(windows.FILE_SHARE_READ | windows.FILE_SHARE_WRITE | windows.FILE_SHARE_DELETE)
-	h, err := windows.CreateFile(pathp, windows.GENERIC_READ|windows.GENERIC_WRITE, shareMode, nil, windows.CREATE_NEW, attrs, 0)
-	if err != nil {
-		if errors.Is(err, windows.ERROR_FILE_EXISTS) || errors.Is(err, windows.ERROR_ALREADY_EXISTS) {
+	for attempt := range maxWinDeletePendingRetries {
+		h, cErr := windows.CreateFile(pathp, windows.GENERIC_READ|windows.GENERIC_WRITE, shareMode, nil, windows.CREATE_NEW, attrs, 0)
+		if cErr == nil {
+			return os.NewFile(uintptr(h), trimmed), nil
+		}
+		if isWinExclContendedErr(cErr) {
 			return nil, &os.PathError{Op: "open", Path: path, Err: os.ErrExist}
 		}
-		if errors.Is(err, windows.ERROR_ACCESS_DENIED) {
+		if !errors.Is(cErr, windows.ERROR_ACCESS_DENIED) {
+			return nil, disambiguateWinPathNotFound("open", path, cErr)
+		}
+		switch ntProbeWinExistingOrDeletePending(trimmed) {
+		case winProbeExists:
+			return nil, &os.PathError{Op: "open", Path: path, Err: os.ErrExist}
+		case winProbeMissing:
+			// A delete-pending lock file may have finished disappearing between
+			// CreateFile and the NT probe; retry immediately up to a small bound
+			// so genuinely read-only parent directories still fail promptly with
+			// ERROR_ACCESS_DENIED.
+			if attempt+1 < maxWinDeletePendingRetries {
+				continue
+			}
+			return nil, disambiguateWinPathNotFound("open", path, cErr)
+		default:
 			if _, _, stErr := statPathWithIdentity(trimmed, true); stErr == nil {
 				return nil, &os.PathError{Op: "open", Path: path, Err: os.ErrExist}
 			}
+			return nil, disambiguateWinPathNotFound("open", path, cErr)
 		}
-		return nil, disambiguateWinPathNotFound("open", path, err)
 	}
-	return os.NewFile(uintptr(h), trimmed), nil
+	return nil, disambiguateWinPathNotFound("open", path, windows.ERROR_ACCESS_DENIED)
 }
 
 func openAndReadRegular(path string, noFollow bool) (os.FileInfo, []byte, error) {

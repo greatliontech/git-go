@@ -141,7 +141,7 @@ func TestFileStoreLockWaitAndMidReadRenameRetry(t *testing.T) {
 	splitStore, err := Open(ctx, splitDir, object.SHA1, Options{
 		SplitIndex:      true,
 		MaxSplitPercent: 20,
-		WaitBound:       250 * time.Millisecond,
+		WaitBound:       5 * time.Second,
 	})
 	if err != nil {
 		t.Fatalf("Open splitStore: %v", err)

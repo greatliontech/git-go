@@ -264,33 +264,49 @@ func ExecProgramStreamer() ProgramStreamer {
 		if err := ctx.Err(); err != nil {
 			return nil, err
 		}
-		cmd, err := buildExecCommand(ctx, req)
+		var (
+			startedCmd *exec.Cmd
+			stdinPipe  io.WriteCloser
+			stdoutPipe io.ReadCloser
+			stderrPipe io.ReadCloser
+		)
+		err := retryOnTextFileBusy(ctx, func() (bool, error) {
+			cmd, bErr := buildExecCommand(ctx, req)
+			if bErr != nil {
+				return false, bErr
+			}
+			inP, pErr := cmd.StdinPipe()
+			if pErr != nil {
+				return false, pErr
+			}
+			outP, pErr := cmd.StdoutPipe()
+			if pErr != nil {
+				_ = inP.Close()
+				return false, pErr
+			}
+			errP, pErr := cmd.StderrPipe()
+			if pErr != nil {
+				_ = inP.Close()
+				_ = outP.Close()
+				return false, pErr
+			}
+			if sErr := cmd.Start(); sErr != nil {
+				_ = inP.Close()
+				_ = outP.Close()
+				_ = errP.Close()
+				return cmd.Process != nil, sErr
+			}
+			startedCmd = cmd
+			stdinPipe = inP
+			stdoutPipe = outP
+			stderrPipe = errP
+			return true, nil
+		})
 		if err != nil {
-			return nil, err
-		}
-		stdinPipe, err := cmd.StdinPipe()
-		if err != nil {
-			return nil, err
-		}
-		stdoutPipe, err := cmd.StdoutPipe()
-		if err != nil {
-			_ = stdinPipe.Close()
-			return nil, err
-		}
-		stderrPipe, err := cmd.StderrPipe()
-		if err != nil {
-			_ = stdinPipe.Close()
-			_ = stdoutPipe.Close()
-			return nil, err
-		}
-		if err := cmd.Start(); err != nil {
-			_ = stdinPipe.Close()
-			_ = stdoutPipe.Close()
-			_ = stderrPipe.Close()
 			return nil, err
 		}
 		prog := &execRunningProgram{
-			cmd:        cmd,
+			cmd:        startedCmd,
 			stdin:      &onceWriteCloser{w: stdinPipe},
 			stdout:     &onceReadCloser{r: stdoutPipe},
 			stderrPipe: stderrPipe,

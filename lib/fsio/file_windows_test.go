@@ -8,6 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 	"time"
+
+	"golang.org/x/sys/windows"
 )
 
 func TestWindowsOpenExclNoFollowAndPathHardLinkCount(t *testing.T) {
@@ -87,4 +89,84 @@ func TestWindowsOpenExclNoFollowAndPathHardLinkCount(t *testing.T) {
 	if modern.HighDateTime == 0 {
 		t.Fatalf("timeToFiletime(2026) = %+v, expected non-zero HighDateTime", modern)
 	}
+}
+
+func TestWindowsNTPathAndOpenExclDeletePending(t *testing.T) {
+	t.Parallel()
+
+	for _, tc := range []struct {
+		in     string
+		want   string
+		wantOK bool
+	}{
+		{in: `C:\repo\config.lock`, want: `\??\C:\repo\config.lock`, wantOK: true},
+		{in: `C:/repo/config.lock`, want: `\??\C:\repo\config.lock`, wantOK: true},
+		{in: `\\?\C:\dir\a/b`, want: `\??\C:\dir\a/b`, wantOK: true},
+		{in: `\\?\UNC\srv\share\f`, want: `\??\UNC\srv\share\f`, wantOK: true},
+		{in: `\\?\unc\srv\share\f`, want: `\??\UNC\srv\share\f`, wantOK: true},
+		{in: `\\srv\share\f`, want: `\??\UNC\srv\share\f`, wantOK: true},
+		{in: `\??\C:\verbatim`, want: `\??\C:\verbatim`, wantOK: true},
+		{in: `//?/C:/a/../b`, want: "", wantOK: false},
+		{in: `\\.\NUL`, want: "", wantOK: false},
+		{in: `//./pipe/test`, want: "", wantOK: false},
+		{in: "", want: "", wantOK: false},
+	} {
+		got, ok := winNTPath(tc.in)
+		if ok != tc.wantOK || got != tc.want {
+			t.Fatalf("winNTPath(%q) = (%q, %v), want (%q, %v)", tc.in, got, ok, tc.want, tc.wantOK)
+		}
+	}
+
+	// Deterministic Windows delete-pending probe and OpenExclNoFollow contention check:
+	// keep a FILE_SHARE_DELETE handle open while unlinking lockPath so NTFS leaves it
+	// delete-pending, verify OpenExclNoFollow reports os.ErrExist, then release the
+	// handle and verify OpenExclNoFollow succeeds.
+	dir := t.TempDir()
+	lockPath := filepath.Join(dir, "config.lock")
+	if err := os.WriteFile(lockPath, []byte("held"), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if got := ntProbeWinExistingOrDeletePending(lockPath); got != winProbeExists {
+		t.Fatalf("ntProbeWinExistingOrDeletePending(existing) = %v, want winProbeExists", got)
+	}
+
+	p16, err := windows.UTF16PtrFromString(winLongPath(lockPath))
+	if err != nil {
+		t.Fatal(err)
+	}
+	shareAll := uint32(windows.FILE_SHARE_READ | windows.FILE_SHARE_WRITE | windows.FILE_SHARE_DELETE)
+	pinH, err := windows.CreateFile(p16, windows.GENERIC_READ, shareAll, nil, windows.OPEN_EXISTING, windows.FILE_ATTRIBUTE_NORMAL, 0)
+	if err != nil {
+		t.Fatalf("CreateFile pin handle: %v", err)
+	}
+	pinClosed := false
+	defer func() {
+		if !pinClosed {
+			_ = windows.CloseHandle(pinH)
+		}
+	}()
+
+	if err := os.Remove(lockPath); err != nil {
+		t.Fatalf("os.Remove(pinned lockPath): %v", err)
+	}
+	if got := ntProbeWinExistingOrDeletePending(lockPath); got != winProbeExists {
+		t.Fatalf("ntProbeWinExistingOrDeletePending(delete-pending) = %v, want winProbeExists", got)
+	}
+	if _, err := OpenExclNoFollow(lockPath, 0o600); !errors.Is(err, os.ErrExist) {
+		t.Fatalf("OpenExclNoFollow(delete-pending) = %v, want os.ErrExist", err)
+	}
+
+	if err := windows.CloseHandle(pinH); err != nil {
+		t.Fatalf("CloseHandle(pin): %v", err)
+	}
+	pinClosed = true
+
+	if got := ntProbeWinExistingOrDeletePending(lockPath); got != winProbeMissing {
+		t.Fatalf("ntProbeWinExistingOrDeletePending(removed) = %v, want winProbeMissing", got)
+	}
+	f, err := OpenExclNoFollow(lockPath, 0o600)
+	if err != nil {
+		t.Fatalf("OpenExclNoFollow(after pin closed): %v", err)
+	}
+	_ = f.Close()
 }
