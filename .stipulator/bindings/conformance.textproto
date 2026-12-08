@@ -1,0 +1,1198 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-conformance-pin-one-place"
+  content_hash: "1a9e9279c956ee3088166135c0836b0eca92b3ae098da4e6ffbe8043891cf1d3"
+  source_hash: "d5d16564db8aefc9b1bdda6f6466ac2d2fb7678a5e5bb670dfe73d49736dcdb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestOracleStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "f941aa02feae0633104bd4ebb7fcd220ce945ffee715acce694b10a5e58ff86f"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pin-one-place"
+  content_hash: "1a9e9279c956ee3088166135c0836b0eca92b3ae098da4e6ffbe8043891cf1d3"
+  source_hash: "d5d16564db8aefc9b1bdda6f6466ac2d2fb7678a5e5bb670dfe73d49736dcdb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.DefaultGitPin"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bdea1d8cb81d0f01e3079d4172642b11c7a53d58a9472a58a1f31f1ae4e4cc3e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pin-one-place"
+  content_hash: "1a9e9279c956ee3088166135c0836b0eca92b3ae098da4e6ffbe8043891cf1d3"
+  source_hash: "d5d16564db8aefc9b1bdda6f6466ac2d2fb7678a5e5bb670dfe73d49736dcdb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestPinGenerationIDSensitivity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a1944101b5ebb8d614c261e66676acc723dcd0b2d0a61488feb38c0e476cc8b2"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-binary-explicit"
+  content_hash: "f2d81aaacd46f7a9cbfafb319242de2dbbec45da28d96fa51d0c0c3663560814"
+  source_hash: "9bec5d8d094d4146e95dd7fbbba2ddb7434d5536a9760aaaf473f0b5072f825d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.ResolveGitBinaryPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e047f8cf220e665584b3b10f5651025950b40fd23d61421f07d2576119482532"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-binary-explicit"
+  content_hash: "f2d81aaacd46f7a9cbfafb319242de2dbbec45da28d96fa51d0c0c3663560814"
+  source_hash: "9bec5d8d094d4146e95dd7fbbba2ddb7434d5536a9760aaaf473f0b5072f825d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestResolveAndCheckGitBinaryRefusalAndAdmission"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0354388dbccb04a369f2da1cd9f3da3808c42c6448863fb1856e5db1564175bb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pin-check"
+  content_hash: "8dfe9589851f043b80bbf3cf48a315015235d943deef6c749841352045078e00"
+  source_hash: "bf5692ede8adf1b6d93a1d2c1c80d3654d86766ae75586e108169834de6f6e8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.CheckGitBinary"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f423c3317ef1dddaacb9e1e16f02e33fb422c1b5fc957d93cf1fc01e90d5e7bc"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pin-check"
+  content_hash: "8dfe9589851f043b80bbf3cf48a315015235d943deef6c749841352045078e00"
+  source_hash: "bf5692ede8adf1b6d93a1d2c1c80d3654d86766ae75586e108169834de6f6e8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestResolveAndCheckGitBinaryRefusalAndAdmission"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0354388dbccb04a369f2da1cd9f3da3808c42c6448863fb1856e5db1564175bb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pin-check"
+  content_hash: "8dfe9589851f043b80bbf3cf48a315015235d943deef6c749841352045078e00"
+  source_hash: "bf5692ede8adf1b6d93a1d2c1c80d3654d86766ae75586e108169834de6f6e8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestOracleManagedGitBinaryAdmissionAndClosedEnv"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "604c18b3a55a3dfd06808aa8d7aa2eaed9b5fd0be4ea3fed39aba8f53ba0dd49"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.ProvisionGit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "597a2aea61b6affbc6c7a8034f4213eb66c7fc3cb17764e0b98f208ce62acb24"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.ProvisionSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8733a30b305e9a179189aed72925be0eb1fb6220c6be4f78c3df1ce012b95b6e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-closed"
+  content_hash: "97d39bb258f715695533778d1c521721690034c48b98e0d4826b54657e412124"
+  source_hash: "0f58a70ffbcfd8aad6c9bcccc38026d8220ad4104f22159030281869561e68ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.Harness.BuildCommand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1a17df6cd29d7ed4450179c29b41f996cc71c421a62d03bea410708a37907abd"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-closed"
+  content_hash: "97d39bb258f715695533778d1c521721690034c48b98e0d4826b54657e412124"
+  source_hash: "0f58a70ffbcfd8aad6c9bcccc38026d8220ad4104f22159030281869561e68ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-closed"
+  content_hash: "97d39bb258f715695533778d1c521721690034c48b98e0d4826b54657e412124"
+  source_hash: "0f58a70ffbcfd8aad6c9bcccc38026d8220ad4104f22159030281869561e68ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestOracleManagedGitBinaryAdmissionAndClosedEnv"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "604c18b3a55a3dfd06808aa8d7aa2eaed9b5fd0be4ea3fed39aba8f53ba0dd49"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-home"
+  content_hash: "16404ead4b97c1909c4f71b4ef8b4984b7913c8160bb135a2d4db5616d76dcd2"
+  source_hash: "e6de635554f3dd5b3c319aabd4740826f53ac0f1c9442c4091793460bb4f39cc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.NewHarness"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "29e43ad903853d61f0664093ae3343b71b7705c9566d55365a1b7b823596f73d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-home"
+  content_hash: "16404ead4b97c1909c4f71b4ef8b4984b7913c8160bb135a2d4db5616d76dcd2"
+  source_hash: "e6de635554f3dd5b3c319aabd4740826f53ac0f1c9442c4091793460bb4f39cc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-locale"
+  content_hash: "d3aec8b8a3e384430a3bb16e4c7543a34c1735bc1a9cfa0fbb01cc67e15fed6e"
+  source_hash: "9aee223123d09deeba0508b4292ff70ba4600e55112f42af6a52914691312dca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.WithLocale"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "965b1e034049040b128d57e1b6297e8c5ef3bec36fb4c67050b88f4fc99fa56b"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-locale"
+  content_hash: "d3aec8b8a3e384430a3bb16e4c7543a34c1735bc1a9cfa0fbb01cc67e15fed6e"
+  source_hash: "9aee223123d09deeba0508b4292ff70ba4600e55112f42af6a52914691312dca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-identity"
+  content_hash: "7f09f40a5c1b4e09adcf39b7d3d1aacc42da245e471a646786f4c44b968a18e9"
+  source_hash: "d282dd17fdb025d608bf9e47f5cdf31754d3c2021e6d26447d52fb4b89605ceb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.WithIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "64c62ffeb2cb3661159a55b42df811ff256d98e7f4a83e3432f28376581e75cb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-identity"
+  content_hash: "7f09f40a5c1b4e09adcf39b7d3d1aacc42da245e471a646786f4c44b968a18e9"
+  source_hash: "d282dd17fdb025d608bf9e47f5cdf31754d3c2021e6d26447d52fb4b89605ceb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-clock"
+  content_hash: "fc5495921676ee6c58a786358c6d3a2578883bebf520c7a31e70575a692297cf"
+  source_hash: "a7fb386cb913c4d53c59d3c270acee0147af60e6ac88483061a63d5b0757a099"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.WithClockNow"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d927ba89f5b83efc5dc9b9ff2b09acdcf7c01b5db873597d97672b335e9e28c0"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-clock"
+  content_hash: "fc5495921676ee6c58a786358c6d3a2578883bebf520c7a31e70575a692297cf"
+  source_hash: "a7fb386cb913c4d53c59d3c270acee0147af60e6ac88483061a63d5b0757a099"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-accelerators"
+  content_hash: "ff76293234f88dce57ec9538bf69039198cea12038285b67d50aa86c324dd9ee"
+  source_hash: "b16339af2e2414bac8ba26bba3422fec76baf5d45f0d356c5fc113aa6e056767"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.WithConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f806361d944fdcbe3c1fa7a869d0bca3ebae97e2382089241e1f0a9b4a793569"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-accelerators"
+  content_hash: "ff76293234f88dce57ec9538bf69039198cea12038285b67d50aa86c324dd9ee"
+  source_hash: "b16339af2e2414bac8ba26bba3422fec76baf5d45f0d356c5fc113aa6e056767"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-noninteractive"
+  content_hash: "bf0d536bc8fcf1c348430ac57af914752526941a7eaf2b9ea6da8172e212b704"
+  source_hash: "6acf8cc2485b0132ef3a8a188064730f93bad077c8dc5be06bb6c280f0ad4081"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.NewHarness"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "29e43ad903853d61f0664093ae3343b71b7705c9566d55365a1b7b823596f73d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-noninteractive"
+  content_hash: "bf0d536bc8fcf1c348430ac57af914752526941a7eaf2b9ea6da8172e212b704"
+  source_hash: "6acf8cc2485b0132ef3a8a188064730f93bad077c8dc5be06bb6c280f0ad4081"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-no-network"
+  content_hash: "1a1e57260b1a7be488e5ed30a00b957444644c6c3b4679687638d45ae928e6d1"
+  source_hash: "1fdeac8979548f40b3d504cb838a72e8578f06325e72c620cb7a3a58999ac389"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.NewHarness"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "29e43ad903853d61f0664093ae3343b71b7705c9566d55365a1b7b823596f73d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-no-network"
+  content_hash: "1a1e57260b1a7be488e5ed30a00b957444644c6c3b4679687638d45ae928e6d1"
+  source_hash: "1fdeac8979548f40b3d504cb838a72e8578f06325e72c620cb7a3a58999ac389"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-hooks"
+  content_hash: "d45b7a338865812fd6ca57abfcb1d58b4d9ebd0da0d22657c74fa780cb6f16f6"
+  source_hash: "934b4f3ccccf66d185b74189235b51e282fe2e3ed80866e4e779220f9bf16dd8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.NewHarness"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "29e43ad903853d61f0664093ae3343b71b7705c9566d55365a1b7b823596f73d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-env-hooks"
+  content_hash: "d45b7a338865812fd6ca57abfcb1d58b4d9ebd0da0d22657c74fa780cb6f16f6"
+  source_hash: "934b4f3ccccf66d185b74189235b51e282fe2e3ed80866e4e779220f9bf16dd8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-outcomes"
+  content_hash: "198a8f938fb527e17925da1bf98f1051ee00d67670247e0ab1e215836ea37c4a"
+  source_hash: "8f2c3deb50be2caf18c2a88dbc5a9dbb28dc75e786bc2b9180f433df70b2078f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.RequireGit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5c739b55e8aca7c7c0d3156e48e0a494d0b7dbaa30a671764e8b290f229f1613"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-outcomes"
+  content_hash: "198a8f938fb527e17925da1bf98f1051ee00d67670247e0ab1e215836ea37c4a"
+  source_hash: "8f2c3deb50be2caf18c2a88dbc5a9dbb28dc75e786bc2b9180f433df70b2078f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestResolveAndCheckGitBinaryRefusalAndAdmission"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0354388dbccb04a369f2da1cd9f3da3808c42c6448863fb1856e5db1564175bb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-refused-reported"
+  content_hash: "db2081bb2e20059055d120be81dccdb7020b0e87f84568a3fbf025c7836a0a12"
+  source_hash: "ef1b8265f1ab09e4bd176e99d2a7c86bcf7d60f626421b287d01eded210f14eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.RefusedError.Error"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ecef4c33947072d4ef5a98d19832f8b109dfe85803efd5034534775e00113f92"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-refused-reported"
+  content_hash: "db2081bb2e20059055d120be81dccdb7020b0e87f84568a3fbf025c7836a0a12"
+  source_hash: "ef1b8265f1ab09e4bd176e99d2a7c86bcf7d60f626421b287d01eded210f14eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestResolveAndCheckGitBinaryRefusalAndAdmission"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0354388dbccb04a369f2da1cd9f3da3808c42c6448863fb1856e5db1564175bb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-provider-suite"
+  content_hash: "11631ef51325b82fa1f9b247a35f60498fcd1201c8e9b9a5d7df526b7d57cf09"
+  source_hash: "5c62593ebb2c7afb0cb5bc68fce93fd9812a7594bb609d5dca44c12757330e0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.RequireTool"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7ec2d1b64ac7683545c3c97848ad3ef349165c5267f013b88cbe738496a668f7"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-provider-suite"
+  content_hash: "11631ef51325b82fa1f9b247a35f60498fcd1201c8e9b9a5d7df526b7d57cf09"
+  source_hash: "5c62593ebb2c7afb0cb5bc68fce93fd9812a7594bb609d5dca44c12757330e0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestRequireToolAdmissionAndRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "58b603b66dda576aaf2063fa4c0b3b4326ed7935a12caf0f424505cc0ecdf3fb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestResolveAndCheckGitBinaryRefusalAndAdmission"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0354388dbccb04a369f2da1cd9f3da3808c42c6448863fb1856e5db1564175bb"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestProvisionGitReuseTamperRefusalAndConcurrency"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0480435cb096ffc2f7c21493890016e119a505e4803492b64426fcf882c0997"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestOracleManagedGitBinaryAdmissionAndClosedEnv"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "604c18b3a55a3dfd06808aa8d7aa2eaed9b5fd0be4ea3fed39aba8f53ba0dd49"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestExtractTarStreamConfinementAndPipeCancellation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a382018a5c46ddb546e9e1e8dd9b6a32579fd4d6340943aedf482c4f2efd9a6a"
+  clause_ordinal: 3
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestLoaderAndGlibcBannerParsing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c8f418a8f43b38ad8e565ecbb90b63635e1e8955078ea50eaefe06d682cdbf8"
+  clause_ordinal: 3
+}
+
+bindings {
+  requirement_id: "REQ-conformance-bootstrap"
+  content_hash: "0167d212166c9a35258a10e3f1520028b91e4a840a6778cfbf5187855741fe79"
+  source_hash: "78ecc3c589a3fff9c5f6e4ff0a6a6c8a89c316d2a05d8e47e9123a89bd0dbd3a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestProvisionLockCancellationAndNoFollow"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5e145a0968cb3d74f69ca06e2697e199d43b2c2e9dfc670ec8df225801c7728f"
+  clause_ordinal: 5
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.OpenObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b763d70add25ec17e0ac866d57ef255deda5bd24f97f28b3c419ae8fd7c98ad"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.InterceptedCapabilities"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8fbd45911935edfdfc61e9cda3409b377a725d8c01a1f012d76ae81e59c057eb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Walk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d40c3e4cfcce4d155240be143a111e93c75f3a9c5dc447619d750c08aa5a0c76"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.WalkObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e328ba5bb3c22cbb95c12c87abe1c7a65b2a117cab6df1bdbc620f0fb5bcbe58"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestCommitGraphWiringRawBypassTruncatedTimeAndAlternates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8dc5e5ecb67e3c467f617242088e074e2190f009aedf97d79d763fe79bcb5449"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestRepositoryReplacementsParentOverridesShallowAndEdgeInputs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f07e909db67470349d2bdb22eecb87505044023465ed88aa524f9318cac22e1f"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestAcceleratedObjectStoreEquivalenceProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3a652f3963accb7b57b7cd945c83925355f0862d64143b5a541d2b2f62e42c6"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-evidence"
+  content_hash: "185d95bea457138d7668f816af8e467d5c113a77f7eabb4399289b6f47c4ad8e"
+  source_hash: "1f63f1e2db78455691957237287ed6ad1b4a7c036820a1a83300bcdc42819134"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestOracleCommitGraphAndBitmapInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f4465898bca9e068f3e881430d8f2be52cba5bbeeca9bc9cb790f5aae2ba1c2d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-native-profile"
+  content_hash: "30168671ae80d732e97dac2a390a6a70d0d876532571a957587b59c65d00ad17"
+  source_hash: "d52a3a87a7adb836ea8347c2eb49d93d9ee2bc8217a42e07ba25085b1c176afe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TranslateObjectStoreOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "edb53e0c31828dac5c3d94f0358d585ece9d5afe3507dfe75c7bfc1a7dbdfe7b"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-native-profile"
+  content_hash: "30168671ae80d732e97dac2a390a6a70d0d876532571a957587b59c65d00ad17"
+  source_hash: "d52a3a87a7adb836ea8347c2eb49d93d9ee2bc8217a42e07ba25085b1c176afe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.OpenObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b763d70add25ec17e0ac866d57ef255deda5bd24f97f28b3c419ae8fd7c98ad"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-native-profile"
+  content_hash: "30168671ae80d732e97dac2a390a6a70d0d876532571a957587b59c65d00ad17"
+  source_hash: "d52a3a87a7adb836ea8347c2eb49d93d9ee2bc8217a42e07ba25085b1c176afe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestCommitGraphWiringRawBypassTruncatedTimeAndAlternates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8dc5e5ecb67e3c467f617242088e074e2190f009aedf97d79d763fe79bcb5449"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-native-profile"
+  content_hash: "30168671ae80d732e97dac2a390a6a70d0d876532571a957587b59c65d00ad17"
+  source_hash: "d52a3a87a7adb836ea8347c2eb49d93d9ee2bc8217a42e07ba25085b1c176afe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestOracleCommitGraphAndBitmapInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f4465898bca9e068f3e881430d8f2be52cba5bbeeca9bc9cb790f5aae2ba1c2d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-graph-native-profile"
+  content_hash: "30168671ae80d732e97dac2a390a6a70d0d876532571a957587b59c65d00ad17"
+  source_hash: "d52a3a87a7adb836ea8347c2eb49d93d9ee2bc8217a42e07ba25085b1c176afe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestOracleReplacementsAndAcceleratorStoreOptionsConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7adeeff0328ae38ddbcc61d25e15c803b1b6d8228f684beea97e066e8dbf0d17"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-profile"
+  content_hash: "f6c32d663699b4c148fdcacb77fc950d3e1c260ec5ab1ddd4366e3f97be07cd6"
+  source_hash: "b394337532bc38ecc80e35989380278fc646dc4d592d9f03b0a26dc23de5f53c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.DefaultGitPin"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bdea1d8cb81d0f01e3079d4172642b11c7a53d58a9472a58a1f31f1ae4e4cc3e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-profile"
+  content_hash: "f6c32d663699b4c148fdcacb77fc950d3e1c260ec5ab1ddd4366e3f97be07cd6"
+  source_hash: "b394337532bc38ecc80e35989380278fc646dc4d592d9f03b0a26dc23de5f53c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestOracleStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "f941aa02feae0633104bd4ebb7fcd220ce945ffee715acce694b10a5e58ff86f"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-profile-exact"
+  content_hash: "12d41f44f47b1b606478fc6def1d92e675bd623a09751f1b20ea991c2b0a685c"
+  source_hash: "3b9c689c6271b318ba1493789c356a48c2d726ea23a812eb7bcb1a2e1b8303bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-profile-exact"
+  content_hash: "12d41f44f47b1b606478fc6def1d92e675bd623a09751f1b20ea991c2b0a685c"
+  source_hash: "3b9c689c6271b318ba1493789c356a48c2d726ea23a812eb7bcb1a2e1b8303bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestOracleCommitGraphAndBitmapInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f4465898bca9e068f3e881430d8f2be52cba5bbeeca9bc9cb790f5aae2ba1c2d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-api-evidence"
+  content_hash: "aadc07641d6fcc1e3d29d335ed2bfa410c2f727e9dcf243f61d6474fb7308ece"
+  source_hash: "e7c33f2d0751d617fb6aaf46a63be737ddceacb2b36640e53643cf83ce7ae34e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPorcelainRemotesyncCloneAndRootStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "7a46b0cc8e95ce1c66609ef484af82430162ca9edd3cb3fb75750f2f234199c6"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-api-evidence"
+  content_hash: "aadc07641d6fcc1e3d29d335ed2bfa410c2f727e9dcf243f61d6474fb7308ece"
+  source_hash: "e7c33f2d0751d617fb6aaf46a63be737ddceacb2b36640e53643cf83ce7ae34e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remotesync.TestCustomInMemoryConfigStoreAndDirectRemoteSubstitution"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5b87be5e709b58232decb4769f0b640a84cd46be7991d92b9b9b7c5af34f25b3"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-syntax-independent"
+  content_hash: "1945f158ced14822286543ca3d1dd5039856cf1c0dd35170493b9a380f45f699"
+  source_hash: "92ce032b8f9908f135c200add30b6f38dc5aa3f311812f0ae945dfa6f3207aa8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/revparse.TestEvaluateAllProgrammaticConstructorsSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "15924107bcbc40a5b631634f35613612e7021849a8ee9e20e28edef3c3cb1cfb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-syntax-independent"
+  content_hash: "1945f158ced14822286543ca3d1dd5039856cf1c0dd35170493b9a380f45f699"
+  source_hash: "92ce032b8f9908f135c200add30b6f38dc5aa3f311812f0ae945dfa6f3207aa8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestCopySymmetricEndpointsValidationAndRelay"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "daa99ee356af32b10e7670a78295897e8a12b2f4eef139f68e358251e7e1ce15"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-direct-handoffs"
+  content_hash: "d250d9dfe64fdb5c1682dd1061ceaa5933caf1e4bd2dd116815c2a9a29fc219d"
+  source_hash: "79b530edbae3db904c486aa62edb1fb2abe41f738c4d9952b7b84d23b4eaa8d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/clone.TestPopulateInMemoryModesHeadSelectionRevisionFilterAndBundle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "69d1e20479f936aedd4fd01bfb85e17753bb26e818af95900c7691cb80c107f3"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-direct-handoffs"
+  content_hash: "d250d9dfe64fdb5c1682dd1061ceaa5933caf1e4bd2dd116815c2a9a29fc219d"
+  source_hash: "79b530edbae3db904c486aa62edb1fb2abe41f738c4d9952b7b84d23b4eaa8d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-adapter-boundary"
+  content_hash: "8dc479b06d69139793a99d9fff8543519d825386ebc544a3902a11bcc335761c"
+  source_hash: "381263db91ba92e17fda93a6d8e57f79946272b1ec80bb05142eb732e2c98435"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-adapter-boundary"
+  content_hash: "8dc479b06d69139793a99d9fff8543519d825386ebc544a3902a11bcc335761c"
+  source_hash: "381263db91ba92e17fda93a6d8e57f79946272b1ec80bb05142eb732e2c98435"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/clone.TestPopulateInMemoryModesHeadSelectionRevisionFilterAndBundle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "69d1e20479f936aedd4fd01bfb85e17753bb26e818af95900c7691cb80c107f3"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-transformation-evidence"
+  content_hash: "54c7ee34c6b862e1313b16f2f9723c4b9d1e44231dda856b84f7ad8c3e7f131d"
+  source_hash: "e794d91ec6983d43a0b8f2d299b6d5a4c039b0cceac4d6455769e6c74475ad39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/merge/text.TestAnalyzeAndRenderSeparationAndMarkerlessStatus"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5e2e1384aaeb4e786d20c39a6f42fcb80df3d058af9232499c41583fffe69b5d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-transformation-evidence"
+  content_hash: "54c7ee34c6b862e1313b16f2f9723c4b9d1e44231dda856b84f7ad8c3e7f131d"
+  source_hash: "e794d91ec6983d43a0b8f2d299b6d5a4c039b0cceac4d6455769e6c74475ad39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/merge.TestTreesPrecedenceZeroWritesAndPersistSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3aeb9bcb999b7e81c521fe50f9385f1a9473c6d2a09a9a9a33e256a0f36a8c37"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-transformation-evidence"
+  content_hash: "54c7ee34c6b862e1313b16f2f9723c4b9d1e44231dda856b84f7ad8c3e7f131d"
+  source_hash: "e794d91ec6983d43a0b8f2d299b6d5a4c039b0cceac4d6455769e6c74475ad39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/merge.TestSequencerModesSquashControlConflictResumeFinishAndHooks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f17e15d27c2dce8d3e1842f3fe793c6c3c2a923f03c9a0a489c5e8267a479d3"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-comparison-evidence"
+  content_hash: "96b218633b4175db9d9ec0bb163fc7555a3ce08746df3ef1032d7a43c9536364"
+  source_hash: "3243216feb638d546393a1c718b8dd93a377af7ce9b8432efba2fefca03b4e9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/diff.TestTreesNoncanonicalOrderSelectorsRelativeAndMaxDepth"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d350cb9d9c224ad5d99b3fc74a6936e68bc7b137aaf0b97299d928c3fa87f6c"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-comparison-evidence"
+  content_hash: "96b218633b4175db9d9ec0bb163fc7555a3ce08746df3ef1032d7a43c9536364"
+  source_hash: "3243216feb638d546393a1c718b8dd93a377af7ce9b8432efba2fefca03b4e9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/pathspec.TestSelectionPlacementPreVersusPost"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7b9916028ff473e6976c748398ceb6d50fcd9565ef17a33bebb60535e7fe3ea4"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-comparison-evidence"
+  content_hash: "96b218633b4175db9d9ec0bb163fc7555a3ce08746df3ef1032d7a43c9536364"
+  source_hash: "3243216feb638d546393a1c718b8dd93a377af7ce9b8432efba2fefca03b4e9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/diff/lines.TestOracleLineDiffMatrix"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "369a7694e06586b15d13995920792c1b0884382b0c8edf517679e1870dec6397"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-comparison-evidence"
+  content_hash: "96b218633b4175db9d9ec0bb163fc7555a3ce08746df3ef1032d7a43c9536364"
+  source_hash: "3243216feb638d546393a1c718b8dd93a377af7ce9b8432efba2fefca03b4e9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/diff/patch.TestPatchOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd0d5750f994a580e0822cacf842329dfc8c161a3e6cdf494795075545227b0f"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-raw-evidence"
+  content_hash: "81f3a1de981a66fbfcd1b5c0e718e26082447d8414bc9c42884055873103436f"
+  source_hash: "b05fde296e31dc9c37b928934d11d3256eab0af9f37f223c8b147073ad1261c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-raw-evidence"
+  content_hash: "81f3a1de981a66fbfcd1b5c0e718e26082447d8414bc9c42884055873103436f"
+  source_hash: "b05fde296e31dc9c37b928934d11d3256eab0af9f37f223c8b147073ad1261c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/reference/files.TestRawStoreAndStructuralIgnorePath"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cff41cacfdff6cd7a92f9f4503023d9a3fd03a9e6604590b0635523d41c6d5e5"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-library-host"
+  content_hash: "d09d59e9712287c16c21a46a58c488fabb3b98b4974590ded1f458b223175835"
+  source_hash: "b6b8944fb30217e04f87bbb9fccd493c5da786ae48fa790389c0c9950f2e58a7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.Harness.HomeDir"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "52ea0b8c9297900eb3974be320a70ce7785af2c0cd9531b9602a8d29059f2d9c"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-library-host"
+  content_hash: "d09d59e9712287c16c21a46a58c488fabb3b98b4974590ded1f458b223175835"
+  source_hash: "b6b8944fb30217e04f87bbb9fccd493c5da786ae48fa790389c0c9950f2e58a7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestOracleRulesIgnoreAndAttrSourceParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5b89c3a72f9be23dbe22fab3432da25e80c97116e51d4d6da1016e04bf394b51"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-deterministic"
+  content_hash: "f1efbc1556052ad6873b14f927ee72a6d073c6d4a10c80bad47e775ee859f317"
+  source_hash: "00f54b8e9ab1df823e0aea66db6962494a8873e225c8bbd68da17011a7c61275"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.DefaultStepIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05642aee29961751f68fe1b3c45e90435a1611156909bf287a96b66c2a6bf69d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-deterministic"
+  content_hash: "f1efbc1556052ad6873b14f927ee72a6d073c6d4a10c80bad47e775ee859f317"
+  source_hash: "00f54b8e9ab1df823e0aea66db6962494a8873e225c8bbd68da17011a7c61275"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-oracle-made"
+  content_hash: "0b84d64489263897be5d7435e9cd8c57f0c8cc846e32ca8d07afbe91e8a0b46f"
+  source_hash: "d62227b1e2105de1ef97fe9a7d7a3dde4a1b2e4498de7010083e4170d736a283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-oracle-made"
+  content_hash: "0b84d64489263897be5d7435e9cd8c57f0c8cc846e32ca8d07afbe91e8a0b46f"
+  source_hash: "d62227b1e2105de1ef97fe9a7d7a3dde4a1b2e4498de7010083e4170d736a283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-two-sided"
+  content_hash: "46fb3e572bcf6f705374852aac6e42c6e193ba0f6e73f1d53574265c6ee038c6"
+  source_hash: "82f0f08e55f7f4c3e2b763063fc6b69868de4de6ad235bd3d058ab5c3f6c584d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/refs.TestOracleBranchTagAndListReferencesParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "679267aa63d6ccfb127052ec678007974e484755ab651a9d0af96d57fed948fb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-two-sided"
+  content_hash: "46fb3e572bcf6f705374852aac6e42c6e193ba0f6e73f1d53574265c6ee038c6"
+  source_hash: "82f0f08e55f7f4c3e2b763063fc6b69868de4de6ad235bd3d058ab5c3f6c584d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/worktree.TestOracleWorktreePorcelainParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a23209788a51ee209837328ea68b17521f440d99fa4fc100a8a8862fab1c1c3"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-two-sided"
+  content_hash: "46fb3e572bcf6f705374852aac6e42c6e193ba0f6e73f1d53574265c6ee038c6"
+  source_hash: "82f0f08e55f7f4c3e2b763063fc6b69868de4de6ad235bd3d058ab5c3f6c584d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-cross"
+  content_hash: "9b34d45993dcc3b7e7994e32f2472e5c98ebfe0ac0d8806019088bdddc97ff99"
+  source_hash: "e30d02051f6cce3306810b61e4c117d8a50e8873066ac325a6522c2b6f00ea06"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackGitOracleInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "000703b7550b56c8cf7e3a5daa741f43a1b5ce7f54992c542e7add362f1e2d3e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-cross"
+  content_hash: "9b34d45993dcc3b7e7994e32f2472e5c98ebfe0ac0d8806019088bdddc97ff99"
+  source_hash: "e30d02051f6cce3306810b61e4c117d8a50e8873066ac325a6522c2b6f00ea06"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/reference/reftable.TestLiveGitReftableOracleInteropSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4d8a1d8d06096d75d009fbe093cdaf007ec31cac5b376a69a712fd89e4712ce"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-isolated"
+  content_hash: "580461bc0d1c493667dbdf4195f5ac25373710e000df0965c1d4e5387d998df6"
+  source_hash: "c3fadea417d68837f195a387ff43d8eb1aa1b8214d2c178c7f9422d1f4331b9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.NewHarness"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "29e43ad903853d61f0664093ae3343b71b7705c9566d55365a1b7b823596f73d"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-isolated"
+  content_hash: "580461bc0d1c493667dbdf4195f5ac25373710e000df0965c1d4e5387d998df6"
+  source_hash: "c3fadea417d68837f195a387ff43d8eb1aa1b8214d2c178c7f9422d1f4331b9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestClosedOracleEnvironmentInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75386bb074a6c6cbec0a7411570264cf31f9afb5ce34bb5992bcde12d22b0623"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-layouts"
+  content_hash: "e46042da8ca2d8701b497a76ba45bdf5bbbf564b034d7157a03beceb888d50e9"
+  source_hash: "38d666770f4e4d4e3fab80d1fd1b3e8a147baff1d2ff3b7c8b44c595272ee835"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/reference/files.TestGitFilesBackendOracleInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "11c1949465fb84bc4693907af09921f00ec0989c2da6a8887ae4c71890e89315"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-layouts"
+  content_hash: "e46042da8ca2d8701b497a76ba45bdf5bbbf564b034d7157a03beceb888d50e9"
+  source_hash: "38d666770f4e4d4e3fab80d1fd1b3e8a147baff1d2ff3b7c8b44c595272ee835"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/reference/reftable.TestLiveGitReftableOracleInteropSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4d8a1d8d06096d75d009fbe093cdaf007ec31cac5b376a69a712fd89e4712ce"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-fixture-layouts"
+  content_hash: "e46042da8ca2d8701b497a76ba45bdf5bbbf564b034d7157a03beceb888d50e9"
+  source_hash: "38d666770f4e4d4e3fab80d1fd1b3e8a147baff1d2ff3b7c8b44c595272ee835"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/revparse.TestOracleRevParseConformanceSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "820ce0cf60954fb75d439ec90a43fcbd786b47cd8eca2219ca5178089a739759"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-bytes"
+  content_hash: "1959572a7618bd846ef690d0012302faebdb2079bdfd2fdcdef824530d84ff7f"
+  source_hash: "9d170009dd1752e38692e005aea1cfa3510cb3ec95d3550eb512604fe26b5671"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-bytes"
+  content_hash: "1959572a7618bd846ef690d0012302faebdb2079bdfd2fdcdef824530d84ff7f"
+  source_hash: "9d170009dd1752e38692e005aea1cfa3510cb3ec95d3550eb512604fe26b5671"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/archive.TestOracleArchiveDefaultRulesAndWorktreeAttributesByteParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2f93248fe7c2a3be253ea5386fce6d0a2c0e618c29f61d9c5faa1da0db551da7"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-data"
+  content_hash: "4a4a3298b762adafcb6ad9c525ba5c054b709fc81928864d230f14eb96f879c1"
+  source_hash: "a3919a93952161c9e84745227f8eb1683f87d47d88426a8d76666665ac5fc8ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/patchmail.TestOracleFormatPatchInlineMIMEAndBaseInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ceb41229f1647c995701e7a9f1ba3a01da58e6494ec6bf0507fc1e1ed21c9896"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-data"
+  content_hash: "4a4a3298b762adafcb6ad9c525ba5c054b709fc81928864d230f14eb96f879c1"
+  source_hash: "a3919a93952161c9e84745227f8eb1683f87d47d88426a8d76666665ac5fc8ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/refs.TestOracleBranchTagAndListReferencesParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "679267aa63d6ccfb127052ec678007974e484755ab651a9d0af96d57fed948fb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-data"
+  content_hash: "4a4a3298b762adafcb6ad9c525ba5c054b709fc81928864d230f14eb96f879c1"
+  source_hash: "a3919a93952161c9e84745227f8eb1683f87d47d88426a8d76666665ac5fc8ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-sets"
+  content_hash: "c1b368b03ae1be2003e6c9f41522fa6536907c4971655c13582acb23dda5d901"
+  source_hash: "7e93308262330c1787889380e1bb8e02c93beebefd9ca8f79a055f88d34782d5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-qualified"
+  content_hash: "d80f461dcc55981dc00f6664313ef447a3c269b3e3256eaa108c898055053148"
+  source_hash: "94b0e3c556c631423d922f1e9aa93a842da98f3dfeb50b22f634799f7e715d77"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestOracleNativeGitFetchHeadAndConfigLFSInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5d8d28f2dddebaf98b8c69600e5a13b2b3fb9334c5fbbf5912259c7c76d45241"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-qualified"
+  content_hash: "d80f461dcc55981dc00f6664313ef447a3c269b3e3256eaa108c898055053148"
+  source_hash: "94b0e3c556c631423d922f1e9aa93a842da98f3dfeb50b22f634799f7e715d77"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-exit"
+  content_hash: "7ea020538766cf4f94c77b1231bfd64f4b64dcdd64a58141fa8260a3c785bd2f"
+  source_hash: "aa282737f8797bfb180f1b38c89f808c43d51d10b3c26c1db2020ce897e98708"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/commitgraph.TestOracleCommitGraphDivergencesTruncatedTimeAndPrunedMembership"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8aeffd7dff9a94e082d62a3dc03a4ad889ebe54a86704b5d655d144a4eccae34"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-compare-exit"
+  content_hash: "7ea020538766cf4f94c77b1231bfd64f4b64dcdd64a58141fa8260a3c785bd2f"
+  source_hash: "aa282737f8797bfb180f1b38c89f808c43d51d10b3c26c1db2020ce897e98708"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-nonwire-heuristics"
+  content_hash: "418d860e0541b0802a178b170f3c426e65ff7ae14d8f99305873ea29c57313b6"
+  source_hash: "5cddb4b259becb2cb7a211d9ee616fe6a2067ff9ccbf987d2d32ec1e2adb445b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackGitOracleInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "000703b7550b56c8cf7e3a5daa741f43a1b5ce7f54992c542e7add362f1e2d3e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-divergence-two-halves"
+  content_hash: "ee479dcc2fc9bff7b30bbd6d1a96fa75c50e4763285d3affa8f151b079562f38"
+  source_hash: "7c93dfc4c670c268166f9d8f37631f252bfd45b85ccf1e3c94b90ecffc5ed433"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/commitgraph.TestOracleCommitGraphDivergencesTruncatedTimeAndPrunedMembership"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8aeffd7dff9a94e082d62a3dc03a4ad889ebe54a86704b5d655d144a4eccae34"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-divergence-fails-both-ways"
+  content_hash: "2a089179b9ec41e343105a4b5119689297ec1613a404dfdf4acde2a49a447256"
+  source_hash: "955638468e485334626608a560fd762d28e317f63add24faa3ea5c5c7a7d046d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/commitgraph.TestOracleCommitGraphDivergencesTruncatedTimeAndPrunedMembership"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8aeffd7dff9a94e082d62a3dc03a4ad889ebe54a86704b5d655d144a4eccae34"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-divergence-named"
+  content_hash: "9a902b88ea559e9482d27fba2239419431fb4bc4388230810c0ee4395d0d811f"
+  source_hash: "64bdec351e597fe6c6706a994b42f456f8c0ef1314e7aa474594f00e2900876f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestOracleStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "f941aa02feae0633104bd4ebb7fcd220ce945ffee715acce694b10a5e58ff86f"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-divergence-named"
+  content_hash: "9a902b88ea559e9482d27fba2239419431fb4bc4388230810c0ee4395d0d811f"
+  source_hash: "64bdec351e597fe6c6706a994b42f456f8c0ef1314e7aa474594f00e2900876f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/commitgraph.TestOracleCommitGraphDivergencesTruncatedTimeAndPrunedMembership"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8aeffd7dff9a94e082d62a3dc03a4ad889ebe54a86704b5d655d144a4eccae34"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-tested-marked"
+  content_hash: "28a0ff4c48aaa21889421ecbc6ec9f3b915e875cf988a93ed2f87677551cceee"
+  source_hash: "567f6a43e6bf923114781d8611c64bd36826899621620a1ad023626a17786da8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestOracleAndTestBoundaryHygiene"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "781d478e1d8f06678b5597484d27a9b93b8bc2e9c9d869f9679d423aee821105"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-build-capabilities"
+  content_hash: "1e1006268eaf09547c8ea54e7ce4707f18a4c8c463f1d3a2b89598f789ca2873"
+  source_hash: "898a815de36c7032f00c5ce3b1f61cf8d7d2f35f3db9520eb7c9f388d1c37a6a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.DefaultGitPin"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bdea1d8cb81d0f01e3079d4172642b11c7a53d58a9472a58a1f31f1ae4e4cc3e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-build-capabilities"
+  content_hash: "1e1006268eaf09547c8ea54e7ce4707f18a4c8c463f1d3a2b89598f789ca2873"
+  source_hash: "898a815de36c7032f00c5ce3b1f61cf8d7d2f35f3db9520eb7c9f388d1c37a6a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.CheckGitBinary"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f423c3317ef1dddaacb9e1e16f02e33fb422c1b5fc957d93cf1fc01e90d5e7bc"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-build-capabilities"
+  content_hash: "1e1006268eaf09547c8ea54e7ce4707f18a4c8c463f1d3a2b89598f789ca2873"
+  source_hash: "898a815de36c7032f00c5ce3b1f61cf8d7d2f35f3db9520eb7c9f388d1c37a6a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestOracleStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "f941aa02feae0633104bd4ebb7fcd220ce945ffee715acce694b10a5e58ff86f"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-build-outside"
+  content_hash: "2c1471ab71ab308259efa6065953b5e136246711fdc1c8d2210402e62987f342"
+  source_hash: "01b5b1439d1676d4f8b5433b72a50b4fe0413385a3d5a3d434f485bcfab88fa2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.DefaultGitPin"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bdea1d8cb81d0f01e3079d4172642b11c7a53d58a9472a58a1f31f1ae4e4cc3e"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-build-outside"
+  content_hash: "2c1471ab71ab308259efa6065953b5e136246711fdc1c8d2210402e62987f342"
+  source_hash: "01b5b1439d1676d4f8b5433b72a50b4fe0413385a3d5a3d434f485bcfab88fa2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/testoracle.TestResolveAndCheckGitBinaryRefusalAndAdmission"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0354388dbccb04a369f2da1cd9f3da3808c42c6448863fb1856e5db1564175bb"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-wrapper-scope"
+  content_hash: "3004e698359575661c0b2f982ce475a7805163081f38b3336f77e2df301dd8f8"
+  source_hash: "0e4f6895c5c3b8a792348cf3989f85a4fa1d58fc38fea2aa187a0187887df181"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPorcelainRemotesyncCloneAndRootStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "7a46b0cc8e95ce1c66609ef484af82430162ca9edd3cb3fb75750f2f234199c6"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-performance-surface"
+  content_hash: "2116ca1627aa7521f97c3f2586107da67fb5a4b7858ce59c5e55b769ae361001"
+  source_hash: "2f1a1fdf97cdcf835a30a51edaf18c0da5e95b3e0bc19fbb724f722282c99886"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPerformanceHarnessAndBenchmarkSurfaceProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "6ced8d7bf759daa48c5dc136708a96b0fcd3662efd4a059b9255a23898363b0c"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-performance-workload"
+  content_hash: "43df9e7ffd1af1652b32a9634e56efd22f90bae21b181014cd11a57e269a5aee"
+  source_hash: "044030621dfa640bb67d22e462d8e2d4380a39d6d3c4212b2f8e34c370a1b33b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBenchmarkWorkloadHygieneInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b1e0f0876890015ba2586423186d65d6cc37a75aa31bc0663a7fdaf7f640e542"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-performance-harness"
+  content_hash: "a0a5e58ca1764dcd2dfaaa905d6b38bd8511cf5168e73f6aa224bfbafa1a016b"
+  source_hash: "c0de509b6e1546f2e6d7c9e521f97b5dbf56ad7540607c347acd3de5838f8bdb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPerformanceHarnessAndBenchmarkSurfaceProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "6ced8d7bf759daa48c5dc136708a96b0fcd3662efd4a059b9255a23898363b0c"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-performance-resources"
+  content_hash: "d7244beb55d19238e11dd5b84c8553e477934634c11c74b7c94383ce607d86c4"
+  source_hash: "74b7139ccecf9a713cd275cd393180d16633e7912048e9a7fe688a7a747f8f93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pcre-composition"
+  content_hash: "82ed7b5d913da40e9461e374bcff1033e470ad8ffcfaef3305385a999cd8601b"
+  source_hash: "4a8b7aa617141881385dd3f4d270e6f3d80e38240a4da9cc8d7cd8105769124b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-conformance-pcre-composition"
+  content_hash: "82ed7b5d913da40e9461e374bcff1033e470ad8ffcfaef3305385a999cd8601b"
+  source_hash: "4a8b7aa617141881385dd3f4d270e6f3d80e38240a4da9cc8d7cd8105769124b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndEREAgainstPinnedGitOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4772b777445243e65d7dc81aa2edd8fcf930e011ef6c9cb426cf1f781d043a76"
+}

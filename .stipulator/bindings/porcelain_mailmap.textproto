@@ -1,0 +1,1582 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Entry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6bb7fcf2ee9b9fb4faac6cae8e67df309b2af54e8187a4ffba08ce16ebe739e8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Identity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70abc72147e82110526297197aabd5068d993c695c2eec266f9e9c64ed9ba8c6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Source"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "281491af45c9053b88c8f97c0826a92e12de8506ac907dea354e1b241b0d7ebd"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilContextPanicsAndAdapterNilGuards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b3110469a8f27c9f898b915ada97c36219281deb1d5bb699e012ba2b67232b63"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestAssembleMultiSourceRapidEquivalence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1c74bee4642da06cd0ebedaf91ed23b18b5d3288c5873cd2b1505ffe8aa29c7e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilMailmapEmptyMailmapAndMapperFunc"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e396fe61484efe165f625341d80400d89c71c57dd6a853304789df2eaf1def9c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-inputs"
+  content_hash: "53d0e0537ade165613b5781034de7748c0b298acb1cf3ccc51f08bbf7128abf0"
+  source_hash: "71bdbf873dbb9666a2f4a3ad48a5f00bd48ef35556f537382b92f2e326956362"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestSubmoduleAndMailmapRulesStructuralContracts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "282fb0a16cdbe073f4eb954c40af12a2c19fd2abe4c2f6e51b825548c355cf92"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.BytesSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6a9396d8bb563b9ea30c8e29b2e2f88aaf4cddc45ed5b5977d31827a17b60de"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.NewFromEntries"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b6ae1f2eb398be2616146fe0bf146efcdfa60023a6796f01fefe86b9cc8f5973"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.Entries"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "79a9f283d369fa1c2ed2e7ea8416e4f6a7e5ed3cbbd8977367fe1a6087b1211c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilMailmapEmptyMailmapAndMapperFunc"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e396fe61484efe165f625341d80400d89c71c57dd6a853304789df2eaf1def9c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapEntryImmutabilityAndOriginalObjectPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "165b2e56c8c1add88c101a52fc2ccf8296c26ce101c16590414c5c7fbd0216c6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-stable"
+  content_hash: "cef43a474d46e352da72e25a8713edf3b8d1c2843b082bce677463a1c1a109bc"
+  source_hash: "3e9cb23d985c5c91023a92ad167ba939e704932646c5c4147d30121cc521c214"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-no-write"
+  content_hash: "84edc67f4ba938e0e828f41aedfde5ef0386196aa4311f976c480c7254927da4"
+  source_hash: "95cac3f8f7545a9aff7f1b986ece9e6d74397b8cc0e92779050c1245081a05f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.WorktreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b7f13d8500e338095b17c62566248a01fd669bdf7c96585e9b4501a7767544c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-no-write"
+  content_hash: "84edc67f4ba938e0e828f41aedfde5ef0386196aa4311f976c480c7254927da4"
+  source_hash: "95cac3f8f7545a9aff7f1b986ece9e6d74397b8cc0e92779050c1245081a05f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-no-write"
+  content_hash: "84edc67f4ba938e0e828f41aedfde5ef0386196aa4311f976c480c7254927da4"
+  source_hash: "95cac3f8f7545a9aff7f1b986ece9e6d74397b8cc0e92779050c1245081a05f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-no-write"
+  content_hash: "84edc67f4ba938e0e828f41aedfde5ef0386196aa4311f976c480c7254927da4"
+  source_hash: "95cac3f8f7545a9aff7f1b986ece9e6d74397b8cc0e92779050c1245081a05f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-no-write"
+  content_hash: "84edc67f4ba938e0e828f41aedfde5ef0386196aa4311f976c480c7254927da4"
+  source_hash: "95cac3f8f7545a9aff7f1b986ece9e6d74397b8cc0e92779050c1245081a05f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestWorktreeFinalSymlinkSkippedAndExternalFileUsesSuppliedReader"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2a04c032717b268956b855433bc6766ded9c88899f9eb5162850a498a33589bd"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-no-write"
+  content_hash: "84edc67f4ba938e0e828f41aedfde5ef0386196aa4311f976c480c7254927da4"
+  source_hash: "95cac3f8f7545a9aff7f1b986ece9e6d74397b8cc0e92779050c1245081a05f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapEntryImmutabilityAndOriginalObjectPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "165b2e56c8c1add88c101a52fc2ccf8296c26ce101c16590414c5c7fbd0216c6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-original"
+  content_hash: "cb19bea523c4cb06481a74b81f4e97259efcc9239ff3325a5e6ca2cb082aa378"
+  source_hash: "a3b95b82197fa92d9cdcf3602fa7ebafcf9f648098a8dc04a48720920fa01ef7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Identity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70abc72147e82110526297197aabd5068d993c695c2eec266f9e9c64ed9ba8c6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-original"
+  content_hash: "cb19bea523c4cb06481a74b81f4e97259efcc9239ff3325a5e6ca2cb082aa378"
+  source_hash: "a3b95b82197fa92d9cdcf3602fa7ebafcf9f648098a8dc04a48720920fa01ef7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-original"
+  content_hash: "cb19bea523c4cb06481a74b81f4e97259efcc9239ff3325a5e6ca2cb082aa378"
+  source_hash: "a3b95b82197fa92d9cdcf3602fa7ebafcf9f648098a8dc04a48720920fa01ef7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapObjectIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d4ab5c2ee1bc907e406ecb449837d309192c51b3f2f31158ab0a0489603f1fe3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-original"
+  content_hash: "cb19bea523c4cb06481a74b81f4e97259efcc9239ff3325a5e6ca2cb082aa378"
+  source_hash: "a3b95b82197fa92d9cdcf3602fa7ebafcf9f648098a8dc04a48720920fa01ef7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilMailmapEmptyMailmapAndMapperFunc"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e396fe61484efe165f625341d80400d89c71c57dd6a853304789df2eaf1def9c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-original"
+  content_hash: "cb19bea523c4cb06481a74b81f4e97259efcc9239ff3325a5e6ca2cb082aa378"
+  source_hash: "a3b95b82197fa92d9cdcf3602fa7ebafcf9f648098a8dc04a48720920fa01ef7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapEntryImmutabilityAndOriginalObjectPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "165b2e56c8c1add88c101a52fc2ccf8296c26ce101c16590414c5c7fbd0216c6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.CompatibilityOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ec2850ef72a8a1d789011243f6d7d7157ca82f5d6ace5586c48e1b5cc9ef76d2"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.AssembleCompatibility"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6d397f7d643bb4f74ee1baede1c3683af24b5c8b0aa717d2d8085fd9b29e6c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestAssembleMultiSourceRapidEquivalence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1c74bee4642da06cd0ebedaf91ed23b18b5d3288c5873cd2b1505ffe8aa29c7e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-bare"
+  content_hash: "793a6a21990280aec27e9a6d5993907c7c08c08a1f7671bf11c65b8f2423e7a9"
+  source_hash: "d10b7fcdbccbc8ab16602a0b44c2e7fe785d3e3b85925e9c37d95aa899771c59"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.CompatibilityOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ec2850ef72a8a1d789011243f6d7d7157ca82f5d6ace5586c48e1b5cc9ef76d2"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-bare"
+  content_hash: "793a6a21990280aec27e9a6d5993907c7c08c08a1f7671bf11c65b8f2423e7a9"
+  source_hash: "d10b7fcdbccbc8ab16602a0b44c2e7fe785d3e3b85925e9c37d95aa899771c59"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.AssembleCompatibility"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6d397f7d643bb4f74ee1baede1c3683af24b5c8b0aa717d2d8085fd9b29e6c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-bare"
+  content_hash: "793a6a21990280aec27e9a6d5993907c7c08c08a1f7671bf11c65b8f2423e7a9"
+  source_hash: "d10b7fcdbccbc8ab16602a0b44c2e7fe785d3e3b85925e9c37d95aa899771c59"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-bare"
+  content_hash: "793a6a21990280aec27e9a6d5993907c7c08c08a1f7671bf11c65b8f2423e7a9"
+  source_hash: "d10b7fcdbccbc8ab16602a0b44c2e7fe785d3e3b85925e9c37d95aa899771c59"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-explicit-tree"
+  content_hash: "7ded879dd9fc14ff5966795b8b06e6e238b6dcb0033a9c211b4ea909d816d2a2"
+  source_hash: "8e78626db305e916f44c855ce81a311155f3d73cbc3560f860c8f933e127776e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "628eb7ca60f7266d9fd4685fdeb0149e19c5e9a78ddee0ee49bf2ecc7796bf6d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-explicit-tree"
+  content_hash: "7ded879dd9fc14ff5966795b8b06e6e238b6dcb0033a9c211b4ea909d816d2a2"
+  source_hash: "8e78626db305e916f44c855ce81a311155f3d73cbc3560f860c8f933e127776e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.AssembleCompatibility"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6d397f7d643bb4f74ee1baede1c3683af24b5c8b0aa717d2d8085fd9b29e6c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-explicit-tree"
+  content_hash: "7ded879dd9fc14ff5966795b8b06e6e238b6dcb0033a9c211b4ea909d816d2a2"
+  source_hash: "8e78626db305e916f44c855ce81a311155f3d73cbc3560f860c8f933e127776e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.WorktreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b7f13d8500e338095b17c62566248a01fd669bdf7c96585e9b4501a7767544c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "628eb7ca60f7266d9fd4685fdeb0149e19c5e9a78ddee0ee49bf2ecc7796bf6d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.BlobSpecSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31820d977b78c870d1d5129dd3a0424c6ddd0bfcab8f68ca0c723a6ea54675fd"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ExternalFileSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "325ec0f5cea11bfa80f80c0550c970372593d91a592491b1f58647687a3f4fa7"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestWorktreeFinalSymlinkSkippedAndExternalFileUsesSuppliedReader"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2a04c032717b268956b855433bc6766ded9c88899f9eb5162850a498a33589bd"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-absent"
+  content_hash: "fab10fa1bf8acdec95084470cbc322109d2997274bee5645ca7ab3ae9308bc86"
+  source_hash: "3cc6fb0250d7fe44d9dd137ff3a821d53456d7a3b9b4a78aae5b99bfcc93626a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-failure"
+  content_hash: "4ae99d685e987802119b5a06e92e13db195e53c8f2545c905da70d8cb9f9f11f"
+  source_hash: "718ba112005ca3b543f87ad2e8a55766079c5b4cb9c213b4f8303fc287b2d325"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.SourceError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "60cf73055aef9dd0ced918dcd9773f9baed041262e3fcc6df569ac469473b091"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-failure"
+  content_hash: "4ae99d685e987802119b5a06e92e13db195e53c8f2545c905da70d8cb9f9f11f"
+  source_hash: "718ba112005ca3b543f87ad2e8a55766079c5b4cb9c213b4f8303fc287b2d325"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-failure"
+  content_hash: "4ae99d685e987802119b5a06e92e13db195e53c8f2545c905da70d8cb9f9f11f"
+  source_hash: "718ba112005ca3b543f87ad2e8a55766079c5b4cb9c213b4f8303fc287b2d325"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceFailuresAndNonBlobObjectErrorsRetainOriginAndErrorData"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "666402cd2ac753b45d5f2fb417e826df00494b3fe5f704ae5c281c30d29b7f5f"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-type"
+  content_hash: "cf1fba12338f540359659a518efb1240acc79d53b24d5b6e64a79488a8a98c37"
+  source_hash: "8006783e7c345346d14f8b6c00a2aa57411c00c79592774d854a2c3e699cabe8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "628eb7ca60f7266d9fd4685fdeb0149e19c5e9a78ddee0ee49bf2ecc7796bf6d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-type"
+  content_hash: "cf1fba12338f540359659a518efb1240acc79d53b24d5b6e64a79488a8a98c37"
+  source_hash: "8006783e7c345346d14f8b6c00a2aa57411c00c79592774d854a2c3e699cabe8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ObjectSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9a857a2e6a747c9f6583b8aac2ee1b6998efd43f498926663b24a900adc43b91"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-type"
+  content_hash: "cf1fba12338f540359659a518efb1240acc79d53b24d5b6e64a79488a8a98c37"
+  source_hash: "8006783e7c345346d14f8b6c00a2aa57411c00c79592774d854a2c3e699cabe8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.BlobSpecSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31820d977b78c870d1d5129dd3a0424c6ddd0bfcab8f68ca0c723a6ea54675fd"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-type"
+  content_hash: "cf1fba12338f540359659a518efb1240acc79d53b24d5b6e64a79488a8a98c37"
+  source_hash: "8006783e7c345346d14f8b6c00a2aa57411c00c79592774d854a2c3e699cabe8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceFailuresAndNonBlobObjectErrorsRetainOriginAndErrorData"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "666402cd2ac753b45d5f2fb417e826df00494b3fe5f704ae5c281c30d29b7f5f"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-source-type"
+  content_hash: "cf1fba12338f540359659a518efb1240acc79d53b24d5b6e64a79488a8a98c37"
+  source_hash: "8006783e7c345346d14f8b6c00a2aa57411c00c79592774d854a2c3e699cabe8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-links"
+  content_hash: "b76fa849d26d71386e1841109a948e2a5741c10fe2bca67c8b436033cae96a94"
+  source_hash: "5bfc62430feb011942d5bebd09b7fbd690dac44760973c7acece29d1c54fd491"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.WorktreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b7f13d8500e338095b17c62566248a01fd669bdf7c96585e9b4501a7767544c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-links"
+  content_hash: "b76fa849d26d71386e1841109a948e2a5741c10fe2bca67c8b436033cae96a94"
+  source_hash: "5bfc62430feb011942d5bebd09b7fbd690dac44760973c7acece29d1c54fd491"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TreeSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "628eb7ca60f7266d9fd4685fdeb0149e19c5e9a78ddee0ee49bf2ecc7796bf6d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-links"
+  content_hash: "b76fa849d26d71386e1841109a948e2a5741c10fe2bca67c8b436033cae96a94"
+  source_hash: "5bfc62430feb011942d5bebd09b7fbd690dac44760973c7acece29d1c54fd491"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ExternalFileSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "325ec0f5cea11bfa80f80c0550c970372593d91a592491b1f58647687a3f4fa7"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-links"
+  content_hash: "b76fa849d26d71386e1841109a948e2a5741c10fe2bca67c8b436033cae96a94"
+  source_hash: "5bfc62430feb011942d5bebd09b7fbd690dac44760973c7acece29d1c54fd491"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestWorktreeFinalSymlinkSkippedAndExternalFileUsesSuppliedReader"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2a04c032717b268956b855433bc6766ded9c88899f9eb5162850a498a33589bd"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-links"
+  content_hash: "b76fa849d26d71386e1841109a948e2a5741c10fe2bca67c8b436033cae96a94"
+  source_hash: "5bfc62430feb011942d5bebd09b7fbd690dac44760973c7acece29d1c54fd491"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-file-lines"
+  content_hash: "e244ce8c9d29b9d52bcda16a750b92929610d6bf09af7b8771f2ffceecdd9422"
+  source_hash: "44913611434f25b86a2789ddbef08c0e5ef6aa9cb6304b37ae3bb5af5623344a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-file-lines"
+  content_hash: "e244ce8c9d29b9d52bcda16a750b92929610d6bf09af7b8771f2ffceecdd9422"
+  source_hash: "44913611434f25b86a2789ddbef08c0e5ef6aa9cb6304b37ae3bb5af5623344a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-file-lines"
+  content_hash: "e244ce8c9d29b9d52bcda16a750b92929610d6bf09af7b8771f2ffceecdd9422"
+  source_hash: "44913611434f25b86a2789ddbef08c0e5ef6aa9cb6304b37ae3bb5af5623344a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnifiedLongLinesNULAndBOM"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2020639ebe2f2989115db75c40b832e4799300c941dbe8f89ca17f62ce6899da"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-file-lines"
+  content_hash: "e244ce8c9d29b9d52bcda16a750b92929610d6bf09af7b8771f2ffceecdd9422"
+  source_hash: "44913611434f25b86a2789ddbef08c0e5ef6aa9cb6304b37ae3bb5af5623344a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-blob-lines"
+  content_hash: "0aed6d72e2b2e89948c98952fce0db10895ce5204f2cf6bba1a7c81e71b1bbcb"
+  source_hash: "59c830e56fb38f17875efb54bcdb94220bccf589cf41aef874c6d7c2c26a93d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-blob-lines"
+  content_hash: "0aed6d72e2b2e89948c98952fce0db10895ce5204f2cf6bba1a7c81e71b1bbcb"
+  source_hash: "59c830e56fb38f17875efb54bcdb94220bccf589cf41aef874c6d7c2c26a93d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-blob-lines"
+  content_hash: "0aed6d72e2b2e89948c98952fce0db10895ce5204f2cf6bba1a7c81e71b1bbcb"
+  source_hash: "59c830e56fb38f17875efb54bcdb94220bccf589cf41aef874c6d7c2c26a93d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnifiedLongLinesNULAndBOM"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2020639ebe2f2989115db75c40b832e4799300c941dbe8f89ca17f62ce6899da"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-blob-lines"
+  content_hash: "0aed6d72e2b2e89948c98952fce0db10895ce5204f2cf6bba1a7c81e71b1bbcb"
+  source_hash: "59c830e56fb38f17875efb54bcdb94220bccf589cf41aef874c6d7c2c26a93d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-value-lines"
+  content_hash: "27c16e23217d6534f2f4ff77bbc528e0bf88de5e54a0e7bb4b029ce97012f61a"
+  source_hash: "edc7761d7cca38bf9500b0d22ce3c786f83b13d0a9176e857d6c0a0f1384af25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-value-lines"
+  content_hash: "27c16e23217d6534f2f4ff77bbc528e0bf88de5e54a0e7bb4b029ce97012f61a"
+  source_hash: "edc7761d7cca38bf9500b0d22ce3c786f83b13d0a9176e857d6c0a0f1384af25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.BytesSource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6a9396d8bb563b9ea30c8e29b2e2f88aaf4cddc45ed5b5977d31827a17b60de"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-value-lines"
+  content_hash: "27c16e23217d6534f2f4ff77bbc528e0bf88de5e54a0e7bb4b029ce97012f61a"
+  source_hash: "edc7761d7cca38bf9500b0d22ce3c786f83b13d0a9176e857d6c0a0f1384af25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnifiedLongLinesNULAndBOM"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2020639ebe2f2989115db75c40b832e4799300c941dbe8f89ca17f62ce6899da"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-value-lines"
+  content_hash: "27c16e23217d6534f2f4ff77bbc528e0bf88de5e54a0e7bb4b029ce97012f61a"
+  source_hash: "edc7761d7cca38bf9500b0d22ce3c786f83b13d0a9176e857d6c0a0f1384af25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-comment"
+  content_hash: "7cc602780ce0fb2e6bb0dd150bc49d29de3b11fea9f0b4c2600c3ab5ed72a611"
+  source_hash: "fc4705cc5cafb6e159cd7967f167a5a96f41e256b381362c79c718ee2c6df468"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-comment"
+  content_hash: "7cc602780ce0fb2e6bb0dd150bc49d29de3b11fea9f0b4c2600c3ab5ed72a611"
+  source_hash: "fc4705cc5cafb6e159cd7967f167a5a96f41e256b381362c79c718ee2c6df468"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-comment"
+  content_hash: "7cc602780ce0fb2e6bb0dd150bc49d29de3b11fea9f0b4c2600c3ab5ed72a611"
+  source_hash: "fc4705cc5cafb6e159cd7967f167a5a96f41e256b381362c79c718ee2c6df468"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnitFormsCommentsPairsAndFallbacks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "91e7eb37f133de5d729a10a49c153eadcb2df56ab03c8cc3dd9e39c43ec945f6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-comment"
+  content_hash: "7cc602780ce0fb2e6bb0dd150bc49d29de3b11fea9f0b4c2600c3ab5ed72a611"
+  source_hash: "fc4705cc5cafb6e159cd7967f167a5a96f41e256b381362c79c718ee2c6df468"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnifiedLongLinesNULAndBOM"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2020639ebe2f2989115db75c40b832e4799300c941dbe8f89ca17f62ce6899da"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-comment"
+  content_hash: "7cc602780ce0fb2e6bb0dd150bc49d29de3b11fea9f0b4c2600c3ab5ed72a611"
+  source_hash: "fc4705cc5cafb6e159cd7967f167a5a96f41e256b381362c79c718ee2c6df468"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-pair"
+  content_hash: "e20ec7df590dc7ab41d2effe680beef8c5eba2f297c232d447f6279ba6f3ece5"
+  source_hash: "0d09febc36a67dc83d5db05b81dedc9feb08563d6fb9575423a95435ee7d0ce2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-pair"
+  content_hash: "e20ec7df590dc7ab41d2effe680beef8c5eba2f297c232d447f6279ba6f3ece5"
+  source_hash: "0d09febc36a67dc83d5db05b81dedc9feb08563d6fb9575423a95435ee7d0ce2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-pair"
+  content_hash: "e20ec7df590dc7ab41d2effe680beef8c5eba2f297c232d447f6279ba6f3ece5"
+  source_hash: "0d09febc36a67dc83d5db05b81dedc9feb08563d6fb9575423a95435ee7d0ce2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnitFormsCommentsPairsAndFallbacks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "91e7eb37f133de5d729a10a49c153eadcb2df56ab03c8cc3dd9e39c43ec945f6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-pair"
+  content_hash: "e20ec7df590dc7ab41d2effe680beef8c5eba2f297c232d447f6279ba6f3ece5"
+  source_hash: "0d09febc36a67dc83d5db05b81dedc9feb08563d6fb9575423a95435ee7d0ce2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnifiedLongLinesNULAndBOM"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2020639ebe2f2989115db75c40b832e4799300c941dbe8f89ca17f62ce6899da"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-pair"
+  content_hash: "e20ec7df590dc7ab41d2effe680beef8c5eba2f297c232d447f6279ba6f3ece5"
+  source_hash: "0d09febc36a67dc83d5db05b81dedc9feb08563d6fb9575423a95435ee7d0ce2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-forms"
+  content_hash: "3d2dbd5ad9c810af31adbefdd0693cdeee39f6e8107c520069c37c6aafba77f8"
+  source_hash: "528383944fbfdb03754a137b47b3063179a0a417f888f1f22782fa5a8c5642fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Entry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6bb7fcf2ee9b9fb4faac6cae8e67df309b2af54e8187a4ffba08ce16ebe739e8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-forms"
+  content_hash: "3d2dbd5ad9c810af31adbefdd0693cdeee39f6e8107c520069c37c6aafba77f8"
+  source_hash: "528383944fbfdb03754a137b47b3063179a0a417f888f1f22782fa5a8c5642fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-forms"
+  content_hash: "3d2dbd5ad9c810af31adbefdd0693cdeee39f6e8107c520069c37c6aafba77f8"
+  source_hash: "528383944fbfdb03754a137b47b3063179a0a417f888f1f22782fa5a8c5642fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-forms"
+  content_hash: "3d2dbd5ad9c810af31adbefdd0693cdeee39f6e8107c520069c37c6aafba77f8"
+  source_hash: "528383944fbfdb03754a137b47b3063179a0a417f888f1f22782fa5a8c5642fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnitFormsCommentsPairsAndFallbacks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "91e7eb37f133de5d729a10a49c153eadcb2df56ab03c8cc3dd9e39c43ec945f6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-forms"
+  content_hash: "3d2dbd5ad9c810af31adbefdd0693cdeee39f6e8107c520069c37c6aafba77f8"
+  source_hash: "528383944fbfdb03754a137b47b3063179a0a417f888f1f22782fa5a8c5642fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-parse-fallback"
+  content_hash: "dc9f02b3e5d8e8f575edaacbd363612765c23f31915c447e1ea1fb82d76076af"
+  source_hash: "5de073fbc803bc0040908c915a85081b45a77edf82e7649b81511768bb87c19a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ParseBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e7ad86bf6cb593214a11ba814092dc4a3159a08ce3486c89c51632e07e5109"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-parse-fallback"
+  content_hash: "dc9f02b3e5d8e8f575edaacbd363612765c23f31915c447e1ea1fb82d76076af"
+  source_hash: "5de073fbc803bc0040908c915a85081b45a77edf82e7649b81511768bb87c19a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-parse-fallback"
+  content_hash: "dc9f02b3e5d8e8f575edaacbd363612765c23f31915c447e1ea1fb82d76076af"
+  source_hash: "5de073fbc803bc0040908c915a85081b45a77edf82e7649b81511768bb87c19a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseUnitFormsCommentsPairsAndFallbacks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "91e7eb37f133de5d729a10a49c153eadcb2df56ab03c8cc3dd9e39c43ec945f6"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-parse-fallback"
+  content_hash: "dc9f02b3e5d8e8f575edaacbd363612765c23f31915c447e1ea1fb82d76076af"
+  source_hash: "5de073fbc803bc0040908c915a85081b45a77edf82e7649b81511768bb87c19a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestParseBytesRapidInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bfba66547393932203dc0f1475ffa2d88b59fd1455a139551053be879a8d23b3"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-match"
+  content_hash: "37cd2d1e4796a9ec5e910f7626854525f79d40889fbc3db8981521baa6abe066"
+  source_hash: "3abe8c30cbd8953d0ac90ec7264ea3abe77a3043f9fcfb218adb605a26aa5786"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.NewFromEntries"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b6ae1f2eb398be2616146fe0bf146efcdfa60023a6796f01fefe86b9cc8f5973"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-match"
+  content_hash: "37cd2d1e4796a9ec5e910f7626854525f79d40889fbc3db8981521baa6abe066"
+  source_hash: "3abe8c30cbd8953d0ac90ec7264ea3abe77a3043f9fcfb218adb605a26aa5786"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-match"
+  content_hash: "37cd2d1e4796a9ec5e910f7626854525f79d40889fbc3db8981521baa6abe066"
+  source_hash: "3abe8c30cbd8953d0ac90ec7264ea3abe77a3043f9fcfb218adb605a26aa5786"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapASCIICaseMatchingWithoutUnicodeFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c080b9d37275227506587aa35a7d543d355d2058d1555ba141bef566d7e5219"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-match"
+  content_hash: "37cd2d1e4796a9ec5e910f7626854525f79d40889fbc3db8981521baa6abe066"
+  source_hash: "3abe8c30cbd8953d0ac90ec7264ea3abe77a3043f9fcfb218adb605a26aa5786"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapDifferentialReferenceModelRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eaf7e870252d8ddf9019810dc2acd87ce21493bcce4eb9e4007c1fec55fd7125"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-match"
+  content_hash: "37cd2d1e4796a9ec5e910f7626854525f79d40889fbc3db8981521baa6abe066"
+  source_hash: "3abe8c30cbd8953d0ac90ec7264ea3abe77a3043f9fcfb218adb605a26aa5786"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-simple-order"
+  content_hash: "ed85527d344847df4f0f46d0724d260e73cd87389e31bd9455939305fe0a52e2"
+  source_hash: "28af1aac91b4052682f02edc3e6c72a123eb1d252ec8a35f902882688d366262"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.NewFromEntries"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b6ae1f2eb398be2616146fe0bf146efcdfa60023a6796f01fefe86b9cc8f5973"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-simple-order"
+  content_hash: "ed85527d344847df4f0f46d0724d260e73cd87389e31bd9455939305fe0a52e2"
+  source_hash: "28af1aac91b4052682f02edc3e6c72a123eb1d252ec8a35f902882688d366262"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapPrecedenceSimpleOrderSpecificOrderAndSinglePass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "27a98856baf3046cabe06ca3afee734e37bd857062f7b3f6be49902753d7630c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-simple-order"
+  content_hash: "ed85527d344847df4f0f46d0724d260e73cd87389e31bd9455939305fe0a52e2"
+  source_hash: "28af1aac91b4052682f02edc3e6c72a123eb1d252ec8a35f902882688d366262"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapDifferentialReferenceModelRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eaf7e870252d8ddf9019810dc2acd87ce21493bcce4eb9e4007c1fec55fd7125"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-simple-order"
+  content_hash: "ed85527d344847df4f0f46d0724d260e73cd87389e31bd9455939305fe0a52e2"
+  source_hash: "28af1aac91b4052682f02edc3e6c72a123eb1d252ec8a35f902882688d366262"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific-order"
+  content_hash: "3caacf3157511bd67dd2d4bae3c1bbbb35fa5a49c70b732db78b1abcedcae7bb"
+  source_hash: "530a3c2f61c2ba6b2799f9562265d446dce3419ad0654bad8db6a4ba8399828c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.NewFromEntries"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b6ae1f2eb398be2616146fe0bf146efcdfa60023a6796f01fefe86b9cc8f5973"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific-order"
+  content_hash: "3caacf3157511bd67dd2d4bae3c1bbbb35fa5a49c70b732db78b1abcedcae7bb"
+  source_hash: "530a3c2f61c2ba6b2799f9562265d446dce3419ad0654bad8db6a4ba8399828c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapPrecedenceSimpleOrderSpecificOrderAndSinglePass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "27a98856baf3046cabe06ca3afee734e37bd857062f7b3f6be49902753d7630c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific-order"
+  content_hash: "3caacf3157511bd67dd2d4bae3c1bbbb35fa5a49c70b732db78b1abcedcae7bb"
+  source_hash: "530a3c2f61c2ba6b2799f9562265d446dce3419ad0654bad8db6a4ba8399828c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapDifferentialReferenceModelRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eaf7e870252d8ddf9019810dc2acd87ce21493bcce4eb9e4007c1fec55fd7125"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific-order"
+  content_hash: "3caacf3157511bd67dd2d4bae3c1bbbb35fa5a49c70b732db78b1abcedcae7bb"
+  source_hash: "530a3c2f61c2ba6b2799f9562265d446dce3419ad0654bad8db6a4ba8399828c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific"
+  content_hash: "4acd2012ed77a5ec8944c438c230d32cf86c44791445ad5a13b064400e51aa88"
+  source_hash: "cfbf1b98b3e4e414099b90a4eb94360c0edffd295ba52e16b3c502c1c7124ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific"
+  content_hash: "4acd2012ed77a5ec8944c438c230d32cf86c44791445ad5a13b064400e51aa88"
+  source_hash: "cfbf1b98b3e4e414099b90a4eb94360c0edffd295ba52e16b3c502c1c7124ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapPrecedenceSimpleOrderSpecificOrderAndSinglePass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "27a98856baf3046cabe06ca3afee734e37bd857062f7b3f6be49902753d7630c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific"
+  content_hash: "4acd2012ed77a5ec8944c438c230d32cf86c44791445ad5a13b064400e51aa88"
+  source_hash: "cfbf1b98b3e4e414099b90a4eb94360c0edffd295ba52e16b3c502c1c7124ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapDifferentialReferenceModelRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eaf7e870252d8ddf9019810dc2acd87ce21493bcce4eb9e4007c1fec55fd7125"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-specific"
+  content_hash: "4acd2012ed77a5ec8944c438c230d32cf86c44791445ad5a13b064400e51aa88"
+  source_hash: "cfbf1b98b3e4e414099b90a4eb94360c0edffd295ba52e16b3c502c1c7124ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-once"
+  content_hash: "616687ffa862532ed4d5555e0e04f0f390fc5bef56a6d5d59485413f51eb19cd"
+  source_hash: "f622a9c4f3b5093e6bd89b05ae3fc669ae46d23edddb9bc896f78b5598f55fd0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-once"
+  content_hash: "616687ffa862532ed4d5555e0e04f0f390fc5bef56a6d5d59485413f51eb19cd"
+  source_hash: "f622a9c4f3b5093e6bd89b05ae3fc669ae46d23edddb9bc896f78b5598f55fd0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapASCIICaseMatchingWithoutUnicodeFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c080b9d37275227506587aa35a7d543d355d2058d1555ba141bef566d7e5219"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-once"
+  content_hash: "616687ffa862532ed4d5555e0e04f0f390fc5bef56a6d5d59485413f51eb19cd"
+  source_hash: "f622a9c4f3b5093e6bd89b05ae3fc669ae46d23edddb9bc896f78b5598f55fd0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapPrecedenceSimpleOrderSpecificOrderAndSinglePass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "27a98856baf3046cabe06ca3afee734e37bd857062f7b3f6be49902753d7630c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-once"
+  content_hash: "616687ffa862532ed4d5555e0e04f0f390fc5bef56a6d5d59485413f51eb19cd"
+  source_hash: "f622a9c4f3b5093e6bd89b05ae3fc669ae46d23edddb9bc896f78b5598f55fd0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapDifferentialReferenceModelRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eaf7e870252d8ddf9019810dc2acd87ce21493bcce4eb9e4007c1fec55fd7125"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-once"
+  content_hash: "616687ffa862532ed4d5555e0e04f0f390fc5bef56a6d5d59485413f51eb19cd"
+  source_hash: "f622a9c4f3b5093e6bd89b05ae3fc669ae46d23edddb9bc896f78b5598f55fd0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestOracleMailmapGrammarMatchingAndSourcesSHA1AndSHA256"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "82f31aaaea4a3e8d9e186c62fd3201d44a72e13349bc003dd0833c060c22b2b8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-success"
+  content_hash: "9eb764253c15597c3157efa616b23f5d4589e1ff0c65f0dd035a750a6e6c827e"
+  source_hash: "2bcf6d8ce057749832dfa1f9ea262ec9690c873efb77ef39e31b1f97da1119b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-success"
+  content_hash: "9eb764253c15597c3157efa616b23f5d4589e1ff0c65f0dd035a750a6e6c827e"
+  source_hash: "2bcf6d8ce057749832dfa1f9ea262ec9690c873efb77ef39e31b1f97da1119b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-success"
+  content_hash: "9eb764253c15597c3157efa616b23f5d4589e1ff0c65f0dd035a750a6e6c827e"
+  source_hash: "2bcf6d8ce057749832dfa1f9ea262ec9690c873efb77ef39e31b1f97da1119b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-success"
+  content_hash: "9eb764253c15597c3157efa616b23f5d4589e1ff0c65f0dd035a750a6e6c827e"
+  source_hash: "2bcf6d8ce057749832dfa1f9ea262ec9690c873efb77ef39e31b1f97da1119b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilMailmapEmptyMailmapAndMapperFunc"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e396fe61484efe165f625341d80400d89c71c57dd6a853304789df2eaf1def9c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-success"
+  content_hash: "9eb764253c15597c3157efa616b23f5d4589e1ff0c65f0dd035a750a6e6c827e"
+  source_hash: "2bcf6d8ce057749832dfa1f9ea262ec9690c873efb77ef39e31b1f97da1119b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapPrecedenceSimpleOrderSpecificOrderAndSinglePass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "27a98856baf3046cabe06ca3afee734e37bd857062f7b3f6be49902753d7630c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.ErrorKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "346e4a7088d202f6c714f35b1fc74ed7817bb354f6c87f9b8a70ca391fa24d42"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.InvalidOptionsError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e1a89369be97d5e1f7e0fc8b28add947e4117f337aba72765f0583d6340cef05"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.SourceError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "60cf73055aef9dd0ced918dcd9773f9baed041262e3fcc6df569ac469473b091"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestInvalidOptionsRejectedBeforeCancellationAndSourceReads"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "405c9e616325a4ee1dd0f4e05c1dcec53e71e7e77efa0a33bef5a860a8f061c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceFailuresAndNonBlobObjectErrorsRetainOriginAndErrorData"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "666402cd2ac753b45d5f2fb417e826df00494b3fe5f704ae5c281c30d29b7f5f"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestErrorTypesAndNilReceivers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "476269e2a8c86fdab01fab836e7181750a42d2d5f247b1b13f93304910a23028"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-outcomes"
+  content_hash: "9e8938ae06b4f1f9c630bd6809cb6abd1aad2900484c7ad75a1eacd769d280bc"
+  source_hash: "9ce359427a36a3148fab21dc6eefa96fad0adde804a45b098989093758c3dc24"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceErrorRapidPreservesWrappedError"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6149ec42ee716c8dff2da9100f37cc9ea69568d5585f9ec842e1e2f055b84f68"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-precedence"
+  content_hash: "d9c8cbbe9287a34f95ad2ff5ae13f4b6d858b514cc6ecefea841226072b2427c"
+  source_hash: "6232ad921fe32710f5e5453455ba58936c0528566c33de768789c90dcb005645"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-precedence"
+  content_hash: "d9c8cbbe9287a34f95ad2ff5ae13f4b6d858b514cc6ecefea841226072b2427c"
+  source_hash: "6232ad921fe32710f5e5453455ba58936c0528566c33de768789c90dcb005645"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.AssembleCompatibility"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6d397f7d643bb4f74ee1baede1c3683af24b5c8b0aa717d2d8085fd9b29e6c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-precedence"
+  content_hash: "d9c8cbbe9287a34f95ad2ff5ae13f4b6d858b514cc6ecefea841226072b2427c"
+  source_hash: "6232ad921fe32710f5e5453455ba58936c0528566c33de768789c90dcb005645"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilContextPanicsAndAdapterNilGuards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b3110469a8f27c9f898b915ada97c36219281deb1d5bb699e012ba2b67232b63"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-precedence"
+  content_hash: "d9c8cbbe9287a34f95ad2ff5ae13f4b6d858b514cc6ecefea841226072b2427c"
+  source_hash: "6232ad921fe32710f5e5453455ba58936c0528566c33de768789c90dcb005645"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestInvalidOptionsRejectedBeforeCancellationAndSourceReads"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "405c9e616325a4ee1dd0f4e05c1dcec53e71e7e77efa0a33bef5a860a8f061c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-precedence"
+  content_hash: "d9c8cbbe9287a34f95ad2ff5ae13f4b6d858b514cc6ecefea841226072b2427c"
+  source_hash: "6232ad921fe32710f5e5453455ba58936c0528566c33de768789c90dcb005645"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestErrorTypesAndNilReceivers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "476269e2a8c86fdab01fab836e7181750a42d2d5f247b1b13f93304910a23028"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-live"
+  content_hash: "cc9158894178a75b7ea6abcc27d46543640f227cede251c2a0c5193efca28293"
+  source_hash: "00de58a1db7c9b6cb55940fbb6f2f9183d5eccd73bb2bc70f64e6ddeb83cd369"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-live"
+  content_hash: "cc9158894178a75b7ea6abcc27d46543640f227cede251c2a0c5193efca28293"
+  source_hash: "00de58a1db7c9b6cb55940fbb6f2f9183d5eccd73bb2bc70f64e6ddeb83cd369"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.AssembleCompatibility"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6d397f7d643bb4f74ee1baede1c3683af24b5c8b0aa717d2d8085fd9b29e6c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-live"
+  content_hash: "cc9158894178a75b7ea6abcc27d46543640f227cede251c2a0c5193efca28293"
+  source_hash: "00de58a1db7c9b6cb55940fbb6f2f9183d5eccd73bb2bc70f64e6ddeb83cd369"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-live"
+  content_hash: "cc9158894178a75b7ea6abcc27d46543640f227cede251c2a0c5193efca28293"
+  source_hash: "00de58a1db7c9b6cb55940fbb6f2f9183d5eccd73bb2bc70f64e6ddeb83cd369"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestAssembleMultiSourceRapidEquivalence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1c74bee4642da06cd0ebedaf91ed23b18b5d3288c5873cd2b1505ffe8aa29c7e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-finite"
+  content_hash: "01491c2afa872de9c80d02d307d02c3a43c592038f526c625072dce074d85a88"
+  source_hash: "bd05c8ca6af09c70b0d6cdd1b4bbec5ab18729934b1a69c56f1c8fbe84fc79d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Assemble"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2a600b9241507a473afba2840baf75001fcf91c347248d1584d2667637914f8"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-finite"
+  content_hash: "01491c2afa872de9c80d02d307d02c3a43c592038f526c625072dce074d85a88"
+  source_hash: "bd05c8ca6af09c70b0d6cdd1b4bbec5ab18729934b1a69c56f1c8fbe84fc79d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.Mailmap.MapIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3a2eaca109bd2f72cc66cd0ab0d9d2a987c84d143e625ed30740979d2a1bc5d"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-finite"
+  content_hash: "01491c2afa872de9c80d02d307d02c3a43c592038f526c625072dce074d85a88"
+  source_hash: "bd05c8ca6af09c70b0d6cdd1b4bbec5ab18729934b1a69c56f1c8fbe84fc79d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestCompatibilityOrderBareDefaultExplicitTreeAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "67acbe99e5b8b600a1285731a58a1a527290965950bade27946f1fbfb6783c44"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-finite"
+  content_hash: "01491c2afa872de9c80d02d307d02c3a43c592038f526c625072dce074d85a88"
+  source_hash: "bd05c8ca6af09c70b0d6cdd1b4bbec5ab18729934b1a69c56f1c8fbe84fc79d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestAssembleMultiSourceRapidEquivalence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1c74bee4642da06cd0ebedaf91ed23b18b5d3288c5873cd2b1505ffe8aa29c7e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-finite"
+  content_hash: "01491c2afa872de9c80d02d307d02c3a43c592038f526c625072dce074d85a88"
+  source_hash: "bd05c8ca6af09c70b0d6cdd1b4bbec5ab18729934b1a69c56f1c8fbe84fc79d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestNilMailmapEmptyMailmapAndMapperFunc"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e396fe61484efe165f625341d80400d89c71c57dd6a853304789df2eaf1def9c"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-finite"
+  content_hash: "01491c2afa872de9c80d02d307d02c3a43c592038f526c625072dce074d85a88"
+  source_hash: "bd05c8ca6af09c70b0d6cdd1b4bbec5ab18729934b1a69c56f1c8fbe84fc79d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestMailmapDifferentialReferenceModelRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eaf7e870252d8ddf9019810dc2acd87ce21493bcce4eb9e4007c1fec55fd7125"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.SourceOrigin"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7f06b105e68c6f4a2103eef01bcc4e4d8925afea64abf31d82f7121690a29eb7"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.SourceError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "60cf73055aef9dd0ced918dcd9773f9baed041262e3fcc6df569ac469473b091"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.SourceError.Unwrap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d02110eb43b7c569d600d0b1372a0d541336c140cb557e014734f6dbf34266d2"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestInvalidOptionsRejectedBeforeCancellationAndSourceReads"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "405c9e616325a4ee1dd0f4e05c1dcec53e71e7e77efa0a33bef5a860a8f061c5"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceFailuresAndNonBlobObjectErrorsRetainOriginAndErrorData"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "666402cd2ac753b45d5f2fb417e826df00494b3fe5f704ae5c281c30d29b7f5f"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestErrorTypesAndNilReceivers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "476269e2a8c86fdab01fab836e7181750a42d2d5f247b1b13f93304910a23028"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceKindAndOriginFormatting"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e93a9b25e59fce97aabe6bb5960cf3f1f213510d0b378188cd81064cb70c9f54"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-error-data"
+  content_hash: "74d8c708005d3fb838a9a65179d467f595fac93bf5e75294524d469b6d5047f9"
+  source_hash: "f2631b655f11fff55baa640f408d61c3f635b9dc239740fc08eb17043ec3d3bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/mailmap.TestSourceErrorRapidPreservesWrappedError"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6149ec42ee716c8dff2da9100f37cc9ea69568d5585f9ec842e1e2f055b84f68"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-config"
+  content_hash: "a06f7516d2ba611e20e4a67e33ad6d4f3de6f725bfd4efcac4f7a7f9f977e289"
+  source_hash: "f859ab797f499454127d6cec6ff1c2bac4c18728cb30e536b13b26151c21e0f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.MailmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dfb172a41d98413e24ad271ab0a3eb709217b9d32c06c9fc1102bd3e0a27813a"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-config"
+  content_hash: "a06f7516d2ba611e20e4a67e33ad6d4f3de6f725bfd4efcac4f7a7f9f977e289"
+  source_hash: "f859ab797f499454127d6cec6ff1c2bac4c18728cb30e536b13b26151c21e0f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMailmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4c26259df33fcacff381fe70eac576ffde74461220caa50d668f7d15a25ba272"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-config"
+  content_hash: "a06f7516d2ba611e20e4a67e33ad6d4f3de6f725bfd4efcac4f7a7f9f977e289"
+  source_hash: "f859ab797f499454127d6cec6ff1c2bac4c18728cb30e536b13b26151c21e0f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.MailmapConfig.ApplyToCompatibility"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3182a4318262db5150f05701c6dd1165bffd62aebc266ad452dc65ffe2aa7565"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-config"
+  content_hash: "a06f7516d2ba611e20e4a67e33ad6d4f3de6f725bfd4efcac4f7a7f9f977e289"
+  source_hash: "f859ab797f499454127d6cec6ff1c2bac4c18728cb30e536b13b26151c21e0f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMailmapConfigAndApplyToCompatibility"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7e9c57812369450ce11fd1569552f129d91eb777a59f9e45776c20f02031a00e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMailmapConfigAndApplyToCompatibility"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7e9c57812369450ce11fd1569552f129d91eb777a59f9e45776c20f02031a00e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-bare"
+  content_hash: "793a6a21990280aec27e9a6d5993907c7c08c08a1f7671bf11c65b8f2423e7a9"
+  source_hash: "d10b7fcdbccbc8ab16602a0b44c2e7fe785d3e3b85925e9c37d95aa899771c59"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMailmapConfigAndApplyToCompatibility"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7e9c57812369450ce11fd1569552f129d91eb777a59f9e45776c20f02031a00e"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-config"
+  content_hash: "a06f7516d2ba611e20e4a67e33ad6d4f3de6f725bfd4efcac4f7a7f9f977e289"
+  source_hash: "f859ab797f499454127d6cec6ff1c2bac4c18728cb30e536b13b26151c21e0f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestOracleSubmoduleAndMailmapConfigParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "aaee3f52e2ce735ee06b27a23f49d0d27e7c187484ac7ffa1d873497252c20e4"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-order"
+  content_hash: "9f107339abad4b12419e5da4212c96addfdb3551b62461db0f5e5bef63c6aa5d"
+  source_hash: "5a0973231d2accfcdd8e4d72f5a897a6adaba22d813fd1892fecc5ef12a37a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestOracleSubmoduleAndMailmapConfigParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "aaee3f52e2ce735ee06b27a23f49d0d27e7c187484ac7ffa1d873497252c20e4"
+}
+
+bindings {
+  requirement_id: "REQ-mailmap-config"
+  content_hash: "a06f7516d2ba611e20e4a67e33ad6d4f3de6f725bfd4efcac4f7a7f9f977e289"
+  source_hash: "f859ab797f499454127d6cec6ff1c2bac4c18728cb30e536b13b26151c21e0f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestContentFilterAndConfigWorktreeStructuralContracts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "21cbe687f38b974ceddcbc1faa9847f28efc17fb000dd75356f204daa3ff7dc3"
+}

@@ -1,0 +1,1432 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-transport-helper-inputs"
+  content_hash: "7a61102033960f4943f26a469e693c98e6f957f05120bbc45f636f1975dd5eff"
+  source_hash: "a4c7e8504d3fe823823cbc5fa4fc7b10cc2661c458ed58445b87505dceb8b5ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TransferFetchOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "419cf77cd7f41fccbc752ef27dfc1fdd396bb0cca0f9f41923a72c8674d11b52"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-inputs"
+  content_hash: "7a61102033960f4943f26a469e693c98e6f957f05120bbc45f636f1975dd5eff"
+  source_hash: "a4c7e8504d3fe823823cbc5fa4fc7b10cc2661c458ed58445b87505dceb8b5ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TransferPushOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "aa47dc96a18bdd06787fd5b6c2d4315cf23ab6de62d2b7d89c07be1a8fff8dc7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-inputs"
+  content_hash: "7a61102033960f4943f26a469e693c98e6f957f05120bbc45f636f1975dd5eff"
+  source_hash: "a4c7e8504d3fe823823cbc5fa4fc7b10cc2661c458ed58445b87505dceb8b5ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-inputs"
+  content_hash: "7a61102033960f4943f26a469e693c98e6f957f05120bbc45f636f1975dd5eff"
+  source_hash: "a4c7e8504d3fe823823cbc5fa4fc7b10cc2661c458ed58445b87505dceb8b5ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-inputs"
+  content_hash: "7a61102033960f4943f26a469e693c98e6f957f05120bbc45f636f1975dd5eff"
+  source_hash: "a4c7e8504d3fe823823cbc5fa4fc7b10cc2661c458ed58445b87505dceb8b5ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportFastImportArchiveRemoteHelperAndConfigStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58946443af4834849cbac0809f349dd69880edb262d6b75eb5f22bdc43fb199c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-inputs"
+  content_hash: "7a61102033960f4943f26a469e693c98e6f957f05120bbc45f636f1975dd5eff"
+  source_hash: "a4c7e8504d3fe823823cbc5fa4fc7b10cc2661c458ed58445b87505dceb8b5ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-permission"
+  content_hash: "7aeb7f507053a924af202be3614300664348cf2169fbcc285eee8028ce104f64"
+  source_hash: "2ea5847faf926932ea28892a434c50113867fc045216959990b8859efd613ca1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.NewCarrier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1d91b419af335504f696d0cb779e0240ffd15933d31ab0416160d872a4e14215"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-permission"
+  content_hash: "7aeb7f507053a924af202be3614300664348cf2169fbcc285eee8028ce104f64"
+  source_hash: "2ea5847faf926932ea28892a434c50113867fc045216959990b8859efd613ca1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-permission"
+  content_hash: "7aeb7f507053a924af202be3614300664348cf2169fbcc285eee8028ce104f64"
+  source_hash: "2ea5847faf926932ea28892a434c50113867fc045216959990b8859efd613ca1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-permission"
+  content_hash: "7aeb7f507053a924af202be3614300664348cf2169fbcc285eee8028ce104f64"
+  source_hash: "2ea5847faf926932ea28892a434c50113867fc045216959990b8859efd613ca1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-select"
+  content_hash: "233b919af9b9e4f2e93514bac9568c89d2ccd5734c1e7b075bec6eb50fb8baba"
+  source_hash: "e493c07a5d860814113b9fc844256a05bb88d6badd6a674ebafb321fac07b991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.NewCarrier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1d91b419af335504f696d0cb779e0240ffd15933d31ab0416160d872a4e14215"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-select"
+  content_hash: "233b919af9b9e4f2e93514bac9568c89d2ccd5734c1e7b075bec6eb50fb8baba"
+  source_hash: "e493c07a5d860814113b9fc844256a05bb88d6badd6a674ebafb321fac07b991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-select"
+  content_hash: "233b919af9b9e4f2e93514bac9568c89d2ccd5734c1e7b075bec6eb50fb8baba"
+  source_hash: "e493c07a5d860814113b9fc844256a05bb88d6badd6a674ebafb321fac07b991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-select"
+  content_hash: "233b919af9b9e4f2e93514bac9568c89d2ccd5734c1e7b075bec6eb50fb8baba"
+  source_hash: "e493c07a5d860814113b9fc844256a05bb88d6badd6a674ebafb321fac07b991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-directory"
+  content_hash: "fda1f78d15430bcacb085f7da63b49702760636caed00a7e764d1d11fb026548"
+  source_hash: "7750c9cd3a8102a887a0f22bb46e13b570564a2a46443d69e004ee896e343b9f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.DirectoryQuarantineProvider"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "785d5f243b4f3dbad28a0d17bcaab561037a10c7805a715705df81f8a05cc82f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-directory"
+  content_hash: "fda1f78d15430bcacb085f7da63b49702760636caed00a7e764d1d11fb026548"
+  source_hash: "7750c9cd3a8102a887a0f22bb46e13b570564a2a46443d69e004ee896e343b9f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.NewDirectoryHelperQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49a4aa23aa5ed6a388901bf60f0f5f4a6f9ed5e2013bf289603b2660f0a92212"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-directory"
+  content_hash: "fda1f78d15430bcacb085f7da63b49702760636caed00a7e764d1d11fb026548"
+  source_hash: "7750c9cd3a8102a887a0f22bb46e13b570564a2a46443d69e004ee896e343b9f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-directory"
+  content_hash: "fda1f78d15430bcacb085f7da63b49702760636caed00a7e764d1d11fb026548"
+  source_hash: "7750c9cd3a8102a887a0f22bb46e13b570564a2a46443d69e004ee896e343b9f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "74b92397a62d6738754bb2140a5daa090cb9277b7f9ccd835c04bec38c97e936"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine"
+  content_hash: "89eb9da149223ace721ef5b128bf2835bccbf7843e2d42597de97be58db32e29"
+  source_hash: "687291e4355134351f5c267630047ba8139118cd0681eacaf3b8d8dae223fcea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine"
+  content_hash: "89eb9da149223ace721ef5b128bf2835bccbf7843e2d42597de97be58db32e29"
+  source_hash: "687291e4355134351f5c267630047ba8139118cd0681eacaf3b8d8dae223fcea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.NewDirectoryHelperQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49a4aa23aa5ed6a388901bf60f0f5f4a6f9ed5e2013bf289603b2660f0a92212"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine"
+  content_hash: "89eb9da149223ace721ef5b128bf2835bccbf7843e2d42597de97be58db32e29"
+  source_hash: "687291e4355134351f5c267630047ba8139118cd0681eacaf3b8d8dae223fcea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine"
+  content_hash: "89eb9da149223ace721ef5b128bf2835bccbf7843e2d42597de97be58db32e29"
+  source_hash: "687291e4355134351f5c267630047ba8139118cd0681eacaf3b8d8dae223fcea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "74b92397a62d6738754bb2140a5daa090cb9277b7f9ccd835c04bec38c97e936"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-view"
+  content_hash: "08b7df4881d58f6a9dc36738c45a452ebd2a8ad8851daca8a626d82d1e66b0a3"
+  source_hash: "e78dda968bd0f136820528b10198c36c2b6f87ca5be50e40d999b9a0f8721830"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.DirectoryQuarantineSession"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed0065e5970057b6dbafb0a2f8f355f598ee1f40d45d48d0742564e838b301e3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-view"
+  content_hash: "08b7df4881d58f6a9dc36738c45a452ebd2a8ad8851daca8a626d82d1e66b0a3"
+  source_hash: "e78dda968bd0f136820528b10198c36c2b6f87ca5be50e40d999b9a0f8721830"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.NewDirectoryHelperQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49a4aa23aa5ed6a388901bf60f0f5f4a6f9ed5e2013bf289603b2660f0a92212"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-view"
+  content_hash: "08b7df4881d58f6a9dc36738c45a452ebd2a8ad8851daca8a626d82d1e66b0a3"
+  source_hash: "e78dda968bd0f136820528b10198c36c2b6f87ca5be50e40d999b9a0f8721830"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportFastImportArchiveRemoteHelperAndConfigStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58946443af4834849cbac0809f349dd69880edb262d6b75eb5f22bdc43fb199c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-view"
+  content_hash: "08b7df4881d58f6a9dc36738c45a452ebd2a8ad8851daca8a626d82d1e66b0a3"
+  source_hash: "e78dda968bd0f136820528b10198c36c2b6f87ca5be50e40d999b9a0f8721830"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-view"
+  content_hash: "08b7df4881d58f6a9dc36738c45a452ebd2a8ad8851daca8a626d82d1e66b0a3"
+  source_hash: "e78dda968bd0f136820528b10198c36c2b6f87ca5be50e40d999b9a0f8721830"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "74b92397a62d6738754bb2140a5daa090cb9277b7f9ccd835c04bec38c97e936"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-settings"
+  content_hash: "5bcc100b83fa005bf907c45d55e96f7a2c96d5e979c4130d55b234825a961ea6"
+  source_hash: "cca2a86052c27dd6e986501122da33e5f2da1704fdf4c4216ea470a756ba0cdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.NewDirectoryHelperQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49a4aa23aa5ed6a388901bf60f0f5f4a6f9ed5e2013bf289603b2660f0a92212"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-settings"
+  content_hash: "5bcc100b83fa005bf907c45d55e96f7a2c96d5e979c4130d55b234825a961ea6"
+  source_hash: "cca2a86052c27dd6e986501122da33e5f2da1704fdf4c4216ea470a756ba0cdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-settings"
+  content_hash: "5bcc100b83fa005bf907c45d55e96f7a2c96d5e979c4130d55b234825a961ea6"
+  source_hash: "cca2a86052c27dd6e986501122da33e5f2da1704fdf4c4216ea470a756ba0cdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "74b92397a62d6738754bb2140a5daa090cb9277b7f9ccd835c04bec38c97e936"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-shallow"
+  content_hash: "f4960568039ddd94d901666ce32c0b92865f775003a7399cac36f0a6fb96bc43"
+  source_hash: "f770942ee50e247a606cf8f7403125b1fc0769f5e4068d6dc71f56e309d37479"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-shallow"
+  content_hash: "f4960568039ddd94d901666ce32c0b92865f775003a7399cac36f0a6fb96bc43"
+  source_hash: "f770942ee50e247a606cf8f7403125b1fc0769f5e4068d6dc71f56e309d37479"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.NewDirectoryHelperQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49a4aa23aa5ed6a388901bf60f0f5f4a6f9ed5e2013bf289603b2660f0a92212"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-shallow"
+  content_hash: "f4960568039ddd94d901666ce32c0b92865f775003a7399cac36f0a6fb96bc43"
+  source_hash: "f770942ee50e247a606cf8f7403125b1fc0769f5e4068d6dc71f56e309d37479"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-shallow"
+  content_hash: "f4960568039ddd94d901666ce32c0b92865f775003a7399cac36f0a6fb96bc43"
+  source_hash: "f770942ee50e247a606cf8f7403125b1fc0769f5e4068d6dc71f56e309d37479"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "74b92397a62d6738754bb2140a5daa090cb9277b7f9ccd835c04bec38c97e936"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-promisor"
+  content_hash: "a002affd3bb0a2a0dc9e9caa391ba0d87a9bea2d7d4ed0e26fe19e96f1d5170b"
+  source_hash: "1964566fa851dd7531a6eb93a073a5cbca4af579952714253a198ab84853f5c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-promisor"
+  content_hash: "a002affd3bb0a2a0dc9e9caa391ba0d87a9bea2d7d4ed0e26fe19e96f1d5170b"
+  source_hash: "1964566fa851dd7531a6eb93a073a5cbca4af579952714253a198ab84853f5c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.NewDirectoryHelperQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49a4aa23aa5ed6a388901bf60f0f5f4a6f9ed5e2013bf289603b2660f0a92212"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-promisor"
+  content_hash: "a002affd3bb0a2a0dc9e9caa391ba0d87a9bea2d7d4ed0e26fe19e96f1d5170b"
+  source_hash: "1964566fa851dd7531a6eb93a073a5cbca4af579952714253a198ab84853f5c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-capabilities"
+  content_hash: "5b48ec1acba7cb826761d21a489d949d41aaa642dfab1a926e77e3e438641afb"
+  source_hash: "9128fc3d11466466bebdb6474e353a53c04594c6dbb306129e28aaa9a9cd4f41"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.ReadCapabilities"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ebee328c150d435ecefe6704b048662f1d60d683490d64b537379ff7920b509"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-capabilities"
+  content_hash: "5b48ec1acba7cb826761d21a489d949d41aaa642dfab1a926e77e3e438641afb"
+  source_hash: "9128fc3d11466466bebdb6474e353a53c04594c6dbb306129e28aaa9a9cd4f41"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.CapabilitySet"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2ec74ab6a67f0574e6acb4bea2c6f0b94eea4cbdec858249634d2c7c24b44775"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-capabilities"
+  content_hash: "5b48ec1acba7cb826761d21a489d949d41aaa642dfab1a926e77e3e438641afb"
+  source_hash: "9128fc3d11466466bebdb6474e353a53c04594c6dbb306129e28aaa9a9cd4f41"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperInvocationEnvironmentAndCapabilitiesCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eeba1b8cbaa15c7b2f82b1e1da88edf17c0f68204826c6b600647476500d395c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-list"
+  content_hash: "d0d5cbcbadc98a22187bf27d9078fc1c3002a8d3f1f24314946a4cba2a6c9588"
+  source_hash: "acd2b5ae6e9b8a89fae4c08d8b8eec25bab51efab730f0cc536344d3cc1f0ff6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.List"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "55690417692a4e9c6e50c325c2f4f4d44d599d0846a82a26d65e715f7506e33d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-list"
+  content_hash: "d0d5cbcbadc98a22187bf27d9078fc1c3002a8d3f1f24314946a4cba2a6c9588"
+  source_hash: "acd2b5ae6e9b8a89fae4c08d8b8eec25bab51efab730f0cc536344d3cc1f0ff6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.ReadListResponse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "234684d997557247eb4dae74427ba0fbad4dc520063bcadd3b7a7bf2eec7314a"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-list"
+  content_hash: "d0d5cbcbadc98a22187bf27d9078fc1c3002a8d3f1f24314946a4cba2a6c9588"
+  source_hash: "acd2b5ae6e9b8a89fae4c08d8b8eec25bab51efab730f0cc536344d3cc1f0ff6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-list-unknown"
+  content_hash: "f9aa0be7e91ab86e862d416eeff18baccc7d304b6325db4d42778892784e3e87"
+  source_hash: "6a0296af87c1f658bc011d8278c76b09d05ea325333eda7af5b595924093e366"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.List"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "55690417692a4e9c6e50c325c2f4f4d44d599d0846a82a26d65e715f7506e33d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-list-unknown"
+  content_hash: "f9aa0be7e91ab86e862d416eeff18baccc7d304b6325db4d42778892784e3e87"
+  source_hash: "6a0296af87c1f658bc011d8278c76b09d05ea325333eda7af5b595924093e366"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-list-unknown"
+  content_hash: "f9aa0be7e91ab86e862d416eeff18baccc7d304b6325db4d42778892784e3e87"
+  source_hash: "6a0296af87c1f658bc011d8278c76b09d05ea325333eda7af5b595924093e366"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-options"
+  content_hash: "e4ed6952e8d35d378ef4ef8dbcfbaf8d597cee8e5b2d5fef45be3f17d5fa94b7"
+  source_hash: "68773ddf39852f271457e49c13a1dba9714cdd6d56e617c9c190a575ecc44cb1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-options"
+  content_hash: "e4ed6952e8d35d378ef4ef8dbcfbaf8d597cee8e5b2d5fef45be3f17d5fa94b7"
+  source_hash: "68773ddf39852f271457e49c13a1dba9714cdd6d56e617c9c190a575ecc44cb1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-options"
+  content_hash: "e4ed6952e8d35d378ef4ef8dbcfbaf8d597cee8e5b2d5fef45be3f17d5fa94b7"
+  source_hash: "68773ddf39852f271457e49c13a1dba9714cdd6d56e617c9c190a575ecc44cb1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-connectivity"
+  content_hash: "b0fc49ee5bc84ba8b6fc9f30971060ceed098ee07eeb4fcf5693c8250e9401dd"
+  source_hash: "ff566012ec3f6467c40f7806d3a55ef1dd324448174848cb55b6878d225eaa43"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-connectivity"
+  content_hash: "b0fc49ee5bc84ba8b6fc9f30971060ceed098ee07eeb4fcf5693c8250e9401dd"
+  source_hash: "ff566012ec3f6467c40f7806d3a55ef1dd324448174848cb55b6878d225eaa43"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.VerifyQuarantineReceipt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "15fc12b51c7ba74a237ac2c521cce70aba00be47101e2e7edc04b68bac5d12f1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-connectivity"
+  content_hash: "b0fc49ee5bc84ba8b6fc9f30971060ceed098ee07eeb4fcf5693c8250e9401dd"
+  source_hash: "ff566012ec3f6467c40f7806d3a55ef1dd324448174848cb55b6878d225eaa43"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-codec-errors"
+  content_hash: "748b245ecb8e475ed481af841a0df847f79c76cf5788e9bd30bd2c94ccebef23"
+  source_hash: "a1e732e24435535317e65f682de828b3c3d9229494b18cc149a9804c6774f1d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.WrapHelperCodecError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ad6d0a01ea1ab77cc69747d1ccb6c4cc05a4acb7827cb88a67c51548b82384f9"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-codec-errors"
+  content_hash: "748b245ecb8e475ed481af841a0df847f79c76cf5788e9bd30bd2c94ccebef23"
+  source_hash: "a1e732e24435535317e65f682de828b3c3d9229494b18cc149a9804c6774f1d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.HelperFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b4a44f23f5ae45c98e629c7f240071bf8529da242887eff288248c634ffb2aea"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-codec-errors"
+  content_hash: "748b245ecb8e475ed481af841a0df847f79c76cf5788e9bd30bd2c94ccebef23"
+  source_hash: "a1e732e24435535317e65f682de828b3c3d9229494b18cc149a9804c6774f1d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFailureErrorNilSafetyRedactionAndCodecWrapping"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f568a95b8f7e11dfd0fa9ac70e48887cea96ed740536cfad3c2a2d64503640c1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-order"
+  content_hash: "48bed337d7af85347e07b39c6fa6bcee87365b307bee6cacf9fe2aafafb416d1"
+  source_hash: "2170cdf7cf75f6db45f47cfa2f59be5b9398feab5430c404fdbb9d2c15fc4e6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-order"
+  content_hash: "48bed337d7af85347e07b39c6fa6bcee87365b307bee6cacf9fe2aafafb416d1"
+  source_hash: "2170cdf7cf75f6db45f47cfa2f59be5b9398feab5430c404fdbb9d2c15fc4e6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-dry"
+  content_hash: "d8ac8e8829780ef0269644e223017b13eb94a2fd7da87685ce0a74c12ab69ab8"
+  source_hash: "42e028c53533a925e536888ce7bf40aff8347274120633f0420a5c8df73f7a05"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-dry"
+  content_hash: "d8ac8e8829780ef0269644e223017b13eb94a2fd7da87685ce0a74c12ab69ab8"
+  source_hash: "42e028c53533a925e536888ce7bf40aff8347274120633f0420a5c8df73f7a05"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-mode"
+  content_hash: "94464c52ccd2ed22df0dbc00f63913e8d07af41cc75e0bcd141fac703bc6e86c"
+  source_hash: "4ed426b91ad4c975a8960020d0b9aeb6173440b3e999409d317caf1bf39dcd2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-mode"
+  content_hash: "94464c52ccd2ed22df0dbc00f63913e8d07af41cc75e0bcd141fac703bc6e86c"
+  source_hash: "4ed426b91ad4c975a8960020d0b9aeb6173440b3e999409d317caf1bf39dcd2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-delivery"
+  content_hash: "9410b9c616b2e91419b5593cbd67840164164ce577769c219d73f6557cbb53ad"
+  source_hash: "4c28037361fff14d8f81d8ec33c6ff0c7534607b99f2c691f42907882a74ffe9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-delivery"
+  content_hash: "9410b9c616b2e91419b5593cbd67840164164ce577769c219d73f6557cbb53ad"
+  source_hash: "4c28037361fff14d8f81d8ec33c6ff0c7534607b99f2c691f42907882a74ffe9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-verify"
+  content_hash: "64716cb1414737d418e635a9504295b9c034d45480123cfa993992e08788c4f2"
+  source_hash: "db62a2c40414e0c393e865d50b6d4133d72ec183f46ba0c27a5bea670549f6c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.VerifyQuarantineReceipt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "15fc12b51c7ba74a237ac2c521cce70aba00be47101e2e7edc04b68bac5d12f1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-verify"
+  content_hash: "64716cb1414737d418e635a9504295b9c034d45480123cfa993992e08788c4f2"
+  source_hash: "db62a2c40414e0c393e865d50b6d4133d72ec183f46ba0c27a5bea670549f6c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-verify"
+  content_hash: "64716cb1414737d418e635a9504295b9c034d45480123cfa993992e08788c4f2"
+  source_hash: "db62a2c40414e0c393e865d50b6d4133d72ec183f46ba0c27a5bea670549f6c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-verify"
+  content_hash: "64716cb1414737d418e635a9504295b9c034d45480123cfa993992e08788c4f2"
+  source_hash: "db62a2c40414e0c393e865d50b6d4133d72ec183f46ba0c27a5bea670549f6c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestAdaptProgramAuthorizerReceiveHooksPackHookAndDirectoryQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "74b92397a62d6738754bb2140a5daa090cb9277b7f9ccd835c04bec38c97e936"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-closure"
+  content_hash: "f1afdb7cc269b8b100b2c4d2cf4cf5fda10124c4afd085c262cb6e9ea453ffa4"
+  source_hash: "e7b0386eaef229e4a6956e3647308a5700701e9d33b4c4dd0fc8cdb556e57fc6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.VerifyQuarantineReceipt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "15fc12b51c7ba74a237ac2c521cce70aba00be47101e2e7edc04b68bac5d12f1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-closure"
+  content_hash: "f1afdb7cc269b8b100b2c4d2cf4cf5fda10124c4afd085c262cb6e9ea453ffa4"
+  source_hash: "e7b0386eaef229e4a6956e3647308a5700701e9d33b4c4dd0fc8cdb556e57fc6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-receipt-closure"
+  content_hash: "f1afdb7cc269b8b100b2c4d2cf4cf5fda10124c4afd085c262cb6e9ea453ffa4"
+  source_hash: "e7b0386eaef229e4a6956e3647308a5700701e9d33b4c4dd0fc8cdb556e57fc6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-guarantee"
+  content_hash: "823dd14dcf98d8ce876723696f14e03cad1d7d91454b61c790582d69d9216ea4"
+  source_hash: "771280b16d118741978350ca57ec0ec9d380e31285db761468eb4b266f146c48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-fetch-guarantee"
+  content_hash: "823dd14dcf98d8ce876723696f14e03cad1d7d91454b61c790582d69d9216ea4"
+  source_hash: "771280b16d118741978350ca57ec0ec9d380e31285db761468eb4b266f146c48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-release"
+  content_hash: "41959569ff9db4267f2af2d7243a062c359a52af75ca09958c55469cd0dcaea1"
+  source_hash: "316ca858f51c9c76aaec351277af12b527ff18eaafe35d288419371c9a9aaf6a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-quarantine-release"
+  content_hash: "41959569ff9db4267f2af2d7243a062c359a52af75ca09958c55469cd0dcaea1"
+  source_hash: "316ca858f51c9c76aaec351277af12b527ff18eaafe35d288419371c9a9aaf6a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-plan"
+  content_hash: "136188671a295e5e7a5d06312a6b62088e2a435b4b9dde3d96ef420fb76c483d"
+  source_hash: "a3d64b8a55f071c2f3ebef7b7795c299427c13ed9b55e0d40564e5e0082b061d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-plan"
+  content_hash: "136188671a295e5e7a5d06312a6b62088e2a435b4b9dde3d96ef420fb76c483d"
+  source_hash: "a3d64b8a55f071c2f3ebef7b7795c299427c13ed9b55e0d40564e5e0082b061d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-plan"
+  content_hash: "136188671a295e5e7a5d06312a6b62088e2a435b4b9dde3d96ef420fb76c483d"
+  source_hash: "a3d64b8a55f071c2f3ebef7b7795c299427c13ed9b55e0d40564e5e0082b061d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-objects"
+  content_hash: "e8f2a1c17043ca67f3acfb3527beb39c65c7f02c3e55c28ab95ba8c856708f70"
+  source_hash: "fc517db7fe2d5d1d1e5fca00127c1808f024e1d1544c8df8046048213f30efcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-objects"
+  content_hash: "e8f2a1c17043ca67f3acfb3527beb39c65c7f02c3e55c28ab95ba8c856708f70"
+  source_hash: "fc517db7fe2d5d1d1e5fca00127c1808f024e1d1544c8df8046048213f30efcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-expect"
+  content_hash: "44509295ceb0607fb6e4b9244ad69585d5de61b926a52d2fd76938410299224c"
+  source_hash: "1f8066101356bfc1164c9958ab7a37a63e548f60b4ce1f82e1fe9bde8a357ddc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-expect"
+  content_hash: "44509295ceb0607fb6e4b9244ad69585d5de61b926a52d2fd76938410299224c"
+  source_hash: "1f8066101356bfc1164c9958ab7a37a63e548f60b4ce1f82e1fe9bde8a357ddc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-send"
+  content_hash: "840859cbb8dfd5bd5740cb2034a28dbbb5342968fd9437d6afc346f0ab94117b"
+  source_hash: "69d24fd104072608b20b7f4fded2a43769050e35e8bf21dd45319791c962b137"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-send"
+  content_hash: "840859cbb8dfd5bd5740cb2034a28dbbb5342968fd9437d6afc346f0ab94117b"
+  source_hash: "69d24fd104072608b20b7f4fded2a43769050e35e8bf21dd45319791c962b137"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.WritePushBatch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7124fd8da61588b34d531d665de998b85337fea715b6b6a6902179c7375ae419"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-send"
+  content_hash: "840859cbb8dfd5bd5740cb2034a28dbbb5342968fd9437d6afc346f0ab94117b"
+  source_hash: "69d24fd104072608b20b7f4fded2a43769050e35e8bf21dd45319791c962b137"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-send"
+  content_hash: "840859cbb8dfd5bd5740cb2034a28dbbb5342968fd9437d6afc346f0ab94117b"
+  source_hash: "69d24fd104072608b20b7f4fded2a43769050e35e8bf21dd45319791c962b137"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-report"
+  content_hash: "2238c2553da0640b67b6d2c83c8d72494be45cea6a08a1866070f71b2ac7b91b"
+  source_hash: "5756410240373393ce189adfd267037dbb61e664c98ff9b876a99ca625e29e6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-report"
+  content_hash: "2238c2553da0640b67b6d2c83c8d72494be45cea6a08a1866070f71b2ac7b91b"
+  source_hash: "5756410240373393ce189adfd267037dbb61e664c98ff9b876a99ca625e29e6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.ReadPushReply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b47fe6e139051d9869e8fa25fa5ad7c5283dae9928e41b2754355ab0f86c6f8"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-report"
+  content_hash: "2238c2553da0640b67b6d2c83c8d72494be45cea6a08a1866070f71b2ac7b91b"
+  source_hash: "5756410240373393ce189adfd267037dbb61e664c98ff9b876a99ca625e29e6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-report"
+  content_hash: "2238c2553da0640b67b6d2c83c8d72494be45cea6a08a1866070f71b2ac7b91b"
+  source_hash: "5756410240373393ce189adfd267037dbb61e664c98ff9b876a99ca625e29e6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-messages"
+  content_hash: "d37951075dcda558440ba8842e93a04edc96908badb2eeb581439443957bad36"
+  source_hash: "8d58264904ea801bdf42e5bd6cf108474fda1846b0c696bd93285a9fa1dd8415"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.ReadPushReply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b47fe6e139051d9869e8fa25fa5ad7c5283dae9928e41b2754355ab0f86c6f8"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-messages"
+  content_hash: "d37951075dcda558440ba8842e93a04edc96908badb2eeb581439443957bad36"
+  source_hash: "8d58264904ea801bdf42e5bd6cf108474fda1846b0c696bd93285a9fa1dd8415"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperQuotingOptionsListFetchPushAndGetWireCodecs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2f7b186ba89e2bebef1fa7465f13ef562e020093cdfeb81c893155c225e4214c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-private-update"
+  content_hash: "c9bdcf5bc8d889324bf716a6fa44cca2525b9a91aa028820754b74b3238db62c"
+  source_hash: "25eded80650177eabddc0e32ab4ef3a25970314ed9c3e8004f65a8ead2ee3a22"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-private-update"
+  content_hash: "c9bdcf5bc8d889324bf716a6fa44cca2525b9a91aa028820754b74b3238db62c"
+  source_hash: "25eded80650177eabddc0e32ab4ef3a25970314ed9c3e8004f65a8ead2ee3a22"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-private-update"
+  content_hash: "c9bdcf5bc8d889324bf716a6fa44cca2525b9a91aa028820754b74b3238db62c"
+  source_hash: "25eded80650177eabddc0e32ab4ef3a25970314ed9c3e8004f65a8ead2ee3a22"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-guarantee"
+  content_hash: "1b47c59a4a2d0f048dd6d54587f772112741258aab986d2bce0001f2d0867049"
+  source_hash: "7575a33259f9981c8356f477df8383de0beb01a32dc05e3c15065d403ef014bb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-push-guarantee"
+  content_hash: "1b47c59a4a2d0f048dd6d54587f772112741258aab986d2bce0001f2d0867049"
+  source_hash: "7575a33259f9981c8356f477df8383de0beb01a32dc05e3c15065d403ef014bb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-command"
+  content_hash: "2fd098b42073d4fda3a674ae940f2e8037d40903f5bb7547695ade9e2c8e0c8c"
+  source_hash: "95ee4ba89a71c664f41a4669fa240358e3e675bbb423d77066fd6f452b822050"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-command"
+  content_hash: "2fd098b42073d4fda3a674ae940f2e8037d40903f5bb7547695ade9e2c8e0c8c"
+  source_hash: "95ee4ba89a71c664f41a4669fa240358e3e675bbb423d77066fd6f452b822050"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-command"
+  content_hash: "2fd098b42073d4fda3a674ae940f2e8037d40903f5bb7547695ade9e2c8e0c8c"
+  source_hash: "95ee4ba89a71c664f41a4669fa240358e3e675bbb423d77066fd6f452b822050"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-quarantine"
+  content_hash: "b653ef1936cbfbe075b336bbb5ab7ba2ac7b31a825f03e1361c760162283228d"
+  source_hash: "23040ffae5cf941f65a9325a0d796e0db1bf223383895a3b5b6e5c238718b548"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-quarantine"
+  content_hash: "b653ef1936cbfbe075b336bbb5ab7ba2ac7b31a825f03e1361c760162283228d"
+  source_hash: "23040ffae5cf941f65a9325a0d796e0db1bf223383895a3b5b6e5c238718b548"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-quarantine"
+  content_hash: "b653ef1936cbfbe075b336bbb5ab7ba2ac7b31a825f03e1361c760162283228d"
+  source_hash: "23040ffae5cf941f65a9325a0d796e0db1bf223383895a3b5b6e5c238718b548"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-scope"
+  content_hash: "cfd4bd6281fc222a23e1c0ebf9c302346fb6ad08e8d5bb2647c675a2f5930ceb"
+  source_hash: "f977eafcc43a4045b9a5d9ac8ef557b1ec4745fbb36ca4c3c2e5732b884e1d27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-scope"
+  content_hash: "cfd4bd6281fc222a23e1c0ebf9c302346fb6ad08e8d5bb2647c675a2f5930ceb"
+  source_hash: "f977eafcc43a4045b9a5d9ac8ef557b1ec4745fbb36ca4c3c2e5732b884e1d27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.MapHelperRefspecs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e1c64f3c5f39d0fb052ed30b5827f8642af82274fb15c61b55600e439dce9ad1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-import-scope"
+  content_hash: "cfd4bd6281fc222a23e1c0ebf9c302346fb6ad08e8d5bb2647c675a2f5930ceb"
+  source_hash: "f977eafcc43a4045b9a5d9ac8ef557b1ec4745fbb36ca4c3c2e5732b884e1d27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-bidi"
+  content_hash: "9e4bae6cc5a5de6c85c6a7a90b5dada0829b9171a364dc8e94a8c75613cb2ce1"
+  source_hash: "1a6f09335971c62f9da3d17ea71c2a38372904827581e52d0a4f7d41f5d5b46c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-bidi"
+  content_hash: "9e4bae6cc5a5de6c85c6a7a90b5dada0829b9171a364dc8e94a8c75613cb2ce1"
+  source_hash: "1a6f09335971c62f9da3d17ea71c2a38372904827581e52d0a4f7d41f5d5b46c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-export-command"
+  content_hash: "aa12ef69242cb0dc959de8660577f77431240db0e51f987023a29937219cd62c"
+  source_hash: "096d465ba6feecee6fd4429705abc22300bfc0c49d9b02c708cc6215ee004b72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-export-command"
+  content_hash: "aa12ef69242cb0dc959de8660577f77431240db0e51f987023a29937219cd62c"
+  source_hash: "096d465ba6feecee6fd4429705abc22300bfc0c49d9b02c708cc6215ee004b72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-export-command"
+  content_hash: "aa12ef69242cb0dc959de8660577f77431240db0e51f987023a29937219cd62c"
+  source_hash: "096d465ba6feecee6fd4429705abc22300bfc0c49d9b02c708cc6215ee004b72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-export-options"
+  content_hash: "477f4d3a5718b5b486fe9a44f90090360cd72c7e0b2d871c93d5d15862b770be"
+  source_hash: "7c5218288ebffc8565bc406a7f0f5db49d6b24cf3de480de322e95dd5391f7f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-export-options"
+  content_hash: "477f4d3a5718b5b486fe9a44f90090360cd72c7e0b2d871c93d5d15862b770be"
+  source_hash: "7c5218288ebffc8565bc406a7f0f5db49d6b24cf3de480de322e95dd5391f7f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-export-options"
+  content_hash: "477f4d3a5718b5b486fe9a44f90090360cd72c7e0b2d871c93d5d15862b770be"
+  source_hash: "7c5218288ebffc8565bc406a7f0f5db49d6b24cf3de480de322e95dd5391f7f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-marks-authority"
+  content_hash: "42507726721f5ac55d02eeaff54ba9d41467a3b0cd2fe197bcef4ef000fa0b68"
+  source_hash: "84e56eca47dde35e39d40b2e5ad2b5e34f54250b2338406c49f971948ce6c188"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.MarksAuthority"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ede05d4161e16139f06933b4ba903659554d6b67dccc9c7cb0339e7b75c8a3d4"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-marks-authority"
+  content_hash: "42507726721f5ac55d02eeaff54ba9d41467a3b0cd2fe197bcef4ef000fa0b68"
+  source_hash: "84e56eca47dde35e39d40b2e5ad2b5e34f54250b2338406c49f971948ce6c188"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-marks-authority"
+  content_hash: "42507726721f5ac55d02eeaff54ba9d41467a3b0cd2fe197bcef4ef000fa0b68"
+  source_hash: "84e56eca47dde35e39d40b2e5ad2b5e34f54250b2338406c49f971948ce6c188"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-marks-authority"
+  content_hash: "42507726721f5ac55d02eeaff54ba9d41467a3b0cd2fe197bcef4ef000fa0b68"
+  source_hash: "84e56eca47dde35e39d40b2e5ad2b5e34f54250b2338406c49f971948ce6c188"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-get"
+  content_hash: "c828d3580dd0180a12efec3d00597004ee794c9cfd8e40d45e1062ccdcfd7235"
+  source_hash: "ede801773c95fb602f70eaf2ee07e36390f1ad65f294dbff292704ba23779dde"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Get"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9bc1b3313df7671e605077760dfb5d82608595ea97af96b32852be84eb4d359"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-get"
+  content_hash: "c828d3580dd0180a12efec3d00597004ee794c9cfd8e40d45e1062ccdcfd7235"
+  source_hash: "ede801773c95fb602f70eaf2ee07e36390f1ad65f294dbff292704ba23779dde"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.DownloadAuthority"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c906e0f5cf9ac90c761e4fd6f2c3a6668c679a9cf5056936be9e0d755a141e25"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-get"
+  content_hash: "c828d3580dd0180a12efec3d00597004ee794c9cfd8e40d45e1062ccdcfd7235"
+  source_hash: "ede801773c95fb602f70eaf2ee07e36390f1ad65f294dbff292704ba23779dde"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperQuotingOptionsListFetchPushAndGetWireCodecs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2f7b186ba89e2bebef1fa7465f13ef562e020093cdfeb81c893155c225e4214c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-get"
+  content_hash: "c828d3580dd0180a12efec3d00597004ee794c9cfd8e40d45e1062ccdcfd7235"
+  source_hash: "ede801773c95fb602f70eaf2ee07e36390f1ad65f294dbff292704ba23779dde"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-success"
+  content_hash: "e90c1c4b4e89d8d52ebfeadd522c2ef53cac14c8e8b87b6c3e21d97f85654839"
+  source_hash: "647616340cb26038f7b73d2207d8586fcdbeb18a813962222831e2ad6acbe3ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-success"
+  content_hash: "e90c1c4b4e89d8d52ebfeadd522c2ef53cac14c8e8b87b6c3e21d97f85654839"
+  source_hash: "647616340cb26038f7b73d2207d8586fcdbeb18a813962222831e2ad6acbe3ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-success"
+  content_hash: "e90c1c4b4e89d8d52ebfeadd522c2ef53cac14c8e8b87b6c3e21d97f85654839"
+  source_hash: "647616340cb26038f7b73d2207d8586fcdbeb18a813962222831e2ad6acbe3ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Get"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9bc1b3313df7671e605077760dfb5d82608595ea97af96b32852be84eb4d359"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-success"
+  content_hash: "e90c1c4b4e89d8d52ebfeadd522c2ef53cac14c8e8b87b6c3e21d97f85654839"
+  source_hash: "647616340cb26038f7b73d2207d8586fcdbeb18a813962222831e2ad6acbe3ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-outcomes"
+  content_hash: "ff75eccaf5f74edbede3f98ba248947ebe11a23252f3536b2333c8cef5e2cdf5"
+  source_hash: "a59f272833fb6d985e1ee8a48ed1930878890e57780695a0974c27409e22a356"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.HelperFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b4a44f23f5ae45c98e629c7f240071bf8529da242887eff288248c634ffb2aea"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-outcomes"
+  content_hash: "ff75eccaf5f74edbede3f98ba248947ebe11a23252f3536b2333c8cef5e2cdf5"
+  source_hash: "a59f272833fb6d985e1ee8a48ed1930878890e57780695a0974c27409e22a356"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-outcomes"
+  content_hash: "ff75eccaf5f74edbede3f98ba248947ebe11a23252f3536b2333c8cef5e2cdf5"
+  source_hash: "a59f272833fb6d985e1ee8a48ed1930878890e57780695a0974c27409e22a356"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-outcomes"
+  content_hash: "ff75eccaf5f74edbede3f98ba248947ebe11a23252f3536b2333c8cef5e2cdf5"
+  source_hash: "a59f272833fb6d985e1ee8a48ed1930878890e57780695a0974c27409e22a356"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFailureErrorNilSafetyRedactionAndCodecWrapping"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f568a95b8f7e11dfd0fa9ac70e48887cea96ed740536cfad3c2a2d64503640c1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-precedence"
+  content_hash: "c4976d41e010c2b274fd19218a3ae04c42cf905e15bf2811e736a8472511add0"
+  source_hash: "36b77e3dc511e87a6b1d55e903252effa9f883fc94b27fcb8a4a295269c4b0ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-precedence"
+  content_hash: "c4976d41e010c2b274fd19218a3ae04c42cf905e15bf2811e736a8472511add0"
+  source_hash: "36b77e3dc511e87a6b1d55e903252effa9f883fc94b27fcb8a4a295269c4b0ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-precedence"
+  content_hash: "c4976d41e010c2b274fd19218a3ae04c42cf905e15bf2811e736a8472511add0"
+  source_hash: "36b77e3dc511e87a6b1d55e903252effa9f883fc94b27fcb8a4a295269c4b0ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Get"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9bc1b3313df7671e605077760dfb5d82608595ea97af96b32852be84eb4d359"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-precedence"
+  content_hash: "c4976d41e010c2b274fd19218a3ae04c42cf905e15bf2811e736a8472511add0"
+  source_hash: "36b77e3dc511e87a6b1d55e903252effa9f883fc94b27fcb8a4a295269c4b0ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-live"
+  content_hash: "9a5942a980f25438bcba9ebc046d8fc1945d315ae6bcb4b542807c70181be80d"
+  source_hash: "94cfb66c5b41e5fef8332cf998556a7789ec66a3bf7f3b0618b1e39853104fa4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-live"
+  content_hash: "9a5942a980f25438bcba9ebc046d8fc1945d315ae6bcb4b542807c70181be80d"
+  source_hash: "94cfb66c5b41e5fef8332cf998556a7789ec66a3bf7f3b0618b1e39853104fa4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-live"
+  content_hash: "9a5942a980f25438bcba9ebc046d8fc1945d315ae6bcb4b542807c70181be80d"
+  source_hash: "94cfb66c5b41e5fef8332cf998556a7789ec66a3bf7f3b0618b1e39853104fa4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperImportBidiExportPushAndGetTransfers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a0f726acfaf097df20ec952656c99c60836a505e8dae622fd73659e33c3a12d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-release"
+  content_hash: "15a9c97e0c847b7a711000693907195dcc067f682a4644acb55bdbced7ec8464"
+  source_hash: "f2df6482ae555629fa73695a5c1af30464311767428f43ca73d35f8c03c88ffc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-release"
+  content_hash: "15a9c97e0c847b7a711000693907195dcc067f682a4644acb55bdbced7ec8464"
+  source_hash: "f2df6482ae555629fa73695a5c1af30464311767428f43ca73d35f8c03c88ffc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-release"
+  content_hash: "15a9c97e0c847b7a711000693907195dcc067f682a4644acb55bdbced7ec8464"
+  source_hash: "f2df6482ae555629fa73695a5c1af30464311767428f43ca73d35f8c03c88ffc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Get"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9bc1b3313df7671e605077760dfb5d82608595ea97af96b32852be84eb4d359"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-release"
+  content_hash: "15a9c97e0c847b7a711000693907195dcc067f682a4644acb55bdbced7ec8464"
+  source_hash: "f2df6482ae555629fa73695a5c1af30464311767428f43ca73d35f8c03c88ffc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestHelperFetchQuarantineVerifyDryRunAndShallowPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "756754752dbc613e04a6dec104ba10eb664160dc5e0c30d733d0e30590d2714c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-native"
+  content_hash: "daceec356b1941ae7f5ccf7b5ca6362f2fe29fe0de6d568ff4796100d25930f7"
+  source_hash: "fd1ff3a7943c3b2de3e50d046c2669d02b409b6520225c10603cb5c5cc9a5c95"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-native"
+  content_hash: "daceec356b1941ae7f5ccf7b5ca6362f2fe29fe0de6d568ff4796100d25930f7"
+  source_hash: "fd1ff3a7943c3b2de3e50d046c2669d02b409b6520225c10603cb5c5cc9a5c95"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2383cb5cbdaf67215815b9ef8c59c1e8f545085f4191dafe60c27e58f6313c83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-helper-native"
+  content_hash: "daceec356b1941ae7f5ccf7b5ca6362f2fe29fe0de6d568ff4796100d25930f7"
+  source_hash: "fd1ff3a7943c3b2de3e50d046c2669d02b409b6520225c10603cb5c5cc9a5c95"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.TestOracleRemoteHelperTestgitImportExportAndPackFetchPush"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c2afcf4e00c278b37fac0a55fed4e3a454466d051199da31a69d35960e0b1894"
+}

@@ -1,0 +1,8 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.Gap
+
+requirement_id: "REQ-conformance-performance-profile-scope"
+reason: "statistical benchstat comparisons, go tool pprof diagnostic captures, and exclusive mlock quiet runs execute on demand in ephemeral .bench/ scratch storage rather than during concurrent go test suites"
+content_hash: "36ffd7a4b96ae665e0b0d428b08574e442eb14bf235af38e9164f4fd0558ff19"
+source_hash: "13704bbd03e7a3eabdfc9a64ae4f9664157c068353b597d1b8cf5c4e0970ce15"
+lands { manual { condition: "on-demand mlock quiet benchmark, benchstat, and go tool pprof verification runs" } }

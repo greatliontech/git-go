@@ -1,0 +1,134 @@
+version: "3"
+
+tasks:
+  default:
+    deps: [check]
+
+  ref:
+    desc: Provision all pinned upstream reference source checkouts under .ref/
+    deps: [ref:git]
+
+  ref:git:
+    desc: Provision unmodified pinned Git source in .ref/git (single pin in internal/testoracle)
+    cmds:
+      - go run ./internal/testoracle/provision -source-only
+
+  ref:git:build:
+    desc: Build and validate the reproducible pinned Git oracle under .ref/git-oracle/
+    cmds:
+      - go run ./internal/testoracle/provision
+
+  build:
+    desc: Build all packages
+    cmds:
+      - go build ./...
+
+  vet:
+    desc: Run static analysis and cross-OS test compilation across all packages (Windows and Darwin)
+    cmds:
+      - go vet ./...
+      - GOOS=windows GOARCH=amd64 go vet $(go list ./... | grep -v '/internal/')
+      - GOOS=windows GOARCH=386 go build $(go list ./... | grep -v '/internal/')
+      - GOOS=darwin GOARCH=arm64 go vet $(go list ./... | grep -v '/internal/')
+      - |
+        set -- \
+          . \
+          ./index/dirc \
+          ./lib/fsio \
+          ./lib/lockfile \
+          ./lib/filetree \
+          ./stores/credential/file \
+          ./stores/index/file \
+          ./stores/lfs/fs \
+          ./stores/object/commitgraph \
+          ./stores/object/loose \
+          ./stores/object/looseidx \
+          ./stores/object/midx \
+          ./stores/object/pack \
+          ./stores/object/shallow \
+          ./stores/reference/files \
+          ./stores/reference/reftable \
+          ./stores/worktree/fs \
+          ./gitdir \
+          ./host \
+          ./config/file \
+          ./config/lfs \
+          ./config/remote \
+          ./config/repo \
+          ./config/stores \
+          ./porcelain/clone \
+          ./porcelain/lfs \
+          ./porcelain/maintenance \
+          ./porcelain/remotesync \
+          ./porcelain/replace \
+          ./porcelain/rerere \
+          ./porcelain/submodule
+        GOOS=windows GOARCH=386 go vet "$@"
+        for pkg in "$@"; do
+          GOOS=windows GOARCH=amd64 go test -c -o /dev/null "$pkg"
+          GOOS=darwin GOARCH=arm64 go test -c -o /dev/null "$pkg"
+        done
+
+  test:
+    desc: Run the pure Go race test suite (without acquiring or building native Git)
+    cmds:
+      - go test -race -count=1 ./...
+
+  bench:smoke:
+    desc: Compile and execute every Go benchmark once to prevent benchmark bit-rot
+    cmds:
+      - go test -run=^$ -bench=. -benchtime=1x ./...
+
+  test:examples:
+    desc: Vet and run all standalone examples/* modules against the working tree via an ephemeral go.work
+    cmds:
+      - |
+        root="$PWD"
+        tmp="$(mktemp -d)"
+        trap 'rm -rf "$tmp"' EXIT
+        (cd "$tmp" && go work init "$root" "$root"/examples/*/)
+        for moddir in ./examples/*/; do
+          [ -f "${moddir}go.mod" ] || continue
+          GOWORK="$tmp/go.work" go -C "$moddir" vet ./...
+          GOWORK="$tmp/go.work" go -C "$moddir" test -race -count=1 ./...
+        done
+
+  test:oracle:
+    desc: Run native Git oracle conformance tests against the pinned .ref/git-oracle build
+    cmds:
+      - task: ref:git:build
+      - go test -race -count=1 -tags=gitgo_oracle . ./config ./config/file ./config/lfs ./config/remote ./config/repo ./config/stores ./credential ./diff ./diff/content ./diff/lines ./diff/patch ./gitdir ./index/dirc ./internal/testoracle ./merge ./merge/text ./object/notes ./object/pack ./object/signature/sshsig ./object/translate ./pktline ./policy/fsck ./policy/refpolicy ./porcelain/archive ./porcelain/bisect ./porcelain/blame ./porcelain/clone ./porcelain/describe ./porcelain/diff ./porcelain/grep ./porcelain/lfs ./porcelain/log ./porcelain/maintenance ./porcelain/notes ./porcelain/patchmail ./porcelain/refs ./porcelain/remote ./porcelain/remotesync ./porcelain/replace ./porcelain/rerere ./porcelain/stash ./porcelain/submodule ./porcelain/worktree ./regex/stdlib ./revision ./revision/bisect ./revision/bitmap ./revision/blame ./revision/commitgraph ./revision/describe ./rules/attr ./rules/filter ./rules/gitignore ./rules/mailmap ./rules/submodule ./stores/credential/file ./stores/index/file ./stores/object/commitgraph ./stores/object/midx ./stores/object/pack ./stores/reference/files ./stores/reference/reftable ./syntax/pathspec ./syntax/refspec ./syntax/revparse ./transport ./transport/archive ./transport/bundle ./transport/fastimport ./transport/remotehelper ./transport/ssh ./transport/static ./worktree ./worktree/filterproto
+
+  spec:compile:
+    desc: Compile the specification corpus
+    cmds:
+      - stipulator compile
+
+  spec:pin:
+    desc: Backfill stipulator content and shape pins
+    cmds:
+      - stipulator pin
+
+  spec:verify:
+    desc: Verify all stipulator claims and pins (records-only pending docs/issues/stipulator-witness-gate-revisit.md)
+    cmds:
+      - stipulator compile
+      - |
+        json="$(stipulator verify --no-test --json)" || exit $?
+        printf '%s\n' "$json"
+        if ! printf '%s\n' "$json" | awk '
+          /"(broken|outsidePolicy|problems|rehash|shapeMismatch|shapeUnpinned|stale|unverified)": 0[,}]?$/ { ok++ }
+          END { exit (ok == 8 ? 0 : 1) }
+        '; then
+          stipulator verify --no-test
+          exit 1
+        fi
+
+  check:
+    desc: Run static analysis, pure Go race suite, standalone examples, pinned oracle suite, and stipulator verification
+    cmds:
+      - task: vet
+      - task: test
+      - task: test:examples
+      - task: test:oracle
+      - task: spec:verify

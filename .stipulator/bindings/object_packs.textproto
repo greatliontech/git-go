@@ -1,0 +1,2050 @@
+
+bindings {
+  requirement_id: "REQ-pack-header"
+  content_hash: "05e794436959e1ee81370a7066bbe4d3f3c61ca72f354fce8805f80501249eae"
+  source_hash: "0f2694559dda4cce65d86b88a53ea8667bb37c81cfdfc8579cdf3fc5ded35a15"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DecodeHeader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "092483a8815bf1ab92dfa036eb0eeacd5e4aa05a136fb58f4150cddaaa97ef92"
+}
+
+bindings {
+  requirement_id: "REQ-pack-header"
+  content_hash: "05e794436959e1ee81370a7066bbe4d3f3c61ca72f354fce8805f80501249eae"
+  source_hash: "0f2694559dda4cce65d86b88a53ea8667bb37c81cfdfc8579cdf3fc5ded35a15"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.EncodeHeader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "109222136a8a378b7c740c08c08580f838b78d28cd16223d24d66b920a22fea1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-header"
+  content_hash: "05e794436959e1ee81370a7066bbe4d3f3c61ca72f354fce8805f80501249eae"
+  source_hash: "0f2694559dda4cce65d86b88a53ea8667bb37c81cfdfc8579cdf3fc5ded35a15"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-header"
+  content_hash: "05e794436959e1ee81370a7066bbe4d3f3c61ca72f354fce8805f80501249eae"
+  source_hash: "0f2694559dda4cce65d86b88a53ea8667bb37c81cfdfc8579cdf3fc5ded35a15"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-header"
+  content_hash: "05e794436959e1ee81370a7066bbe4d3f3c61ca72f354fce8805f80501249eae"
+  source_hash: "0f2694559dda4cce65d86b88a53ea8667bb37c81cfdfc8579cdf3fc5ded35a15"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-entry-header"
+  content_hash: "863d0b2d4e42d9160e6afe1f325d0a477253fc1ca70aede20c363cdb28a5345f"
+  source_hash: "e6201b7167e375ac8fd0354f47e20d16a48717acfb3b5c4a033bf2fc4bbd1704"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DecodeEntryHeader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2e2d2c042d4884ca35f3db9b800103539cb2a6941e72af15e56d318fc3cb0d02"
+}
+
+bindings {
+  requirement_id: "REQ-pack-entry-header"
+  content_hash: "863d0b2d4e42d9160e6afe1f325d0a477253fc1ca70aede20c363cdb28a5345f"
+  source_hash: "e6201b7167e375ac8fd0354f47e20d16a48717acfb3b5c4a033bf2fc4bbd1704"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.EncodeEntryHeader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1ee468caa256da568d265120f16a87361a1780df338f456b5a21c0e6fd33167d"
+}
+
+bindings {
+  requirement_id: "REQ-pack-entry-header"
+  content_hash: "863d0b2d4e42d9160e6afe1f325d0a477253fc1ca70aede20c363cdb28a5345f"
+  source_hash: "e6201b7167e375ac8fd0354f47e20d16a48717acfb3b5c4a033bf2fc4bbd1704"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.WireEntryType.Valid"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b108e1b64113b59f1fc53f75aeb0559f938c242168ff1b45e6d8a84d58da0be5"
+}
+
+bindings {
+  requirement_id: "REQ-pack-entry-header"
+  content_hash: "863d0b2d4e42d9160e6afe1f325d0a477253fc1ca70aede20c363cdb28a5345f"
+  source_hash: "e6201b7167e375ac8fd0354f47e20d16a48717acfb3b5c4a033bf2fc4bbd1704"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-entry-header"
+  content_hash: "863d0b2d4e42d9160e6afe1f325d0a477253fc1ca70aede20c363cdb28a5345f"
+  source_hash: "e6201b7167e375ac8fd0354f47e20d16a48717acfb3b5c4a033bf2fc4bbd1704"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ofs-delta"
+  content_hash: "c11c0c9452ac14e26ab521fd369133578417a530f249fc5f6005366e41f50420"
+  source_hash: "05d701b7d069e63a59fbb0a386acddc9a063783caf57f1912537c643e0565b8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DecodeOFSDeltaOffset"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cc945ef04788f6145acb55cde02697a1b5ecf6360851598daeb6b5ba8fed12a3"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ofs-delta"
+  content_hash: "c11c0c9452ac14e26ab521fd369133578417a530f249fc5f6005366e41f50420"
+  source_hash: "05d701b7d069e63a59fbb0a386acddc9a063783caf57f1912537c643e0565b8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.EncodeOFSDeltaOffset"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05744c485b067ec92e869b7ac06c96187671fa806e747c65e9e23fc256739660"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ofs-delta"
+  content_hash: "c11c0c9452ac14e26ab521fd369133578417a530f249fc5f6005366e41f50420"
+  source_hash: "05d701b7d069e63a59fbb0a386acddc9a063783caf57f1912537c643e0565b8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ofs-delta"
+  content_hash: "c11c0c9452ac14e26ab521fd369133578417a530f249fc5f6005366e41f50420"
+  source_hash: "05d701b7d069e63a59fbb0a386acddc9a063783caf57f1912537c643e0565b8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ofs-delta"
+  content_hash: "c11c0c9452ac14e26ab521fd369133578417a530f249fc5f6005366e41f50420"
+  source_hash: "05d701b7d069e63a59fbb0a386acddc9a063783caf57f1912537c643e0565b8f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ref-delta"
+  content_hash: "661d527ece2a107b169b87785b6f71f42a79159903617a0fea167808443c5303"
+  source_hash: "83c9bedd9d2cf291f6c79dcc3e1021ae8e384d49284bbe6ba7090860c7562a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DecodeRefDeltaBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "305a930f25860594fc463511f07eb33b3d59afc76a00c7ca27fc2e50760db1ab"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ref-delta"
+  content_hash: "661d527ece2a107b169b87785b6f71f42a79159903617a0fea167808443c5303"
+  source_hash: "83c9bedd9d2cf291f6c79dcc3e1021ae8e384d49284bbe6ba7090860c7562a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ref-delta"
+  content_hash: "661d527ece2a107b169b87785b6f71f42a79159903617a0fea167808443c5303"
+  source_hash: "83c9bedd9d2cf291f6c79dcc3e1021ae8e384d49284bbe6ba7090860c7562a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-ref-delta"
+  content_hash: "661d527ece2a107b169b87785b6f71f42a79159903617a0fea167808443c5303"
+  source_hash: "83c9bedd9d2cf291f6c79dcc3e1021ae8e384d49284bbe6ba7090860c7562a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-zlib"
+  content_hash: "06d115f9d920a58484997a3d66cf2002113c4e4b76dfaf3ecc65a333e0387acf"
+  source_hash: "e7d9fa52930a2912165dffbfab8c8f5ef95b66a87494b59d85a8a2cc671c088a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.InflateZlibEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3c1b2f6971c9e30523c89d165e461aec43c758576901e80b3999c90aca548471"
+}
+
+bindings {
+  requirement_id: "REQ-pack-zlib"
+  content_hash: "06d115f9d920a58484997a3d66cf2002113c4e4b76dfaf3ecc65a333e0387acf"
+  source_hash: "e7d9fa52930a2912165dffbfab8c8f5ef95b66a87494b59d85a8a2cc671c088a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DeflateZlib"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d3139acda764fc3362ae4d1e3b0f6d6daaab89703d424ee332e97d50d7773236"
+}
+
+bindings {
+  requirement_id: "REQ-pack-zlib"
+  content_hash: "06d115f9d920a58484997a3d66cf2002113c4e4b76dfaf3ecc65a333e0387acf"
+  source_hash: "e7d9fa52930a2912165dffbfab8c8f5ef95b66a87494b59d85a8a2cc671c088a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-zlib"
+  content_hash: "06d115f9d920a58484997a3d66cf2002113c4e4b76dfaf3ecc65a333e0387acf"
+  source_hash: "e7d9fa52930a2912165dffbfab8c8f5ef95b66a87494b59d85a8a2cc671c088a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-trailer"
+  content_hash: "281b98d9168864cf569f0ad3f7817a7e605a2061e94bf6d5cba50c39394ea8b3"
+  source_hash: "2f5a54612bc5ddbc2dcdcef342a87e938d07b540b6d2cacbb88b393d17643a45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-trailer"
+  content_hash: "281b98d9168864cf569f0ad3f7817a7e605a2061e94bf6d5cba50c39394ea8b3"
+  source_hash: "2f5a54612bc5ddbc2dcdcef342a87e938d07b540b6d2cacbb88b393d17643a45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.VerifyTrailer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6644a085328870f71a035c7fcf77c3c82b24c1670c7b2db280e972c30fc022fb"
+}
+
+bindings {
+  requirement_id: "REQ-pack-trailer"
+  content_hash: "281b98d9168864cf569f0ad3f7817a7e605a2061e94bf6d5cba50c39394ea8b3"
+  source_hash: "2f5a54612bc5ddbc2dcdcef342a87e938d07b540b6d2cacbb88b393d17643a45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.IndexPack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d4a7f9ec9605dbafaa9fbfdb7f2c1aa2ce1bfa6df50859a68318611a2becf440"
+}
+
+bindings {
+  requirement_id: "REQ-pack-trailer"
+  content_hash: "281b98d9168864cf569f0ad3f7817a7e605a2061e94bf6d5cba50c39394ea8b3"
+  source_hash: "2f5a54612bc5ddbc2dcdcef342a87e938d07b540b6d2cacbb88b393d17643a45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-trailer"
+  content_hash: "281b98d9168864cf569f0ad3f7817a7e605a2061e94bf6d5cba50c39394ea8b3"
+  source_hash: "2f5a54612bc5ddbc2dcdcef342a87e938d07b540b6d2cacbb88b393d17643a45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-trailer"
+  content_hash: "281b98d9168864cf569f0ad3f7817a7e605a2061e94bf6d5cba50c39394ea8b3"
+  source_hash: "2f5a54612bc5ddbc2dcdcef342a87e938d07b540b6d2cacbb88b393d17643a45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-header"
+  content_hash: "95fecec3650cabca11f48403e8dcda08661c3c76c83ce18ea567fc8e742ad88f"
+  source_hash: "6a2739283c249b3ee83cc60d10365ebc96da64b087b943b46520372ff04b3098"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.InspectSizes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab2948a4d4c91e798f72d61eba7b7c912a02a039fb1a8aa57b41252a4ebdeeb2"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-header"
+  content_hash: "95fecec3650cabca11f48403e8dcda08661c3c76c83ce18ea567fc8e742ad88f"
+  source_hash: "6a2739283c249b3ee83cc60d10365ebc96da64b087b943b46520372ff04b3098"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.Apply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "11c2b9efe5f14f682f6365a2814ccf4b7c8f566f972eb3ef50dc16c4fd59cfa7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-header"
+  content_hash: "95fecec3650cabca11f48403e8dcda08661c3c76c83ce18ea567fc8e742ad88f"
+  source_hash: "6a2739283c249b3ee83cc60d10365ebc96da64b087b943b46520372ff04b3098"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9ff43f4b1ea2657d729489bb42b4438b5c50343a1415e41f8ea178cf565bd76e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-header"
+  content_hash: "95fecec3650cabca11f48403e8dcda08661c3c76c83ce18ea567fc8e742ad88f"
+  source_hash: "6a2739283c249b3ee83cc60d10365ebc96da64b087b943b46520372ff04b3098"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.TestDeltaCodecAndNameHash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8b7da6926903836bda88fd884629ae78c1f15f0ea21cb2edb03ff461fd3c9ef"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-header"
+  content_hash: "95fecec3650cabca11f48403e8dcda08661c3c76c83ce18ea567fc8e742ad88f"
+  source_hash: "6a2739283c249b3ee83cc60d10365ebc96da64b087b943b46520372ff04b3098"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-header"
+  content_hash: "95fecec3650cabca11f48403e8dcda08661c3c76c83ce18ea567fc8e742ad88f"
+  source_hash: "6a2739283c249b3ee83cc60d10365ebc96da64b087b943b46520372ff04b3098"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackCodecAndDelta"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "57a48b7625fc6d2837b98e709a3dd03cc2e978aae7aad0b05298c8ee73b83f26"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-ops"
+  content_hash: "7751d7eb814f2575add6ecb4cbf4efae64cf3a58d2d2e0bfd0a51ad37cc8234d"
+  source_hash: "e7ffc7269a837039f771f4061cb1e3bf404bc74f06445f394b4a04faf3ebd3e6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.Apply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "11c2b9efe5f14f682f6365a2814ccf4b7c8f566f972eb3ef50dc16c4fd59cfa7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-ops"
+  content_hash: "7751d7eb814f2575add6ecb4cbf4efae64cf3a58d2d2e0bfd0a51ad37cc8234d"
+  source_hash: "e7ffc7269a837039f771f4061cb1e3bf404bc74f06445f394b4a04faf3ebd3e6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9ff43f4b1ea2657d729489bb42b4438b5c50343a1415e41f8ea178cf565bd76e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-ops"
+  content_hash: "7751d7eb814f2575add6ecb4cbf4efae64cf3a58d2d2e0bfd0a51ad37cc8234d"
+  source_hash: "e7ffc7269a837039f771f4061cb1e3bf404bc74f06445f394b4a04faf3ebd3e6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.TestDeltaCodecAndNameHash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8b7da6926903836bda88fd884629ae78c1f15f0ea21cb2edb03ff461fd3c9ef"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-ops"
+  content_hash: "7751d7eb814f2575add6ecb4cbf4efae64cf3a58d2d2e0bfd0a51ad37cc8234d"
+  source_hash: "e7ffc7269a837039f771f4061cb1e3bf404bc74f06445f394b4a04faf3ebd3e6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWireFramingEntryHeadersAndDeltaCodec"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a726b8eadaae9a593a1e6fbeddd6a119a14598a68906188c82901cddaa109177"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-ops"
+  content_hash: "7751d7eb814f2575add6ecb4cbf4efae64cf3a58d2d2e0bfd0a51ad37cc8234d"
+  source_hash: "e7ffc7269a837039f771f4061cb1e3bf404bc74f06445f394b4a04faf3ebd3e6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackCodecAndDelta"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "57a48b7625fc6d2837b98e709a3dd03cc2e978aae7aad0b05298c8ee73b83f26"
+}
+
+bindings {
+  requirement_id: "REQ-pack-index"
+  content_hash: "8eb71ea7c4f7885a7b0611a70ce3953496de35d3de4e1436ab74a569e7ccb23f"
+  source_hash: "ac65449468a558fe49f00606eae9aa7cc41f8f21dcb25c2586be0f15adbbd147"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-index"
+  content_hash: "8eb71ea7c4f7885a7b0611a70ce3953496de35d3de4e1436ab74a569e7ccb23f"
+  source_hash: "ac65449468a558fe49f00606eae9aa7cc41f8f21dcb25c2586be0f15adbbd147"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-index"
+  content_hash: "8eb71ea7c4f7885a7b0611a70ce3953496de35d3de4e1436ab74a569e7ccb23f"
+  source_hash: "ac65449468a558fe49f00606eae9aa7cc41f8f21dcb25c2586be0f15adbbd147"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-resolve"
+  content_hash: "ce26b8f6270b5a866d4a1af72c4263a2d88631f48770e07740899948af728a3d"
+  source_hash: "696f93ef0647e48cd476e57bc01b9dd9e45db3a7b235481919638ad7d909f08f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-resolve"
+  content_hash: "ce26b8f6270b5a866d4a1af72c4263a2d88631f48770e07740899948af728a3d"
+  source_hash: "696f93ef0647e48cd476e57bc01b9dd9e45db3a7b235481919638ad7d909f08f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-delta-resolve"
+  content_hash: "ce26b8f6270b5a866d4a1af72c4263a2d88631f48770e07740899948af728a3d"
+  source_hash: "696f93ef0647e48cd476e57bc01b9dd9e45db3a7b235481919638ad7d909f08f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-cycle"
+  content_hash: "3c38916476eaff1252d83fa7754e971e92a71042508cc1e9feb8d93b4bd0f163"
+  source_hash: "5cdf721e498b084f9df7ea6e9d318ec4cd45d9e150f5c6c79488f304fdb6e97b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-cycle"
+  content_hash: "3c38916476eaff1252d83fa7754e971e92a71042508cc1e9feb8d93b4bd0f163"
+  source_hash: "5cdf721e498b084f9df7ea6e9d318ec4cd45d9e150f5c6c79488f304fdb6e97b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-cycle"
+  content_hash: "3c38916476eaff1252d83fa7754e971e92a71042508cc1e9feb8d93b4bd0f163"
+  source_hash: "5cdf721e498b084f9df7ea6e9d318ec4cd45d9e150f5c6c79488f304fdb6e97b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-thin"
+  content_hash: "084771a2d5119a5ddbb726a617f5cd8fbd443d4c4ad96cca8fa6f153edca7315"
+  source_hash: "37772c0a278a390dbda0120a6ca05ba1f54c89943f7b7389d27c465e2eddf256"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-thin"
+  content_hash: "084771a2d5119a5ddbb726a617f5cd8fbd443d4c4ad96cca8fa6f153edca7315"
+  source_hash: "37772c0a278a390dbda0120a6ca05ba1f54c89943f7b7389d27c465e2eddf256"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-thin-dup"
+  content_hash: "bdca1b97316275851cf8524bb6af376efb320c07385e1f002c433656d66c6f6d"
+  source_hash: "568ae61ded0642ebd87c31a7c6e7e556d624822e53e1307a2a0b145cd9516567"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-thin-dup"
+  content_hash: "bdca1b97316275851cf8524bb6af376efb320c07385e1f002c433656d66c6f6d"
+  source_hash: "568ae61ded0642ebd87c31a7c6e7e556d624822e53e1307a2a0b145cd9516567"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-collision"
+  content_hash: "fe80cbca2534bdd93f8c3c5cd658b0eed8d15768cb1df4ee55ea3d4ac5776d96"
+  source_hash: "560065aebb1e8f6b3ad65fb5824c0f0f26ef054362cf000d9eef7f21fb119077"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-collision"
+  content_hash: "fe80cbca2534bdd93f8c3c5cd658b0eed8d15768cb1df4ee55ea3d4ac5776d96"
+  source_hash: "560065aebb1e8f6b3ad65fb5824c0f0f26ef054362cf000d9eef7f21fb119077"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-validate"
+  content_hash: "63733d0a8f7d48a91e45e0e254211be5de6f5c68505e78c37edd330895631404"
+  source_hash: "135b651348f37a1200413123d2870980efd64b407443771c6e75f637afe25176"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-validate"
+  content_hash: "63733d0a8f7d48a91e45e0e254211be5de6f5c68505e78c37edd330895631404"
+  source_hash: "135b651348f37a1200413123d2870980efd64b407443771c6e75f637afe25176"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-limits"
+  content_hash: "d6f878ecfb335696e43d4fbd360253198c7394c1c5705b7d918b3fe0504182de"
+  source_hash: "eda4c69ad8a759f04eacf26c5283e2187890d81e91dd837f742e8bfbca9fb5ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-limits"
+  content_hash: "d6f878ecfb335696e43d4fbd360253198c7394c1c5705b7d918b3fe0504182de"
+  source_hash: "eda4c69ad8a759f04eacf26c5283e2187890d81e91dd837f742e8bfbca9fb5ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.InflateZlibEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3c1b2f6971c9e30523c89d165e461aec43c758576901e80b3999c90aca548471"
+}
+
+bindings {
+  requirement_id: "REQ-pack-limits"
+  content_hash: "d6f878ecfb335696e43d4fbd360253198c7394c1c5705b7d918b3fe0504182de"
+  source_hash: "eda4c69ad8a759f04eacf26c5283e2187890d81e91dd837f742e8bfbca9fb5ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.Apply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "11c2b9efe5f14f682f6365a2814ccf4b7c8f566f972eb3ef50dc16c4fd59cfa7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-limits"
+  content_hash: "d6f878ecfb335696e43d4fbd360253198c7394c1c5705b7d918b3fe0504182de"
+  source_hash: "eda4c69ad8a759f04eacf26c5283e2187890d81e91dd837f742e8bfbca9fb5ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.LimitExceededError.Error"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4936b3c4e6900fcacc1e32a460e0b5da978ac2195feb6fc467f643317019efd8"
+}
+
+bindings {
+  requirement_id: "REQ-pack-limits"
+  content_hash: "d6f878ecfb335696e43d4fbd360253198c7394c1c5705b7d918b3fe0504182de"
+  source_hash: "eda4c69ad8a759f04eacf26c5283e2187890d81e91dd837f742e8bfbca9fb5ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-memory"
+  content_hash: "2439e7bc8423dd5c2505f27d432878f66acea7faef633c7f163d84a8a53faa63"
+  source_hash: "3aa5c31220a781d0bba05d2f23236304661f23d9dcc66217031482fe99464ffa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-memory"
+  content_hash: "2439e7bc8423dd5c2505f27d432878f66acea7faef633c7f163d84a8a53faa63"
+  source_hash: "3aa5c31220a781d0bba05d2f23236304661f23d9dcc66217031482fe99464ffa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.NewFileBackingStorage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a06421cc6f0bb56d2f02b4e996fc3802b940296a28dd84c701b8b570ced9e682"
+}
+
+bindings {
+  requirement_id: "REQ-pack-memory"
+  content_hash: "2439e7bc8423dd5c2505f27d432878f66acea7faef633c7f163d84a8a53faa63"
+  source_hash: "3aa5c31220a781d0bba05d2f23236304661f23d9dcc66217031482fe99464ffa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-memory"
+  content_hash: "2439e7bc8423dd5c2505f27d432878f66acea7faef633c7f163d84a8a53faa63"
+  source_hash: "3aa5c31220a781d0bba05d2f23236304661f23d9dcc66217031482fe99464ffa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-persist"
+  content_hash: "43ef4d69876fcfcf4f87100872124d5ab448c34c20f2ecaa32ba844b92b9ffa7"
+  source_hash: "9f9bc33cacc789bb50c5f34e71c30afec210c0af4ce45ba88ec65f36b5af499e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-persist"
+  content_hash: "43ef4d69876fcfcf4f87100872124d5ab448c34c20f2ecaa32ba844b92b9ffa7"
+  source_hash: "9f9bc33cacc789bb50c5f34e71c30afec210c0af4ce45ba88ec65f36b5af499e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-persist"
+  content_hash: "43ef4d69876fcfcf4f87100872124d5ab448c34c20f2ecaa32ba844b92b9ffa7"
+  source_hash: "9f9bc33cacc789bb50c5f34e71c30afec210c0af4ce45ba88ec65f36b5af499e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackGitOracleInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "000703b7550b56c8cf7e3a5daa741f43a1b5ce7f54992c542e7add362f1e2d3e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-persist"
+  content_hash: "43ef4d69876fcfcf4f87100872124d5ab448c34c20f2ecaa32ba844b92b9ffa7"
+  source_hash: "9f9bc33cacc789bb50c5f34e71c30afec210c0af4ce45ba88ec65f36b5af499e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-recover"
+  content_hash: "bc263a817f0157ddc45fe81b0a5ddfaad7eeb8aa22ab2b8d3814f896c2611d5e"
+  source_hash: "093392b7b0f5b8b21b45e2500077cef69d8b508854dfaa621d8f827b988c5196"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Recover"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "40ce207b4b520766a35113fcce99e39ab0fad9e3508ee7f6d7911a72eaa38b67"
+}
+
+bindings {
+  requirement_id: "REQ-pack-recover"
+  content_hash: "bc263a817f0157ddc45fe81b0a5ddfaad7eeb8aa22ab2b8d3814f896c2611d5e"
+  source_hash: "093392b7b0f5b8b21b45e2500077cef69d8b508854dfaa621d8f827b988c5196"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.RecoveryOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8100a5fc500f9c4d26111991ae753b8cc7a9f0a6c03b2ada7cb5942e94db2c77"
+}
+
+bindings {
+  requirement_id: "REQ-pack-recover"
+  content_hash: "bc263a817f0157ddc45fe81b0a5ddfaad7eeb8aa22ab2b8d3814f896c2611d5e"
+  source_hash: "093392b7b0f5b8b21b45e2500077cef69d8b508854dfaa621d8f827b988c5196"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-recover"
+  content_hash: "bc263a817f0157ddc45fe81b0a5ddfaad7eeb8aa22ab2b8d3814f896c2611d5e"
+  source_hash: "093392b7b0f5b8b21b45e2500077cef69d8b508854dfaa621d8f827b988c5196"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackIngestAndIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8930eaf52551298123a8eeeaa6c912c1e501be50c2be96fd550740033045d3c7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-end"
+  content_hash: "e9754ff2c2f4a2f9fe44180468e4f361518f99ec7d4e817dacdbcc86c048e885"
+  source_hash: "12620a92a53d1312e1d2562a8fe30355ea04c9524e23ffc807f48272020c1462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Ingest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31f7358b02c1cdcecf2765c24c4d42a1b78b4d0d675c1f7c1be0cca0627b0657"
+}
+
+bindings {
+  requirement_id: "REQ-pack-end"
+  content_hash: "e9754ff2c2f4a2f9fe44180468e4f361518f99ec7d4e817dacdbcc86c048e885"
+  source_hash: "12620a92a53d1312e1d2562a8fe30355ea04c9524e23ffc807f48272020c1462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Recover"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "40ce207b4b520766a35113fcce99e39ab0fad9e3508ee7f6d7911a72eaa38b67"
+}
+
+bindings {
+  requirement_id: "REQ-pack-end"
+  content_hash: "e9754ff2c2f4a2f9fe44180468e4f361518f99ec7d4e817dacdbcc86c048e885"
+  source_hash: "12620a92a53d1312e1d2562a8fe30355ea04c9524e23ffc807f48272020c1462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackIngestLimitsMemoryEnvelopeExternalBasesAndRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "60fd014ab3ded41783d29b8e97f0edb46391d6755f887756c1fde676a1935d8a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-end"
+  content_hash: "e9754ff2c2f4a2f9fe44180468e4f361518f99ec7d4e817dacdbcc86c048e885"
+  source_hash: "12620a92a53d1312e1d2562a8fe30355ea04c9524e23ffc807f48272020c1462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackConcurrentOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b2dc2685f8b580df2a60238069976993e4cf7444f08051b06628abbb904edf45"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-options"
+  content_hash: "d6154cfc3fc1a937328c3f7c5e8ff7defbcfdd50a01db97b353cba0999f319e2"
+  source_hash: "d86ab7a82f7d92fe19e53feb5de735c4b0bd9c0e61de68e39faab3fab8182e96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.WriteOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "287f4f9d0989be4d6c9513c299c52482474247389bba2431a3dd2086bca79da9"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-options"
+  content_hash: "d6154cfc3fc1a937328c3f7c5e8ff7defbcfdd50a01db97b353cba0999f319e2"
+  source_hash: "d86ab7a82f7d92fe19e53feb5de735c4b0bd9c0e61de68e39faab3fab8182e96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DefaultWriteOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f95c03bb3f263ebc3f001647c3398f0d52b133947c7d4c24683cd797b3f6d1d7"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-options"
+  content_hash: "d6154cfc3fc1a937328c3f7c5e8ff7defbcfdd50a01db97b353cba0999f319e2"
+  source_hash: "d86ab7a82f7d92fe19e53feb5de735c4b0bd9c0e61de68e39faab3fab8182e96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-invalid-options"
+  content_hash: "87f58d5842e1d91c7eb52ae0e1f5e99fec1d7bbaddc47d1bc40f19628c5a3ab6"
+  source_hash: "7ef2908aa975ad47798d9b91c2e5930439b108802138750b18878c60f7218269"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.ValidateWriteOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4d34ad7c956f54b2ed7fa2671b42c279897d00d82b25468c3c61193aa141508c"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-invalid-options"
+  content_hash: "87f58d5842e1d91c7eb52ae0e1f5e99fec1d7bbaddc47d1bc40f19628c5a3ab6"
+  source_hash: "7ef2908aa975ad47798d9b91c2e5930439b108802138750b18878c60f7218269"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-invalid-options"
+  content_hash: "87f58d5842e1d91c7eb52ae0e1f5e99fec1d7bbaddc47d1bc40f19628c5a3ab6"
+  source_hash: "7ef2908aa975ad47798d9b91c2e5930439b108802138750b18878c60f7218269"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.OpenWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "055f95d2abcec0454516a54f4e33eb72b6662b6580006f2c545e5cb386850122"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-invalid-options"
+  content_hash: "87f58d5842e1d91c7eb52ae0e1f5e99fec1d7bbaddc47d1bc40f19628c5a3ab6"
+  source_hash: "7ef2908aa975ad47798d9b91c2e5930439b108802138750b18878c60f7218269"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.InvalidOptionsError.Error"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7636557f05f7eebd200f59c597c7b27ff05e45eba3b45a96ab04b894598aa75e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-invalid-options"
+  content_hash: "87f58d5842e1d91c7eb52ae0e1f5e99fec1d7bbaddc47d1bc40f19628c5a3ab6"
+  source_hash: "7ef2908aa975ad47798d9b91c2e5930439b108802138750b18878c60f7218269"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-input-dedup"
+  content_hash: "79cf9cc866b8b8122f600109a6f41f522823ef8f6cfc7ffc33ac42d3980b87a3"
+  source_hash: "81ddb635a3e2df2bcdf7315ede4ebff2ceff9d1a62bf97d8bbd49ccec1d71252"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-input-dedup"
+  content_hash: "79cf9cc866b8b8122f600109a6f41f522823ef8f6cfc7ffc33ac42d3980b87a3"
+  source_hash: "81ddb635a3e2df2bcdf7315ede4ebff2ceff9d1a62bf97d8bbd49ccec1d71252"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.OpenWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "055f95d2abcec0454516a54f4e33eb72b6662b6580006f2c545e5cb386850122"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-input-dedup"
+  content_hash: "79cf9cc866b8b8122f600109a6f41f522823ef8f6cfc7ffc33ac42d3980b87a3"
+  source_hash: "81ddb635a3e2df2bcdf7315ede4ebff2ceff9d1a62bf97d8bbd49ccec1d71252"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-input-dedup"
+  content_hash: "79cf9cc866b8b8122f600109a6f41f522823ef8f6cfc7ffc33ac42d3980b87a3"
+  source_hash: "81ddb635a3e2df2bcdf7315ede4ebff2ceff9d1a62bf97d8bbd49ccec1d71252"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-missing-input"
+  content_hash: "56ef1b85ad99bdb454d3de9ea0be1ea850ddb65301923e36b9507de873d16406"
+  source_hash: "4c6ff7845f9f9b4fdb27b45f315fda4e690c0b5a8131cdb68a5e15194384aacf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-missing-input"
+  content_hash: "56ef1b85ad99bdb454d3de9ea0be1ea850ddb65301923e36b9507de873d16406"
+  source_hash: "4c6ff7845f9f9b4fdb27b45f315fda4e690c0b5a8131cdb68a5e15194384aacf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.OpenWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "055f95d2abcec0454516a54f4e33eb72b6662b6580006f2c545e5cb386850122"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-missing-input"
+  content_hash: "56ef1b85ad99bdb454d3de9ea0be1ea850ddb65301923e36b9507de873d16406"
+  source_hash: "4c6ff7845f9f9b4fdb27b45f315fda4e690c0b5a8131cdb68a5e15194384aacf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.ReadStoredEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bd9ba3b689923c1826ed7d15cfe4750062448155271de20bb7b0af42f2a8e1bb"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.NewCheckedEntryStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b308fb963660dca93cfddad6bfc50e0cdbbedd8f9e92dd2cbae1884ec17edde9"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.ReadStoredEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "150977fff8f263c721eaf5717ab97197694be532e47a6a130eeda20c68e2a279"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/multi.Store.MemberReaders"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54d2e8cdf4080bed43d8e54cb7bdab50936c901a85e8c99b0916a61edcf26033"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestStoredEntrySourcePrecedencePinsVerifyingAndUnwrappers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "400d41943b5d2d4e6d81188007760a94ca5f8129a684840cdc738f277f90d0c4"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzStoredEntrySourceAndPinRegistry"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9999f295705e67a5560f2eb8869d45afcbbfe30427225de4602cdf7b7f49aa4e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-entry-check"
+  content_hash: "9d4079058025ba87f4ac58dbf44c10fe50ad19697c1406b6a3c9fbfa1bc31522"
+  source_hash: "7227aaa10d38306526b5edefb2d3f4f8f8e7f458701762e37c56f9d8ef951e4f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.FuzzPackStoreOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "49c4ca4047d8c45c0109e123857fb40fb98d1018e01f0b3fb5d5944b1f3fde96"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-skip"
+  content_hash: "fe8ca1d8fe18379c3d9581bdf23245b6d8e79c7f678cc7061612ac28cab1a6b7"
+  source_hash: "bbbb4cf34131f30d9ae8f63c5aa06fc19a1736d46a2b65d27c4c66aa50addf9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.PackPinRegistry.AcquirePin"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "071e6b96bf1b0427eb0ceca95d36799add18876d8dcd684c8ba29559b3c82a79"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-skip"
+  content_hash: "fe8ca1d8fe18379c3d9581bdf23245b6d8e79c7f678cc7061612ac28cab1a6b7"
+  source_hash: "bbbb4cf34131f30d9ae8f63c5aa06fc19a1736d46a2b65d27c4c66aa50addf9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.PackPinRegistry.MarkDeferred"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a3f9f80ef80b321a795a467e52e9045b7ed1861f5ea9a8a792bc8762d21ddc1f"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-skip"
+  content_hash: "fe8ca1d8fe18379c3d9581bdf23245b6d8e79c7f678cc7061612ac28cab1a6b7"
+  source_hash: "bbbb4cf34131f30d9ae8f63c5aa06fc19a1736d46a2b65d27c4c66aa50addf9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.RetirePackfile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f71efda35bcc9443e369798121a4869d4261f37332073f88cf6bc3fac01156fc"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-skip"
+  content_hash: "fe8ca1d8fe18379c3d9581bdf23245b6d8e79c7f678cc7061612ac28cab1a6b7"
+  source_hash: "bbbb4cf34131f30d9ae8f63c5aa06fc19a1736d46a2b65d27c4c66aa50addf9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestStoredEntrySourcePrecedencePinsVerifyingAndUnwrappers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "400d41943b5d2d4e6d81188007760a94ca5f8129a684840cdc738f277f90d0c4"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-skip"
+  content_hash: "fe8ca1d8fe18379c3d9581bdf23245b6d8e79c7f678cc7061612ac28cab1a6b7"
+  source_hash: "bbbb4cf34131f30d9ae8f63c5aa06fc19a1736d46a2b65d27c4c66aa50addf9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-skip"
+  content_hash: "fe8ca1d8fe18379c3d9581bdf23245b6d8e79c7f678cc7061612ac28cab1a6b7"
+  source_hash: "bbbb4cf34131f30d9ae8f63c5aa06fc19a1736d46a2b65d27c4c66aa50addf9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.FuzzPackStoreOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "49c4ca4047d8c45c0109e123857fb40fb98d1018e01f0b3fb5d5944b1f3fde96"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-later-copy"
+  content_hash: "edc7d45e806d1405a0fe121e227f109c2582cf62f642c5cf6e65c5873d3d3bc3"
+  source_hash: "0af926125f4b2038b210bf084d3f750cecde1af4b21661a98b1228bb6d1cd246"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.RetirePackfile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f71efda35bcc9443e369798121a4869d4261f37332073f88cf6bc3fac01156fc"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-later-copy"
+  content_hash: "edc7d45e806d1405a0fe121e227f109c2582cf62f642c5cf6e65c5873d3d3bc3"
+  source_hash: "0af926125f4b2038b210bf084d3f750cecde1af4b21661a98b1228bb6d1cd246"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.ReadStoredEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "150977fff8f263c721eaf5717ab97197694be532e47a6a130eeda20c68e2a279"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-later-copy"
+  content_hash: "edc7d45e806d1405a0fe121e227f109c2582cf62f642c5cf6e65c5873d3d3bc3"
+  source_hash: "0af926125f4b2038b210bf084d3f750cecde1af4b21661a98b1228bb6d1cd246"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Packfile.EntryAge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "58e66040d4406abb711bcd9ed084b37bd890641df07e8977e555a72e9cdc5e84"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-later-copy"
+  content_hash: "edc7d45e806d1405a0fe121e227f109c2582cf62f642c5cf6e65c5873d3d3bc3"
+  source_hash: "0af926125f4b2038b210bf084d3f750cecde1af4b21661a98b1228bb6d1cd246"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-pin-later-copy"
+  content_hash: "edc7d45e806d1405a0fe121e227f109c2582cf62f642c5cf6e65c5873d3d3bc3"
+  source_hash: "0af926125f4b2038b210bf084d3f750cecde1af4b21661a98b1228bb6d1cd246"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.FuzzPackStoreOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "49c4ca4047d8c45c0109e123857fb40fb98d1018e01f0b3fb5d5944b1f3fde96"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-stale-partial"
+  content_hash: "4490b97ce42491c91f9d138de5bf94041a3dd608e1ec909634d7b08e0e3effe8"
+  source_hash: "eba42a2c327c70f56cf85a8dae9a80fe66e462dd260e5923418cba9138ca6fad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-stale-partial"
+  content_hash: "4490b97ce42491c91f9d138de5bf94041a3dd608e1ec909634d7b08e0e3effe8"
+  source_hash: "eba42a2c327c70f56cf85a8dae9a80fe66e462dd260e5923418cba9138ca6fad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.StalePinError.Error"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c9ffe81cbcf5f48194ac4a88ba9934d6f11aefe0fed812f52ab620270e5f4f25"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-stale-partial"
+  content_hash: "4490b97ce42491c91f9d138de5bf94041a3dd608e1ec909634d7b08e0e3effe8"
+  source_hash: "eba42a2c327c70f56cf85a8dae9a80fe66e462dd260e5923418cba9138ca6fad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.PackPinRegistry.InvalidatePack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "131762a249f6448c85ae9bcee15d25fa95fc09a13e27a58fb92caee760e89012"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-stale-partial"
+  content_hash: "4490b97ce42491c91f9d138de5bf94041a3dd608e1ec909634d7b08e0e3effe8"
+  source_hash: "eba42a2c327c70f56cf85a8dae9a80fe66e462dd260e5923418cba9138ca6fad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-stale-partial"
+  content_hash: "4490b97ce42491c91f9d138de5bf94041a3dd608e1ec909634d7b08e0e3effe8"
+  source_hash: "eba42a2c327c70f56cf85a8dae9a80fe66e462dd260e5923418cba9138ca6fad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-reuse-delta"
+  content_hash: "2c231c66f059edbacef0990f10ae2a0f0a2828bf806277aae69ef586f6d1afac"
+  source_hash: "07a7c9337cf20f0c1d20482468e224e597b75510b93e942917ceba91c6d1c8b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-reuse-delta"
+  content_hash: "2c231c66f059edbacef0990f10ae2a0f0a2828bf806277aae69ef586f6d1afac"
+  source_hash: "07a7c9337cf20f0c1d20482468e224e597b75510b93e942917ceba91c6d1c8b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-reuse-delta"
+  content_hash: "2c231c66f059edbacef0990f10ae2a0f0a2828bf806277aae69ef586f6d1afac"
+  source_hash: "07a7c9337cf20f0c1d20482468e224e597b75510b93e942917ceba91c6d1c8b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-reuse-delta"
+  content_hash: "2c231c66f059edbacef0990f10ae2a0f0a2828bf806277aae69ef586f6d1afac"
+  source_hash: "07a7c9337cf20f0c1d20482468e224e597b75510b93e942917ceba91c6d1c8b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-path-walk"
+  content_hash: "8c56cbfe5b22335298edc01f4736a813daf57efad07769c6f3bed20cdd58bad4"
+  source_hash: "2179d11cdade445b35e43dc16efb28d53291ebfbe1c79f3f5ae4d3ac2f15fb94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-path-walk"
+  content_hash: "8c56cbfe5b22335298edc01f4736a813daf57efad07769c6f3bed20cdd58bad4"
+  source_hash: "2179d11cdade445b35e43dc16efb28d53291ebfbe1c79f3f5ae4d3ac2f15fb94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-name-hash-one"
+  content_hash: "603e82dd55ea363aaa4a0049850938e24c8db5e7d5aaf19b39d4c1c365fe9663"
+  source_hash: "e28a0ddb0075379c504f4ac79a94566aee091fbb5760b8a68c1fd988f532451a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.NameHashV1"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17351c4d6ae980d318a06b99075bbe5e8a971544bedf294a7595b3cfb7162fda"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-name-hash-one"
+  content_hash: "603e82dd55ea363aaa4a0049850938e24c8db5e7d5aaf19b39d4c1c365fe9663"
+  source_hash: "e28a0ddb0075379c504f4ac79a94566aee091fbb5760b8a68c1fd988f532451a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.TestDeltaCodecAndNameHash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8b7da6926903836bda88fd884629ae78c1f15f0ea21cb2edb03ff461fd3c9ef"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-name-hash-one"
+  content_hash: "603e82dd55ea363aaa4a0049850938e24c8db5e7d5aaf19b39d4c1c365fe9663"
+  source_hash: "e28a0ddb0075379c504f4ac79a94566aee091fbb5760b8a68c1fd988f532451a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-name-hash-two"
+  content_hash: "2dc417fd60224e389b0325c9daaffb5fb4c4f8b70f0be6f3b795c515a0f94935"
+  source_hash: "af9dc2a613e4926c30e285caf67ab0d88f09d4a6dff5c6f44b9206a692c95c39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.PathNameHash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3c04bfe6cbed92972bc7252f25da5aff1110d63b3ca3a34fcf40caa13304bb4e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-name-hash-two"
+  content_hash: "2dc417fd60224e389b0325c9daaffb5fb4c4f8b70f0be6f3b795c515a0f94935"
+  source_hash: "af9dc2a613e4926c30e285caf67ab0d88f09d4a6dff5c6f44b9206a692c95c39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.NameHasher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7c4bc8b1b26c4e6ee47e23d4e1f7a0842072cc1960f852a80bcfe966df33a3d"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-name-hash-two"
+  content_hash: "2dc417fd60224e389b0325c9daaffb5fb4c4f8b70f0be6f3b795c515a0f94935"
+  source_hash: "af9dc2a613e4926c30e285caf67ab0d88f09d4a6dff5c6f44b9206a692c95c39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.IslandClassifier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e16c04e937ad19bf624d83caa0193d7b0bfb3b983837d26271fe94557920bc08"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.ComputeIslandMarks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8101896286394d5b14cb4fef80d8002f9275b45531a3acfb0d16d52afabbc59c"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "88ea857ace410af9d47f738e20ef7a55f730e6d74f620f89846058b95f0e45eb"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.Classifier.ClassifyRef"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e2ef3766165bc0927c1d01637fce2158c02fa08ddb18136adbad9697ffda9a9d"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestWriteIslandMarksAcrossNonCanonicalTreeMode"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6d9d3a652f4133b2ba7554bbee64dad22527f9c5dc4988275cc2b4230bd8621"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.TestCompileMissingUnsuitableProviderAndVerbatimPatterns"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "13b53779c98e1474cf275879d29f2e810fe407fa67595f54e9bc293b03144bfb"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.TestLastMatchWinsCapturesAndNotices"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd956224db10798ec4c352d95879ab7008e069fbbdaee1c513db02282c24e860"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.TestMatchFailuresCancellationAndMatchValidation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "624252551d2d25ef09ac3dc0107a2c55adf0fbca30f0433060b632961c80986d"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.TestDirectVsCompiledIslandEquivalenceAndEmptyCoreIsland"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c5cb4b1f0fc90a9f76ff636231ac5cd0574152c95a2d99ef21e1959c5a61a988"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-marks"
+  content_hash: "1928f940a0c898655a9b80a32bfc5e5be6d851a3998e08cdaf9d58df599b63c2"
+  source_hash: "2ecf90862218efb378aeb7391acbcc3a43a65d933e3a3110346408ef14bd25e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestIslandSupersetOrderingDiamondPropagationAndThinAdmissibility"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4c8727832b26303b5f3bd3bc8d9c34f3859b91699964e06fa09f9d297f5416fb"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-core"
+  content_hash: "4ffcac7872d70aab73016f6709cad253555e256e4f157cf2033268826d75f20f"
+  source_hash: "f1abed5e7b679537e1426680c57fa122dcc1a9ea8501ea24730412150ff1a8b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.ComputeIslandMarks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8101896286394d5b14cb4fef80d8002f9275b45531a3acfb0d16d52afabbc59c"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-core"
+  content_hash: "4ffcac7872d70aab73016f6709cad253555e256e4f157cf2033268826d75f20f"
+  source_hash: "f1abed5e7b679537e1426680c57fa122dcc1a9ea8501ea24730412150ff1a8b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-core"
+  content_hash: "4ffcac7872d70aab73016f6709cad253555e256e4f157cf2033268826d75f20f"
+  source_hash: "f1abed5e7b679537e1426680c57fa122dcc1a9ea8501ea24730412150ff1a8b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-core"
+  content_hash: "4ffcac7872d70aab73016f6709cad253555e256e4f157cf2033268826d75f20f"
+  source_hash: "f1abed5e7b679537e1426680c57fa122dcc1a9ea8501ea24730412150ff1a8b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.TestDirectVsCompiledIslandEquivalenceAndEmptyCoreIsland"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c5cb4b1f0fc90a9f76ff636231ac5cd0574152c95a2d99ef21e1959c5a61a988"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-island-core"
+  content_hash: "4ffcac7872d70aab73016f6709cad253555e256e4f157cf2033268826d75f20f"
+  source_hash: "f1abed5e7b679537e1426680c57fa122dcc1a9ea8501ea24730412150ff1a8b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.ComputeIslandMarks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8101896286394d5b14cb4fef80d8002f9275b45531a3acfb0d16d52afabbc59c"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack/island.TestDirectVsCompiledIslandEquivalenceAndEmptyCoreIsland"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c5cb4b1f0fc90a9f76ff636231ac5cd0574152c95a2d99ef21e1959c5a61a988"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestIslandSupersetOrderingDiamondPropagationAndThinAdmissibility"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4c8727832b26303b5f3bd3bc8d9c34f3859b91699964e06fa09f9d297f5416fb"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-base-allowed"
+  content_hash: "d14c7f8839590e65182f48c24acdfab8d4fa461c02314f6d1cebc53e2654ad37"
+  source_hash: "64621b9d5c5592ab24491891da2752e0f9f381a2697818b4fe5d95d9970b8882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestStoredDeltaReuseHonorsIslandBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2887b9e77835b34e24d29b4cbcefc6795df7a4343f6494ea4619409ca730d82a"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-write-order"
+  content_hash: "f4c1bc2e963d1fff0b0bb1f1252e854d052c67c2420e7cc08d7b8d357b439f09"
+  source_hash: "e44781f3c873e6b15c10859aa7689fac58313a7721b376c83a0d04ff794742b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-write-order"
+  content_hash: "f4c1bc2e963d1fff0b0bb1f1252e854d052c67c2420e7cc08d7b8d357b439f09"
+  source_hash: "e44781f3c873e6b15c10859aa7689fac58313a7721b376c83a0d04ff794742b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-write-order"
+  content_hash: "f4c1bc2e963d1fff0b0bb1f1252e854d052c67c2420e7cc08d7b8d357b439f09"
+  source_hash: "e44781f3c873e6b15c10859aa7689fac58313a7721b376c83a0d04ff794742b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-window"
+  content_hash: "4cf7b7f38165ca8d1a728c1baa8ea1bf905ebb97d7f2e512d00a48d22ef726ac"
+  source_hash: "4c188d159a8e5c258cbd5571c886afb2347b073bf2327d7857f9484f4d680290"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-window"
+  content_hash: "4cf7b7f38165ca8d1a728c1baa8ea1bf905ebb97d7f2e512d00a48d22ef726ac"
+  source_hash: "4c188d159a8e5c258cbd5571c886afb2347b073bf2327d7857f9484f4d680290"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-window"
+  content_hash: "4cf7b7f38165ca8d1a728c1baa8ea1bf905ebb97d7f2e512d00a48d22ef726ac"
+  source_hash: "4c188d159a8e5c258cbd5571c886afb2347b073bf2327d7857f9484f4d680290"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-delta-encode"
+  content_hash: "fb9b9922cc323322f496184b799af0c89dfa4d5f09ce85defd09f33e3d45a11d"
+  source_hash: "b030aff1326d952fc6f6cd423d89edb696c74eda568e3ba0fd881272e7826fcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9ff43f4b1ea2657d729489bb42b4438b5c50343a1415e41f8ea178cf565bd76e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-delta-encode"
+  content_hash: "fb9b9922cc323322f496184b799af0c89dfa4d5f09ce85defd09f33e3d45a11d"
+  source_hash: "b030aff1326d952fc6f6cd423d89edb696c74eda568e3ba0fd881272e7826fcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-delta-encode"
+  content_hash: "fb9b9922cc323322f496184b799af0c89dfa4d5f09ce85defd09f33e3d45a11d"
+  source_hash: "b030aff1326d952fc6f6cd423d89edb696c74eda568e3ba0fd881272e7826fcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/delta.TestDeltaCodecAndNameHash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8b7da6926903836bda88fd884629ae78c1f15f0ea21cb2edb03ff461fd3c9ef"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-delta-encode"
+  content_hash: "fb9b9922cc323322f496184b799af0c89dfa4d5f09ce85defd09f33e3d45a11d"
+  source_hash: "b030aff1326d952fc6f6cd423d89edb696c74eda568e3ba0fd881272e7826fcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-delta-encode"
+  content_hash: "fb9b9922cc323322f496184b799af0c89dfa4d5f09ce85defd09f33e3d45a11d"
+  source_hash: "b030aff1326d952fc6f6cd423d89edb696c74eda568e3ba0fd881272e7826fcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-compression"
+  content_hash: "4446290d7aa88b0ac008a4c3f1bbb5842c53a05ac959c193d27eca4a5b59050c"
+  source_hash: "ff8d317ca48c4d14ade00ba6965f757550895453dca8c0d96eed9bd5e47e908e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.DeflateZlib"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d3139acda764fc3362ae4d1e3b0f6d6daaab89703d424ee332e97d50d7773236"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-compression"
+  content_hash: "4446290d7aa88b0ac008a4c3f1bbb5842c53a05ac959c193d27eca4a5b59050c"
+  source_hash: "ff8d317ca48c4d14ade00ba6965f757550895453dca8c0d96eed9bd5e47e908e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-compression"
+  content_hash: "4446290d7aa88b0ac008a4c3f1bbb5842c53a05ac959c193d27eca4a5b59050c"
+  source_hash: "ff8d317ca48c4d14ade00ba6965f757550895453dca8c0d96eed9bd5e47e908e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-header-trailer"
+  content_hash: "bd3efa1bec8a7398955f3316acb35489cb5edd58e604b89c54b6dc3f0935f338"
+  source_hash: "c4199ebcd99cbe10ae51d4780bf701865b2cd85f48bc0f5752c53ff91fe27770"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-header-trailer"
+  content_hash: "bd3efa1bec8a7398955f3316acb35489cb5edd58e604b89c54b6dc3f0935f338"
+  source_hash: "c4199ebcd99cbe10ae51d4780bf701865b2cd85f48bc0f5752c53ff91fe27770"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.OpenWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "055f95d2abcec0454516a54f4e33eb72b6662b6580006f2c545e5cb386850122"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-header-trailer"
+  content_hash: "bd3efa1bec8a7398955f3316acb35489cb5edd58e604b89c54b6dc3f0935f338"
+  source_hash: "c4199ebcd99cbe10ae51d4780bf701865b2cd85f48bc0f5752c53ff91fe27770"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.WritingOverflowError.Error"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ad392d9572c3be950c5ea5005c415df7cef627f5a1ed06ab2b73d54512a44ee3"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-header-trailer"
+  content_hash: "bd3efa1bec8a7398955f3316acb35489cb5edd58e604b89c54b6dc3f0935f338"
+  source_hash: "c4199ebcd99cbe10ae51d4780bf701865b2cd85f48bc0f5752c53ff91fe27770"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-header-trailer"
+  content_hash: "bd3efa1bec8a7398955f3316acb35489cb5edd58e604b89c54b6dc3f0935f338"
+  source_hash: "c4199ebcd99cbe10ae51d4780bf701865b2cd85f48bc0f5752c53ff91fe27770"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackGitOracleInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "000703b7550b56c8cf7e3a5daa741f43a1b5ce7f54992c542e7add362f1e2d3e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-header-trailer"
+  content_hash: "bd3efa1bec8a7398955f3316acb35489cb5edd58e604b89c54b6dc3f0935f338"
+  source_hash: "c4199ebcd99cbe10ae51d4780bf701865b2cd85f48bc0f5752c53ff91fe27770"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-size-split"
+  content_hash: "8680de3e2b39d3bf32354c067d8e433b5f4d95f37855f8f26ff6a85a4d9a7c8a"
+  source_hash: "dfba7d30eb45a814187b4f60331aa63012e11d67e86cccdcd854a05d6029ca94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.WriteSplit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da12cc1b082287a48622fa611ac1fe9a6fd87b5155c1b7d57ae21375940a5c31"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-size-split"
+  content_hash: "8680de3e2b39d3bf32354c067d8e433b5f4d95f37855f8f26ff6a85a4d9a7c8a"
+  source_hash: "dfba7d30eb45a814187b4f60331aa63012e11d67e86cccdcd854a05d6029ca94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-size-split"
+  content_hash: "8680de3e2b39d3bf32354c067d8e433b5f4d95f37855f8f26ff6a85a4d9a7c8a"
+  source_hash: "dfba7d30eb45a814187b4f60331aa63012e11d67e86cccdcd854a05d6029ca94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-size-split"
+  content_hash: "8680de3e2b39d3bf32354c067d8e433b5f4d95f37855f8f26ff6a85a4d9a7c8a"
+  source_hash: "dfba7d30eb45a814187b4f60331aa63012e11d67e86cccdcd854a05d6029ca94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-outcomes"
+  content_hash: "b16dcfc511e76ef7370d5a2d4acbbfeb2f0945f68d2f2a5c47e33974851eb57a"
+  source_hash: "dd1e6524a52d33f57cabc1738f9af5415b57a760bb2199b25e1850bf5b19967d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-outcomes"
+  content_hash: "b16dcfc511e76ef7370d5a2d4acbbfeb2f0945f68d2f2a5c47e33974851eb57a"
+  source_hash: "dd1e6524a52d33f57cabc1738f9af5415b57a760bb2199b25e1850bf5b19967d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.WriteSplit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da12cc1b082287a48622fa611ac1fe9a6fd87b5155c1b7d57ae21375940a5c31"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-outcomes"
+  content_hash: "b16dcfc511e76ef7370d5a2d4acbbfeb2f0945f68d2f2a5c47e33974851eb57a"
+  source_hash: "dd1e6524a52d33f57cabc1738f9af5415b57a760bb2199b25e1850bf5b19967d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.OpenWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "055f95d2abcec0454516a54f4e33eb72b6662b6580006f2c545e5cb386850122"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-outcomes"
+  content_hash: "b16dcfc511e76ef7370d5a2d4acbbfeb2f0945f68d2f2a5c47e33974851eb57a"
+  source_hash: "dd1e6524a52d33f57cabc1738f9af5415b57a760bb2199b25e1850bf5b19967d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.AttachBaseErrorID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4cb027837f4274807566a0b43cdc7aa21ad62a0576896b444382d841d37191d"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-outcomes"
+  content_hash: "b16dcfc511e76ef7370d5a2d4acbbfeb2f0945f68d2f2a5c47e33974851eb57a"
+  source_hash: "dd1e6524a52d33f57cabc1738f9af5415b57a760bb2199b25e1850bf5b19967d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-outcomes"
+  content_hash: "b16dcfc511e76ef7370d5a2d4acbbfeb2f0945f68d2f2a5c47e33974851eb57a"
+  source_hash: "dd1e6524a52d33f57cabc1738f9af5415b57a760bb2199b25e1850bf5b19967d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-live"
+  content_hash: "8d4f115e978b2bdaba93fc325b1d47ea7a847cd94a28f8882c77866a1f53dc14"
+  source_hash: "48d2c3402abe242959c16afb4348cb61c21c0225f0f3e2ec782da6ebc08ad8d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.Write"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885575815ac939b89d01b6ba642945314ad0a3e4b963a758083df38562395104"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-live"
+  content_hash: "8d4f115e978b2bdaba93fc325b1d47ea7a847cd94a28f8882c77866a1f53dc14"
+  source_hash: "48d2c3402abe242959c16afb4348cb61c21c0225f0f3e2ec782da6ebc08ad8d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.OpenWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "055f95d2abcec0454516a54f4e33eb72b6662b6580006f2c545e5cb386850122"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-live"
+  content_hash: "8d4f115e978b2bdaba93fc325b1d47ea7a847cd94a28f8882c77866a1f53dc14"
+  source_hash: "48d2c3402abe242959c16afb4348cb61c21c0225f0f3e2ec782da6ebc08ad8d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackWriterOptionsIslandsReuseSplitAndStore"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e32c56b2cfcdd8ffcb862e9351f7298ba97dee8dbf2143f98f702b66369c55a1"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-live"
+  content_hash: "8d4f115e978b2bdaba93fc325b1d47ea7a847cd94a28f8882c77866a1f53dc14"
+  source_hash: "48d2c3402abe242959c16afb4348cb61c21c0225f0f3e2ec782da6ebc08ad8d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackGitOracleInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "000703b7550b56c8cf7e3a5daa741f43a1b5ce7f54992c542e7add362f1e2d3e"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-live"
+  content_hash: "8d4f115e978b2bdaba93fc325b1d47ea7a847cd94a28f8882c77866a1f53dc14"
+  source_hash: "48d2c3402abe242959c16afb4348cb61c21c0225f0f3e2ec782da6ebc08ad8d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackConcurrentOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b2dc2685f8b580df2a60238069976993e4cf7444f08051b06628abbb904edf45"
+}
+
+bindings {
+  requirement_id: "REQ-pack-write-live"
+  content_hash: "8d4f115e978b2bdaba93fc325b1d47ea7a847cd94a28f8882c77866a1f53dc14"
+  source_hash: "48d2c3402abe242959c16afb4348cb61c21c0225f0f3e2ec782da6ebc08ad8d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.FuzzPackWriteAndReuse"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "56cbc459250fd6e6adc44b52b55457a7fdb409c128f4494322046f1142fbab20"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-index-standalone"
+  content_hash: "b85092b5b02ab59c98607ff7abe68ad331f371e6078e0b9cd0f0dd47ecb17547"
+  source_hash: "0d9b303b52c1c66330588d6a89cd59c7e6c427e5b1bdc1940b30ead11e42719f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.IndexPack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d4a7f9ec9605dbafaa9fbfdb7f2c1aa2ce1bfa6df50859a68318611a2becf440"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-index-standalone"
+  content_hash: "b85092b5b02ab59c98607ff7abe68ad331f371e6078e0b9cd0f0dd47ecb17547"
+  source_hash: "0d9b303b52c1c66330588d6a89cd59c7e6c427e5b1bdc1940b30ead11e42719f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestIndexAndSidecarCodecsAndIndexedPack"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "98b3629b3b1209d472e674797c09bdf02acfae91e2880588fe5a46ce6b70f6ac"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-index-standalone-endings"
+  content_hash: "508d74d9ffd937d87580049e7e0190dd649b026a5399124a54cb3075744d123d"
+  source_hash: "bb64ecce8fb5daf7700a4d8478806b56b3048e67a273c624e82c5cdd5f7cdb98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.IndexPack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d4a7f9ec9605dbafaa9fbfdb7f2c1aa2ce1bfa6df50859a68318611a2becf440"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-index-standalone-endings"
+  content_hash: "508d74d9ffd937d87580049e7e0190dd649b026a5399124a54cb3075744d123d"
+  source_hash: "bb64ecce8fb5daf7700a4d8478806b56b3048e67a273c624e82c5cdd5f7cdb98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestIndexAndSidecarCodecsAndIndexedPack"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "98b3629b3b1209d472e674797c09bdf02acfae91e2880588fe5a46ce6b70f6ac"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-entry-check"
+  content_hash: "cbe2f839b70102ba3eb84dae9080e233117df8955b6f454309c26ee8455ff40e"
+  source_hash: "a945a59d24bacd323e0330a80de5ea73826e730995b6f668b85fa0d632e6f5ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.ReadStoredEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "150977fff8f263c721eaf5717ab97197694be532e47a6a130eeda20c68e2a279"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-entry-check"
+  content_hash: "cbe2f839b70102ba3eb84dae9080e233117df8955b6f454309c26ee8455ff40e"
+  source_hash: "a945a59d24bacd323e0330a80de5ea73826e730995b6f668b85fa0d632e6f5ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-entry-check"
+  content_hash: "cbe2f839b70102ba3eb84dae9080e233117df8955b6f454309c26ee8455ff40e"
+  source_hash: "a945a59d24bacd323e0330a80de5ea73826e730995b6f668b85fa0d632e6f5ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.FuzzPackStoreOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "49c4ca4047d8c45c0109e123857fb40fb98d1018e01f0b3fb5d5944b1f3fde96"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-entry-v1"
+  content_hash: "2d8a062933c739165a0179d7051561f19d0c001bf8a7a5548c99ddcb62cfef1a"
+  source_hash: "2308ac38ca8b57d70b697eb0dc23490cbaebeb34299548e73d81395246e0b16d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.ReadStoredEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "150977fff8f263c721eaf5717ab97197694be532e47a6a130eeda20c68e2a279"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-entry-v1"
+  content_hash: "2d8a062933c739165a0179d7051561f19d0c001bf8a7a5548c99ddcb62cfef1a"
+  source_hash: "2308ac38ca8b57d70b697eb0dc23490cbaebeb34299548e73d81395246e0b16d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackStoreLifecycleStoredEntryAndPinDeferral"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5a2e996c7d8aeee49024f57b9ed13aa0eb6529aa753ff53b81fcb39e89a4b196"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-entry-v1"
+  content_hash: "2d8a062933c739165a0179d7051561f19d0c001bf8a7a5548c99ddcb62cfef1a"
+  source_hash: "2308ac38ca8b57d70b697eb0dc23490cbaebeb34299548e73d81395246e0b16d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.FuzzPackStoreOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "49c4ca4047d8c45c0109e123857fb40fb98d1018e01f0b3fb5d5944b1f3fde96"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-mtimes-rounding"
+  content_hash: "e57615189692852f9dbadce48efe44b462c6e2205e33861290f86115cf7385ee"
+  source_hash: "887c8bfd49600c01d97442be471bc3160c14b77e5d75486dafe445bce6c8b701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.EncodeMtimes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "886097340bee3fa33f504092dc1db1d9a9065875d56965768345ad2bb3b5f5ee"
+}
+
+bindings {
+  requirement_id: "REQ-object-directory-mtimes-rounding"
+  content_hash: "e57615189692852f9dbadce48efe44b462c6e2205e33861290f86115cf7385ee"
+  source_hash: "887c8bfd49600c01d97442be471bc3160c14b77e5d75486dafe445bce6c8b701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestIndexAndSidecarCodecsAndIndexedPack"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "98b3629b3b1209d472e674797c09bdf02acfae91e2880588fe5a46ce6b70f6ac"
+}
+
+bindings {
+  requirement_id: "REQ-shallow-grafts-format"
+  content_hash: "fabce06fc15942c88ea4a4d16ca969bdfbccd9ed2d2d212070bcf78ed294753a"
+  source_hash: "a674e535a61028887369b0d0e710627de49267dd912bafb5cce96eb646259297"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/shallow.ParseGrafts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b6b53d4d29b94da06309b6afae6cc656799f197bbcdd4991734504d5c9cb1aa4"
+}
+
+bindings {
+  requirement_id: "REQ-shallow-grafts-format"
+  content_hash: "fabce06fc15942c88ea4a4d16ca969bdfbccd9ed2d2d212070bcf78ed294753a"
+  source_hash: "a674e535a61028887369b0d0e710627de49267dd912bafb5cce96eb646259297"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/shallow.TestShallowAndGraftsCodecs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2796450ffcee3050a183629a07a82b9efba5f37b5379cda6199bbb17d6d08d81"
+}
+
+bindings {
+  requirement_id: "REQ-shallow-grafts-overlay"
+  content_hash: "6bd4a9172a422ddd065ac73eeecd9c4a5d02d85c60c391b6c10dec940c24b4f9"
+  source_hash: "ed57571979ac3d9bfce81e3679f4ea2902725c3633dc046499b7ec9921cb6962"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/shallow.ApplyGraftsOverlay"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f2acec2f92534a3bc388f1e382fde7db5d3f1f8103665833d6ba63725fafa6d0"
+}
+
+bindings {
+  requirement_id: "REQ-shallow-grafts-overlay"
+  content_hash: "6bd4a9172a422ddd065ac73eeecd9c4a5d02d85c60c391b6c10dec940c24b4f9"
+  source_hash: "ed57571979ac3d9bfce81e3679f4ea2902725c3633dc046499b7ec9921cb6962"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/shallow.TestShallowAndGraftsCodecs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2796450ffcee3050a183629a07a82b9efba5f37b5379cda6199bbb17d6d08d81"
+}

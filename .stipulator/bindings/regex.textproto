@@ -1,0 +1,802 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-regex-provider"
+  content_hash: "38a065f0bca049578d712e606a819a7a033928ff27b4159f1d6ba2f4873cbd3f"
+  source_hash: "234e0dcf4854b22e214b6061b0b557e58c0d4bb3ac1d597da7045f3267d70ca0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Matcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0c336c08658a3bab96a9bc1c44e2b2c9e7615da370cac8ec98cb7546fb490cdc"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider"
+  content_hash: "38a065f0bca049578d712e606a819a7a033928ff27b4159f1d6ba2f4873cbd3f"
+  source_hash: "234e0dcf4854b22e214b6061b0b557e58c0d4bb3ac1d597da7045f3267d70ca0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider"
+  content_hash: "38a065f0bca049578d712e606a819a7a033928ff27b4159f1d6ba2f4873cbd3f"
+  source_hash: "234e0dcf4854b22e214b6061b0b557e58c0d4bb3ac1d597da7045f3267d70ca0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestFixedCompilerCapabilitiesPrecedenceAndCaseFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7848c2aaf153620fd7a837fd14cb8b5b51b6cf9ecabea7ea0ea46cb31028d98d"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-capabilities"
+  content_hash: "4c5425ba1a4e669098dc585fe3ab8087f1ade2f27aa9cbc73db030ce4eb442b5"
+  source_hash: "51243ea4859e6d32516f4d188e3fe0a35f0ef17c45758b649a89091b7898934a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Capabilities"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4979c3a69ef98bea80e8c94ded8c35b479a31a8ab453a8c42c30102ccb4b8180"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-capabilities"
+  content_hash: "4c5425ba1a4e669098dc585fe3ab8087f1ade2f27aa9cbc73db030ce4eb442b5"
+  source_hash: "51243ea4859e6d32516f4d188e3fe0a35f0ef17c45758b649a89091b7898934a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-capabilities"
+  content_hash: "4c5425ba1a4e669098dc585fe3ab8087f1ade2f27aa9cbc73db030ce4eb442b5"
+  source_hash: "51243ea4859e6d32516f4d188e3fe0a35f0ef17c45758b649a89091b7898934a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestBooleanMatcherCapabilitiesPrecedenceAndContextRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a6894261e313d966da8aa050da0ffc9db00397da26a3a57e90f2a280680aa38"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-boolean"
+  content_hash: "573cfc3897a0179be1789ca9707829da90878921b9c83ac06bffcd1026a4175e"
+  source_hash: "e7ae3997e8b1c6e74e80fd529091263abe8febaedcfd6c0bb9f8100e66f67b02"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.NewBooleanMatcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "908ae3fed2ee452828874abee0160c97aca0b2c98c190c69e828fa7ca7b6b73c"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-boolean"
+  content_hash: "573cfc3897a0179be1789ca9707829da90878921b9c83ac06bffcd1026a4175e"
+  source_hash: "e7ae3997e8b1c6e74e80fd529091263abe8febaedcfd6c0bb9f8100e66f67b02"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-boolean"
+  content_hash: "573cfc3897a0179be1789ca9707829da90878921b9c83ac06bffcd1026a4175e"
+  source_hash: "e7ae3997e8b1c6e74e80fd529091263abe8febaedcfd6c0bb9f8100e66f67b02"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestBooleanMatcherCapabilitiesPrecedenceAndContextRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a6894261e313d966da8aa050da0ffc9db00397da26a3a57e90f2a280680aa38"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-unavailable"
+  content_hash: "8fdad02dd03487611ef4ab3928560cc20854bb39f1856b9f312f656394476ab6"
+  source_hash: "7a558b01d061eca57d1fd9fb232860638252494eeba0203eeba1bd17683b01c8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.CapabilityUnavailableError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dc61780634baff11d70c43327777a80e23e164760947c3bd73fc8d3808752d14"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-unavailable"
+  content_hash: "8fdad02dd03487611ef4ab3928560cc20854bb39f1856b9f312f656394476ab6"
+  source_hash: "7a558b01d061eca57d1fd9fb232860638252494eeba0203eeba1bd17683b01c8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestBooleanMatcherCapabilitiesPrecedenceAndContextRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a6894261e313d966da8aa050da0ffc9db00397da26a3a57e90f2a280680aa38"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-unavailable"
+  content_hash: "8fdad02dd03487611ef4ab3928560cc20854bb39f1856b9f312f656394476ab6"
+  source_hash: "7a558b01d061eca57d1fd9fb232860638252494eeba0203eeba1bd17683b01c8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestMatcherFlagsLongestCapturesAndWrapRegexp"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f6be92e57173a4dd26072c843642b5905a8125ffdfe581308ceec76cf5c07628"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-context"
+  content_hash: "bba1e882503cf1bd9b61f2ae13600f4ad26652f983c3f55e29d54980a26f46e3"
+  source_hash: "2f04377c8755873953851a8001d2c7fff03e8738ca64ed732ac7cd6356482022"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Request"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "57568072adf28b10c1d692bb6557e12f8c6dc3f41d377f46e1b40fb4ce75e52b"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-context"
+  content_hash: "bba1e882503cf1bd9b61f2ae13600f4ad26652f983c3f55e29d54980a26f46e3"
+  source_hash: "2f04377c8755873953851a8001d2c7fff03e8738ca64ed732ac7cd6356482022"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-context"
+  content_hash: "bba1e882503cf1bd9b61f2ae13600f4ad26652f983c3f55e29d54980a26f46e3"
+  source_hash: "2f04377c8755873953851a8001d2c7fff03e8738ca64ed732ac7cd6356482022"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-slicing"
+  content_hash: "02dae9dad8611487acf03fc472655b62f323eaccbe9131af3b4c0877a073e1c3"
+  source_hash: "b48ad2a6deee73bc121bbac82a7da7e219b82708761dfcdd0fef1b40451f01fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Request.Bounds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "08fe7cbc818755dec44f4ab2522d9c73cb455f13a7c7544fe1c147fe4106d1ec"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-slicing"
+  content_hash: "02dae9dad8611487acf03fc472655b62f323eaccbe9131af3b4c0877a073e1c3"
+  source_hash: "b48ad2a6deee73bc121bbac82a7da7e219b82708761dfcdd0fef1b40451f01fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-slicing"
+  content_hash: "02dae9dad8611487acf03fc472655b62f323eaccbe9131af3b4c0877a073e1c3"
+  source_hash: "b48ad2a6deee73bc121bbac82a7da7e219b82708761dfcdd0fef1b40451f01fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-lifecycle"
+  content_hash: "8dbc6aa465cd15a8b5642238983857a64af5045cbf592d30bf4d1130a1b9ad15"
+  source_hash: "9ec5f482fd090d60fef4c2adedb6d1e38aca4967f04dccdb5bcb16845ad5912b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Capabilities"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4979c3a69ef98bea80e8c94ded8c35b479a31a8ab453a8c42c30102ccb4b8180"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-lifecycle"
+  content_hash: "8dbc6aa465cd15a8b5642238983857a64af5045cbf592d30bf4d1130a1b9ad15"
+  source_hash: "9ec5f482fd090d60fef4c2adedb6d1e38aca4967f04dccdb5bcb16845ad5912b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestSerializeConcurrencyAndPassthrough"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "76de83fbb2406d79886dc76453f93ed5e8d1607086daddc4ec3ac349c41b2ffe"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-serialization"
+  content_hash: "62d6d419ad05a3d012dd5c724b178ca8bd07b91907e9c97636666dbba26f49e4"
+  source_hash: "cbdfa350b63b7148cfc7580f4f2f54a73e8d2a94a1cf3afe6cb251702b584726"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Serialize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "437e5351f7538ea272391fdd0946b2b04883500418a7ceebd665e845caf3ca48"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-serialization"
+  content_hash: "62d6d419ad05a3d012dd5c724b178ca8bd07b91907e9c97636666dbba26f49e4"
+  source_hash: "cbdfa350b63b7148cfc7580f4f2f54a73e8d2a94a1cf3afe6cb251702b584726"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestSerializeConcurrencyAndPassthrough"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "76de83fbb2406d79886dc76453f93ed5e8d1607086daddc4ec3ac349c41b2ffe"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-answer"
+  content_hash: "3e19f9c96ab2540978f5a37559fc1b201913826cedace062672d2b428c257618"
+  source_hash: "e5dc1d72da2ac4809cadd5434fbd77279c15d82f2a77d0122db6b4bf83e14ce8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.ValidateMatch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4605985c459d7f549e29e9d297bd10398ad430fe0824db150e63fce38c04527"
+}
+
+bindings {
+  requirement_id: "REQ-regex-provider-answer"
+  content_hash: "3e19f9c96ab2540978f5a37559fc1b201913826cedace062672d2b428c257618"
+  source_hash: "e5dc1d72da2ac4809cadd5434fbd77279c15d82f2a77d0122db6b4bf83e14ce8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestValidateMatch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2fac87ab63979e2f51872d1a05921a276d9984a5236ce3f26300a9222f05d93"
+}
+
+bindings {
+  requirement_id: "REQ-regex-profile-selection"
+  content_hash: "4d4413f71a121f053c2141c126957f7b422832ea69ba724636a1187f8c6926a1"
+  source_hash: "ce31a060c7ba89b8a7819386f8ac48bb603fb9441f854406800bf8333cdb42a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.NewRouter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c8a66513bf204b7169ba52e8b9f1a1fc6429e1a15966def13056314580c8591a"
+}
+
+bindings {
+  requirement_id: "REQ-regex-profile-selection"
+  content_hash: "4d4413f71a121f053c2141c126957f7b422832ea69ba724636a1187f8c6926a1"
+  source_hash: "ce31a060c7ba89b8a7819386f8ac48bb603fb9441f854406800bf8333cdb42a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-profile-selection"
+  content_hash: "4d4413f71a121f053c2141c126957f7b422832ea69ba724636a1187f8c6926a1"
+  source_hash: "ce31a060c7ba89b8a7819386f8ac48bb603fb9441f854406800bf8333cdb42a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestNewRouterDispatchFallbackImmutabilityAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "73850956d763d20463c6282b4034ddfdee1ea5f2eb4a0aa8346e34ad6d49c5db"
+}
+
+bindings {
+  requirement_id: "REQ-regex-profile-selection"
+  content_hash: "4d4413f71a121f053c2141c126957f7b422832ea69ba724636a1187f8c6926a1"
+  source_hash: "ce31a060c7ba89b8a7819386f8ac48bb603fb9441f854406800bf8333cdb42a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompilerDialectSelectionAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3259dcc783af0bedb67deaf791c21629b75fcdec724d5cb97924d7f025b12fb1"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-dialect"
+  content_hash: "6d356e66a5c0931cf6bcfd466af510e359a0c186e89dd6ec9929c939496afdb7"
+  source_hash: "cd223c1fdef790c2eb746ba8134efe3b8c3b0cae7ef0bb84504057e305082a7b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-dialect"
+  content_hash: "6d356e66a5c0931cf6bcfd466af510e359a0c186e89dd6ec9929c939496afdb7"
+  source_hash: "cd223c1fdef790c2eb746ba8134efe3b8c3b0cae7ef0bb84504057e305082a7b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-grammar"
+  content_hash: "9deda2b18c59e1c232da2e98bab246b692d6197d952ce6ce31b52b76c2e3ff0c"
+  source_hash: "ad9eca5debdf1f61f1ff873c5f7448180c8ede1d2b42a595ccf6916dddb90e05"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-grammar"
+  content_hash: "9deda2b18c59e1c232da2e98bab246b692d6197d952ce6ce31b52b76c2e3ff0c"
+  source_hash: "ad9eca5debdf1f61f1ff873c5f7448180c8ede1d2b42a595ccf6916dddb90e05"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-escapes"
+  content_hash: "b417ac8f9c5e82c1e4ac8e97ac2212f602568e437eda029048ba8e592d0fb52d"
+  source_hash: "4cfb8ed5c49b69eafa109912e78685268afec76023270984a4aa427c35167833"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-escapes"
+  content_hash: "b417ac8f9c5e82c1e4ac8e97ac2212f602568e437eda029048ba8e592d0fb52d"
+  source_hash: "4cfb8ed5c49b69eafa109912e78685268afec76023270984a4aa427c35167833"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-brackets"
+  content_hash: "58df16d66301967c55126260950f6097668e6c2e52997e2793ae92c448767f3b"
+  source_hash: "f4683ef5cfe94e51414bfae4bcc996b10c8337f44bf4080dbba9e3eab8b9ed2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-brackets"
+  content_hash: "58df16d66301967c55126260950f6097668e6c2e52997e2793ae92c448767f3b"
+  source_hash: "f4683ef5cfe94e51414bfae4bcc996b10c8337f44bf4080dbba9e3eab8b9ed2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-newline"
+  content_hash: "e6884650f96cb5283797736d6e2f4869a6d0c4dac4626c75e34832e0b4fa6800"
+  source_hash: "20452c90149bd10d634d7ddf170782e7f09fe13173a369e013cf33039d53b26f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-newline"
+  content_hash: "e6884650f96cb5283797736d6e2f4869a6d0c4dac4626c75e34832e0b4fa6800"
+  source_hash: "20452c90149bd10d634d7ddf170782e7f09fe13173a369e013cf33039d53b26f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-anchors"
+  content_hash: "cb43c40ae5ce506e5f9c0b6b2e70a4d0f2361948791cc4a3ac0f0e7d24c1b5b0"
+  source_hash: "2e53d79ac184eef255bb82a1448fa2cefcb6042816afe51b43dc3c04f945af79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-anchors"
+  content_hash: "cb43c40ae5ce506e5f9c0b6b2e70a4d0f2361948791cc4a3ac0f0e7d24c1b5b0"
+  source_hash: "2e53d79ac184eef255bb82a1448fa2cefcb6042816afe51b43dc3c04f945af79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-case"
+  content_hash: "f235cdf3bb8760b9553aa38d1dac4d5ee38551d361d80c5a902e8eff55aac950"
+  source_hash: "7f9a5959c6c830caf6de956084f90b64d8c70b582d99c4ee311c6b0acd486e7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.CompileFixed"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7414eb1cb1603ff012146c982709037f7d0aec7f704a419e552266731d605930"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-case"
+  content_hash: "f235cdf3bb8760b9553aa38d1dac4d5ee38551d361d80c5a902e8eff55aac950"
+  source_hash: "7f9a5959c6c830caf6de956084f90b64d8c70b582d99c4ee311c6b0acd486e7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestFixedCompilerCapabilitiesPrecedenceAndCaseFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7848c2aaf153620fd7a837fd14cb8b5b51b6cf9ecabea7ea0ea46cb31028d98d"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-case"
+  content_hash: "f235cdf3bb8760b9553aa38d1dac4d5ee38551d361d80c5a902e8eff55aac950"
+  source_hash: "7f9a5959c6c830caf6de956084f90b64d8c70b582d99c4ee311c6b0acd486e7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-selection"
+  content_hash: "35d12369ab998f53795f58ba8b36a18a5b7a74a5abcc1151045a6dda37250598"
+  source_hash: "e8337c8496dbc6f59c829dc8301775df405d7ab77f0f06e284d3d0e3e67c51ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-selection"
+  content_hash: "35d12369ab998f53795f58ba8b36a18a5b7a74a5abcc1151045a6dda37250598"
+  source_hash: "e8337c8496dbc6f59c829dc8301775df405d7ab77f0f06e284d3d0e3e67c51ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-errors"
+  content_hash: "904a396aaee3a912fd4cabc4525f647386b72006d35016dc77a5405c0d42b567"
+  source_hash: "f66ad612dc85a3b8578afb03ec24bb94d167122fb308a764889ce148bec9277e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-errors"
+  content_hash: "904a396aaee3a912fd4cabc4525f647386b72006d35016dc77a5405c0d42b567"
+  source_hash: "f66ad612dc85a3b8578afb03ec24bb94d167122fb308a764889ce148bec9277e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-repetition"
+  content_hash: "41bb77fa01af88c2b688fbdbe27d106cc514a7b70ed20029bbd96948245eaf98"
+  source_hash: "87c53f05e61c5ddac1f83637a1ff1b02079a9f855c348c9de9d0c8cb9da7332e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-repetition"
+  content_hash: "41bb77fa01af88c2b688fbdbe27d106cc514a7b70ed20029bbd96948245eaf98"
+  source_hash: "87c53f05e61c5ddac1f83637a1ff1b02079a9f855c348c9de9d0c8cb9da7332e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndERETranslationAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5195af932c1a0d7029baa75c779b4f1586b9a060c922b3f2ef255e723825443"
+}
+
+bindings {
+  requirement_id: "REQ-regex-inputs"
+  content_hash: "97a5bbc7799fba475966157be7b7226ee384c172a96fe9f6b1af9685f5fae8fc"
+  source_hash: "f8dd49e4a7af662240d260e168bf35624f403000f11a6cac8e96c8787bb11b61"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.CompileOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "962f0f8a47d87e7e81677e1e416e2e40c8e8b609594974f4c68095b6bf4587e4"
+}
+
+bindings {
+  requirement_id: "REQ-regex-inputs"
+  content_hash: "97a5bbc7799fba475966157be7b7226ee384c172a96fe9f6b1af9685f5fae8fc"
+  source_hash: "f8dd49e4a7af662240d260e168bf35624f403000f11a6cac8e96c8787bb11b61"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-regex-inputs"
+  content_hash: "97a5bbc7799fba475966157be7b7226ee384c172a96fe9f6b1af9685f5fae8fc"
+  source_hash: "f8dd49e4a7af662240d260e168bf35624f403000f11a6cac8e96c8787bb11b61"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestEffectiveLocaleAndDefaultLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a99b3e9d78e2cbbc4ff9d3a259a7bb8e78210a806a0adaaa373264ce00e8e6ec"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-success"
+  content_hash: "75bad7d6aa936aafbddd637b02f4dab0e876b803d6f8f8289de39a647fc96792"
+  source_hash: "fe74e355d7e4a6af271d4fe324a236b2871f9585606cd3f853c572753d6bbd83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-success"
+  content_hash: "75bad7d6aa936aafbddd637b02f4dab0e876b803d6f8f8289de39a647fc96792"
+  source_hash: "fe74e355d7e4a6af271d4fe324a236b2871f9585606cd3f853c572753d6bbd83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompilerDialectSelectionAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3259dcc783af0bedb67deaf791c21629b75fcdec724d5cb97924d7f025b12fb1"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-endings"
+  content_hash: "69e91e6ddd05568d55bd498da07772d2629680a5b635d7cd7bc798a42b6220ec"
+  source_hash: "2cc1f4a07edde1da855fbadc9c7a963ea5663051effb30dc7337c0c56f816d82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.InvalidPatternError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "183e3295d38eb487221d87a64a60161136a830f3a8b2699cb9b587bbed2e82d3"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-endings"
+  content_hash: "69e91e6ddd05568d55bd498da07772d2629680a5b635d7cd7bc798a42b6220ec"
+  source_hash: "2cc1f4a07edde1da855fbadc9c7a963ea5663051effb30dc7337c0c56f816d82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestErrorKindsAndStructuredErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d837a289f1391e5469605581d672238cbdaf02b5c47944045408c786c8943a91"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-live"
+  content_hash: "ea653e5177a6deb29b28d8822c5b9f8c366aefa7c11af51274cb533d24e98a84"
+  source_hash: "b12eaade504b9fa1b5cd474700d9fe1f7287b1db60d51b5a1f750eec2b992516"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-live"
+  content_hash: "ea653e5177a6deb29b28d8822c5b9f8c366aefa7c11af51274cb533d24e98a84"
+  source_hash: "b12eaade504b9fa1b5cd474700d9fe1f7287b1db60d51b5a1f750eec2b992516"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompilerDialectSelectionAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3259dcc783af0bedb67deaf791c21629b75fcdec724d5cb97924d7f025b12fb1"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-precedence"
+  content_hash: "efbf37842956a4464f00e8ce1e957157c854b9fca7f3655b301017577de8d074"
+  source_hash: "a7ead9b16de38d6d86a5bc974d088d8af1d371df7ac0a25f779d1f39fdb9421a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Limits.Validate"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a90a60faea1d3e5626336326a10c200e2f9813f99d5a4a04f323585c69fb5d67"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-precedence"
+  content_hash: "efbf37842956a4464f00e8ce1e957157c854b9fca7f3655b301017577de8d074"
+  source_hash: "a7ead9b16de38d6d86a5bc974d088d8af1d371df7ac0a25f779d1f39fdb9421a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompilerDialectSelectionAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3259dcc783af0bedb67deaf791c21629b75fcdec724d5cb97924d7f025b12fb1"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-limits"
+  content_hash: "a293e7e9f1565b2bf90adb7d036b261b564c11ee93e4074c180ccf175224085e"
+  source_hash: "71ca4aa81123d373793928ea1007e41e3da15167ad8f4990526b82861987effd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.DefaultLimits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23cbf9fe10dbad72c205f671082c27730d85d5ab1dd2909359722bb5478c38d5"
+}
+
+bindings {
+  requirement_id: "REQ-regex-compile-limits"
+  content_hash: "a293e7e9f1565b2bf90adb7d036b261b564c11ee93e4074c180ccf175224085e"
+  source_hash: "71ca4aa81123d373793928ea1007e41e3da15167ad8f4990526b82861987effd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestEffectiveLocaleAndDefaultLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a99b3e9d78e2cbbc4ff9d3a259a7bb8e78210a806a0adaaa373264ce00e8e6ec"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-success"
+  content_hash: "81e3b9d9cd4da250639955b4db82b2a71dd8ad070b12971d75c4cb716c7f8d4c"
+  source_hash: "858eb95e2596e67c522e94bf97261a3c41d6e55aa7b7eeb93794b644f3df277e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.Match"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5b523ceb204b6f422d5509abb3377c3119864c422add5f1761f80519e69d176f"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-success"
+  content_hash: "81e3b9d9cd4da250639955b4db82b2a71dd8ad070b12971d75c4cb716c7f8d4c"
+  source_hash: "858eb95e2596e67c522e94bf97261a3c41d6e55aa7b7eeb93794b644f3df277e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestMatcherFlagsLongestCapturesAndWrapRegexp"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f6be92e57173a4dd26072c843642b5905a8125ffdfe581308ceec76cf5c07628"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-endings"
+  content_hash: "69ba65bc5b79e27de6fdf17e2d4216a0e64de282cdf41d77b6a6df0c9439f611"
+  source_hash: "9633d9cc1976633ba62e13073395e89c6b11d8f54091ad2e2b7036f2e79eab27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.EngineFailedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6bb868e47a2cb19cb35a8b86310b0da6113f2ae65a0a88ce9f4433171e1415b"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-endings"
+  content_hash: "69ba65bc5b79e27de6fdf17e2d4216a0e64de282cdf41d77b6a6df0c9439f611"
+  source_hash: "9633d9cc1976633ba62e13073395e89c6b11d8f54091ad2e2b7036f2e79eab27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestErrorKindsAndStructuredErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d837a289f1391e5469605581d672238cbdaf02b5c47944045408c786c8943a91"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-live"
+  content_hash: "9759a960858f8b57c5c133c87167d25499076caa8502b55a1fe985029aac0734"
+  source_hash: "7dfd39abb3bdf99429bf3d36dc804fc8b311e19f8ca5fde40ff2513f77044484"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.CompileFixed"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7414eb1cb1603ff012146c982709037f7d0aec7f704a419e552266731d605930"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-live"
+  content_hash: "9759a960858f8b57c5c133c87167d25499076caa8502b55a1fe985029aac0734"
+  source_hash: "7dfd39abb3bdf99429bf3d36dc804fc8b311e19f8ca5fde40ff2513f77044484"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestFixedCompilerCapabilitiesPrecedenceAndCaseFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7848c2aaf153620fd7a837fd14cb8b5b51b6cf9ecabea7ea0ea46cb31028d98d"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-precedence"
+  content_hash: "7bd4f35e435a33f1499375102a9793c7b69895d2b87f00692e93e4476e88ccf1"
+  source_hash: "057224e7118e61497dcd3a926f1261e33e2a43fccc9df09a94c0b7cba8964e8b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.NewBooleanMatcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "908ae3fed2ee452828874abee0160c97aca0b2c98c190c69e828fa7ca7b6b73c"
+}
+
+bindings {
+  requirement_id: "REQ-regex-match-precedence"
+  content_hash: "7bd4f35e435a33f1499375102a9793c7b69895d2b87f00692e93e4476e88ccf1"
+  source_hash: "057224e7118e61497dcd3a926f1261e33e2a43fccc9df09a94c0b7cba8964e8b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestBooleanMatcherCapabilitiesPrecedenceAndContextRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a6894261e313d966da8aa050da0ffc9db00397da26a3a57e90f2a280680aa38"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-limits"
+  content_hash: "1c93b0db847c5184f2de7b086d6a2357212ae210ccda5e775d704b8a30278774"
+  source_hash: "6d750227b2ee9438c31fdcff05308d8654c115925bd90cce8abee11b209a74a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.DefaultLimits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23cbf9fe10dbad72c205f671082c27730d85d5ab1dd2909359722bb5478c38d5"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-limits"
+  content_hash: "1c93b0db847c5184f2de7b086d6a2357212ae210ccda5e775d704b8a30278774"
+  source_hash: "6d750227b2ee9438c31fdcff05308d8654c115925bd90cce8abee11b209a74a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-limits-enforcement"
+  content_hash: "f355314bee5bb5b5d4afe7825166805d09aa7f477d4879299fd5c6e8ad0ecb1d"
+  source_hash: "73165f90d00d7962b51ceb54c39a5c3d09c30e27f93ddf5ab59175edb3b95f92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.PatternTooCostlyError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b37b227d2b96b8472e84510e11777091254c509bbd5c24f4c714b1a034d123cb"
+}
+
+bindings {
+  requirement_id: "REQ-regex-limits-enforcement"
+  content_hash: "f355314bee5bb5b5d4afe7825166805d09aa7f477d4879299fd5c6e8ad0ecb1d"
+  source_hash: "73165f90d00d7962b51ceb54c39a5c3d09c30e27f93ddf5ab59175edb3b95f92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-cancel"
+  content_hash: "c30d76177896ed3a2a73239734db4b274d70ca0640bfe239eada52c35895f885"
+  source_hash: "e4acb979a52facf581ae43425a2eb6385418f2af85a81be6b79dead4e46a4272"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-cancel"
+  content_hash: "c30d76177896ed3a2a73239734db4b274d70ca0640bfe239eada52c35895f885"
+  source_hash: "e4acb979a52facf581ae43425a2eb6385418f2af85a81be6b79dead4e46a4272"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestCompiledMatcherSubjectContextNotBOLNotEOLAndStepLimits"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "025549c0fef56b7c556c0c4ec438eed152998a0b680d1b0a21dd8d90109bc3f2"
+}
+
+bindings {
+  requirement_id: "REQ-regex-readonly"
+  content_hash: "a01003ab74e67d1fe5219683445eb7bcf18227cbd1fd9955334f23ecf0672f9e"
+  source_hash: "0915247363a24e4d3ac1b9510561811dec8efab16e21b18c05cd6d50a822ff9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.CompileFixed"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7414eb1cb1603ff012146c982709037f7d0aec7f704a419e552266731d605930"
+}
+
+bindings {
+  requirement_id: "REQ-regex-readonly"
+  content_hash: "a01003ab74e67d1fe5219683445eb7bcf18227cbd1fd9955334f23ecf0672f9e"
+  source_hash: "0915247363a24e4d3ac1b9510561811dec8efab16e21b18c05cd6d50a822ff9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestFixedCompilerCapabilitiesPrecedenceAndCaseFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7848c2aaf153620fd7a837fd14cb8b5b51b6cf9ecabea7ea0ea46cb31028d98d"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-oracle"
+  content_hash: "e9c1fe2564a8b915823343a1ba02ddbea41861871ca664da39475e4b10e9efa2"
+  source_hash: "59c782c9a62f3e8677be64b45c9a2797de2e1ca292efc0735a2b12d7f811b7d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-regex-posix-oracle"
+  content_hash: "e9c1fe2564a8b915823343a1ba02ddbea41861871ca664da39475e4b10e9efa2"
+  source_hash: "59c782c9a62f3e8677be64b45c9a2797de2e1ca292efc0735a2b12d7f811b7d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestPOSIXBREAndEREAgainstPinnedGitOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4772b777445243e65d7dc81aa2edd8fcf930e011ef6c9cb426cf1f781d043a76"
+}

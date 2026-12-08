@@ -1,0 +1,2352 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-integrity-storage-capabilities"
+  content_hash: "3d809735c1ba4a8e3607e7f70aa64ab67ce4350c3752ec12240f4b5b0d83af98"
+  source_hash: "4ff63907a6924e99ad43eda49fa0cb2f37f5e6db4371f5c6cf1d194bfcd47ee6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-storage-capabilities"
+  content_hash: "3d809735c1ba4a8e3607e7f70aa64ab67ce4350c3752ec12240f4b5b0d83af98"
+  source_hash: "4ff63907a6924e99ad43eda49fa0cb2f37f5e6db4371f5c6cf1d194bfcd47ee6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8a526bddc4e3320a2e6aa216e569773b237e63f46508504236bed18a1beeca76"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-storage-capabilities"
+  content_hash: "3d809735c1ba4a8e3607e7f70aa64ab67ce4350c3752ec12240f4b5b0d83af98"
+  source_hash: "4ff63907a6924e99ad43eda49fa0cb2f37f5e6db4371f5c6cf1d194bfcd47ee6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestIntegrityAndFsckStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e46940af331853b043f2fecc6e2e8b19d9c768f2d39123be898d8c2daff2cdf7"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-storage-capabilities"
+  content_hash: "3d809735c1ba4a8e3607e7f70aa64ab67ce4350c3752ec12240f4b5b0d83af98"
+  source_hash: "4ff63907a6924e99ad43eda49fa0cb2f37f5e6db4371f5c6cf1d194bfcd47ee6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-inputs"
+  content_hash: "4043e3d52814519c349ef778efc8da24d04c7120b20cf9d30006d2621f84a509"
+  source_hash: "a7bbd5c1d04d9c0e6b9ab6f1976228828219a76c6417b3788e7aaa95b05be0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Parts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8729bdc094d687881ad849ea3423e86bc8b51c60f69b5a5dfada0e06c70743ef"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-inputs"
+  content_hash: "4043e3d52814519c349ef778efc8da24d04c7120b20cf9d30006d2621f84a509"
+  source_hash: "a7bbd5c1d04d9c0e6b9ab6f1976228828219a76c6417b3788e7aaa95b05be0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-inputs"
+  content_hash: "4043e3d52814519c349ef778efc8da24d04c7120b20cf9d30006d2621f84a509"
+  source_hash: "a7bbd5c1d04d9c0e6b9ab6f1976228828219a76c6417b3788e7aaa95b05be0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.CheckRepository"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ddc9c47a9693f180158eb982249cae33bc67f950de0e7263ef0ce9339ed13902"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-inputs"
+  content_hash: "4043e3d52814519c349ef778efc8da24d04c7120b20cf9d30006d2621f84a509"
+  source_hash: "a7bbd5c1d04d9c0e6b9ab6f1976228828219a76c6417b3788e7aaa95b05be0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestIntegrityAndFsckStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e46940af331853b043f2fecc6e2e8b19d9c768f2d39123be898d8c2daff2cdf7"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-inputs"
+  content_hash: "4043e3d52814519c349ef778efc8da24d04c7120b20cf9d30006d2621f84a509"
+  source_hash: "a7bbd5c1d04d9c0e6b9ab6f1976228828219a76c6417b3788e7aaa95b05be0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestOptionsDefaultsValidationAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "95a0ac5899028f13f30af0e8e2fc1fdf2823c463bbb18c77831b7f000e020db0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-inputs"
+  content_hash: "4043e3d52814519c349ef778efc8da24d04c7120b20cf9d30006d2621f84a509"
+  source_hash: "a7bbd5c1d04d9c0e6b9ab6f1976228828219a76c6417b3788e7aaa95b05be0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-default-scope"
+  content_hash: "f66cfdc9d0660f2f7ccedc29cc317746c288108a7f58cf7f396dce49946a97b3"
+  source_hash: "e7f54685b9ad215ca43f96dba3cf80ef880fd570a9953d41fe1e3b0f6d183156"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.DefaultOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6b597a7fee3db851a0cd31d85c39df8e1c5065b170cbdcb0394dea39a09bdca"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-default-scope"
+  content_hash: "f66cfdc9d0660f2f7ccedc29cc317746c288108a7f58cf7f396dce49946a97b3"
+  source_hash: "e7f54685b9ad215ca43f96dba3cf80ef880fd570a9953d41fe1e3b0f6d183156"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestOptionsDefaultsValidationAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "95a0ac5899028f13f30af0e8e2fc1fdf2823c463bbb18c77831b7f000e020db0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-composition"
+  content_hash: "9d5192a0cdfe1032e95d806ae925aa66106aab6093ffb17bcbd848ea3decc0dc"
+  source_hash: "8d1241de33f1f15054b744398547d16b2d4fb11de8a6a6f0f5d9307d523d4467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-composition"
+  content_hash: "9d5192a0cdfe1032e95d806ae925aa66106aab6093ffb17bcbd848ea3decc0dc"
+  source_hash: "8d1241de33f1f15054b744398547d16b2d4fb11de8a6a6f0f5d9307d523d4467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-readonly"
+  content_hash: "9c4993b4738dd8c069ec05e8f5333c53415350720e3dc66f6db6281460b88c67"
+  source_hash: "f7b53f8674f470b1faa0cb189bfc4d700d8ed1e9d598506f5c092d76d097161a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-readonly"
+  content_hash: "9c4993b4738dd8c069ec05e8f5333c53415350720e3dc66f6db6281460b88c67"
+  source_hash: "f7b53f8674f470b1faa0cb189bfc4d700d8ed1e9d598506f5c092d76d097161a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.CheckRepository"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ddc9c47a9693f180158eb982249cae33bc67f950de0e7263ef0ce9339ed13902"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-readonly"
+  content_hash: "9c4993b4738dd8c069ec05e8f5333c53415350720e3dc66f6db6281460b88c67"
+  source_hash: "f7b53f8674f470b1faa0cb189bfc4d700d8ed1e9d598506f5c092d76d097161a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-no-fetch"
+  content_hash: "c53105a5a06727c7b69718f0e79fefdc1694c267a52797708858bb0c1db126c8"
+  source_hash: "22209c959ff5d9feb2d4cff5797935dd3515499ab2be21d82481a886dd88e21a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-no-fetch"
+  content_hash: "c53105a5a06727c7b69718f0e79fefdc1694c267a52797708858bb0c1db126c8"
+  source_hash: "22209c959ff5d9feb2d4cff5797935dd3515499ab2be21d82481a886dd88e21a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.CheckRepository"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ddc9c47a9693f180158eb982249cae33bc67f950de0e7263ef0ce9339ed13902"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-no-fetch"
+  content_hash: "c53105a5a06727c7b69718f0e79fefdc1694c267a52797708858bb0c1db126c8"
+  source_hash: "22209c959ff5d9feb2d4cff5797935dd3515499ab2be21d82481a886dd88e21a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-provenance"
+  content_hash: "3b77b6904288662f75a8de87ac6ce7edd878ebc365acc23ce86eb533f439195e"
+  source_hash: "0d384c1e79481c8df168b2862fc0db1deb570b63f38ee5a549579aff2971da8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Finding"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b1b08ca5be2962154523543baaad5fab0805950c9f9ca960e26a8e86b5bca75"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-provenance"
+  content_hash: "3b77b6904288662f75a8de87ac6ce7edd878ebc365acc23ce86eb533f439195e"
+  source_hash: "0d384c1e79481c8df168b2862fc0db1deb570b63f38ee5a549579aff2971da8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.SourceSummary"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8f462afc74fb19cf59a27f60c72cba252f73cffc256b6b99652828790151d7fa"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-provenance"
+  content_hash: "3b77b6904288662f75a8de87ac6ce7edd878ebc365acc23ce86eb533f439195e"
+  source_hash: "0d384c1e79481c8df168b2862fc0db1deb570b63f38ee5a549579aff2971da8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-provenance"
+  content_hash: "3b77b6904288662f75a8de87ac6ce7edd878ebc365acc23ce86eb533f439195e"
+  source_hash: "0d384c1e79481c8df168b2862fc0db1deb570b63f38ee5a549579aff2971da8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-enumeration"
+  content_hash: "9e1edb5eccfd92e29c2b63a9503b0c99b6834d2fc0c52e6a92657a160fcac1f6"
+  source_hash: "81050ac4c8cb73b151090ad4120cfc7655c8262a0f577caac8b44aace2be47d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-enumeration"
+  content_hash: "9e1edb5eccfd92e29c2b63a9503b0c99b6834d2fc0c52e6a92657a160fcac1f6"
+  source_hash: "81050ac4c8cb73b151090ad4120cfc7655c8262a0f577caac8b44aace2be47d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-identity"
+  content_hash: "9470a3640acb967700f0227d1fae737ca8ea4a58e6520d3762ae80a1c0a2b630"
+  source_hash: "50c0605591b1eda89eda0c338d5d3254ed8a41f2cb6fb52c32bcd8c3f1bdc257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-identity"
+  content_hash: "9470a3640acb967700f0227d1fae737ca8ea4a58e6520d3762ae80a1c0a2b630"
+  source_hash: "50c0605591b1eda89eda0c338d5d3254ed8a41f2cb6fb52c32bcd8c3f1bdc257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-identity-findings"
+  content_hash: "051241339fb4033beb4447e8067b01cdc875a371fe8c8a09c999b6bad6b25b6f"
+  source_hash: "876c0e2a4881c66ed00142253615f8dd9d3c57859e5dffef8ad3950af3f415a1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.DiagnosticCategory"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cf46fd49d9f86f3ff4eb1732447a477bceeb1b9df6f0f6ccb6de9392d963b5bd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-identity-findings"
+  content_hash: "051241339fb4033beb4447e8067b01cdc875a371fe8c8a09c999b6bad6b25b6f"
+  source_hash: "876c0e2a4881c66ed00142253615f8dd9d3c57859e5dffef8ad3950af3f415a1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-identity-findings"
+  content_hash: "051241339fb4033beb4447e8067b01cdc875a371fe8c8a09c999b6bad6b25b6f"
+  source_hash: "876c0e2a4881c66ed00142253615f8dd9d3c57859e5dffef8ad3950af3f415a1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-raw-check"
+  content_hash: "c47cb9fe34778bf534e8c7df1382e37a3c729ecf9e50cf7aeacd27d2abc4034b"
+  source_hash: "6955d0c85b0b439fb962d43c5ae7b26c9e5d0292cd17b5edae055df1d5e4ea7c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/objpolicy.CheckRawObject"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2f34a6943208ec2d1b3dcd38c01caf5baa8fd05466d8fea3269b57b5e275a3d1"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-raw-check"
+  content_hash: "c47cb9fe34778bf534e8c7df1382e37a3c729ecf9e50cf7aeacd27d2abc4034b"
+  source_hash: "6955d0c85b0b439fb962d43c5ae7b26c9e5d0292cd17b5edae055df1d5e4ea7c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-raw-checks"
+  content_hash: "a81180fb00686ececc255fa4abb0bad81ed4fe11fd94e41fc214bd3a5254d21b"
+  source_hash: "09ba4e218b4de416c22ef9768bc7154d3603ce8c884453e0a55cd1a5ef4a5b54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-raw-checks"
+  content_hash: "a81180fb00686ececc255fa4abb0bad81ed4fe11fd94e41fc214bd3a5254d21b"
+  source_hash: "09ba4e218b4de416c22ef9768bc7154d3603ce8c884453e0a55cd1a5ef4a5b54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-metadata-context"
+  content_hash: "b500922b02f75a611de52af682e6def5d474f4be02f753f890a7d1d4d93e45a1"
+  source_hash: "96c99f52ef40d74355ea60061d8e9b29ba32521c39cf65b2d3f45a370f000714"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.MetadataTarget"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "01491690d278dd694d3d70a6b17ff3877db7ccc09bcf9968629e47a2799b79b8"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-metadata-context"
+  content_hash: "b500922b02f75a611de52af682e6def5d474f4be02f753f890a7d1d4d93e45a1"
+  source_hash: "96c99f52ef40d74355ea60061d8e9b29ba32521c39cf65b2d3f45a370f000714"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-metadata-context"
+  content_hash: "b500922b02f75a611de52af682e6def5d474f4be02f753f890a7d1d4d93e45a1"
+  source_hash: "96c99f52ef40d74355ea60061d8e9b29ba32521c39cf65b2d3f45a370f000714"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-context-checks"
+  content_hash: "97bfadbdb1839353f97b07462cddda94f73d255b811c241c388bab5d5bf34dba"
+  source_hash: "c8a4d5274fe6e54321faa8509804951379e30d23facb4bfd9d8fd46cff53b5b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.MetadataCatalog"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bbac21504437099597e7cf8660b1801005cf7d6b6f4799e24beacec9fe8baf48"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-context-checks"
+  content_hash: "97bfadbdb1839353f97b07462cddda94f73d255b811c241c388bab5d5bf34dba"
+  source_hash: "c8a4d5274fe6e54321faa8509804951379e30d23facb4bfd9d8fd46cff53b5b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/rules/submodule.InspectGitmodulesBlob"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "61355aa586e763f321178c226985c6b737dd404f10f6f0bfe3375ce60bab86a5"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-context-checks"
+  content_hash: "97bfadbdb1839353f97b07462cddda94f73d255b811c241c388bab5d5bf34dba"
+  source_hash: "c8a4d5274fe6e54321faa8509804951379e30d23facb4bfd9d8fd46cff53b5b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-context-checks"
+  content_hash: "97bfadbdb1839353f97b07462cddda94f73d255b811c241c388bab5d5bf34dba"
+  source_hash: "c8a4d5274fe6e54321faa8509804951379e30d23facb4bfd9d8fd46cff53b5b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-context-checks"
+  content_hash: "97bfadbdb1839353f97b07462cddda94f73d255b811c241c388bab5d5bf34dba"
+  source_hash: "c8a4d5274fe6e54321faa8509804951379e30d23facb4bfd9d8fd46cff53b5b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-physical"
+  content_hash: "242db174803c51f3905f4eba00dfc31ddc9876f28a8c85fd8318c0de5b89d5d4"
+  source_hash: "910f777ad6431dfd7c1630900979024f14c3b7609be9ba23fa2c354f45ca62f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.VerifyOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73edb18a5cc5b025468c0b8013728e1fcbb7ca3b6e7f3ead8c1fe83bc6a92b03"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-physical"
+  content_hash: "242db174803c51f3905f4eba00dfc31ddc9876f28a8c85fd8318c0de5b89d5d4"
+  source_hash: "910f777ad6431dfd7c1630900979024f14c3b7609be9ba23fa2c354f45ca62f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.VerifyPhysicalWithOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "429c6b9a3f55cedb337bae215f63ee160da61f592805f26d54fb9bea452b112f"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-physical"
+  content_hash: "242db174803c51f3905f4eba00dfc31ddc9876f28a8c85fd8318c0de5b89d5d4"
+  source_hash: "910f777ad6431dfd7c1630900979024f14c3b7609be9ba23fa2c354f45ca62f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-physical"
+  content_hash: "242db174803c51f3905f4eba00dfc31ddc9876f28a8c85fd8318c0de5b89d5d4"
+  source_hash: "910f777ad6431dfd7c1630900979024f14c3b7609be9ba23fa2c354f45ca62f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-physical"
+  content_hash: "242db174803c51f3905f4eba00dfc31ddc9876f28a8c85fd8318c0de5b89d5d4"
+  source_hash: "910f777ad6431dfd7c1630900979024f14c3b7609be9ba23fa2c354f45ca62f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-view-checks"
+  content_hash: "f3892abae1a2acbc1617f69af348f5e6afbcaf3d8cfd2b2bc5ec0ff0963bd7ef"
+  source_hash: "6289ed05f715ff61d33a536f491050e1139cf9d66bbe8f8a8603f653803e1ddc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.ReadLinks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8d92fb6026ad035058449247197e2f4fccd5727cd17b5e52e5cbb2f8b6c4ae8"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-view-checks"
+  content_hash: "f3892abae1a2acbc1617f69af348f5e6afbcaf3d8cfd2b2bc5ec0ff0963bd7ef"
+  source_hash: "6289ed05f715ff61d33a536f491050e1139cf9d66bbe8f8a8603f653803e1ddc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-view-checks"
+  content_hash: "f3892abae1a2acbc1617f69af348f5e6afbcaf3d8cfd2b2bc5ec0ff0963bd7ef"
+  source_hash: "6289ed05f715ff61d33a536f491050e1139cf9d66bbe8f8a8603f653803e1ddc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-check-mapping"
+  content_hash: "8deb0d607def812a608bdc4cca4416431e9bb6429f7a783f748369a587b44102"
+  source_hash: "bc643d0b7344370b23365be5a23aefff515031809e0e4358e0d7ff2d172b35eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/objpolicy.Catalog"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c78df93b7a63cb37635b1c1fcf990f19e45fb2e7e6d658ee8cc994a147cda387"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-check-mapping"
+  content_hash: "8deb0d607def812a608bdc4cca4416431e9bb6429f7a783f748369a587b44102"
+  source_hash: "bc643d0b7344370b23365be5a23aefff515031809e0e4358e0d7ff2d172b35eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Catalog"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fcfade6ae451312017e41573a46847cc7b9f3107c3a9f8a565a5a6ea436b4311"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-check-mapping"
+  content_hash: "8deb0d607def812a608bdc4cca4416431e9bb6429f7a783f748369a587b44102"
+  source_hash: "bc643d0b7344370b23365be5a23aefff515031809e0e4358e0d7ff2d172b35eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestUnifiedCatalogAndReportInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e381381f2398730af7909b4aa26c99b05743554d190d15a74cae860bdd7dd838"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-check-mapping"
+  content_hash: "8deb0d607def812a608bdc4cca4416431e9bb6429f7a783f748369a587b44102"
+  source_hash: "bc643d0b7344370b23365be5a23aefff515031809e0e4358e0d7ff2d172b35eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-closure"
+  content_hash: "ea6871d9e9bb2034a027f0df97a1c0f31420ea91801273e3fe8298b7df2e2d36"
+  source_hash: "1169b6e86c3e674de23c9efe52e6a9711e6f68312875eaa788347a58addb0555"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-closure"
+  content_hash: "ea6871d9e9bb2034a027f0df97a1c0f31420ea91801273e3fe8298b7df2e2d36"
+  source_hash: "1169b6e86c3e674de23c9efe52e6a9711e6f68312875eaa788347a58addb0555"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-links"
+  content_hash: "59f7c251fdee6ba55397a56998f8c2ae0a9ccc037012dc4d07ad3d0e1578cf29"
+  source_hash: "891bae2972a37ce60ad1d06b19a44fef37c6cc59b42d72850e106c0972a4dc4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Finding"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b1b08ca5be2962154523543baaad5fab0805950c9f9ca960e26a8e86b5bca75"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-links"
+  content_hash: "59f7c251fdee6ba55397a56998f8c2ae0a9ccc037012dc4d07ad3d0e1578cf29"
+  source_hash: "891bae2972a37ce60ad1d06b19a44fef37c6cc59b42d72850e106c0972a4dc4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-links"
+  content_hash: "59f7c251fdee6ba55397a56998f8c2ae0a9ccc037012dc4d07ad3d0e1578cf29"
+  source_hash: "891bae2972a37ce60ad1d06b19a44fef37c6cc59b42d72850e106c0972a4dc4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-boundaries"
+  content_hash: "35ae9e7e878f74e4fcffb3ab35e13fff8b6fe917531844833851152e4bc56896"
+  source_hash: "415632cef2c15975710e3b30025728e0d72b705fe11b95de8a6bf186e119dfc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-boundaries"
+  content_hash: "35ae9e7e878f74e4fcffb3ab35e13fff8b6fe917531844833851152e4bc56896"
+  source_hash: "415632cef2c15975710e3b30025728e0d72b705fe11b95de8a6bf186e119dfc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-promised"
+  content_hash: "c57846440ee2159d3325b5de385d8a9a79a5a7c8a90ff09c4fe1947b5ce3c952"
+  source_hash: "72993c6a67c1fa0cc8eb2a0d7af65d0e5576a98a401c576947514dcd52143047"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.PromisedObservation"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ee173c4d4b228ea00e5fd7d1847b8bac7f223bc8f1a821815edc3d367bff2577"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-promised"
+  content_hash: "c57846440ee2159d3325b5de385d8a9a79a5a7c8a90ff09c4fe1947b5ce3c952"
+  source_hash: "72993c6a67c1fa0cc8eb2a0d7af65d0e5576a98a401c576947514dcd52143047"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-promised"
+  content_hash: "c57846440ee2159d3325b5de385d8a9a79a5a7c8a90ff09c4fe1947b5ce3c952"
+  source_hash: "72993c6a67c1fa0cc8eb2a0d7af65d0e5576a98a401c576947514dcd52143047"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-promised"
+  content_hash: "c57846440ee2159d3325b5de385d8a9a79a5a7c8a90ff09c4fe1947b5ce3c952"
+  source_hash: "72993c6a67c1fa0cc8eb2a0d7af65d0e5576a98a401c576947514dcd52143047"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-connectivity-only"
+  content_hash: "d4624989eaff6895ab81e3d945c67af226d25e6b95f50d404fd896081937ebb1"
+  source_hash: "52d1d1b374ebddedb384d1c5e48c2bd165eb2c1f96382dd83582bd7c940a2124"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.ConnectivityOnlyOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "30f28431a6be5058699943dbbe487c6def0239351b8c70c6b939119d947c0cd4"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-connectivity-only"
+  content_hash: "d4624989eaff6895ab81e3d945c67af226d25e6b95f50d404fd896081937ebb1"
+  source_hash: "52d1d1b374ebddedb384d1c5e48c2bd165eb2c1f96382dd83582bd7c940a2124"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-connectivity-only"
+  content_hash: "d4624989eaff6895ab81e3d945c67af226d25e6b95f50d404fd896081937ebb1"
+  source_hash: "52d1d1b374ebddedb384d1c5e48c2bd165eb2c1f96382dd83582bd7c940a2124"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-roots"
+  content_hash: "d172326ddb183d5ed2ef81fadf2c076a665091eb9db540d82b2e78a41b72cba7"
+  source_hash: "9aa7a144209614f64d1d7b4d14cd98326a0cbc9d5a33351fc7114335d09d722d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8a526bddc4e3320a2e6aa216e569773b237e63f46508504236bed18a1beeca76"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-roots"
+  content_hash: "d172326ddb183d5ed2ef81fadf2c076a665091eb9db540d82b2e78a41b72cba7"
+  source_hash: "9aa7a144209614f64d1d7b4d14cd98326a0cbc9d5a33351fc7114335d09d722d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-roots"
+  content_hash: "d172326ddb183d5ed2ef81fadf2c076a665091eb9db540d82b2e78a41b72cba7"
+  source_hash: "9aa7a144209614f64d1d7b4d14cd98326a0cbc9d5a33351fc7114335d09d722d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-roots"
+  content_hash: "d172326ddb183d5ed2ef81fadf2c076a665091eb9db540d82b2e78a41b72cba7"
+  source_hash: "9aa7a144209614f64d1d7b4d14cd98326a0cbc9d5a33351fc7114335d09d722d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unreachable"
+  content_hash: "1a5d83a44d3241bf10c0f0c16ac03f56b032d993333a249e2f0d74b5bd665158"
+  source_hash: "3fd676d68565b8febb6a28bc4d093e26deb3e942a34bf61e24d1d2f26d3db75a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.UnreachableObject"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81548528f4a9e48349e816a3fcf715e992c86670d2e5a2d798eb337df7fc4611"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unreachable"
+  content_hash: "1a5d83a44d3241bf10c0f0c16ac03f56b032d993333a249e2f0d74b5bd665158"
+  source_hash: "3fd676d68565b8febb6a28bc4d093e26deb3e942a34bf61e24d1d2f26d3db75a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unreachable"
+  content_hash: "1a5d83a44d3241bf10c0f0c16ac03f56b032d993333a249e2f0d74b5bd665158"
+  source_hash: "3fd676d68565b8febb6a28bc4d093e26deb3e942a34bf61e24d1d2f26d3db75a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-native-empty-roots"
+  content_hash: "f89d0337ee634dd97321442cc1c754291974955dff4bce9f76531b1e9c5c55d9"
+  source_hash: "9fc44d8cfae1f5a92f9c92c75a87a8898bba8d54f6ef699d3182c38e4a383d73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Report"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6b3c43dcd92e89b69126e2998139f7a0ae9d8122bed51de6cc921b56f876578d"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-native-empty-roots"
+  content_hash: "f89d0337ee634dd97321442cc1c754291974955dff4bce9f76531b1e9c5c55d9"
+  source_hash: "9fc44d8cfae1f5a92f9c92c75a87a8898bba8d54f6ef699d3182c38e4a383d73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-native-empty-roots"
+  content_hash: "f89d0337ee634dd97321442cc1c754291974955dff4bce9f76531b1e9c5c55d9"
+  source_hash: "9fc44d8cfae1f5a92f9c92c75a87a8898bba8d54f6ef699d3182c38e4a383d73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-native-empty-roots"
+  content_hash: "f89d0337ee634dd97321442cc1c754291974955dff4bce9f76531b1e9c5c55d9"
+  source_hash: "9fc44d8cfae1f5a92f9c92c75a87a8898bba8d54f6ef699d3182c38e4a383d73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-dangling"
+  content_hash: "964d0e81944088a4a04d950f22ccad66eede1697dd8cf46fa479b74510133e68"
+  source_hash: "a54905e466f9ad3e5c7f4a4e58eea2a9c4a678caff7bb999fcd7dfacb2b1f011"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.DanglingObject"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3f829dd5a640a657b9e4566a9d67d11e2dd03ff5726883af4d9bc89c48cf50d1"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-dangling"
+  content_hash: "964d0e81944088a4a04d950f22ccad66eede1697dd8cf46fa479b74510133e68"
+  source_hash: "a54905e466f9ad3e5c7f4a4e58eea2a9c4a678caff7bb999fcd7dfacb2b1f011"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-dangling"
+  content_hash: "964d0e81944088a4a04d950f22ccad66eede1697dd8cf46fa479b74510133e68"
+  source_hash: "a54905e466f9ad3e5c7f4a4e58eea2a9c4a678caff7bb999fcd7dfacb2b1f011"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-name-objects"
+  content_hash: "cb6f7723aa617bbdafb200d0ce3f8065237fb7cb41bdd3386ae6a26aa4311b88"
+  source_hash: "df0f40ed680507c61f0b3f95555ea34c4ef0caf69dd84da73e49c7cf6cb89af5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.ObjectProvenance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "00907056ea85aaf93f8deeecc4de3a44c74a64b6688b0674870c601b884a7917"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-name-objects"
+  content_hash: "cb6f7723aa617bbdafb200d0ce3f8065237fb7cb41bdd3386ae6a26aa4311b88"
+  source_hash: "df0f40ed680507c61f0b3f95555ea34c4ef0caf69dd84da73e49c7cf6cb89af5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-name-objects"
+  content_hash: "cb6f7723aa617bbdafb200d0ce3f8065237fb7cb41bdd3386ae6a26aa4311b88"
+  source_hash: "df0f40ed680507c61f0b3f95555ea34c4ef0caf69dd84da73e49c7cf6cb89af5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-references"
+  content_hash: "b9352f5cf6ba4fb6435d0ca7d307ac5d2b5adaa2920f510fadea2e3f68ae073b"
+  source_hash: "0e6687139ed3fecd7e92d451db0346615336e7084db76a84d4e404238989917a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-references"
+  content_hash: "b9352f5cf6ba4fb6435d0ca7d307ac5d2b5adaa2920f510fadea2e3f68ae073b"
+  source_hash: "0e6687139ed3fecd7e92d451db0346615336e7084db76a84d4e404238989917a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-references"
+  content_hash: "b9352f5cf6ba4fb6435d0ca7d307ac5d2b5adaa2920f510fadea2e3f68ae073b"
+  source_hash: "0e6687139ed3fecd7e92d451db0346615336e7084db76a84d4e404238989917a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unborn"
+  content_hash: "e9fc64e5c13fa522216514c1550097aefd63521419a404b5e602040d51fa877b"
+  source_hash: "f4dfa41e75b4085901e675c1b1238b83aa0b001d81ac51aa4181d7226cc6e07d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.UnbornReference"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4939ae0764919dd71956833df01bffb447bad6359caaf62ff6525d9ade65bf0e"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unborn"
+  content_hash: "e9fc64e5c13fa522216514c1550097aefd63521419a404b5e602040d51fa877b"
+  source_hash: "f4dfa41e75b4085901e675c1b1238b83aa0b001d81ac51aa4181d7226cc6e07d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unborn"
+  content_hash: "e9fc64e5c13fa522216514c1550097aefd63521419a404b5e602040d51fa877b"
+  source_hash: "f4dfa41e75b4085901e675c1b1238b83aa0b001d81ac51aa4181d7226cc6e07d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-unborn"
+  content_hash: "e9fc64e5c13fa522216514c1550097aefd63521419a404b5e602040d51fa877b"
+  source_hash: "f4dfa41e75b4085901e675c1b1238b83aa0b001d81ac51aa4181d7226cc6e07d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-history"
+  content_hash: "3bf08abea700d6b8bade3112b95644da5ed6897eb054a879a915283eb1cb4f73"
+  source_hash: "6adef518c43b184057a914afe55a2d695a7572667398525f17881c1635cad73f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-history"
+  content_hash: "3bf08abea700d6b8bade3112b95644da5ed6897eb054a879a915283eb1cb4f73"
+  source_hash: "6adef518c43b184057a914afe55a2d695a7572667398525f17881c1635cad73f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-indexes"
+  content_hash: "09bcbae28c353adce1c1cfd040c797ca349fc1a3c2d2ada672e0d9da5b80dc98"
+  source_hash: "f841202b191a1b2de5ede16a8fec65cc4ee3cec7baf03c2965e23f16ebf3526f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.WorktreeTarget"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bd3d6461a10e21acc48307b15ff47ef909c347a3e87464cca1301df4f4af0d60"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-indexes"
+  content_hash: "09bcbae28c353adce1c1cfd040c797ca349fc1a3c2d2ada672e0d9da5b80dc98"
+  source_hash: "f841202b191a1b2de5ede16a8fec65cc4ee3cec7baf03c2965e23f16ebf3526f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-indexes"
+  content_hash: "09bcbae28c353adce1c1cfd040c797ca349fc1a3c2d2ada672e0d9da5b80dc98"
+  source_hash: "f841202b191a1b2de5ede16a8fec65cc4ee3cec7baf03c2965e23f16ebf3526f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-index-exemptions"
+  content_hash: "18957e6baf2af19953e9cec0256ff45e395b178629746b9731a3bfdba66bcc48"
+  source_hash: "3eebb2b6a2f70b545dea92f77073ab9036474988b659b58615fa0b28744e36a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-index-exemptions"
+  content_hash: "18957e6baf2af19953e9cec0256ff45e395b178629746b9731a3bfdba66bcc48"
+  source_hash: "3eebb2b6a2f70b545dea92f77073ab9036474988b659b58615fa0b28744e36a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-pack-index"
+  content_hash: "1f491b0733df1bb5aab669ec3d4b268c8c8d4791065dfec3b113f605a98c7689"
+  source_hash: "e5878ac0f076eb8d4034c9294d4d20875eb49afd7389aaeada8972b466576f37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.MIDXVerifier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "33c90dd32e0abb19e5e64bd0aeac8326a670353cc7d92dbe3bdd6ef834abd325"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-pack-index"
+  content_hash: "1f491b0733df1bb5aab669ec3d4b268c8c8d4791065dfec3b113f605a98c7689"
+  source_hash: "e5878ac0f076eb8d4034c9294d4d20875eb49afd7389aaeada8972b466576f37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-pack-index"
+  content_hash: "1f491b0733df1bb5aab669ec3d4b268c8c8d4791065dfec3b113f605a98c7689"
+  source_hash: "e5878ac0f076eb8d4034c9294d4d20875eb49afd7389aaeada8972b466576f37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-midx-selection"
+  content_hash: "8e1696f8fa6cca8ce80c490d216ad259d65caf69818fa15cb9040dbbeaca2477"
+  source_hash: "1b3b787771142145810a2400a93e6b05e17b6961e93f7ae52d3104d52c3f0de4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.SourcePartitionProvider"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "286be8ba97560200a280f3e69d3b6a62ce89103ce13210be0a383caec811b5af"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-midx-selection"
+  content_hash: "8e1696f8fa6cca8ce80c490d216ad259d65caf69818fa15cb9040dbbeaca2477"
+  source_hash: "1b3b787771142145810a2400a93e6b05e17b6961e93f7ae52d3104d52c3f0de4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-midx-selection"
+  content_hash: "8e1696f8fa6cca8ce80c490d216ad259d65caf69818fa15cb9040dbbeaca2477"
+  source_hash: "1b3b787771142145810a2400a93e6b05e17b6961e93f7ae52d3104d52c3f0de4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-commit-graph"
+  content_hash: "56057e9552aa7d361229d2960d50f23f3cd569beff3a0548d123680e43d0bf40"
+  source_hash: "b7d456e094805e064115bbc3117638dbd06f77d023b07a39a0e62c530bf8da0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/commitgraph.StoreVerifier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b48aa64fe2419508d7371393db812528abd1acef85036f43a9cd10529150d91c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-commit-graph"
+  content_hash: "56057e9552aa7d361229d2960d50f23f3cd569beff3a0548d123680e43d0bf40"
+  source_hash: "b7d456e094805e064115bbc3117638dbd06f77d023b07a39a0e62c530bf8da0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-commit-graph"
+  content_hash: "56057e9552aa7d361229d2960d50f23f3cd569beff3a0548d123680e43d0bf40"
+  source_hash: "b7d456e094805e064115bbc3117638dbd06f77d023b07a39a0e62c530bf8da0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-graph-selection"
+  content_hash: "3ca0333fc8f3900186aa360a6748c3128d6e47b646031fc0544dabc38f1d688a"
+  source_hash: "ca628c483931f8cac94e5059ecd11547ffa7945a48bd3924263571680a49026f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.SourcePartitionProvider"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "286be8ba97560200a280f3e69d3b6a62ce89103ce13210be0a383caec811b5af"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-graph-selection"
+  content_hash: "3ca0333fc8f3900186aa360a6748c3128d6e47b646031fc0544dabc38f1d688a"
+  source_hash: "ca628c483931f8cac94e5059ecd11547ffa7945a48bd3924263571680a49026f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-graph-selection"
+  content_hash: "3ca0333fc8f3900186aa360a6748c3128d6e47b646031fc0544dabc38f1d688a"
+  source_hash: "ca628c483931f8cac94e5059ecd11547ffa7945a48bd3924263571680a49026f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-bitmaps"
+  content_hash: "bcc03b65c304424c382a4e970c5749f24c77e24175124adf6bff88aa5cea852d"
+  source_hash: "baaa8e7db8a356968165f807bc1cf6a4186b14d13e4d848fddeff0fce124f408"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.StoreVerifier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cbc0f366fb8654d69fa26bdb1e2f4bb13bd151d551882c27bb759ca4ff5df8d7"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-bitmaps"
+  content_hash: "bcc03b65c304424c382a4e970c5749f24c77e24175124adf6bff88aa5cea852d"
+  source_hash: "baaa8e7db8a356968165f807bc1cf6a4186b14d13e4d848fddeff0fce124f408"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.VerifyBitmaps"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70ec6a67784dae2e169824c7a5f6b3c8dcbbc616dc4cf31db552f4456efddad7"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-bitmaps"
+  content_hash: "bcc03b65c304424c382a4e970c5749f24c77e24175124adf6bff88aa5cea852d"
+  source_hash: "baaa8e7db8a356968165f807bc1cf6a4186b14d13e4d848fddeff0fce124f408"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-bitmaps"
+  content_hash: "bcc03b65c304424c382a4e970c5749f24c77e24175124adf6bff88aa5cea852d"
+  source_hash: "baaa8e7db8a356968165f807bc1cf6a4186b14d13e4d848fddeff0fce124f408"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-bitmaps"
+  content_hash: "bcc03b65c304424c382a4e970c5749f24c77e24175124adf6bff88aa5cea852d"
+  source_hash: "baaa8e7db8a356968165f807bc1cf6a4186b14d13e4d848fddeff0fce124f408"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-accelerator-report"
+  content_hash: "8aea17e791d28108fa2897437b4cd1f66cb05dc41b11fdec4517d20de256fd93"
+  source_hash: "3927d2cca874b2fdb6b3b874e7cbed2676c707951084b93661705a7cb229e23d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.DiagnosticCategory"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cf46fd49d9f86f3ff4eb1732447a477bceeb1b9df6f0f6ccb6de9392d963b5bd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-accelerator-report"
+  content_hash: "8aea17e791d28108fa2897437b4cd1f66cb05dc41b11fdec4517d20de256fd93"
+  source_hash: "3927d2cca874b2fdb6b3b874e7cbed2676c707951084b93661705a7cb229e23d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Finding"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b1b08ca5be2962154523543baaad5fab0805950c9f9ca960e26a8e86b5bca75"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-accelerator-report"
+  content_hash: "8aea17e791d28108fa2897437b4cd1f66cb05dc41b11fdec4517d20de256fd93"
+  source_hash: "3927d2cca874b2fdb6b3b874e7cbed2676c707951084b93661705a7cb229e23d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-severity"
+  content_hash: "187c22fdc26feb5d8a20737b62e3084e9f23bfb70ea3ae70275ee37330e29396"
+  source_hash: "1fcfdef2382ec5074d850ad1abca0d527c93b4848ed75ac9deea209281a7a2b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Catalog"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fcfade6ae451312017e41573a46847cc7b9f3107c3a9f8a565a5a6ea436b4311"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-severity"
+  content_hash: "187c22fdc26feb5d8a20737b62e3084e9f23bfb70ea3ae70275ee37330e29396"
+  source_hash: "1fcfdef2382ec5074d850ad1abca0d527c93b4848ed75ac9deea209281a7a2b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.DefaultSeverity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75efa2fa486a35dce7edbe35d777b6b516a61cfa90c8fb316536de9d0522b4"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-severity"
+  content_hash: "187c22fdc26feb5d8a20737b62e3084e9f23bfb70ea3ae70275ee37330e29396"
+  source_hash: "1fcfdef2382ec5074d850ad1abca0d527c93b4848ed75ac9deea209281a7a2b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.IsFatalCheck"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a6f929ce84dfc0388992c10fc1c43035ff03a9425b51113ad9fff453741d2d"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-severity"
+  content_hash: "187c22fdc26feb5d8a20737b62e3084e9f23bfb70ea3ae70275ee37330e29396"
+  source_hash: "1fcfdef2382ec5074d850ad1abca0d527c93b4848ed75ac9deea209281a7a2b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestUnifiedCatalogAndReportInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e381381f2398730af7909b4aa26c99b05743554d190d15a74cae860bdd7dd838"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-strict"
+  content_hash: "f6c7d16a4d52f1102a5135398698debf9959b379f2e62adadd88cf9eca8e05ea"
+  source_hash: "f8ed904c1436311a5d8bbcc941271d39c0403052b330f7379d52580bdd8cedf7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.ValidateOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d78c2942aacf1da2a4b4d7917a498376a4b8227039bea6d72f7be8176442d6ed"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-strict"
+  content_hash: "f6c7d16a4d52f1102a5135398698debf9959b379f2e62adadd88cf9eca8e05ea"
+  source_hash: "f8ed904c1436311a5d8bbcc941271d39c0403052b330f7379d52580bdd8cedf7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-strict"
+  content_hash: "f6c7d16a4d52f1102a5135398698debf9959b379f2e62adadd88cf9eca8e05ea"
+  source_hash: "f8ed904c1436311a5d8bbcc941271d39c0403052b330f7379d52580bdd8cedf7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-overrides"
+  content_hash: "4e22b098dee3bc712c19d39b9d0943678d05fc7fa6926bfa3e43ffad57b52634"
+  source_hash: "da10de8682d3fa4ea94d2ed45e8aadf8cf2d99e598b5811a4e4efb330340567a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateFsckConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "df3fb1a820e675beeb59b576ed3d24cfd051376093be2857b2f1bbc947c84e5e"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-overrides"
+  content_hash: "4e22b098dee3bc712c19d39b9d0943678d05fc7fa6926bfa3e43ffad57b52634"
+  source_hash: "da10de8682d3fa4ea94d2ed45e8aadf8cf2d99e598b5811a4e4efb330340567a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOverridesLargePathnameSkipListAndIsolation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4bb76ea2a811736852527c6800d01016588f0c9b87e7b3d67cc09a5e012ba174"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-overrides"
+  content_hash: "4e22b098dee3bc712c19d39b9d0943678d05fc7fa6926bfa3e43ffad57b52634"
+  source_hash: "da10de8682d3fa4ea94d2ed45e8aadf8cf2d99e598b5811a4e4efb330340567a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04e7c28d2fb1b336c0d20f8425c6bed8652f1a3a84afa70c788645b945d52957"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skips"
+  content_hash: "1f43530c3c181a4aaefe242b5cac6148d97a704f093fa4ce32d936973109b39d"
+  source_hash: "ce4d391f857ff97a52cef153debb9dcac4f1ca1bdeb77a646f1df4b166b9f5c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8a526bddc4e3320a2e6aa216e569773b237e63f46508504236bed18a1beeca76"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skips"
+  content_hash: "1f43530c3c181a4aaefe242b5cac6148d97a704f093fa4ce32d936973109b39d"
+  source_hash: "ce4d391f857ff97a52cef153debb9dcac4f1ca1bdeb77a646f1df4b166b9f5c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skips"
+  content_hash: "1f43530c3c181a4aaefe242b5cac6148d97a704f093fa4ce32d936973109b39d"
+  source_hash: "ce4d391f857ff97a52cef153debb9dcac4f1ca1bdeb77a646f1df4b166b9f5c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skips"
+  content_hash: "1f43530c3c181a4aaefe242b5cac6148d97a704f093fa4ce32d936973109b39d"
+  source_hash: "ce4d391f857ff97a52cef153debb9dcac4f1ca1bdeb77a646f1df4b166b9f5c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04e7c28d2fb1b336c0d20f8425c6bed8652f1a3a84afa70c788645b945d52957"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skip-config"
+  content_hash: "a33efb205ceaf2dc1c24c6e35456737b5d8df9a4e815baa64129460f3d5d6bec"
+  source_hash: "bcc01a442448d13de274dc86ab62403cbe50a78abf55221317b0ff6170c032ba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateFsckConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "df3fb1a820e675beeb59b576ed3d24cfd051376093be2857b2f1bbc947c84e5e"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skip-config"
+  content_hash: "a33efb205ceaf2dc1c24c6e35456737b5d8df9a4e815baa64129460f3d5d6bec"
+  source_hash: "bcc01a442448d13de274dc86ab62403cbe50a78abf55221317b0ff6170c032ba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOverridesLargePathnameSkipListAndIsolation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4bb76ea2a811736852527c6800d01016588f0c9b87e7b3d67cc09a5e012ba174"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-skip-config"
+  content_hash: "a33efb205ceaf2dc1c24c6e35456737b5d8df9a4e815baa64129460f3d5d6bec"
+  source_hash: "bcc01a442448d13de274dc86ab62403cbe50a78abf55221317b0ff6170c032ba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04e7c28d2fb1b336c0d20f8425c6bed8652f1a3a84afa70c788645b945d52957"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-severity-is-not-validity"
+  content_hash: "3fd7191602fd8a732902e3ecaa0e9aa0a992176d25e0b51c727a0487513bc66a"
+  source_hash: "1eeac6df8111ad55961d4bfe63fe50d7a29a6af2dae12a4714cd20062474da3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-severity-is-not-validity"
+  content_hash: "3fd7191602fd8a732902e3ecaa0e9aa0a992176d25e0b51c727a0487513bc66a"
+  source_hash: "1eeac6df8111ad55961d4bfe63fe50d7a29a6af2dae12a4714cd20062474da3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-config-isolation"
+  content_hash: "be26259c6da921e32730a8d2c3611f27726ce5d5679b2afd929a009a4044a654"
+  source_hash: "7c64fd6bc5912bd28be7f3698fa814e1f11560d9751964c95f2da799f5715560"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateFsckConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "df3fb1a820e675beeb59b576ed3d24cfd051376093be2857b2f1bbc947c84e5e"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-config-isolation"
+  content_hash: "be26259c6da921e32730a8d2c3611f27726ce5d5679b2afd929a009a4044a654"
+  source_hash: "7c64fd6bc5912bd28be7f3698fa814e1f11560d9751964c95f2da799f5715560"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOverridesLargePathnameSkipListAndIsolation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4bb76ea2a811736852527c6800d01016588f0c9b87e7b3d67cc09a5e012ba174"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-type-producers"
+  content_hash: "3b4cb3b325bdc1e3902f41d7bea2abc08cd184f4af9ce6ec709c4685843acdbb"
+  source_hash: "9f6d4e6b11f4ab60de8cfc44509c50148d5d0c9e6cb1e01413a0fb4fff9ed673"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Catalog"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fcfade6ae451312017e41573a46847cc7b9f3107c3a9f8a565a5a6ea436b4311"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-type-producers"
+  content_hash: "3b4cb3b325bdc1e3902f41d7bea2abc08cd184f4af9ce6ec709c4685843acdbb"
+  source_hash: "9f6d4e6b11f4ab60de8cfc44509c50148d5d0c9e6cb1e01413a0fb4fff9ed673"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-type-producers"
+  content_hash: "3b4cb3b325bdc1e3902f41d7bea2abc08cd184f4af9ce6ec709c4685843acdbb"
+  source_hash: "9f6d4e6b11f4ab60de8cfc44509c50148d5d0c9e6cb1e01413a0fb4fff9ed673"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-type-producers"
+  content_hash: "3b4cb3b325bdc1e3902f41d7bea2abc08cd184f4af9ce6ec709c4685843acdbb"
+  source_hash: "9f6d4e6b11f4ab60de8cfc44509c50148d5d0c9e6cb1e01413a0fb4fff9ed673"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-type-producers"
+  content_hash: "3b4cb3b325bdc1e3902f41d7bea2abc08cd184f4af9ce6ec709c4685843acdbb"
+  source_hash: "9f6d4e6b11f4ab60de8cfc44509c50148d5d0c9e6cb1e01413a0fb4fff9ed673"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestReferencesUnbornHistoryAndWorktreeIndexes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a7500d45cd9345f26f83d40edd9156e2a01e51a399b9b5c9b690629907f4ae02"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-type-producers"
+  content_hash: "3b4cb3b325bdc1e3902f41d7bea2abc08cd184f4af9ce6ec709c4685843acdbb"
+  source_hash: "9f6d4e6b11f4ab60de8cfc44509c50148d5d0c9e6cb1e01413a0fb4fff9ed673"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-options"
+  content_hash: "b1d482616912cb2366f16d237f6e6f31c35f4b47ff71d31c1210aabdf6a2134c"
+  source_hash: "9cae4f43e0c886a0665fafbff106a76aca67360c8085ad085e29d8539b98f401"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8a526bddc4e3320a2e6aa216e569773b237e63f46508504236bed18a1beeca76"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-options"
+  content_hash: "b1d482616912cb2366f16d237f6e6f31c35f4b47ff71d31c1210aabdf6a2134c"
+  source_hash: "9cae4f43e0c886a0665fafbff106a76aca67360c8085ad085e29d8539b98f401"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.DefaultOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6b597a7fee3db851a0cd31d85c39df8e1c5065b170cbdcb0394dea39a09bdca"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-options"
+  content_hash: "b1d482616912cb2366f16d237f6e6f31c35f4b47ff71d31c1210aabdf6a2134c"
+  source_hash: "9cae4f43e0c886a0665fafbff106a76aca67360c8085ad085e29d8539b98f401"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.ConnectivityOnlyOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "30f28431a6be5058699943dbbe487c6def0239351b8c70c6b939119d947c0cd4"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-options"
+  content_hash: "b1d482616912cb2366f16d237f6e6f31c35f4b47ff71d31c1210aabdf6a2134c"
+  source_hash: "9cae4f43e0c886a0665fafbff106a76aca67360c8085ad085e29d8539b98f401"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestIntegrityAndFsckStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e46940af331853b043f2fecc6e2e8b19d9c768f2d39123be898d8c2daff2cdf7"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-options"
+  content_hash: "b1d482616912cb2366f16d237f6e6f31c35f4b47ff71d31c1210aabdf6a2134c"
+  source_hash: "9cae4f43e0c886a0665fafbff106a76aca67360c8085ad085e29d8539b98f401"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestOptionsDefaultsValidationAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "95a0ac5899028f13f30af0e8e2fc1fdf2823c463bbb18c77831b7f000e020db0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-options"
+  content_hash: "b1d482616912cb2366f16d237f6e6f31c35f4b47ff71d31c1210aabdf6a2134c"
+  source_hash: "9cae4f43e0c886a0665fafbff106a76aca67360c8085ad085e29d8539b98f401"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-excluded-options"
+  content_hash: "39f6a04b3db2162b20a67801f9b7f7e9a7a90c12c20718fae4d3963a14889ee9"
+  source_hash: "5a6fd04ac9036dc73c0e600d560e15a0293656064b7ae3f2e0d4589437c9fbe3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.ValidateOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d78c2942aacf1da2a4b4d7917a498376a4b8227039bea6d72f7be8176442d6ed"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-excluded-options"
+  content_hash: "39f6a04b3db2162b20a67801f9b7f7e9a7a90c12c20718fae4d3963a14889ee9"
+  source_hash: "5a6fd04ac9036dc73c0e600d560e15a0293656064b7ae3f2e0d4589437c9fbe3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestOptionsDefaultsValidationAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "95a0ac5899028f13f30af0e8e2fc1fdf2823c463bbb18c77831b7f000e020db0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-success"
+  content_hash: "7c00c9881ba0e86f98ca550cadd8b941efebf308cf674d1063fe3b185742e255"
+  source_hash: "5bf1de051a7d8ab2f2cd7ac89c7697fe819b6c6d2c831066fcac9306e74e0307"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Report.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "885afe0d2f77f5466e8c16a7dbb627656ccc5346a626e5158896550039158533"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-success"
+  content_hash: "7c00c9881ba0e86f98ca550cadd8b941efebf308cf674d1063fe3b185742e255"
+  source_hash: "5bf1de051a7d8ab2f2cd7ac89c7697fe819b6c6d2c831066fcac9306e74e0307"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestUnifiedCatalogAndReportInvariants"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e381381f2398730af7909b4aa26c99b05743554d190d15a74cae860bdd7dd838"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-success"
+  content_hash: "7c00c9881ba0e86f98ca550cadd8b941efebf308cf674d1063fe3b185742e255"
+  source_hash: "5bf1de051a7d8ab2f2cd7ac89c7697fe819b6c6d2c831066fcac9306e74e0307"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-partial"
+  content_hash: "2eb1c01c26fa0a0c0d6cd58978dc5d0eeab26a74205021a0dadd462000257a49"
+  source_hash: "ff9346c757ca50bdfc173733f2c5df7b3a4defea56966b5ecda3ef0132a6d017"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.IncompleteCheckError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed80aa6644ef3afdc2e747f846b7ed38c8e471376079cc0c49750db300412fcf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-partial"
+  content_hash: "2eb1c01c26fa0a0c0d6cd58978dc5d0eeab26a74205021a0dadd462000257a49"
+  source_hash: "ff9346c757ca50bdfc173733f2c5df7b3a4defea56966b5ecda3ef0132a6d017"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.PartialReportFromError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "58a3061ef3ebca1712d28f76b8f290e8fa7be6ebc9b22320be494908249e1bcf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-partial"
+  content_hash: "2eb1c01c26fa0a0c0d6cd58978dc5d0eeab26a74205021a0dadd462000257a49"
+  source_hash: "ff9346c757ca50bdfc173733f2c5df7b3a4defea56966b5ecda3ef0132a6d017"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestErrorsNilGuardsAndUnwrap"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "761f579846a730f9fbf70f0a0988a803b35df8703b04aafeef1d50f5c317da67"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-partial"
+  content_hash: "2eb1c01c26fa0a0c0d6cd58978dc5d0eeab26a74205021a0dadd462000257a49"
+  source_hash: "ff9346c757ca50bdfc173733f2c5df7b3a4defea56966b5ecda3ef0132a6d017"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-partial"
+  content_hash: "2eb1c01c26fa0a0c0d6cd58978dc5d0eeab26a74205021a0dadd462000257a49"
+  source_hash: "ff9346c757ca50bdfc173733f2c5df7b3a4defea56966b5ecda3ef0132a6d017"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-data-damage"
+  content_hash: "57bcb0b1ebcd48d9818a640bc64cef74636fc80c537755d4c98dfc9ff90251a9"
+  source_hash: "57bd0f0df3859d6eca1e5ae2a171b3aa79d55d1dc4a6fd3b66d8704a8990db82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-data-damage"
+  content_hash: "57bcb0b1ebcd48d9818a640bc64cef74636fc80c537755d4c98dfc9ff90251a9"
+  source_hash: "57bd0f0df3859d6eca1e5ae2a171b3aa79d55d1dc4a6fd3b66d8704a8990db82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-data-damage"
+  content_hash: "57bcb0b1ebcd48d9818a640bc64cef74636fc80c537755d4c98dfc9ff90251a9"
+  source_hash: "57bd0f0df3859d6eca1e5ae2a171b3aa79d55d1dc4a6fd3b66d8704a8990db82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestContextualMetadataGitmodulesAndGitattributes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a30c9c9c73bd5cca501ed6f9c2685a25b8b1711e5a26b9c8bb4168cf58c7c6cf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-concurrent"
+  content_hash: "397f8faa1c28c76de241b9edadac48134cac3e11db7f355ab1fd113ec92c7200"
+  source_hash: "7ca003b56800ac6514d3c3bbeacd55bbe5aa7ba3017b82c85ef99e91041df08e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-concurrent"
+  content_hash: "397f8faa1c28c76de241b9edadac48134cac3e11db7f355ab1fd113ec92c7200"
+  source_hash: "7ca003b56800ac6514d3c3bbeacd55bbe5aa7ba3017b82c85ef99e91041df08e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-endings"
+  content_hash: "8428df6addbc75671cffa156aa9393a2cba9a7976ddce827dde2a474a0dfdb52"
+  source_hash: "8d514fe2154486e7f66a8b37b1e0c9d1cfb515211fb47d70392978b898c570ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-endings"
+  content_hash: "8428df6addbc75671cffa156aa9393a2cba9a7976ddce827dde2a474a0dfdb52"
+  source_hash: "8d514fe2154486e7f66a8b37b1e0c9d1cfb515211fb47d70392978b898c570ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.InvalidOptionsError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e31b208d250289c017c1cc19dc5772a8f72abc1e01fe339967ca0dee39922a21"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-endings"
+  content_hash: "8428df6addbc75671cffa156aa9393a2cba9a7976ddce827dde2a474a0dfdb52"
+  source_hash: "8d514fe2154486e7f66a8b37b1e0c9d1cfb515211fb47d70392978b898c570ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.IncompleteCheckError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed80aa6644ef3afdc2e747f846b7ed38c8e471376079cc0c49750db300412fcf"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-endings"
+  content_hash: "8428df6addbc75671cffa156aa9393a2cba9a7976ddce827dde2a474a0dfdb52"
+  source_hash: "8d514fe2154486e7f66a8b37b1e0c9d1cfb515211fb47d70392978b898c570ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestErrorsNilGuardsAndUnwrap"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "761f579846a730f9fbf70f0a0988a803b35df8703b04aafeef1d50f5c317da67"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-endings"
+  content_hash: "8428df6addbc75671cffa156aa9393a2cba9a7976ddce827dde2a474a0dfdb52"
+  source_hash: "8d514fe2154486e7f66a8b37b1e0c9d1cfb515211fb47d70392978b898c570ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestOptionsDefaultsValidationAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "95a0ac5899028f13f30af0e8e2fc1fdf2823c463bbb18c77831b7f000e020db0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-precedence"
+  content_hash: "273dacaa9f1836477b99b48baf365f135c99819f3d81391a98be2ee5f666a3c4"
+  source_hash: "98fd838639eddea3e00c9548475b97d43afc961e6c801b757aba98db043eec27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.ValidateOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d78c2942aacf1da2a4b4d7917a498376a4b8227039bea6d72f7be8176442d6ed"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-precedence"
+  content_hash: "273dacaa9f1836477b99b48baf365f135c99819f3d81391a98be2ee5f666a3c4"
+  source_hash: "98fd838639eddea3e00c9548475b97d43afc961e6c801b757aba98db043eec27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-precedence"
+  content_hash: "273dacaa9f1836477b99b48baf365f135c99819f3d81391a98be2ee5f666a3c4"
+  source_hash: "98fd838639eddea3e00c9548475b97d43afc961e6c801b757aba98db043eec27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestOptionsDefaultsValidationAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "95a0ac5899028f13f30af0e8e2fc1fdf2823c463bbb18c77831b7f000e020db0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-precedence"
+  content_hash: "273dacaa9f1836477b99b48baf365f135c99819f3d81391a98be2ee5f666a3c4"
+  source_hash: "98fd838639eddea3e00c9548475b97d43afc961e6c801b757aba98db043eec27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-live"
+  content_hash: "fc258749f7ecc3ab0605eae1c4b396d82cc732be5380486e4975974089bab013"
+  source_hash: "2dd963baec8e676afd6df1deafa48238c38642349334b951b7b6ab98f8b4d0a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-live"
+  content_hash: "fc258749f7ecc3ab0605eae1c4b396d82cc732be5380486e4975974089bab013"
+  source_hash: "2dd963baec8e676afd6df1deafa48238c38642349334b951b7b6ab98f8b4d0a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestObjectEnumerationIdentityRawChecksAndCapabilityGates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cbae1fe70b2ffe96bea2377e69e5ac8368862b8b4b4abd397131d4710116a0b2"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-live"
+  content_hash: "fc258749f7ecc3ab0605eae1c4b396d82cc732be5380486e4975974089bab013"
+  source_hash: "2dd963baec8e676afd6df1deafa48238c38642349334b951b7b6ab98f8b4d0a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestPhysicalDirectoryCopiesAlternatesAndAccelerators"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61e7a1d2b0859477c22f040790ad43b6833a08427cb31eb4bc4172f402598465"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-finite"
+  content_hash: "79ff9ea6c538bb1b87bbb44e6a2bfac5779ffafcfdb3638ce4cd22891ef44a37"
+  source_hash: "18be18f9b1e92f32fa7e775f4402c8b414f53e46d3e3dc188e1cac9c5b2f6ede"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-finite"
+  content_hash: "79ff9ea6c538bb1b87bbb44e6a2bfac5779ffafcfdb3638ce4cd22891ef44a37"
+  source_hash: "18be18f9b1e92f32fa7e775f4402c8b414f53e46d3e3dc188e1cac9c5b2f6ede"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestConnectivityBoundariesPromisorNoFetchReplaceProvenanceAndPartial"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f99c878acbe4601ff693fc73c3a32e556c09cb24f902c318e7f8f9a858b392c6"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-oracle"
+  content_hash: "6e2551d11beba05014ae76c90085aa2befc025efe6f054a95a960542430c2edf"
+  source_hash: "fb818bb36e1fa5e40b9d4ac22732a04a0b35a4b3002158563795a81531a985a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.Check"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bde74b97b86201efb07c284cc8f7bac2ef044c05051c717acccfdac83baa6e3"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-oracle"
+  content_hash: "6e2551d11beba05014ae76c90085aa2befc025efe6f054a95a960542430c2edf"
+  source_hash: "fb818bb36e1fa5e40b9d4ac22732a04a0b35a4b3002158563795a81531a985a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateFsckConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "df3fb1a820e675beeb59b576ed3d24cfd051376093be2857b2f1bbc947c84e5e"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-oracle"
+  content_hash: "6e2551d11beba05014ae76c90085aa2befc025efe6f054a95a960542430c2edf"
+  source_hash: "fb818bb36e1fa5e40b9d4ac22732a04a0b35a4b3002158563795a81531a985a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/policy/fsck.TestGitFsckOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "281243cd854175e7d59fa1213d75a16e7266879c80625d6d230bd2ecbb539b42"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-oracle"
+  content_hash: "6e2551d11beba05014ae76c90085aa2befc025efe6f054a95a960542430c2edf"
+  source_hash: "fb818bb36e1fa5e40b9d4ac22732a04a0b35a4b3002158563795a81531a985a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateFsckConfigOracleConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04e7c28d2fb1b336c0d20f8425c6bed8652f1a3a84afa70c788645b945d52957"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found"
+  content_hash: "e84ac96ad3985864cc07b82d286de1c02534fbda2c11136272dc540d3f6bdf75"
+  source_hash: "4592259de3a4fe05635f8287cbd894d272a8991aebf5449735f261bdb5477f51"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WriteLostFound"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e493b90928b4db975855dda8cb8279759c349bfcdb3633988c768e520a962623"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found"
+  content_hash: "e84ac96ad3985864cc07b82d286de1c02534fbda2c11136272dc540d3f6bdf75"
+  source_hash: "4592259de3a4fe05635f8287cbd894d272a8991aebf5449735f261bdb5477f51"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LostFoundOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f7e02ae04f363da8870e3b24bb3b19857fb3aa6454287f78e57b4ee149afeb0a"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found"
+  content_hash: "e84ac96ad3985864cc07b82d286de1c02534fbda2c11136272dc540d3f6bdf75"
+  source_hash: "4592259de3a4fe05635f8287cbd894d272a8991aebf5449735f261bdb5477f51"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestWriteLostFoundHistoryRootsPresentationLinkedWorktreeAndGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1607bc30103eb600bf04e5c0e7ade1bb6c46f9efd6b1215486cb6d5bc3198b66"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found"
+  content_hash: "e84ac96ad3985864cc07b82d286de1c02534fbda2c11136272dc540d3f6bdf75"
+  source_hash: "4592259de3a4fe05635f8287cbd894d272a8991aebf5449735f261bdb5477f51"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleLostFoundAndRegisterParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "170e6714c98ba4d0f3752b0beea7a5d63b826f66482aad26d0aaad8f15a08f63"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-bytes"
+  content_hash: "3b1e74dcaf55deab4f8866d78d103cc8114ab4d97ab4ca835fbb6eab668e57a9"
+  source_hash: "a87e73e023cd11fb2bc141b2078c0d783cf44744bbdcee759507bdd9523d7d1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WriteLostFound"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e493b90928b4db975855dda8cb8279759c349bfcdb3633988c768e520a962623"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-bytes"
+  content_hash: "3b1e74dcaf55deab4f8866d78d103cc8114ab4d97ab4ca835fbb6eab668e57a9"
+  source_hash: "a87e73e023cd11fb2bc141b2078c0d783cf44744bbdcee759507bdd9523d7d1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LostFoundFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e5f66b694974e196ae4dc31b55694aae4c3cdd13375cf371f6a9542cc19289fa"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-bytes"
+  content_hash: "3b1e74dcaf55deab4f8866d78d103cc8114ab4d97ab4ca835fbb6eab668e57a9"
+  source_hash: "a87e73e023cd11fb2bc141b2078c0d783cf44744bbdcee759507bdd9523d7d1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.OpenCommonTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "47363a5b302e057aaf9efa4cf3c4953ccd078fd165364814471698b07094447b"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-bytes"
+  content_hash: "3b1e74dcaf55deab4f8866d78d103cc8114ab4d97ab4ca835fbb6eab668e57a9"
+  source_hash: "a87e73e023cd11fb2bc141b2078c0d783cf44744bbdcee759507bdd9523d7d1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestWriteLostFoundHistoryRootsPresentationLinkedWorktreeAndGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1607bc30103eb600bf04e5c0e7ade1bb6c46f9efd6b1215486cb6d5bc3198b66"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-bytes"
+  content_hash: "3b1e74dcaf55deab4f8866d78d103cc8114ab4d97ab4ca835fbb6eab668e57a9"
+  source_hash: "a87e73e023cd11fb2bc141b2078c0d783cf44744bbdcee759507bdd9523d7d1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleLostFoundAndRegisterParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "170e6714c98ba4d0f3752b0beea7a5d63b826f66482aad26d0aaad8f15a08f63"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-guarantee"
+  content_hash: "ff30f5b5a8d257629b85e69efc97039c8e23b0f3a2eb4b9c2c3dc12d82959a09"
+  source_hash: "e6e86fc6395fba00adbf894d4195c5a4d66e0ed8d195c431d8dd156a292d54dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WriteLostFound"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e493b90928b4db975855dda8cb8279759c349bfcdb3633988c768e520a962623"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-guarantee"
+  content_hash: "ff30f5b5a8d257629b85e69efc97039c8e23b0f3a2eb4b9c2c3dc12d82959a09"
+  source_hash: "e6e86fc6395fba00adbf894d4195c5a4d66e0ed8d195c431d8dd156a292d54dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LostFoundResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9f519c1f0800fcb16aecfeb21918b704a4a7ca7b769035e340ac1811db452886"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-guarantee"
+  content_hash: "ff30f5b5a8d257629b85e69efc97039c8e23b0f3a2eb4b9c2c3dc12d82959a09"
+  source_hash: "e6e86fc6395fba00adbf894d4195c5a4d66e0ed8d195c431d8dd156a292d54dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestWriteLostFoundHistoryRootsPresentationLinkedWorktreeAndGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1607bc30103eb600bf04e5c0e7ade1bb6c46f9efd6b1215486cb6d5bc3198b66"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-authority"
+  content_hash: "176edf750af69293c31a11ebbf89cc8d59230b350e7941cb845179d5e49f1b84"
+  source_hash: "c080552a308417d9517be470a90aa1397f6a9c2aecd1b3386f18c7f786eeaad1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WriteLostFound"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e493b90928b4db975855dda8cb8279759c349bfcdb3633988c768e520a962623"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-authority"
+  content_hash: "176edf750af69293c31a11ebbf89cc8d59230b350e7941cb845179d5e49f1b84"
+  source_hash: "c080552a308417d9517be470a90aa1397f6a9c2aecd1b3386f18c7f786eeaad1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestWriteLostFoundHistoryRootsPresentationLinkedWorktreeAndGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1607bc30103eb600bf04e5c0e7ade1bb6c46f9efd6b1215486cb6d5bc3198b66"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-authority"
+  content_hash: "176edf750af69293c31a11ebbf89cc8d59230b350e7941cb845179d5e49f1b84"
+  source_hash: "c080552a308417d9517be470a90aa1397f6a9c2aecd1b3386f18c7f786eeaad1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleLostFoundAndRegisterParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "170e6714c98ba4d0f3752b0beea7a5d63b826f66482aad26d0aaad8f15a08f63"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-endings"
+  content_hash: "add983abab57c9f50befb9c482e82cf36d565f60d6815b5b84730a14e96a8b86"
+  source_hash: "fecb07d90ac1928b37db6ca43b6460f06aa635e55608223e4cc0776415dbaaa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WriteLostFound"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e493b90928b4db975855dda8cb8279759c349bfcdb3633988c768e520a962623"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-endings"
+  content_hash: "add983abab57c9f50befb9c482e82cf36d565f60d6815b5b84730a14e96a8b86"
+  source_hash: "fecb07d90ac1928b37db6ca43b6460f06aa635e55608223e4cc0776415dbaaa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LostFoundError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0d0d5df4b28836dd60e3721e6b0e1c82545148e3c807355bc9a27f69fbb5cc5"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-endings"
+  content_hash: "add983abab57c9f50befb9c482e82cf36d565f60d6815b5b84730a14e96a8b86"
+  source_hash: "fecb07d90ac1928b37db6ca43b6460f06aa635e55608223e4cc0776415dbaaa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestWriteLostFoundHistoryRootsPresentationLinkedWorktreeAndGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1607bc30103eb600bf04e5c0e7ade1bb6c46f9efd6b1215486cb6d5bc3198b66"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-lost-found-endings"
+  content_hash: "add983abab57c9f50befb9c482e82cf36d565f60d6815b5b84730a14e96a8b86"
+  source_hash: "fecb07d90ac1928b37db6ca43b6460f06aa635e55608223e4cc0776415dbaaa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestErrorSentinelsAndTypedErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b94b77bb2994713926283b606c7cb4ae53aecd8bb014e75cd28dfbb4cc3cbbce"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-inputs"
+  content_hash: "1737fb83eace99daec79344d18f2aa6cd157afa685dd5498c762be20d5cb78de"
+  source_hash: "2a2ff0fadec8662a4e182026f6ed51145f1f154ca31bbf184df893c36adc7f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepairOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fdde76f2fc232810525221924d00e202492020154d8573489910dec5500004e0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-inputs"
+  content_hash: "1737fb83eace99daec79344d18f2aa6cd157afa685dd5498c762be20d5cb78de"
+  source_hash: "2a2ff0fadec8662a4e182026f6ed51145f1f154ca31bbf184df893c36adc7f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-inputs"
+  content_hash: "1737fb83eace99daec79344d18f2aa6cd157afa685dd5498c762be20d5cb78de"
+  source_hash: "2a2ff0fadec8662a4e182026f6ed51145f1f154ca31bbf184df893c36adc7f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestMaintenanceAndRepairStructuralSurface"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "521a2f7a2b34dcfe2d5a3cc587ca3dfa5eaa35939ebc56b99e9e7b3a8d0664ff"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-inputs"
+  content_hash: "1737fb83eace99daec79344d18f2aa6cd157afa685dd5498c762be20d5cb78de"
+  source_hash: "2a2ff0fadec8662a4e182026f6ed51145f1f154ca31bbf184df893c36adc7f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-authority"
+  content_hash: "6cbe0de43cc35c94745f5435f36c4a0bba606b63711ad0f5c9be5a6ae0125ae0"
+  source_hash: "848fc7f90fbbe1a0753d52c504e34cb3b45e570b285beaecc1ac90c38dad7b04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-authority"
+  content_hash: "6cbe0de43cc35c94745f5435f36c4a0bba606b63711ad0f5c9be5a6ae0125ae0"
+  source_hash: "848fc7f90fbbe1a0753d52c504e34cb3b45e570b285beaecc1ac90c38dad7b04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.RebuildPackIndexHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84df664998355f1410d4ae2d6a929f2ae31b3d6473426b97e6f157b6c54766e9"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-authority"
+  content_hash: "6cbe0de43cc35c94745f5435f36c4a0bba606b63711ad0f5c9be5a6ae0125ae0"
+  source_hash: "848fc7f90fbbe1a0753d52c504e34cb3b45e570b285beaecc1ac90c38dad7b04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-authority"
+  content_hash: "6cbe0de43cc35c94745f5435f36c4a0bba606b63711ad0f5c9be5a6ae0125ae0"
+  source_hash: "848fc7f90fbbe1a0753d52c504e34cb3b45e570b285beaecc1ac90c38dad7b04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-compose"
+  content_hash: "633bc7a5190e2734e6b3140531c2cb85d6568d7405172c4aa6ab83b7e8728e8d"
+  source_hash: "ff97793c730191f345bf3fe3bd4244f8fffeb78eeeb399173e4b9fa1b0e0574e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-compose"
+  content_hash: "633bc7a5190e2734e6b3140531c2cb85d6568d7405172c4aa6ab83b7e8728e8d"
+  source_hash: "ff97793c730191f345bf3fe3bd4244f8fffeb78eeeb399173e4b9fa1b0e0574e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.RebuildPackIndexHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84df664998355f1410d4ae2d6a929f2ae31b3d6473426b97e6f157b6c54766e9"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-compose"
+  content_hash: "633bc7a5190e2734e6b3140531c2cb85d6568d7405172c4aa6ab83b7e8728e8d"
+  source_hash: "ff97793c730191f345bf3fe3bd4244f8fffeb78eeeb399173e4b9fa1b0e0574e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.WriteMIDXHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "18dc2dd264495a54cef89632809bdc4248a874399438adab70979d4c609ad068"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-compose"
+  content_hash: "633bc7a5190e2734e6b3140531c2cb85d6568d7405172c4aa6ab83b7e8728e8d"
+  source_hash: "ff97793c730191f345bf3fe3bd4244f8fffeb78eeeb399173e4b9fa1b0e0574e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.WriteCommitGraphHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "815ab47438c98fa9564f92c37bde2ca653417459eee69602f1a563a4b63ecb54"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-compose"
+  content_hash: "633bc7a5190e2734e6b3140531c2cb85d6568d7405172c4aa6ab83b7e8728e8d"
+  source_hash: "ff97793c730191f345bf3fe3bd4244f8fffeb78eeeb399173e4b9fa1b0e0574e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-compose"
+  content_hash: "633bc7a5190e2734e6b3140531c2cb85d6568d7405172c4aa6ab83b7e8728e8d"
+  source_hash: "ff97793c730191f345bf3fe3bd4244f8fffeb78eeeb399173e4b9fa1b0e0574e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-hold"
+  content_hash: "6ada6e7e90473eb99b5c09302a40c5c4338e907b12cf5dd32b1b0c5e8250c39b"
+  source_hash: "92ac3f63cac4d516fd3c76f16fe04343e05bee7d27d862d9028606594cb5ec91"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-hold"
+  content_hash: "6ada6e7e90473eb99b5c09302a40c5c4338e907b12cf5dd32b1b0c5e8250c39b"
+  source_hash: "92ac3f63cac4d516fd3c76f16fe04343e05bee7d27d862d9028606594cb5ec91"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.HoldMaintenance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8e5c57509cf60a39d3cbe6fbadb6d118bffaa0e618bf3834f9ed75b1f8c7ee0"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-hold"
+  content_hash: "6ada6e7e90473eb99b5c09302a40c5c4338e907b12cf5dd32b1b0c5e8250c39b"
+  source_hash: "92ac3f63cac4d516fd3c76f16fe04343e05bee7d27d862d9028606594cb5ec91"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-guarantee"
+  content_hash: "ca6eb1dbc882ff559672a02a91905556ca31deca7622fe5f19ba9f4435900a36"
+  source_hash: "2e7925ec6a542bd683bbb61d4069e326eb225c9c499b95777f7adf0640581911"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-guarantee"
+  content_hash: "ca6eb1dbc882ff559672a02a91905556ca31deca7622fe5f19ba9f4435900a36"
+  source_hash: "2e7925ec6a542bd683bbb61d4069e326eb225c9c499b95777f7adf0640581911"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-guarantee"
+  content_hash: "ca6eb1dbc882ff559672a02a91905556ca31deca7622fe5f19ba9f4435900a36"
+  source_hash: "2e7925ec6a542bd683bbb61d4069e326eb225c9c499b95777f7adf0640581911"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-success"
+  content_hash: "6d6850abe84c1fd285dcf94e6b25c556f1e45d50b84a043a93d9c5960d441802"
+  source_hash: "642d53c0079d59b39c451d4e32bc8c54760ad7604590867f13e08464907becb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepairResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ed6d7cea1d5dff9c4f32771e5e401fdc60c96d7cdefc023446b9a6b193a3290"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-success"
+  content_hash: "6d6850abe84c1fd285dcf94e6b25c556f1e45d50b84a043a93d9c5960d441802"
+  source_hash: "642d53c0079d59b39c451d4e32bc8c54760ad7604590867f13e08464907becb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-success"
+  content_hash: "6d6850abe84c1fd285dcf94e6b25c556f1e45d50b84a043a93d9c5960d441802"
+  source_hash: "642d53c0079d59b39c451d4e32bc8c54760ad7604590867f13e08464907becb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-success"
+  content_hash: "6d6850abe84c1fd285dcf94e6b25c556f1e45d50b84a043a93d9c5960d441802"
+  source_hash: "642d53c0079d59b39c451d4e32bc8c54760ad7604590867f13e08464907becb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-damage"
+  content_hash: "2a07be0db33a9d98972c216250cd423320074b9d14d573326e38fad7c0650192"
+  source_hash: "8b40178407d3c9474ccd3325a81f8534a74411e23a1a01eac99250fe33433ea7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-damage"
+  content_hash: "2a07be0db33a9d98972c216250cd423320074b9d14d573326e38fad7c0650192"
+  source_hash: "8b40178407d3c9474ccd3325a81f8534a74411e23a1a01eac99250fe33433ea7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.RebuildPackIndexHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84df664998355f1410d4ae2d6a929f2ae31b3d6473426b97e6f157b6c54766e9"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-damage"
+  content_hash: "2a07be0db33a9d98972c216250cd423320074b9d14d573326e38fad7c0650192"
+  source_hash: "8b40178407d3c9474ccd3325a81f8534a74411e23a1a01eac99250fe33433ea7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-live"
+  content_hash: "e486ec831e17187c03726447ce989309de6f38810c84ccd431192539b1cbef13"
+  source_hash: "17d948291f768b0244f748fd609a844036516b83bbac67bec31e7c7674205364"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078d1cb2698234238afb3cb94df5c499fbd9a3d344190aa540144aa140e31ebd"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-live"
+  content_hash: "e486ec831e17187c03726447ce989309de6f38810c84ccd431192539b1cbef13"
+  source_hash: "17d948291f768b0244f748fd609a844036516b83bbac67bec31e7c7674205364"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepairDerivedStructuresAndCorruptSourceDamage"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3399252064c22aaa5015ddd7d803d23b5f04119ec42e1fb04f3995bd5d66138c"
+}
+
+bindings {
+  requirement_id: "REQ-integrity-repair-live"
+  content_hash: "e486ec831e17187c03726447ce989309de6f38810c84ccd431192539b1cbef13"
+  source_hash: "17d948291f768b0244f748fd609a844036516b83bbac67bec31e7c7674205364"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}

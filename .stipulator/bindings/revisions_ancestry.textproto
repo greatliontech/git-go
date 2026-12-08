@@ -1,0 +1,1892 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRevisionStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "82576b4a2bf49c261c64558320deee8d155c330797f9d0739c589f4afdb93ed2"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-inputs"
+  content_hash: "f6c06e1d60e3622bf47dd49c57778674010a070f5a429da0829283233cc1ad5b"
+  source_hash: "7759883f458a5a7aff55aef23e41eaf0e6e1d21d75accbf40432dc84f6bce1be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryInputPrecedenceAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "808edf8bd7a325caec0928e54aae3e30a15c2836738b385e78a09865eb9761c1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-bases"
+  content_hash: "e2df8a979fe335409106da241fc6316db55b0c096f7e39c1b8d10e73b175651d"
+  source_hash: "ee42ffde79e42e4f78ad84a4fcd0195e77519a4cf90b6dfca2bf62e3c6b0c5f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-bases"
+  content_hash: "e2df8a979fe335409106da241fc6316db55b0c096f7e39c1b8d10e73b175651d"
+  source_hash: "ee42ffde79e42e4f78ad84a4fcd0195e77519a4cf90b6dfca2bf62e3c6b0c5f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-bases"
+  content_hash: "e2df8a979fe335409106da241fc6316db55b0c096f7e39c1b8d10e73b175651d"
+  source_hash: "ee42ffde79e42e4f78ad84a4fcd0195e77519a4cf90b6dfca2bf62e3c6b0c5f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-bases"
+  content_hash: "e2df8a979fe335409106da241fc6316db55b0c096f7e39c1b8d10e73b175651d"
+  source_hash: "ee42ffde79e42e4f78ad84a4fcd0195e77519a4cf90b6dfca2bf62e3c6b0c5f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-bases"
+  content_hash: "e2df8a979fe335409106da241fc6316db55b0c096f7e39c1b8d10e73b175651d"
+  source_hash: "ee42ffde79e42e4f78ad84a4fcd0195e77519a4cf90b6dfca2bf62e3c6b0c5f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestRandomDAGDifferentialInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4a0a5f8e04d4a9cc718ac612097096494578be6e329208b4d90387611b5af90c"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-order"
+  content_hash: "4cd3813735fd79e5bb0b6f3773b8d05e9124a234ec4db575c91227261817480a"
+  source_hash: "48a9cc00a47bcee74faa442ed46ac3e8b933e081daa6f9e982bdd6dda7c34774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-order"
+  content_hash: "4cd3813735fd79e5bb0b6f3773b8d05e9124a234ec4db575c91227261817480a"
+  source_hash: "48a9cc00a47bcee74faa442ed46ac3e8b933e081daa6f9e982bdd6dda7c34774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-order"
+  content_hash: "4cd3813735fd79e5bb0b6f3773b8d05e9124a234ec4db575c91227261817480a"
+  source_hash: "48a9cc00a47bcee74faa442ed46ac3e8b933e081daa6f9e982bdd6dda7c34774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-order"
+  content_hash: "4cd3813735fd79e5bb0b6f3773b8d05e9124a234ec4db575c91227261817480a"
+  source_hash: "48a9cc00a47bcee74faa442ed46ac3e8b933e081daa6f9e982bdd6dda7c34774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-order"
+  content_hash: "4cd3813735fd79e5bb0b6f3773b8d05e9124a234ec4db575c91227261817480a"
+  source_hash: "48a9cc00a47bcee74faa442ed46ac3e8b933e081daa6f9e982bdd6dda7c34774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-unordered"
+  content_hash: "b5b8be62deb65fe57ff511225a3be845ce5bb4aaf110c5c9ae02806b43748b6a"
+  source_hash: "47692862075f2c3c2c3b37e0a7afdc5e59eaf1c828f0d0557c999c61fdd7afd3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-unordered"
+  content_hash: "b5b8be62deb65fe57ff511225a3be845ce5bb4aaf110c5c9ae02806b43748b6a"
+  source_hash: "47692862075f2c3c2c3b37e0a7afdc5e59eaf1c828f0d0557c999c61fdd7afd3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-unordered"
+  content_hash: "b5b8be62deb65fe57ff511225a3be845ce5bb4aaf110c5c9ae02806b43748b6a"
+  source_hash: "47692862075f2c3c2c3b37e0a7afdc5e59eaf1c828f0d0557c999c61fdd7afd3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-unordered"
+  content_hash: "b5b8be62deb65fe57ff511225a3be845ce5bb4aaf110c5c9ae02806b43748b6a"
+  source_hash: "47692862075f2c3c2c3b37e0a7afdc5e59eaf1c828f0d0557c999c61fdd7afd3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRevisionStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "82576b4a2bf49c261c64558320deee8d155c330797f9d0739c589f4afdb93ed2"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-unordered"
+  content_hash: "b5b8be62deb65fe57ff511225a3be845ce5bb4aaf110c5c9ae02806b43748b6a"
+  source_hash: "47692862075f2c3c2c3b37e0a7afdc5e59eaf1c828f0d0557c999c61fdd7afd3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-unordered"
+  content_hash: "b5b8be62deb65fe57ff511225a3be845ce5bb4aaf110c5c9ae02806b43748b6a"
+  source_hash: "47692862075f2c3c2c3b37e0a7afdc5e59eaf1c828f0d0557c999c61fdd7afd3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestRandomDAGDifferentialInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4a0a5f8e04d4a9cc718ac612097096494578be6e329208b4d90387611b5af90c"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRevisionStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "82576b4a2bf49c261c64558320deee8d155c330797f9d0739c589f4afdb93ed2"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-topology-inputs"
+  content_hash: "c5df0d6081fe4e6e15e58a4c385b28729c334cad632fe5d1fa28cc79fdbb4fc1"
+  source_hash: "d391b470a6ff4d6e620eaf0643ebf8552d600b04b99c679fd4a10d9fceb64795"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-ties"
+  content_hash: "7ddc043d239bc81b353227cae24a803a6f401ec779575931ee1b469c48a3fb2b"
+  source_hash: "ee7a12d0df79e51b5f5d241991e165cf5cadcb5665c70d2b5075c67f9c098686"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-ties"
+  content_hash: "7ddc043d239bc81b353227cae24a803a6f401ec779575931ee1b469c48a3fb2b"
+  source_hash: "ee7a12d0df79e51b5f5d241991e165cf5cadcb5665c70d2b5075c67f9c098686"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-ties"
+  content_hash: "7ddc043d239bc81b353227cae24a803a6f401ec779575931ee1b469c48a3fb2b"
+  source_hash: "ee7a12d0df79e51b5f5d241991e165cf5cadcb5665c70d2b5075c67f9c098686"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-ties"
+  content_hash: "7ddc043d239bc81b353227cae24a803a6f401ec779575931ee1b469c48a3fb2b"
+  source_hash: "ee7a12d0df79e51b5f5d241991e165cf5cadcb5665c70d2b5075c67f9c098686"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-redundant-order"
+  content_hash: "e9d0e186092bf7ba76e857a1ded55fa74b3a4bad05db65fc2c959457a2a3ca85"
+  source_hash: "316d0d45f658e873cc4621484de45c1d36c73b5d7efcfa5e694d4fa7e69d58f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-redundant-order"
+  content_hash: "e9d0e186092bf7ba76e857a1ded55fa74b3a4bad05db65fc2c959457a2a3ca85"
+  source_hash: "316d0d45f658e873cc4621484de45c1d36c73b5d7efcfa5e694d4fa7e69d58f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-redundant-order"
+  content_hash: "e9d0e186092bf7ba76e857a1ded55fa74b3a4bad05db65fc2c959457a2a3ca85"
+  source_hash: "316d0d45f658e873cc4621484de45c1d36c73b5d7efcfa5e694d4fa7e69d58f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-redundant-order"
+  content_hash: "e9d0e186092bf7ba76e857a1ded55fa74b3a4bad05db65fc2c959457a2a3ca85"
+  source_hash: "316d0d45f658e873cc4621484de45c1d36c73b5d7efcfa5e694d4fa7e69d58f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-redundant-order"
+  content_hash: "e9d0e186092bf7ba76e857a1ded55fa74b3a4bad05db65fc2c959457a2a3ca85"
+  source_hash: "316d0d45f658e873cc4621484de45c1d36c73b5d7efcfa5e694d4fa7e69d58f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-single"
+  content_hash: "301b7fc08d0fa5a5d8c4228c96d2d41288165fc7561a77db0bdd1be9c1881c9b"
+  source_hash: "38ac7a38dfbb080a9067ecb6fb5a81399a8888c5fd7578f014c11cabb84c9372"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-single"
+  content_hash: "301b7fc08d0fa5a5d8c4228c96d2d41288165fc7561a77db0bdd1be9c1881c9b"
+  source_hash: "38ac7a38dfbb080a9067ecb6fb5a81399a8888c5fd7578f014c11cabb84c9372"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-single"
+  content_hash: "301b7fc08d0fa5a5d8c4228c96d2d41288165fc7561a77db0bdd1be9c1881c9b"
+  source_hash: "38ac7a38dfbb080a9067ecb6fb5a81399a8888c5fd7578f014c11cabb84c9372"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-is-ancestor"
+  content_hash: "d379baecc40024aa7b68d0feacfc1bb44955fd11c168d32d86d74f4d40f2a138"
+  source_hash: "bbd2dc98faf3030a751ebfd1f5338a51a81e785cea808dd8216d029075dc4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-is-ancestor"
+  content_hash: "d379baecc40024aa7b68d0feacfc1bb44955fd11c168d32d86d74f4d40f2a138"
+  source_hash: "bbd2dc98faf3030a751ebfd1f5338a51a81e785cea808dd8216d029075dc4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-is-ancestor"
+  content_hash: "d379baecc40024aa7b68d0feacfc1bb44955fd11c168d32d86d74f4d40f2a138"
+  source_hash: "bbd2dc98faf3030a751ebfd1f5338a51a81e785cea808dd8216d029075dc4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-is-ancestor"
+  content_hash: "d379baecc40024aa7b68d0feacfc1bb44955fd11c168d32d86d74f4d40f2a138"
+  source_hash: "bbd2dc98faf3030a751ebfd1f5338a51a81e785cea808dd8216d029075dc4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestRandomDAGDifferentialInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4a0a5f8e04d4a9cc718ac612097096494578be6e329208b4d90387611b5af90c"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts"
+  content_hash: "4e9f60e70187d712cb7ba467e388d6153afaf9bd035bc1265d11cb17aea38823"
+  source_hash: "c93a277a1ab2a4c26212591d5b2c42e3cf37e191024d300ffc19bbdd5f4a88f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts"
+  content_hash: "4e9f60e70187d712cb7ba467e388d6153afaf9bd035bc1265d11cb17aea38823"
+  source_hash: "c93a277a1ab2a4c26212591d5b2c42e3cf37e191024d300ffc19bbdd5f4a88f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts"
+  content_hash: "4e9f60e70187d712cb7ba467e388d6153afaf9bd035bc1265d11cb17aea38823"
+  source_hash: "c93a277a1ab2a4c26212591d5b2c42e3cf37e191024d300ffc19bbdd5f4a88f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts"
+  content_hash: "4e9f60e70187d712cb7ba467e388d6153afaf9bd035bc1265d11cb17aea38823"
+  source_hash: "c93a277a1ab2a4c26212591d5b2c42e3cf37e191024d300ffc19bbdd5f4a88f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestRandomDAGDifferentialInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4a0a5f8e04d4a9cc718ac612097096494578be6e329208b4d90387611b5af90c"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts-exact"
+  content_hash: "55d52c38cb0001b1682e255e86c5f574741b631bbc6148690e26d0a08dbb12eb"
+  source_hash: "c24ef637c54b0f8e6313a4d50b0260032ad962b5dd96e26389d0a0592a73b1c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts-exact"
+  content_hash: "55d52c38cb0001b1682e255e86c5f574741b631bbc6148690e26d0a08dbb12eb"
+  source_hash: "c24ef637c54b0f8e6313a4d50b0260032ad962b5dd96e26389d0a0592a73b1c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts-exact"
+  content_hash: "55d52c38cb0001b1682e255e86c5f574741b631bbc6148690e26d0a08dbb12eb"
+  source_hash: "c24ef637c54b0f8e6313a4d50b0260032ad962b5dd96e26389d0a0592a73b1c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-counts-exact"
+  content_hash: "55d52c38cb0001b1682e255e86c5f574741b631bbc6148690e26d0a08dbb12eb"
+  source_hash: "c24ef637c54b0f8e6313a4d50b0260032ad962b5dd96e26389d0a0592a73b1c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestRandomDAGDifferentialInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4a0a5f8e04d4a9cc718ac612097096494578be6e329208b4d90387611b5af90c"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-independent"
+  content_hash: "bf620646bc9649b9e0cd57bf0bf78396eb7ebb09006de3e69be4eb0bec641e53"
+  source_hash: "3204f45a4aabc79beb549535c38d1b57694efe1e7370665236ed40d12ef45d36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-independent"
+  content_hash: "bf620646bc9649b9e0cd57bf0bf78396eb7ebb09006de3e69be4eb0bec641e53"
+  source_hash: "3204f45a4aabc79beb549535c38d1b57694efe1e7370665236ed40d12ef45d36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-independent"
+  content_hash: "bf620646bc9649b9e0cd57bf0bf78396eb7ebb09006de3e69be4eb0bec641e53"
+  source_hash: "3204f45a4aabc79beb549535c38d1b57694efe1e7370665236ed40d12ef45d36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-independent-empty"
+  content_hash: "936e92f79763a4e7d82cc2c27973de73e620e19d66ba5bf7e604b4dc6854466f"
+  source_hash: "134e9948052778dc10e1b254c4a464c3f5c22bed22ae70a7d2cd211950d1902f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-independent-empty"
+  content_hash: "936e92f79763a4e7d82cc2c27973de73e620e19d66ba5bf7e604b4dc6854466f"
+  source_hash: "134e9948052778dc10e1b254c4a464c3f5c22bed22ae70a7d2cd211950d1902f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many"
+  content_hash: "a7917e29e4cf75f6279c4c97e63a139831be995c685c81d5fa46b5cb265202f7"
+  source_hash: "5152648ec26ae5061252fa56ad2d96265396b3c02ec9a1a49d290db585808b76"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many"
+  content_hash: "a7917e29e4cf75f6279c4c97e63a139831be995c685c81d5fa46b5cb265202f7"
+  source_hash: "5152648ec26ae5061252fa56ad2d96265396b3c02ec9a1a49d290db585808b76"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many"
+  content_hash: "a7917e29e4cf75f6279c4c97e63a139831be995c685c81d5fa46b5cb265202f7"
+  source_hash: "5152648ec26ae5061252fa56ad2d96265396b3c02ec9a1a49d290db585808b76"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many"
+  content_hash: "a7917e29e4cf75f6279c4c97e63a139831be995c685c81d5fa46b5cb265202f7"
+  source_hash: "5152648ec26ae5061252fa56ad2d96265396b3c02ec9a1a49d290db585808b76"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many-empty"
+  content_hash: "17e19323ee3af8b6d37e9f24e62f050988ec3ef088850d47dd0d769b51bbcf88"
+  source_hash: "a72ecc7bbdab32d47f1c6d89a9c8e4b2622b5e076708bef65a3fa11ff2945484"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many-empty"
+  content_hash: "17e19323ee3af8b6d37e9f24e62f050988ec3ef088850d47dd0d769b51bbcf88"
+  source_hash: "a72ecc7bbdab32d47f1c6d89a9c8e4b2622b5e076708bef65a3fa11ff2945484"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many-empty"
+  content_hash: "17e19323ee3af8b6d37e9f24e62f050988ec3ef088850d47dd0d769b51bbcf88"
+  source_hash: "a72ecc7bbdab32d47f1c6d89a9c8e4b2622b5e076708bef65a3fa11ff2945484"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-many-empty"
+  content_hash: "17e19323ee3af8b6d37e9f24e62f050988ec3ef088850d47dd0d769b51bbcf88"
+  source_hash: "a72ecc7bbdab32d47f1c6d89a9c8e4b2622b5e076708bef65a3fa11ff2945484"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryShallowAndPromisedCuts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f44228268d7d1e467d140569b38f9559cc46f6b69262dd35a433917601c16a3"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus"
+  content_hash: "8bedfa67aedd82a556deaeab26a0de8c3a00653baab1565b21af36e4c8a9f357"
+  source_hash: "c977369c3dac3012d223c729214496cdddd2a9e99678fb91b5787973e57ee49f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus"
+  content_hash: "8bedfa67aedd82a556deaeab26a0de8c3a00653baab1565b21af36e4c8a9f357"
+  source_hash: "c977369c3dac3012d223c729214496cdddd2a9e99678fb91b5787973e57ee49f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus"
+  content_hash: "8bedfa67aedd82a556deaeab26a0de8c3a00653baab1565b21af36e4c8a9f357"
+  source_hash: "c977369c3dac3012d223c729214496cdddd2a9e99678fb91b5787973e57ee49f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus"
+  content_hash: "8bedfa67aedd82a556deaeab26a0de8c3a00653baab1565b21af36e4c8a9f357"
+  source_hash: "c977369c3dac3012d223c729214496cdddd2a9e99678fb91b5787973e57ee49f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestOracleAncestryAndMergeBases"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "404593cc6f8763b095af4695c8211173a84588a7cc7830022f57aceab60c33f6"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus-small"
+  content_hash: "13317b016a729d2defb45340fec074f1f7c600eb2259e56969bc191c86d65a99"
+  source_hash: "cf02f9de39684ce6c13a07f79ab6dbfb3ac578765391d3727d4f5430fce8238d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus-small"
+  content_hash: "13317b016a729d2defb45340fec074f1f7c600eb2259e56969bc191c86d65a99"
+  source_hash: "cf02f9de39684ce6c13a07f79ab6dbfb3ac578765391d3727d4f5430fce8238d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus-small"
+  content_hash: "13317b016a729d2defb45340fec074f1f7c600eb2259e56969bc191c86d65a99"
+  source_hash: "cf02f9de39684ce6c13a07f79ab6dbfb3ac578765391d3727d4f5430fce8238d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-octopus-small"
+  content_hash: "13317b016a729d2defb45340fec074f1f7c600eb2259e56969bc191c86d65a99"
+  source_hash: "cf02f9de39684ce6c13a07f79ab6dbfb3ac578765391d3727d4f5430fce8238d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryShallowAndPromisedCuts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f44228268d7d1e467d140569b38f9559cc46f6b69262dd35a433917601c16a3"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow-report"
+  content_hash: "22c7d1bba3f472d979cbff76b5e6c9abb851973c7d99eef680012efafa3ff63c"
+  source_hash: "ecd912453c0ad7145c0ddff28d4adfe98957c41cd21cef1bf36d5586fb7b449d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow-report"
+  content_hash: "22c7d1bba3f472d979cbff76b5e6c9abb851973c7d99eef680012efafa3ff63c"
+  source_hash: "ecd912453c0ad7145c0ddff28d4adfe98957c41cd21cef1bf36d5586fb7b449d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow-report"
+  content_hash: "22c7d1bba3f472d979cbff76b5e6c9abb851973c7d99eef680012efafa3ff63c"
+  source_hash: "ecd912453c0ad7145c0ddff28d4adfe98957c41cd21cef1bf36d5586fb7b449d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow-report"
+  content_hash: "22c7d1bba3f472d979cbff76b5e6c9abb851973c7d99eef680012efafa3ff63c"
+  source_hash: "ecd912453c0ad7145c0ddff28d4adfe98957c41cd21cef1bf36d5586fb7b449d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryShallowAndPromisedCuts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f44228268d7d1e467d140569b38f9559cc46f6b69262dd35a433917601c16a3"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow-report"
+  content_hash: "22c7d1bba3f472d979cbff76b5e6c9abb851973c7d99eef680012efafa3ff63c"
+  source_hash: "ecd912453c0ad7145c0ddff28d4adfe98957c41cd21cef1bf36d5586fb7b449d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestReaderChainOverlayAndAcceleratorBypass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3c0876225bccc9d9418104b4781b2a71b1e2e1b8a318af0fab95c179faee42e2"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow"
+  content_hash: "f2e0b9cee7a694a988c17c3ed1fa3343958a60992938077c6ef8e863478cc7ca"
+  source_hash: "39c84bfb0f8abfeec65861630692c8333492d2dc5f447c197266bdba37847b86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow"
+  content_hash: "f2e0b9cee7a694a988c17c3ed1fa3343958a60992938077c6ef8e863478cc7ca"
+  source_hash: "39c84bfb0f8abfeec65861630692c8333492d2dc5f447c197266bdba37847b86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow"
+  content_hash: "f2e0b9cee7a694a988c17c3ed1fa3343958a60992938077c6ef8e863478cc7ca"
+  source_hash: "39c84bfb0f8abfeec65861630692c8333492d2dc5f447c197266bdba37847b86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow"
+  content_hash: "f2e0b9cee7a694a988c17c3ed1fa3343958a60992938077c6ef8e863478cc7ca"
+  source_hash: "39c84bfb0f8abfeec65861630692c8333492d2dc5f447c197266bdba37847b86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryShallowAndPromisedCuts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f44228268d7d1e467d140569b38f9559cc46f6b69262dd35a433917601c16a3"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-shallow"
+  content_hash: "f2e0b9cee7a694a988c17c3ed1fa3343958a60992938077c6ef8e863478cc7ca"
+  source_hash: "39c84bfb0f8abfeec65861630692c8333492d2dc5f447c197266bdba37847b86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestReaderChainOverlayAndAcceleratorBypass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3c0876225bccc9d9418104b4781b2a71b1e2e1b8a318af0fab95c179faee42e2"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-graph-only"
+  content_hash: "973917b1cbae0cf118b946e8e269e356314f49515e8c3b5c20130f45db20ee63"
+  source_hash: "479a498e08f914ed208ab7ba34c3f875e89715e230a048bbe7ef71793a4faa83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-graph-only"
+  content_hash: "973917b1cbae0cf118b946e8e269e356314f49515e8c3b5c20130f45db20ee63"
+  source_hash: "479a498e08f914ed208ab7ba34c3f875e89715e230a048bbe7ef71793a4faa83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-graph-only"
+  content_hash: "973917b1cbae0cf118b946e8e269e356314f49515e8c3b5c20130f45db20ee63"
+  source_hash: "479a498e08f914ed208ab7ba34c3f875e89715e230a048bbe7ef71793a4faa83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-graph-only"
+  content_hash: "973917b1cbae0cf118b946e8e269e356314f49515e8c3b5c20130f45db20ee63"
+  source_hash: "479a498e08f914ed208ab7ba34c3f875e89715e230a048bbe7ef71793a4faa83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-accelerators"
+  content_hash: "2309e19cc40d3934c70c2c221b028ca357136a797468a9a445bc48b5404dd1b0"
+  source_hash: "f43cb6693f1011a7e6450acab53ec588d0fe8d2620de48343f50022fb7f9196f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-accelerators"
+  content_hash: "2309e19cc40d3934c70c2c221b028ca357136a797468a9a445bc48b5404dd1b0"
+  source_hash: "f43cb6693f1011a7e6450acab53ec588d0fe8d2620de48343f50022fb7f9196f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-accelerators"
+  content_hash: "2309e19cc40d3934c70c2c221b028ca357136a797468a9a445bc48b5404dd1b0"
+  source_hash: "f43cb6693f1011a7e6450acab53ec588d0fe8d2620de48343f50022fb7f9196f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-accelerators"
+  content_hash: "2309e19cc40d3934c70c2c221b028ca357136a797468a9a445bc48b5404dd1b0"
+  source_hash: "f43cb6693f1011a7e6450acab53ec588d0fe8d2620de48343f50022fb7f9196f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestReaderChainOverlayAndAcceleratorBypass"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3c0876225bccc9d9418104b4781b2a71b1e2e1b8a318af0fab95c179faee42e2"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-accelerators"
+  content_hash: "2309e19cc40d3934c70c2c221b028ca357136a797468a9a445bc48b5404dd1b0"
+  source_hash: "f43cb6693f1011a7e6450acab53ec588d0fe8d2620de48343f50022fb7f9196f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestGraphAcceleratorCommitterTime"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "58f33af760da90a026c173e18b77fb9929870b837afe72b12bcfe2785f7aecd7"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised"
+  content_hash: "e4e6d35372bc4c6674646d2473f9204116268d4ebf2828ed23dd5b49029c919a"
+  source_hash: "15ab68d2ad62467984d329ff09cc9df6f795677a77ff42dff1a4e4b215bdfea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised"
+  content_hash: "e4e6d35372bc4c6674646d2473f9204116268d4ebf2828ed23dd5b49029c919a"
+  source_hash: "15ab68d2ad62467984d329ff09cc9df6f795677a77ff42dff1a4e4b215bdfea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised"
+  content_hash: "e4e6d35372bc4c6674646d2473f9204116268d4ebf2828ed23dd5b49029c919a"
+  source_hash: "15ab68d2ad62467984d329ff09cc9df6f795677a77ff42dff1a4e4b215bdfea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised"
+  content_hash: "e4e6d35372bc4c6674646d2473f9204116268d4ebf2828ed23dd5b49029c919a"
+  source_hash: "15ab68d2ad62467984d329ff09cc9df6f795677a77ff42dff1a4e4b215bdfea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryShallowAndPromisedCuts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f44228268d7d1e467d140569b38f9559cc46f6b69262dd35a433917601c16a3"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised-report"
+  content_hash: "552ed4893e3eb0c1226c6ad009bbb78a1321220b532a5fabeaf2a6ffebe21c2d"
+  source_hash: "e80dd591cb9b25722d3cabf4f3a5590ea73aa8a6b18ee69d02997820e212ac0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised-report"
+  content_hash: "552ed4893e3eb0c1226c6ad009bbb78a1321220b532a5fabeaf2a6ffebe21c2d"
+  source_hash: "e80dd591cb9b25722d3cabf4f3a5590ea73aa8a6b18ee69d02997820e212ac0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised-report"
+  content_hash: "552ed4893e3eb0c1226c6ad009bbb78a1321220b532a5fabeaf2a6ffebe21c2d"
+  source_hash: "e80dd591cb9b25722d3cabf4f3a5590ea73aa8a6b18ee69d02997820e212ac0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-promised-report"
+  content_hash: "552ed4893e3eb0c1226c6ad009bbb78a1321220b532a5fabeaf2a6ffebe21c2d"
+  source_hash: "e80dd591cb9b25722d3cabf4f3a5590ea73aa8a6b18ee69d02997820e212ac0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryShallowAndPromisedCuts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f44228268d7d1e467d140569b38f9559cc46f6b69262dd35a433917601c16a3"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-outcomes"
+  content_hash: "32fc204c07be120733496449aeec4178a5c9c126ed05b481b664c9fbb89641a3"
+  source_hash: "638df8707c3ff4c7dabc310bdd4783b1db05c931b22e3423656244a41d309cc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryInputPrecedenceAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "808edf8bd7a325caec0928e54aae3e30a15c2836738b385e78a09865eb9761c1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cycle"
+  content_hash: "f747685967a666e94d829a6c3e44a4698f7928238c40e3aada7b22bebed52fb4"
+  source_hash: "94aaeb8c07974fe133c3bc310c7f50c8506c51dff38d5b7e1a1c28475089c05f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cycle"
+  content_hash: "f747685967a666e94d829a6c3e44a4698f7928238c40e3aada7b22bebed52fb4"
+  source_hash: "94aaeb8c07974fe133c3bc310c7f50c8506c51dff38d5b7e1a1c28475089c05f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cycle"
+  content_hash: "f747685967a666e94d829a6c3e44a4698f7928238c40e3aada7b22bebed52fb4"
+  source_hash: "94aaeb8c07974fe133c3bc310c7f50c8506c51dff38d5b7e1a1c28475089c05f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cycle"
+  content_hash: "f747685967a666e94d829a6c3e44a4698f7928238c40e3aada7b22bebed52fb4"
+  source_hash: "94aaeb8c07974fe133c3bc310c7f50c8506c51dff38d5b7e1a1c28475089c05f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestCanonicalCycleDetectionVisitOrderInvarianceRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b3f357947cf7a19c5a095813d3d7e2bd70cdaaa8335fd45f368164111576d52"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-input-first"
+  content_hash: "d6d466926d4e3449434fb8490d6fcd55c9c27866fb2e7b2bd78a6d09dc54f412"
+  source_hash: "33f9ae49ff234e49e0a8ffb76672897a2f40cd85fa75ca9bcea18082d6931241"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryInputPrecedenceAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "808edf8bd7a325caec0928e54aae3e30a15c2836738b385e78a09865eb9761c1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-cancel"
+  content_hash: "ccaf85fdfd1b0f12b2fe22880bc011298c00ca79653d06e83e06ba46db21bab7"
+  source_hash: "a747f99bba71891ac6b48333c7f375ba7dba8c1d2c5121960114609ebb9a8de7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryInputPrecedenceAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "808edf8bd7a325caec0928e54aae3e30a15c2836738b385e78a09865eb9761c1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-no-skip"
+  content_hash: "2b9ddacb825fff4a2ba930d608ed7cb980afc2e2172ad5550f9924ee3bbc3834"
+  source_hash: "c33da1987dd99465c27fe6e414e8e4dc6bc51db070419f8df2e542f7e54f50e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestAncestryInputPrecedenceAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "808edf8bd7a325caec0928e54aae3e30a15c2836738b385e78a09865eb9761c1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-live"
+  content_hash: "9f9b94c5cf69d83266272206d3c939ccdf57305aec2c0340aadd103b2b174c95"
+  source_hash: "d0ed11219bfc594af9b2e3a025cd677cf04fb2747d4e510a7dfd8e32efde6fb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-finite"
+  content_hash: "24b362318f14ffef4ee3956ee22b2af3d427a84157bec5ad229c8962f2e4ef49"
+  source_hash: "8a0b035d0d5732958209210e0238d5c7626ccc075707b03fa6e22259036be5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestTopologyOnlyAndGraphOnlyDiscipline"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a34de419190ee800a14f0d7566216b4307069ce997ec6318cc910d02b9112f1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.IsAncestor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c521e92a11a75e3c601fcb579d0a748f1028bfa642209e5d71267433fd44f0d5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.AheadBehind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "423d756dcf40683f8d5d92a8a1b5d3e3a75887c0ef63f2307edf2a3c495158e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d382eaa0d23f870f408cbf6a3755cde97d4e719280e745b9bbb86403dba134e1"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.SingleMergeBase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a459bdd031625ed943c4fb930d41290a073b3dee2876d34cc4b87d4ae3d15b4"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.MergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b00ffbba324e6755fede41c9c83f0e022c9cf6e7f97cacd3bd1cb377fa0adfd5"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.OctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "752b2f6c4b8ef5524a913184986729d165652902c752402a69ca1ec5576a0219"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d813193f0e92d7b587c9b9ba3efea0cf6ef1d31c9af22cfee3df0929c317257f"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedMergeBasesMany"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96081546e7f6bd5133579531b398353981e693846ccf96433c6327c60c7ea8e0"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.UnorderedOctopusMergeBases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4304adcf1626d1dd805d7aed9c69fbbd131439a352e392e569776356bbc23502"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.Independent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e131e1de42eb937fc62adafe86b44f2d2e2d600191cb634e44633b131b4df13a"
+}
+
+bindings {
+  requirement_id: "REQ-ancestry-isolation"
+  content_hash: "1e8d371b14e5cc43422d19fa0aafd3c1bb3f5ffa39fc9ce55a8b3a37333a7144"
+  source_hash: "65be4aee21017fafa7bf6fed0e9ab633edd46a807fdcfbbc69a641b728049702"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.TestMergeBasesOrderingTiesOctopusAndClockSkewExactness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b418857635c5b65dd768682df2fe3261f0130bb8b19e1a7063d8032f01b845b8"
+}

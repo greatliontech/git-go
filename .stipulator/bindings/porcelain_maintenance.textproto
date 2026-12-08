@@ -1,0 +1,3452 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-maintenance-inputs"
+  content_hash: "93e83d5e141fb8d54c5b1ae29e2efcf45c4f65246ae1723f8c48b66a8890998f"
+  source_hash: "ab7ddcedfb6a469c70cd34dcbb409c348f3e1014e5f4e82256d941f1105877a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Target"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0c6ab83e08f79a8937aa78acef66fb426e40c0e8fd0193b206f08f5430541d59"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-inputs"
+  content_hash: "93e83d5e141fb8d54c5b1ae29e2efcf45c4f65246ae1723f8c48b66a8890998f"
+  source_hash: "ab7ddcedfb6a469c70cd34dcbb409c348f3e1014e5f4e82256d941f1105877a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "45e5230c30823a8577e561bedbf763d8bd782328e1a7dc574cac5648a3d722f1"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-inputs"
+  content_hash: "93e83d5e141fb8d54c5b1ae29e2efcf45c4f65246ae1723f8c48b66a8890998f"
+  source_hash: "ab7ddcedfb6a469c70cd34dcbb409c348f3e1014e5f4e82256d941f1105877a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1c7b6535e5adf5cc3a37f739407ba8f46daba59828e252f525b43290fdce5572"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-inputs"
+  content_hash: "93e83d5e141fb8d54c5b1ae29e2efcf45c4f65246ae1723f8c48b66a8890998f"
+  source_hash: "ab7ddcedfb6a469c70cd34dcbb409c348f3e1014e5f4e82256d941f1105877a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestMaintenanceAndRepairStructuralSurface"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "521a2f7a2b34dcfe2d5a3cc587ca3dfa5eaa35939ebc56b99e9e7b3a8d0664ff"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-inputs"
+  content_hash: "93e83d5e141fb8d54c5b1ae29e2efcf45c4f65246ae1723f8c48b66a8890998f"
+  source_hash: "ab7ddcedfb6a469c70cd34dcbb409c348f3e1014e5f4e82256d941f1105877a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestTargetBuildersFormatAndEventSink"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "54b92fd3b0cb093076c20b9dc8e84f00fd9efa2a0ae9f7c51ea9449515e0c3f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-inputs"
+  content_hash: "93e83d5e141fb8d54c5b1ae29e2efcf45c4f65246ae1723f8c48b66a8890998f"
+  source_hash: "ab7ddcedfb6a469c70cd34dcbb409c348f3e1014e5f4e82256d941f1105877a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-compose"
+  content_hash: "c87d05542c7873bd341bb4c65693e0be881e2fddcea54db11bf95c06c58f9290"
+  source_hash: "017869caa0e537a7bbafd2ffcdc1fe8adb35ad9d8b7a35b8bece33c14ef635a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-compose"
+  content_hash: "c87d05542c7873bd341bb4c65693e0be881e2fddcea54db11bf95c06c58f9290"
+  source_hash: "017869caa0e537a7bbafd2ffcdc1fe8adb35ad9d8b7a35b8bece33c14ef635a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-compose"
+  content_hash: "c87d05542c7873bd341bb4c65693e0be881e2fddcea54db11bf95c06c58f9290"
+  source_hash: "017869caa0e537a7bbafd2ffcdc1fe8adb35ad9d8b7a35b8bece33c14ef635a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-compose"
+  content_hash: "c87d05542c7873bd341bb4c65693e0be881e2fddcea54db11bf95c06c58f9290"
+  source_hash: "017869caa0e537a7bbafd2ffcdc1fe8adb35ad9d8b7a35b8bece33c14ef635a3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-implicit"
+  content_hash: "39e423bf7fa5cbd6158609ff378db853542cb4aa30cbe6856654bb3d09ea1ef9"
+  source_hash: "41bdf605b10206d385e2921f896bb6964018ae39d43daa51c0abd4224b701377"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunPostCommand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ffe9b22404ea16005c0639335fcf5faaaa383f5c4c66cd3b38b4a8ce5de94a12"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-implicit"
+  content_hash: "39e423bf7fa5cbd6158609ff378db853542cb4aa30cbe6856654bb3d09ea1ef9"
+  source_hash: "41bdf605b10206d385e2921f896bb6964018ae39d43daa51c0abd4224b701377"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WithPostMaintenance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b9dbf4ac1bcd20f5c32431ef033ed882735811d60c2fc77e59c27c70a0245169"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-implicit"
+  content_hash: "39e423bf7fa5cbd6158609ff378db853542cb4aa30cbe6856654bb3d09ea1ef9"
+  source_hash: "41bdf605b10206d385e2921f896bb6964018ae39d43daa51c0abd4224b701377"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-implicit"
+  content_hash: "39e423bf7fa5cbd6158609ff378db853542cb4aa30cbe6856654bb3d09ea1ef9"
+  source_hash: "41bdf605b10206d385e2921f896bb6964018ae39d43daa51c0abd4224b701377"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPackRefsFilesAndReftableAndServerInfo"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ead17b6cb3f962831f99cb9e86a8f6a89e24dca752998aca7971b440138ec0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-detach"
+  content_hash: "0baac947757fc5af0476a2f5d9bf6b8a333c4fb3f8c2a186c49a42271a551886"
+  source_hash: "bd7a8ea89f396d17d4c6d95d75c39f26c62a909f8ee7c046d4ebb5e47a6bea0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-detach"
+  content_hash: "0baac947757fc5af0476a2f5d9bf6b8a333c4fb3f8c2a186c49a42271a551886"
+  source_hash: "bd7a8ea89f396d17d4c6d95d75c39f26c62a909f8ee7c046d4ebb5e47a6bea0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-no-detach"
+  content_hash: "0baac947757fc5af0476a2f5d9bf6b8a333c4fb3f8c2a186c49a42271a551886"
+  source_hash: "bd7a8ea89f396d17d4c6d95d75c39f26c62a909f8ee7c046d4ebb5e47a6bea0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-events"
+  content_hash: "c68843548fa4daafcea63ce523cc02080960d7c1cf3efa24956391d561f73605"
+  source_hash: "6685fee722c35a900df888328ceac3acecc36aa87c89666d87e34e2789c80bdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Event"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5b3d179b09564e69107ebc21a4ac2a61a5abe021d672b589f8be613655991dcb"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-events"
+  content_hash: "c68843548fa4daafcea63ce523cc02080960d7c1cf3efa24956391d561f73605"
+  source_hash: "6685fee722c35a900df888328ceac3acecc36aa87c89666d87e34e2789c80bdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.EventSink"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "37d6a2b921cff480afbc4644fa00fdf151d3884ccbad1e53104eb73ecdcb884c"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-events"
+  content_hash: "c68843548fa4daafcea63ce523cc02080960d7c1cf3efa24956391d561f73605"
+  source_hash: "6685fee722c35a900df888328ceac3acecc36aa87c89666d87e34e2789c80bdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.EventSinkFunc"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f07d1dbb12956e028ea1b39cae92d3602ccd0aa6fe1103310c24a4f508ee5862"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-events"
+  content_hash: "c68843548fa4daafcea63ce523cc02080960d7c1cf3efa24956391d561f73605"
+  source_hash: "6685fee722c35a900df888328ceac3acecc36aa87c89666d87e34e2789c80bdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestTargetBuildersFormatAndEventSink"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "54b92fd3b0cb093076c20b9dc8e84f00fd9efa2a0ae9f7c51ea9449515e0c3f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-events"
+  content_hash: "c68843548fa4daafcea63ce523cc02080960d7c1cf3efa24956391d561f73605"
+  source_hash: "6685fee722c35a900df888328ceac3acecc36aa87c89666d87e34e2789c80bdc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-storage-capabilities"
+  content_hash: "d404cc4d9943812ead55e3ad57e93149459b8a679ba949eeb43b29d3966975c1"
+  source_hash: "0715b545317cbe493e39be1d3709f64a377c2a3d3001035126dd60a99c5ded45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-storage-capabilities"
+  content_hash: "d404cc4d9943812ead55e3ad57e93149459b8a679ba949eeb43b29d3966975c1"
+  source_hash: "0715b545317cbe493e39be1d3709f64a377c2a3d3001035126dd60a99c5ded45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanGCThreshold"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9aad8c6b41c13ef17c7a96a7e32542bf7b5ea5c09ad85f625e8ce4746b1e04e4"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-storage-capabilities"
+  content_hash: "d404cc4d9943812ead55e3ad57e93149459b8a679ba949eeb43b29d3966975c1"
+  source_hash: "0715b545317cbe493e39be1d3709f64a377c2a3d3001035126dd60a99c5ded45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-storage-capabilities"
+  content_hash: "d404cc4d9943812ead55e3ad57e93149459b8a679ba949eeb43b29d3966975c1"
+  source_hash: "0715b545317cbe493e39be1d3709f64a377c2a3d3001035126dd60a99c5ded45"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-readonly"
+  content_hash: "c71bef0b411df902687d19a67bcb775707cc677784976e0128e1552a4de064a9"
+  source_hash: "1563ca8a7d74a1fca66180f52d3af84a0fb661c42f600e230b16f9e34a7a6496"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-readonly"
+  content_hash: "c71bef0b411df902687d19a67bcb775707cc677784976e0128e1552a4de064a9"
+  source_hash: "1563ca8a7d74a1fca66180f52d3af84a0fb661c42f600e230b16f9e34a7a6496"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanGCThreshold"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9aad8c6b41c13ef17c7a96a7e32542bf7b5ea5c09ad85f625e8ce4746b1e04e4"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-readonly"
+  content_hash: "c71bef0b411df902687d19a67bcb775707cc677784976e0128e1552a4de064a9"
+  source_hash: "1563ca8a7d74a1fca66180f52d3af84a0fb661c42f600e230b16f9e34a7a6496"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-readonly"
+  content_hash: "c71bef0b411df902687d19a67bcb775707cc677784976e0128e1552a4de064a9"
+  source_hash: "1563ca8a7d74a1fca66180f52d3af84a0fb661c42f600e230b16f9e34a7a6496"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-success"
+  content_hash: "5e0036e01e52e5919823f24d8b23d9966e4047efedcec376bfa2f8445a6554dc"
+  source_hash: "153ab8c280bc3426761b1c5bb145acc06fa841936d2a893bfc1fab1940605ee5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TaskDecision"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "24e91852dd2d686429501b57e5d611fba760e2a1716f0a2ffc2f946fd70e16e4"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-success"
+  content_hash: "5e0036e01e52e5919823f24d8b23d9966e4047efedcec376bfa2f8445a6554dc"
+  source_hash: "153ab8c280bc3426761b1c5bb145acc06fa841936d2a893bfc1fab1940605ee5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9458a1f7a9a6734c5676abc76856bcc371d2b6323b74c6d0faf803cb986a420d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-success"
+  content_hash: "5e0036e01e52e5919823f24d8b23d9966e4047efedcec376bfa2f8445a6554dc"
+  source_hash: "153ab8c280bc3426761b1c5bb145acc06fa841936d2a893bfc1fab1940605ee5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-success"
+  content_hash: "5e0036e01e52e5919823f24d8b23d9966e4047efedcec376bfa2f8445a6554dc"
+  source_hash: "153ab8c280bc3426761b1c5bb145acc06fa841936d2a893bfc1fab1940605ee5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-success"
+  content_hash: "5e0036e01e52e5919823f24d8b23d9966e4047efedcec376bfa2f8445a6554dc"
+  source_hash: "153ab8c280bc3426761b1c5bb145acc06fa841936d2a893bfc1fab1940605ee5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-observation"
+  content_hash: "b7fbed04615cf5f8b83f9e951f2ab28601d45d83b9492515948c4f122114a105"
+  source_hash: "c052d14e4bc5c4f0da5e8a2e5d8761ce1491b201dc61374276020a3e5906d826"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9458a1f7a9a6734c5676abc76856bcc371d2b6323b74c6d0faf803cb986a420d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-observation"
+  content_hash: "b7fbed04615cf5f8b83f9e951f2ab28601d45d83b9492515948c4f122114a105"
+  source_hash: "c052d14e4bc5c4f0da5e8a2e5d8761ce1491b201dc61374276020a3e5906d826"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-observation"
+  content_hash: "b7fbed04615cf5f8b83f9e951f2ab28601d45d83b9492515948c4f122114a105"
+  source_hash: "c052d14e4bc5c4f0da5e8a2e5d8761ce1491b201dc61374276020a3e5906d826"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-failure"
+  content_hash: "23ea7f935683aa748627a8b9f280a3eab6de729d89ca42905303d684efc13c96"
+  source_hash: "025b5de6157de2b67c16bcdf3b0c4c93903cb1086da5ad8f4805cce51390181a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4caa12aca53352d529363b98f6f6a40a3d1f28955194b964d261bca51218ba66"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-failure"
+  content_hash: "23ea7f935683aa748627a8b9f280a3eab6de729d89ca42905303d684efc13c96"
+  source_hash: "025b5de6157de2b67c16bcdf3b0c4c93903cb1086da5ad8f4805cce51390181a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-failure"
+  content_hash: "23ea7f935683aa748627a8b9f280a3eab6de729d89ca42905303d684efc13c96"
+  source_hash: "025b5de6157de2b67c16bcdf3b0c4c93903cb1086da5ad8f4805cce51390181a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-plan-failure"
+  content_hash: "23ea7f935683aa748627a8b9f280a3eab6de729d89ca42905303d684efc13c96"
+  source_hash: "025b5de6157de2b67c16bcdf3b0c4c93903cb1086da5ad8f4805cce51390181a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestErrorSentinelsAndTypedErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b94b77bb2994713926283b606c7cb4ae53aecd8bb014e75cd28dfbb4cc3cbbce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-threshold"
+  content_hash: "c06f824577f13221a8972adc196570c4472a3ee2bbaebc93576d2686b57a9bee"
+  source_hash: "b58b1ffceb0a05c5e35631632ac0c91d4e4a65fde4dcfaae4917553b05767fe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanGCThreshold"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9aad8c6b41c13ef17c7a96a7e32542bf7b5ea5c09ad85f625e8ce4746b1e04e4"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-threshold"
+  content_hash: "c06f824577f13221a8972adc196570c4472a3ee2bbaebc93576d2686b57a9bee"
+  source_hash: "b58b1ffceb0a05c5e35631632ac0c91d4e4a65fde4dcfaae4917553b05767fe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.DefaultThresholds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17de8d84e0037da61d64d15bd7a18d3e527ee93c053d98be931e2fffa2c77beb"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-threshold"
+  content_hash: "c06f824577f13221a8972adc196570c4472a3ee2bbaebc93576d2686b57a9bee"
+  source_hash: "b58b1ffceb0a05c5e35631632ac0c91d4e4a65fde4dcfaae4917553b05767fe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-sample"
+  content_hash: "97c29cc209c6db4c218c1581de89c39f9512d6d10c5bc15475813b70109ec603"
+  source_hash: "33797546c4cfe9270c27651b31aa36fdf5ad1b607f6c7ac83fb8e07cfc9ec3d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LooseCounter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "57c4613f78fff78fee30da9df2c5c977ce5e8ed0f4ba25eca6d397cb9a51a161"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-sample"
+  content_hash: "97c29cc209c6db4c218c1581de89c39f9512d6d10c5bc15475813b70109ec603"
+  source_hash: "33797546c4cfe9270c27651b31aa36fdf5ad1b607f6c7ac83fb8e07cfc9ec3d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanGCThreshold"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9aad8c6b41c13ef17c7a96a7e32542bf7b5ea5c09ad85f625e8ce4746b1e04e4"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-sample"
+  content_hash: "97c29cc209c6db4c218c1581de89c39f9512d6d10c5bc15475813b70109ec603"
+  source_hash: "33797546c4cfe9270c27651b31aa36fdf5ad1b607f6c7ac83fb8e07cfc9ec3d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-thresholds"
+  content_hash: "d62bc57574de7ce0f22e7d6e1b348c756672d8aadf85d9b658162a8068135ccf"
+  source_hash: "d9f5ecbd1aeea217888abb18ecf56607f7fe2a988aefe056c5fb27758e935b85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Thresholds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6c4b29de31dacc1f1a5b4c380357066548127ca9114be32053e2ad03b576d7f3"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-thresholds"
+  content_hash: "d62bc57574de7ce0f22e7d6e1b348c756672d8aadf85d9b658162a8068135ccf"
+  source_hash: "d9f5ecbd1aeea217888abb18ecf56607f7fe2a988aefe056c5fb27758e935b85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.DefaultThresholds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17de8d84e0037da61d64d15bd7a18d3e527ee93c053d98be931e2fffa2c77beb"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-thresholds"
+  content_hash: "d62bc57574de7ce0f22e7d6e1b348c756672d8aadf85d9b658162a8068135ccf"
+  source_hash: "d9f5ecbd1aeea217888abb18ecf56607f7fe2a988aefe056c5fb27758e935b85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-thresholds"
+  content_hash: "d62bc57574de7ce0f22e7d6e1b348c756672d8aadf85d9b658162a8068135ccf"
+  source_hash: "d9f5ecbd1aeea217888abb18ecf56607f7fe2a988aefe056c5fb27758e935b85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-thresholds"
+  content_hash: "d62bc57574de7ce0f22e7d6e1b348c756672d8aadf85d9b658162a8068135ccf"
+  source_hash: "d9f5ecbd1aeea217888abb18ecf56607f7fe2a988aefe056c5fb27758e935b85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPerTaskThresholdSemanticsProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9cc3f0f794a1b91982cbf48a764be8ce690f9646e2b5be3863c855426084c0b7"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-geometric-measure"
+  content_hash: "778402d0fda750bd80128ae9be9a4732fe6b6dd229a16c8797312eacfa735d9a"
+  source_hash: "8b26f1ce759da3f46c60cdccf30405a719124651c36c049df30829bbcd84fbf1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-geometric-measure"
+  content_hash: "778402d0fda750bd80128ae9be9a4732fe6b6dd229a16c8797312eacfa735d9a"
+  source_hash: "8b26f1ce759da3f46c60cdccf30405a719124651c36c049df30829bbcd84fbf1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-geometric-measure"
+  content_hash: "778402d0fda750bd80128ae9be9a4732fe6b6dd229a16c8797312eacfa735d9a"
+  source_hash: "8b26f1ce759da3f46c60cdccf30405a719124651c36c049df30829bbcd84fbf1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGeometricLooseCountAndRerereExactVsLowerBound"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "062600566a7001072f4a52baad60d4a59830d18069e405afde7b9de4b6a76042"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-measure"
+  content_hash: "a92a87bc1ecbae3b2366698713b8f6609fdaf9afd886143e129dc22e262a6c5b"
+  source_hash: "b9b709431b0647b73d3f3f8dd7abd2ca92eb095717edae32bd307f2c095c98ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LooseCounter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "57c4613f78fff78fee30da9df2c5c977ce5e8ed0f4ba25eca6d397cb9a51a161"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-measure"
+  content_hash: "a92a87bc1ecbae3b2366698713b8f6609fdaf9afd886143e129dc22e262a6c5b"
+  source_hash: "b9b709431b0647b73d3f3f8dd7abd2ca92eb095717edae32bd307f2c095c98ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-measure"
+  content_hash: "a92a87bc1ecbae3b2366698713b8f6609fdaf9afd886143e129dc22e262a6c5b"
+  source_hash: "b9b709431b0647b73d3f3f8dd7abd2ca92eb095717edae32bd307f2c095c98ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-measure"
+  content_hash: "a92a87bc1ecbae3b2366698713b8f6609fdaf9afd886143e129dc22e262a6c5b"
+  source_hash: "b9b709431b0647b73d3f3f8dd7abd2ca92eb095717edae32bd307f2c095c98ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPerTaskThresholdSemanticsProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9cc3f0f794a1b91982cbf48a764be8ce690f9646e2b5be3863c855426084c0b7"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-measure"
+  content_hash: "9fec0093cb5219f8bd229cee13820c72040c28cfa90085a362e0b5bcdf376afc"
+  source_hash: "c56b68075b70874f7bd50136d8b192460269b81465c2c5fec74931bc44292309"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.UncoveredMeasurer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a5f6308fec52caa66d897cf079117382870c694fef50cd290ccabd94b4291946"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-measure"
+  content_hash: "9fec0093cb5219f8bd229cee13820c72040c28cfa90085a362e0b5bcdf376afc"
+  source_hash: "c56b68075b70874f7bd50136d8b192460269b81465c2c5fec74931bc44292309"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-measure"
+  content_hash: "9fec0093cb5219f8bd229cee13820c72040c28cfa90085a362e0b5bcdf376afc"
+  source_hash: "c56b68075b70874f7bd50136d8b192460269b81465c2c5fec74931bc44292309"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph-measure"
+  content_hash: "b43bd3331aed4c75dedee90c2a40fe8e5ec77587f94649c8abfdc2d90905154b"
+  source_hash: "a5a28ddfcd500ccc67f03efad26b40999cd2da74063bb6fc7ed028cc02a5c68c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph-measure"
+  content_hash: "b43bd3331aed4c75dedee90c2a40fe8e5ec77587f94649c8abfdc2d90905154b"
+  source_hash: "a5a28ddfcd500ccc67f03efad26b40999cd2da74063bb6fc7ed028cc02a5c68c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph-enable"
+  content_hash: "623d4a5bf3688f53984196b2deceb10fd9daaf02746f89736672c41b6fb25dde"
+  source_hash: "aa66ffb2e808cd50da85b20ae3bad1ff8c4201962cdeae73a9f1d1d81ac49688"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunCommitGraph"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f70f89fa8f0c08c0e30303a1ee71778d15fef99f318ca77dba4dba0e5adef721"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph-enable"
+  content_hash: "623d4a5bf3688f53984196b2deceb10fd9daaf02746f89736672c41b6fb25dde"
+  source_hash: "aa66ffb2e808cd50da85b20ae3bad1ff8c4201962cdeae73a9f1d1d81ac49688"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-fetch-graph"
+  content_hash: "5356d76c8d38a748a1bf73bc69750ef91bcba1a0a21ba7c98023cea34f3a722f"
+  source_hash: "22cd8b97ec32997b3487faffd1aa4dc41938682da620c449897ad408ce26241c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-fetch-graph"
+  content_hash: "5356d76c8d38a748a1bf73bc69750ef91bcba1a0a21ba7c98023cea34f3a722f"
+  source_hash: "22cd8b97ec32997b3487faffd1aa4dc41938682da620c449897ad408ce26241c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-measure"
+  content_hash: "baa84fb3bbac655052ca066c7a1c657d3255df105e5d49e70f31256113254255"
+  source_hash: "cf4cdd9597542f10bba60e914d6ca70b809797b844d7096dedca37e34edfc195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-measure"
+  content_hash: "baa84fb3bbac655052ca066c7a1c657d3255df105e5d49e70f31256113254255"
+  source_hash: "cf4cdd9597542f10bba60e914d6ca70b809797b844d7096dedca37e34edfc195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-worktree-measure"
+  content_hash: "87fd55a94b218aac98bf430aaed1cd5991036d11f2065355ffbdefc493008915"
+  source_hash: "dd70319258571a1fad791f0a6a262de149db593697946b295afe3a20f125e78d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WorktreePruneInquirer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3070b226d016a14eb466a0650636c194d6b46e7313eeae2387f08fc8d4d0d59e"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-worktree-measure"
+  content_hash: "87fd55a94b218aac98bf430aaed1cd5991036d11f2065355ffbdefc493008915"
+  source_hash: "dd70319258571a1fad791f0a6a262de149db593697946b295afe3a20f125e78d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-worktree-measure"
+  content_hash: "87fd55a94b218aac98bf430aaed1cd5991036d11f2065355ffbdefc493008915"
+  source_hash: "dd70319258571a1fad791f0a6a262de149db593697946b295afe3a20f125e78d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-files-refs-measure"
+  content_hash: "9a6d7fa3cd9cddded5458796f63455e72682b1721aa19c06d454cdc1d19d5bd6"
+  source_hash: "61ffcb8d48a27ef3503872aa6dee18bbf5e1f4cbe27f45290d72bb3ae2c4b83e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.FilesRefPacker"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "57c60df7e67a6ad594d266afe2acc2fdc68e198c385e5967dbbd94b83fd160be"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-files-refs-measure"
+  content_hash: "9a6d7fa3cd9cddded5458796f63455e72682b1721aa19c06d454cdc1d19d5bd6"
+  source_hash: "61ffcb8d48a27ef3503872aa6dee18bbf5e1f4cbe27f45290d72bb3ae2c4b83e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-files-refs-measure"
+  content_hash: "9a6d7fa3cd9cddded5458796f63455e72682b1721aa19c06d454cdc1d19d5bd6"
+  source_hash: "61ffcb8d48a27ef3503872aa6dee18bbf5e1f4cbe27f45290d72bb3ae2c4b83e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-reftable-measure"
+  content_hash: "838cd450f46713b6e3af5fc6c5adf6cafb03b233aded1c89c414a513b1512f7f"
+  source_hash: "5ff5047570505943b9adabf28e6d6fbd053f40baf7b68b7608ad80201ea470d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ReftableCompactor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f72cacb9a95e88da15236eb0622b6a86eb69e6ed5007b8f6f02517267a5e415f"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-reftable-measure"
+  content_hash: "838cd450f46713b6e3af5fc6c5adf6cafb03b233aded1c89c414a513b1512f7f"
+  source_hash: "5ff5047570505943b9adabf28e6d6fbd053f40baf7b68b7608ad80201ea470d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-reftable-measure"
+  content_hash: "838cd450f46713b6e3af5fc6c5adf6cafb03b233aded1c89c414a513b1512f7f"
+  source_hash: "5ff5047570505943b9adabf28e6d6fbd053f40baf7b68b7608ad80201ea470d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPackRefsFilesAndReftableAndServerInfo"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ead17b6cb3f962831f99cb9e86a8f6a89e24dca752998aca7971b440138ec0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-rerere-measure"
+  content_hash: "af7f967b68ca96d494a59b4ab585f0b7716194b9b5d0f9198a77cfa3b0943c83"
+  source_hash: "933340a67e07950f10bbbe3f7b639c52a863a503c1e49544d32a33d158b5794b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-rerere-measure"
+  content_hash: "af7f967b68ca96d494a59b4ab585f0b7716194b9b5d0f9198a77cfa3b0943c83"
+  source_hash: "933340a67e07950f10bbbe3f7b639c52a863a503c1e49544d32a33d158b5794b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-rerere-measure"
+  content_hash: "af7f967b68ca96d494a59b4ab585f0b7716194b9b5d0f9198a77cfa3b0943c83"
+  source_hash: "933340a67e07950f10bbbe3f7b639c52a863a503c1e49544d32a33d158b5794b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGeometricLooseCountAndRerereExactVsLowerBound"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "062600566a7001072f4a52baad60d4a59830d18069e405afde7b9de4b6a76042"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-extra-due"
+  content_hash: "a2f90d3779f9345275cfff056b9447d7f63b7bd228c4019820a851cd459179ad"
+  source_hash: "aa13026178bf97a61b938ad813833f24882c2e9397d61ef96cfdefd51d86ae57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ExtraCondition"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db0166f3207eae1f26889354912bccbf640a0f10408b0c79d6b44c566dc005ae"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-extra-due"
+  content_hash: "a2f90d3779f9345275cfff056b9447d7f63b7bd228c4019820a851cd459179ad"
+  source_hash: "aa13026178bf97a61b938ad813833f24882c2e9397d61ef96cfdefd51d86ae57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-extra-due"
+  content_hash: "a2f90d3779f9345275cfff056b9447d7f63b7bd228c4019820a851cd459179ad"
+  source_hash: "aa13026178bf97a61b938ad813833f24882c2e9397d61ef96cfdefd51d86ae57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-explicit-order"
+  content_hash: "1289383bab8fefc68cd004786ce2fa0e9ec3253c9b3fb0eb7f4498bcc3e1cb4a"
+  source_hash: "54209e9396a4f70c060383ef916e152cf2c89db43b932527690e1cead80ec72c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-explicit-order"
+  content_hash: "1289383bab8fefc68cd004786ce2fa0e9ec3253c9b3fb0eb7f4498bcc3e1cb4a"
+  source_hash: "54209e9396a4f70c060383ef916e152cf2c89db43b932527690e1cead80ec72c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-explicit-order"
+  content_hash: "1289383bab8fefc68cd004786ce2fa0e9ec3253c9b3fb0eb7f4498bcc3e1cb4a"
+  source_hash: "54209e9396a4f70c060383ef916e152cf2c89db43b932527690e1cead80ec72c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-explicit-order"
+  content_hash: "1289383bab8fefc68cd004786ce2fa0e9ec3253c9b3fb0eb7f4498bcc3e1cb4a"
+  source_hash: "54209e9396a4f70c060383ef916e152cf2c89db43b932527690e1cead80ec72c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestSelectTasksAndPhasesProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "df67998d89cd40190881824d1ba299d3278e7fd075fc337d3fa6d693438b08de"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-auto-evaluation"
+  content_hash: "0a979731e85a0d327f315a7a32aa553eeaeef3142a07389ea1f282d77ae19bdf"
+  source_hash: "ec8d71c384f7eccb2d703b77d5dd8dca04bbb89bfae1cf76c29a8d624a0c49b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-auto-evaluation"
+  content_hash: "0a979731e85a0d327f315a7a32aa553eeaeef3142a07389ea1f282d77ae19bdf"
+  source_hash: "ec8d71c384f7eccb2d703b77d5dd8dca04bbb89bfae1cf76c29a8d624a0c49b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-auto-hook"
+  content_hash: "e2064b2979915ddc1cd5246dd82bbf6a24c5976301fb94fa0ce651693008ca8e"
+  source_hash: "65a41babca6dc5d2bf59e96320e52a07d277708d7124693be44b3391266552d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PreAutoGCHook"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5d8df9b8bd0930f5e71ac4eea56d4a08122595dddaf8832ac03d76973acdcd75"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-auto-hook"
+  content_hash: "e2064b2979915ddc1cd5246dd82bbf6a24c5976301fb94fa0ce651693008ca8e"
+  source_hash: "65a41babca6dc5d2bf59e96320e52a07d277708d7124693be44b3391266552d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-auto-hook"
+  content_hash: "e2064b2979915ddc1cd5246dd82bbf6a24c5976301fb94fa0ce651693008ca8e"
+  source_hash: "65a41babca6dc5d2bf59e96320e52a07d277708d7124693be44b3391266552d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-auto-hook"
+  content_hash: "ae0c16be9a0ff6d0ebf92d532bec8b0c2801bdd2578b5c4f2a927d9a6849827f"
+  source_hash: "a3678c28a3fdc56a1bbe85005d206d45e00cd3dbbfec72087cf895203d1f69e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-auto-hook"
+  content_hash: "ae0c16be9a0ff6d0ebf92d532bec8b0c2801bdd2578b5c4f2a927d9a6849827f"
+  source_hash: "a3678c28a3fdc56a1bbe85005d206d45e00cd3dbbfec72087cf895203d1f69e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-auto-hook"
+  content_hash: "ae0c16be9a0ff6d0ebf92d532bec8b0c2801bdd2578b5c4f2a927d9a6849827f"
+  source_hash: "a3678c28a3fdc56a1bbe85005d206d45e00cd3dbbfec72087cf895203d1f69e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-hook-programs"
+  content_hash: "8afc0573593f75362808f4739339e73abc6c1027517fb3637ce0f44f53c71d6e"
+  source_hash: "594d440d5d09aa8609e41cbde7ae132a5e17d772a87a27c79fd36b554403cba5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.AdaptPreAutoGCRunner"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b83771255a574b1d409f3126704be39d02384950464ec9e9986a00ce2846534f"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-hook-programs"
+  content_hash: "8afc0573593f75362808f4739339e73abc6c1027517fb3637ce0f44f53c71d6e"
+  source_hash: "594d440d5d09aa8609e41cbde7ae132a5e17d772a87a27c79fd36b554403cba5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.NewPreAutoGCHook"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3beb3c711bf0d81eff3a48bae9555fcb59c5ca62f726603eb9c802dae01c6130"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-hook-programs"
+  content_hash: "8afc0573593f75362808f4739339e73abc6c1027517fb3637ce0f44f53c71d6e"
+  source_hash: "594d440d5d09aa8609e41cbde7ae132a5e17d772a87a27c79fd36b554403cba5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestPreAutoGCHookAndRecentObjectsHook"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de042deb17125bc431a531136c0812b9a1d92a44b110115623ee1bce5eba7b68"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-hook-programs"
+  content_hash: "8afc0573593f75362808f4739339e73abc6c1027517fb3637ce0f44f53c71d6e"
+  source_hash: "594d440d5d09aa8609e41cbde7ae132a5e17d772a87a27c79fd36b554403cba5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-native-order"
+  content_hash: "d6accf2116c6600a03e42752eb5fd38b44343d844453cce9b0639462eb67aa55"
+  source_hash: "9abc229bee1d99000c469f9307f46d11dcd167235fceaa6ceb17bf4591e5c260"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-native-order"
+  content_hash: "d6accf2116c6600a03e42752eb5fd38b44343d844453cce9b0639462eb67aa55"
+  source_hash: "9abc229bee1d99000c469f9307f46d11dcd167235fceaa6ceb17bf4591e5c260"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy"
+  content_hash: "181cfe90c1a7e12ab87a002a4903a6d5c3be8b49a2cd711444090f95fe8f9f6e"
+  source_hash: "abd55a89ca425942504ed2af1fc62f426b37b5aadd565e512820c0ed4bbfd462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ParseStrategy"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "85c101c20b618e2f4153bfa73d925b9f1fdabcd7bd0cb9887f70adf8657392e0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy"
+  content_hash: "181cfe90c1a7e12ab87a002a4903a6d5c3be8b49a2cd711444090f95fe8f9f6e"
+  source_hash: "abd55a89ca425942504ed2af1fc62f426b37b5aadd565e512820c0ed4bbfd462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy"
+  content_hash: "181cfe90c1a7e12ab87a002a4903a6d5c3be8b49a2cd711444090f95fe8f9f6e"
+  source_hash: "abd55a89ca425942504ed2af1fc62f426b37b5aadd565e512820c0ed4bbfd462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy"
+  content_hash: "181cfe90c1a7e12ab87a002a4903a6d5c3be8b49a2cd711444090f95fe8f9f6e"
+  source_hash: "abd55a89ca425942504ed2af1fc62f426b37b5aadd565e512820c0ed4bbfd462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy"
+  content_hash: "181cfe90c1a7e12ab87a002a4903a6d5c3be8b49a2cd711444090f95fe8f9f6e"
+  source_hash: "abd55a89ca425942504ed2af1fc62f426b37b5aadd565e512820c0ed4bbfd462"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy-invalid"
+  content_hash: "f2f892ee1749aca85ddeff164fec8b164ea4d40b55481e80102b4b6422e22a6e"
+  source_hash: "2cff9f00564a6bb33a01748268cf7b4beb1010842fcf2cde4097dcad8b2c386b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ParseStrategy"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "85c101c20b618e2f4153bfa73d925b9f1fdabcd7bd0cb9887f70adf8657392e0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy-invalid"
+  content_hash: "f2f892ee1749aca85ddeff164fec8b164ea4d40b55481e80102b4b6422e22a6e"
+  source_hash: "2cff9f00564a6bb33a01748268cf7b4beb1010842fcf2cde4097dcad8b2c386b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy-invalid"
+  content_hash: "f2f892ee1749aca85ddeff164fec8b164ea4d40b55481e80102b4b6422e22a6e"
+  source_hash: "2cff9f00564a6bb33a01748268cf7b4beb1010842fcf2cde4097dcad8b2c386b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-strategy-invalid"
+  content_hash: "f2f892ee1749aca85ddeff164fec8b164ea4d40b55481e80102b4b6422e22a6e"
+  source_hash: "2cff9f00564a6bb33a01748268cf7b4beb1010842fcf2cde4097dcad8b2c386b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-post-command"
+  content_hash: "df61d6d2fad8bd64f59d75f6683609b73fda7c56ae5d58a33cee345364fa148b"
+  source_hash: "7baf5ff71549d251e26b947d8e58a653f9fd4b53e28104be14188fd4b03b6352"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunPostCommand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ffe9b22404ea16005c0639335fcf5faaaa383f5c4c66cd3b38b4a8ce5de94a12"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-post-command"
+  content_hash: "df61d6d2fad8bd64f59d75f6683609b73fda7c56ae5d58a33cee345364fa148b"
+  source_hash: "7baf5ff71549d251e26b947d8e58a653f9fd4b53e28104be14188fd4b03b6352"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WithPostMaintenance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b9dbf4ac1bcd20f5c32431ef033ed882735811d60c2fc77e59c27c70a0245169"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-post-command"
+  content_hash: "df61d6d2fad8bd64f59d75f6683609b73fda7c56ae5d58a33cee345364fa148b"
+  source_hash: "7baf5ff71549d251e26b947d8e58a653f9fd4b53e28104be14188fd4b03b6352"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-select"
+  content_hash: "7e69ad48396dad409c93ffff3188ea689409bf51520e7b71af21635a0515b8a4"
+  source_hash: "dd0ce0eb56f7bdc4150ed6c320a6e5632253f77003016bdc60b2f8aef754d1a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ParseRequestedSchedule"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d0be3fea35878872de4c501d8c73a6c7d7a81250768726aa557aa9764a1fa935"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-select"
+  content_hash: "7e69ad48396dad409c93ffff3188ea689409bf51520e7b71af21635a0515b8a4"
+  source_hash: "dd0ce0eb56f7bdc4150ed6c320a6e5632253f77003016bdc60b2f8aef754d1a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ParseConfiguredSchedule"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "20ff4ed15e86c9a3c9b281ae6d6ee6e602646e3baae4a4d911cc74d05c53e0c6"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-select"
+  content_hash: "7e69ad48396dad409c93ffff3188ea689409bf51520e7b71af21635a0515b8a4"
+  source_hash: "dd0ce0eb56f7bdc4150ed6c320a6e5632253f77003016bdc60b2f8aef754d1a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-select"
+  content_hash: "7e69ad48396dad409c93ffff3188ea689409bf51520e7b71af21635a0515b8a4"
+  source_hash: "dd0ce0eb56f7bdc4150ed6c320a6e5632253f77003016bdc60b2f8aef754d1a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-select"
+  content_hash: "7e69ad48396dad409c93ffff3188ea689409bf51520e7b71af21635a0515b8a4"
+  source_hash: "dd0ce0eb56f7bdc4150ed6c320a6e5632253f77003016bdc60b2f8aef754d1a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-defaults"
+  content_hash: "7060d4b3c2bc0572ca9cff8f6a74a847c36516326ccc5aa724d01c3349965ed1"
+  source_hash: "ed0a6c287aefc1ae04801f3fb27f186b9f7cf0417b09057c4a6fa614d04724b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-defaults"
+  content_hash: "7060d4b3c2bc0572ca9cff8f6a74a847c36516326ccc5aa724d01c3349965ed1"
+  source_hash: "ed0a6c287aefc1ae04801f3fb27f186b9f7cf0417b09057c4a6fa614d04724b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-additional"
+  content_hash: "c4d49bef5e302180247b6490534c87f09073a4fee8d2cfb69d41cb305b3ae58b"
+  source_hash: "a7c187907910fa2296794f10f0c1fcb0b8c2f43b112f058ac86223129e3fe2a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-additional"
+  content_hash: "c4d49bef5e302180247b6490534c87f09073a4fee8d2cfb69d41cb305b3ae58b"
+  source_hash: "a7c187907910fa2296794f10f0c1fcb0b8c2f43b112f058ac86223129e3fe2a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-order"
+  content_hash: "a3cadeeda90885009af0401a9f4934c2ec297f68b54249b12490b25eb951c051"
+  source_hash: "c9203088410a7f4e7b46e3961d9f789a194606f062e795807086346d60866395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.SelectTasksAndPhases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e9e4791baa194d0115500184685382c6f90f382cca3a2e54214f488010cdf8f0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-schedule-order"
+  content_hash: "a3cadeeda90885009af0401a9f4934c2ec297f68b54249b12490b25eb951c051"
+  source_hash: "c9203088410a7f4e7b46e3961d9f789a194606f062e795807086346d60866395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-register"
+  content_hash: "c9cb004b21728ee5f1fb430086ee707d60c8d773e80f2f7f3f494dcc2badba6c"
+  source_hash: "d24a368a74b75c19abccb491e9ea3cae0a42fa635c36909420fb50c00219dbb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Register"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "18e5b43fb25d6a21cb81b7ec00e106f9e04cbe9136a9b6723721f78ebdeb9842"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-register"
+  content_hash: "c9cb004b21728ee5f1fb430086ee707d60c8d773e80f2f7f3f494dcc2badba6c"
+  source_hash: "d24a368a74b75c19abccb491e9ea3cae0a42fa635c36909420fb50c00219dbb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.ResolveMaintenanceRepoPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4a0b2cd464d926b310995e8015d3b616c3864de775d1cff6dcf5c0c4b43f37cb"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-register"
+  content_hash: "c9cb004b21728ee5f1fb430086ee707d60c8d773e80f2f7f3f494dcc2badba6c"
+  source_hash: "d24a368a74b75c19abccb491e9ea3cae0a42fa635c36909420fb50c00219dbb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.NewMaintenanceConfigEditor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1c394ba9329c932084c6e1cce2926a8ae96e54d0372efa89bad63be352c03d72"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-register"
+  content_hash: "c9cb004b21728ee5f1fb430086ee707d60c8d773e80f2f7f3f494dcc2badba6c"
+  source_hash: "d24a368a74b75c19abccb491e9ea3cae0a42fa635c36909420fb50c00219dbb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-register"
+  content_hash: "c9cb004b21728ee5f1fb430086ee707d60c8d773e80f2f7f3f494dcc2badba6c"
+  source_hash: "d24a368a74b75c19abccb491e9ea3cae0a42fa635c36909420fb50c00219dbb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestResolveMaintenanceRepoPathAndConfigEditor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "19c101f4578abdd121fdf3070d022de0a16e15c40541edb573f7f0c58718472f"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-register"
+  content_hash: "c9cb004b21728ee5f1fb430086ee707d60c8d773e80f2f7f3f494dcc2badba6c"
+  source_hash: "d24a368a74b75c19abccb491e9ea3cae0a42fa635c36909420fb50c00219dbb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleLostFoundAndRegisterParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "170e6714c98ba4d0f3752b0beea7a5d63b826f66482aad26d0aaad8f15a08f63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-unregister"
+  content_hash: "1d11095b3b67ebe9aa1f579544eae1bea36c81bb711062c6c92b668504921432"
+  source_hash: "318a5bd3dd99a215279b3ee5bbb88a13afa931fe6a55200363e61f628cdfae53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Unregister"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b586affd4ffa7c9b5493a536d8a701b514599371814ade8af6e0505c98c32fe6"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-unregister"
+  content_hash: "1d11095b3b67ebe9aa1f579544eae1bea36c81bb711062c6c92b668504921432"
+  source_hash: "318a5bd3dd99a215279b3ee5bbb88a13afa931fe6a55200363e61f628cdfae53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.NewMaintenanceConfigEditor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1c394ba9329c932084c6e1cce2926a8ae96e54d0372efa89bad63be352c03d72"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-unregister"
+  content_hash: "1d11095b3b67ebe9aa1f579544eae1bea36c81bb711062c6c92b668504921432"
+  source_hash: "318a5bd3dd99a215279b3ee5bbb88a13afa931fe6a55200363e61f628cdfae53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-unregister"
+  content_hash: "1d11095b3b67ebe9aa1f579544eae1bea36c81bb711062c6c92b668504921432"
+  source_hash: "318a5bd3dd99a215279b3ee5bbb88a13afa931fe6a55200363e61f628cdfae53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestResolveMaintenanceRepoPathAndConfigEditor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "19c101f4578abdd121fdf3070d022de0a16e15c40541edb573f7f0c58718472f"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc"
+  content_hash: "84c0ef11dd361046b9a283b1bbe8cc924246cb528cc08af2f155200e7ca63077"
+  source_hash: "1706f631dd4567b40c665c775cf9e691f31c2f51ff695cb41a185a831e17faba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc"
+  content_hash: "84c0ef11dd361046b9a283b1bbe8cc924246cb528cc08af2f155200e7ca63077"
+  source_hash: "1706f631dd4567b40c665c775cf9e691f31c2f51ff695cb41a185a831e17faba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GCOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6cb67957193ffdb6d077692d145022516703d44ea5ba3c393398149ba2e044c"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc"
+  content_hash: "84c0ef11dd361046b9a283b1bbe8cc924246cb528cc08af2f155200e7ca63077"
+  source_hash: "1706f631dd4567b40c665c775cf9e691f31c2f51ff695cb41a185a831e17faba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc"
+  content_hash: "84c0ef11dd361046b9a283b1bbe8cc924246cb528cc08af2f155200e7ca63077"
+  source_hash: "1706f631dd4567b40c665c775cf9e691f31c2f51ff695cb41a185a831e17faba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc"
+  content_hash: "84c0ef11dd361046b9a283b1bbe8cc924246cb528cc08af2f155200e7ca63077"
+  source_hash: "1706f631dd4567b40c665c775cf9e691f31c2f51ff695cb41a185a831e17faba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-repack"
+  content_hash: "e8ed29f736f93e2878c4479853246f3e0ca86d4b04795c1b368fa173d8ccae6a"
+  source_hash: "3462855eaca8a8f7cc178fb6b0c730c56695324204eb081154fddcf5f58fc918"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-repack"
+  content_hash: "e8ed29f736f93e2878c4479853246f3e0ca86d4b04795c1b368fa173d8ccae6a"
+  source_hash: "3462855eaca8a8f7cc178fb6b0c730c56695324204eb081154fddcf5f58fc918"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-repack"
+  content_hash: "e8ed29f736f93e2878c4479853246f3e0ca86d4b04795c1b368fa173d8ccae6a"
+  source_hash: "3462855eaca8a8f7cc178fb6b0c730c56695324204eb081154fddcf5f58fc918"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-loose-only"
+  content_hash: "340961d0743186c338c92677c8bef74d3d3aaed0c158234af8305e7f04ffdb4b"
+  source_hash: "b480a0a6234ccca22d218b31e8d64dc615b3e1f30993d0606bc98dcd320a7495"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-loose-only"
+  content_hash: "340961d0743186c338c92677c8bef74d3d3aaed0c158234af8305e7f04ffdb4b"
+  source_hash: "b480a0a6234ccca22d218b31e8d64dc615b3e1f30993d0606bc98dcd320a7495"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-loose-only"
+  content_hash: "340961d0743186c338c92677c8bef74d3d3aaed0c158234af8305e7f04ffdb4b"
+  source_hash: "b480a0a6234ccca22d218b31e8d64dc615b3e1f30993d0606bc98dcd320a7495"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-gc-loose-only"
+  content_hash: "340961d0743186c338c92677c8bef74d3d3aaed0c158234af8305e7f04ffdb4b"
+  source_hash: "b480a0a6234ccca22d218b31e8d64dc615b3e1f30993d0606bc98dcd320a7495"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-garbage"
+  content_hash: "c52b1e802f7276ee6aea0ec0f4591b2180288493d37779203bc5fdc72f68ee71"
+  source_hash: "6b6ec12825cbbe650e9282d913efbbf3cdff73c81f5b2f61dd0770c3989ee4bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-garbage"
+  content_hash: "c52b1e802f7276ee6aea0ec0f4591b2180288493d37779203bc5fdc72f68ee71"
+  source_hash: "6b6ec12825cbbe650e9282d913efbbf3cdff73c81f5b2f61dd0770c3989ee4bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.CleanPackGarbage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9d4952b36fb17b8fb2bcb91f55b0565a6690211055f3a4f1cc9a019d0cd2600d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-garbage"
+  content_hash: "c52b1e802f7276ee6aea0ec0f4591b2180288493d37779203bc5fdc72f68ee71"
+  source_hash: "6b6ec12825cbbe650e9282d913efbbf3cdff73c81f5b2f61dd0770c3989ee4bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-collection"
+  content_hash: "f059f143ff7414035a6d771743cc3b0f49187bd001b06ccdc5d173a5c7fc5ed6"
+  source_hash: "873864323c3353aa199ec8d967c5490488e0eaf1dd505dadc1b664180f0fd130"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "36339552ae4bbfe7fab020530add2ad2ebd45202f4b753ac9499124fb95ea710"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-collection"
+  content_hash: "f059f143ff7414035a6d771743cc3b0f49187bd001b06ccdc5d173a5c7fc5ed6"
+  source_hash: "873864323c3353aa199ec8d967c5490488e0eaf1dd505dadc1b664180f0fd130"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-collection"
+  content_hash: "f059f143ff7414035a6d771743cc3b0f49187bd001b06ccdc5d173a5c7fc5ed6"
+  source_hash: "873864323c3353aa199ec8d967c5490488e0eaf1dd505dadc1b664180f0fd130"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-safety"
+  content_hash: "8c6c4a5f9496bf84df1ec4b47260c5681c9fd9fd6c13962ec3c49ae47144f7d0"
+  source_hash: "6e56303a33508025bf4eeb3562fc8ee22318e575be6707a0b0ae06aed9b04714"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-safety"
+  content_hash: "8c6c4a5f9496bf84df1ec4b47260c5681c9fd9fd6c13962ec3c49ae47144f7d0"
+  source_hash: "6e56303a33508025bf4eeb3562fc8ee22318e575be6707a0b0ae06aed9b04714"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-safety"
+  content_hash: "8c6c4a5f9496bf84df1ec4b47260c5681c9fd9fd6c13962ec3c49ae47144f7d0"
+  source_hash: "6e56303a33508025bf4eeb3562fc8ee22318e575be6707a0b0ae06aed9b04714"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-options"
+  content_hash: "00ad85566ca2f533c1b0fdb3f7257e08d1f8e2e494dd230e883c4791acdadf9e"
+  source_hash: "9e392dc0a1b9b3577902e4a8220c2615b3e3611656f6eacf17b9803c28f2b508"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PackWriterSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a64bc6e7af26cbf80c6b53663897fbb355393cdd1bcf88271896c0163b96cd9b"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-options"
+  content_hash: "00ad85566ca2f533c1b0fdb3f7257e08d1f8e2e494dd230e883c4791acdadf9e"
+  source_hash: "9e392dc0a1b9b3577902e4a8220c2615b3e3611656f6eacf17b9803c28f2b508"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-options"
+  content_hash: "00ad85566ca2f533c1b0fdb3f7257e08d1f8e2e494dd230e883c4791acdadf9e"
+  source_hash: "9e392dc0a1b9b3577902e4a8220c2615b3e3611656f6eacf17b9803c28f2b508"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-options"
+  content_hash: "00ad85566ca2f533c1b0fdb3f7257e08d1f8e2e494dd230e883c4791acdadf9e"
+  source_hash: "9e392dc0a1b9b3577902e4a8220c2615b3e3611656f6eacf17b9803c28f2b508"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-selection"
+  content_hash: "8170800e51a8de08eb277fb014dbbbff6c47e673d0edd0904db35b69c906c4f1"
+  source_hash: "9a8c9ae5abfb18d532ccf642cb03fb26b166f4e83f54a22f62cba02b28df5fd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepackOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "89441f782f4491cd8ee369d9897d4a333992c9fe33699d25c983de30892302ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-selection"
+  content_hash: "8170800e51a8de08eb277fb014dbbbff6c47e673d0edd0904db35b69c906c4f1"
+  source_hash: "9a8c9ae5abfb18d532ccf642cb03fb26b166f4e83f54a22f62cba02b28df5fd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-selection"
+  content_hash: "8170800e51a8de08eb277fb014dbbbff6c47e673d0edd0904db35b69c906c4f1"
+  source_hash: "9a8c9ae5abfb18d532ccf642cb03fb26b166f4e83f54a22f62cba02b28df5fd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-selection"
+  content_hash: "8170800e51a8de08eb277fb014dbbbff6c47e673d0edd0904db35b69c906c4f1"
+  source_hash: "9a8c9ae5abfb18d532ccf642cb03fb26b166f4e83f54a22f62cba02b28df5fd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-task"
+  content_hash: "52bd0ca01ae8e147415196540d71c11db75a5de4c9cee06d82781fb42852cf85"
+  source_hash: "fb152755f38efa389da328bd8114279b66dc9d21353a9a93c063c42ed09b6f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-task"
+  content_hash: "52bd0ca01ae8e147415196540d71c11db75a5de4c9cee06d82781fb42852cf85"
+  source_hash: "fb152755f38efa389da328bd8114279b66dc9d21353a9a93c063c42ed09b6f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-task"
+  content_hash: "52bd0ca01ae8e147415196540d71c11db75a5de4c9cee06d82781fb42852cf85"
+  source_hash: "fb152755f38efa389da328bd8114279b66dc9d21353a9a93c063c42ed09b6f10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-geometric-task"
+  content_hash: "8360c1f5f9a697fbe29b189f84ef61b9f829f4fe87eed37a1942d3f38afc0eb3"
+  source_hash: "6b20c200f5718c221ee74e8c1bb30178acaf5bda3eda27749fbe7401d15f3e93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GeometricRepack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8287620b2cb71833c31722bef2ac0c695124a9dc56a30cbefbb7cff999dd6a06"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-geometric-task"
+  content_hash: "8360c1f5f9a697fbe29b189f84ef61b9f829f4fe87eed37a1942d3f38afc0eb3"
+  source_hash: "6b20c200f5718c221ee74e8c1bb30178acaf5bda3eda27749fbe7401d15f3e93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-geometric-task"
+  content_hash: "8360c1f5f9a697fbe29b189f84ef61b9f829f4fe87eed37a1942d3f38afc0eb3"
+  source_hash: "6b20c200f5718c221ee74e8c1bb30178acaf5bda3eda27749fbe7401d15f3e93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-midx"
+  content_hash: "87910b8fc30493d31697db7855077fcaa8ab1be2f398b5fca91bfa7f4cd8450e"
+  source_hash: "54ed6a4ba1078e900028370dd19f9dfd6fb77f4b3192e1f8b687a3adc548de6e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunMIDX"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bb0136434a9a592efb78f1ec5e4cd121526406593f9cb914e659d14020fff79d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-midx"
+  content_hash: "87910b8fc30493d31697db7855077fcaa8ab1be2f398b5fca91bfa7f4cd8450e"
+  source_hash: "54ed6a4ba1078e900028370dd19f9dfd6fb77f4b3192e1f8b687a3adc548de6e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-midx"
+  content_hash: "87910b8fc30493d31697db7855077fcaa8ab1be2f398b5fca91bfa7f4cd8450e"
+  source_hash: "54ed6a4ba1078e900028370dd19f9dfd6fb77f4b3192e1f8b687a3adc548de6e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-task"
+  content_hash: "555f2d065e679c9a16388316c87c8ac9e864d326d7a171144ab1f29d55352135"
+  source_hash: "1bd3cf94867283c6c64f89d7b02349cfbfe95a1bef26eca4bef244be91414063"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.LooseObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c087d23cf56746e2661bd2ac531efbf9bfae4e93015d9a35dca1a25774a815cc"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-loose-task"
+  content_hash: "555f2d065e679c9a16388316c87c8ac9e864d326d7a171144ab1f29d55352135"
+  source_hash: "1bd3cf94867283c6c64f89d7b02349cfbfe95a1bef26eca4bef244be91414063"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-task"
+  content_hash: "90d80bd24416b7942e12cb35fcbee46452cb9c0ed9b475c2ea93f3c457550f9a"
+  source_hash: "fbe2e046ed10878b49e408f5d8cf8ac785581bced36023981f02aa9ca66fe9f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ComputeIncrementalRepackBudget"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "606adc07c384993a87d126ac3453f8eef5aae2cd3f58af468aac8fb427124344"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-task"
+  content_hash: "90d80bd24416b7942e12cb35fcbee46452cb9c0ed9b475c2ea93f3c457550f9a"
+  source_hash: "fbe2e046ed10878b49e408f5d8cf8ac785581bced36023981f02aa9ca66fe9f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.IncrementalRepack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "93af970deb68ba4f76abee08739914c39f781a7edefe6e40c734092f68964e79"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-task"
+  content_hash: "90d80bd24416b7942e12cb35fcbee46452cb9c0ed9b475c2ea93f3c457550f9a"
+  source_hash: "fbe2e046ed10878b49e408f5d8cf8ac785581bced36023981f02aa9ca66fe9f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-incremental-task"
+  content_hash: "90d80bd24416b7942e12cb35fcbee46452cb9c0ed9b475c2ea93f3c457550f9a"
+  source_hash: "fbe2e046ed10878b49e408f5d8cf8ac785581bced36023981f02aa9ca66fe9f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestComputeIncrementalRepackBudgetProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9f474ad9a75c81c464b77219eb44086faa468a2b776766f37dc2923ab6c0b9d3"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-filter-task"
+  content_hash: "67f5958799fe66c6aa26b243d24790ec19f5344ec8aded8e4dbe2e29eeb0fd8f"
+  source_hash: "3691e313cf9e096204cd2e5096530c5cab1ede626b5af54127d5beb06eae4497"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-filter-task"
+  content_hash: "67f5958799fe66c6aa26b243d24790ec19f5344ec8aded8e4dbe2e29eeb0fd8f"
+  source_hash: "3691e313cf9e096204cd2e5096530c5cab1ede626b5af54127d5beb06eae4497"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-filtered"
+  content_hash: "190699f9153f443c6ab52c40e2360ed0e6e97e46af9a06be22f04d6db8268f5b"
+  source_hash: "b254030c7d56c0399d52830f2aa3b79a67057b21406b0a5930cae0cb7c113fe0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.EvictPromisor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "799cc81d4b35ff3d58c6cf90706909ace22fcf4bf3a37027cca20736e739b308"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-filtered"
+  content_hash: "190699f9153f443c6ab52c40e2360ed0e6e97e46af9a06be22f04d6db8268f5b"
+  source_hash: "b254030c7d56c0399d52830f2aa3b79a67057b21406b0a5930cae0cb7c113fe0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-filtered"
+  content_hash: "190699f9153f443c6ab52c40e2360ed0e6e97e46af9a06be22f04d6db8268f5b"
+  source_hash: "b254030c7d56c0399d52830f2aa3b79a67057b21406b0a5930cae0cb7c113fe0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-filtered"
+  content_hash: "190699f9153f443c6ab52c40e2360ed0e6e97e46af9a06be22f04d6db8268f5b"
+  source_hash: "b254030c7d56c0399d52830f2aa3b79a67057b21406b0a5930cae0cb7c113fe0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-dry-run"
+  content_hash: "66fe983e6e968beae9a58f67f1bac90b2d8bd15df795d15c59fd2302287b6787"
+  source_hash: "1765f921257e9666aa0950b3e75ebad527698b8c327ceba0704cd8651c628916"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.EvictPromisor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "799cc81d4b35ff3d58c6cf90706909ace22fcf4bf3a37027cca20736e739b308"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-dry-run"
+  content_hash: "66fe983e6e968beae9a58f67f1bac90b2d8bd15df795d15c59fd2302287b6787"
+  source_hash: "1765f921257e9666aa0950b3e75ebad527698b8c327ceba0704cd8651c628916"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-drop-dry-run"
+  content_hash: "66fe983e6e968beae9a58f67f1bac90b2d8bd15df795d15c59fd2302287b6787"
+  source_hash: "1765f921257e9666aa0950b3e75ebad527698b8c327ceba0704cd8651c628916"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prefetch"
+  content_hash: "853413cd38906815146a2767c5d4c89a07ea4003df239550fe124efc9a14ae7d"
+  source_hash: "71b86cfa388ccd8ee58760001a0310a05e1f938e2d1cfcbe94822a33319db189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Prefetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1f4a7f8fec95fc59e32b214ca4a75fdd013c80a068a971cc10acc87e8ecb1e8c"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prefetch"
+  content_hash: "853413cd38906815146a2767c5d4c89a07ea4003df239550fe124efc9a14ae7d"
+  source_hash: "71b86cfa388ccd8ee58760001a0310a05e1f938e2d1cfcbe94822a33319db189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expire-to"
+  content_hash: "9677c3fc2961f8d83e8ffffdac2cbbaef6f7500f9763b6275b7772bf97f122e3"
+  source_hash: "65c9c71059877f114bf09315cec3c05741e138e3c5a2c2f6f4766247ac353793"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "36339552ae4bbfe7fab020530add2ad2ebd45202f4b753ac9499124fb95ea710"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expire-to"
+  content_hash: "9677c3fc2961f8d83e8ffffdac2cbbaef6f7500f9763b6275b7772bf97f122e3"
+  source_hash: "65c9c71059877f114bf09315cec3c05741e138e3c5a2c2f6f4766247ac353793"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expire-to"
+  content_hash: "9677c3fc2961f8d83e8ffffdac2cbbaef6f7500f9763b6275b7772bf97f122e3"
+  source_hash: "65c9c71059877f114bf09315cec3c05741e138e3c5a2c2f6f4766247ac353793"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-refs"
+  content_hash: "16161bbe8dbb889a264432cd004e031c93658929c3199df4a272f02c7900f60b"
+  source_hash: "ae448dd2e6cc7279fa96115ab264af6b298b322f73d4b84e8af4f9106e9c3f6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PackRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d9091645112eb583afcc012f59e80e80d1c5a4147e2777fd58b862ae9b55c033"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-refs"
+  content_hash: "16161bbe8dbb889a264432cd004e031c93658929c3199df4a272f02c7900f60b"
+  source_hash: "ae448dd2e6cc7279fa96115ab264af6b298b322f73d4b84e8af4f9106e9c3f6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPackRefsFilesAndReftableAndServerInfo"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ead17b6cb3f962831f99cb9e86a8f6a89e24dca752998aca7971b440138ec0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-refs"
+  content_hash: "16161bbe8dbb889a264432cd004e031c93658929c3199df4a272f02c7900f60b"
+  source_hash: "ae448dd2e6cc7279fa96115ab264af6b298b322f73d4b84e8af4f9106e9c3f6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph"
+  content_hash: "36245317f4caf01b68866ea088a586a1fc37eeb1e1cdcd36e46163d842cec8aa"
+  source_hash: "94332bbaf5ca4348aeda9a2f59ce3debc78cdc126bd09d3aacbb9d44ee43da09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunCommitGraph"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f70f89fa8f0c08c0e30303a1ee71778d15fef99f318ca77dba4dba0e5adef721"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph"
+  content_hash: "36245317f4caf01b68866ea088a586a1fc37eeb1e1cdcd36e46163d842cec8aa"
+  source_hash: "94332bbaf5ca4348aeda9a2f59ce3debc78cdc126bd09d3aacbb9d44ee43da09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.WriteCommitGraphHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "815ab47438c98fa9564f92c37bde2ca653417459eee69602f1a563a4b63ecb54"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph"
+  content_hash: "36245317f4caf01b68866ea088a586a1fc37eeb1e1cdcd36e46163d842cec8aa"
+  source_hash: "94332bbaf5ca4348aeda9a2f59ce3debc78cdc126bd09d3aacbb9d44ee43da09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-graph"
+  content_hash: "36245317f4caf01b68866ea088a586a1fc37eeb1e1cdcd36e46163d842cec8aa"
+  source_hash: "94332bbaf5ca4348aeda9a2f59ce3debc78cdc126bd09d3aacbb9d44ee43da09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-bitmaps"
+  content_hash: "dfa914be54c0d3af639a68a498a609c77f116effd248fea790a42b47317770e9"
+  source_hash: "32f0208b8df9e396df4a461ec2f5bdfea8d6b453fd824b0cb0dff24228fdd289"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.WriteBitmaps"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9fac2b4d58d50789e845c827d0514bcceaed9a1fcd2a8c92575d73fdf9d97257"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-bitmaps"
+  content_hash: "dfa914be54c0d3af639a68a498a609c77f116effd248fea790a42b47317770e9"
+  source_hash: "32f0208b8df9e396df4a461ec2f5bdfea8d6b453fd824b0cb0dff24228fdd289"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.WriteMIDXBitmapHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "37a5c27dcd456a9fbebe1a6d4ca6a8a903ff12978dd96ce909ab11eb632fe7cf"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-bitmaps"
+  content_hash: "dfa914be54c0d3af639a68a498a609c77f116effd248fea790a42b47317770e9"
+  source_hash: "32f0208b8df9e396df4a461ec2f5bdfea8d6b453fd824b0cb0dff24228fdd289"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.WritePackBitmapHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0d38e28c11afdca8097e6f049f8a5b7be988f7dc77e7996210789a269d893c10"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-bitmaps"
+  content_hash: "dfa914be54c0d3af639a68a498a609c77f116effd248fea790a42b47317770e9"
+  source_hash: "32f0208b8df9e396df4a461ec2f5bdfea8d6b453fd824b0cb0dff24228fdd289"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-bitmaps"
+  content_hash: "dfa914be54c0d3af639a68a498a609c77f116effd248fea790a42b47317770e9"
+  source_hash: "32f0208b8df9e396df4a461ec2f5bdfea8d6b453fd824b0cb0dff24228fdd289"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history"
+  content_hash: "b458fcac24c966040f82d64c80bffae0f5926e230ecd6dbe6c4571c1bbb35bf5"
+  source_hash: "131a884bebcc8d6378ae2687f158cbd94c42bc0360a186f213375fa8d2dab4c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ExpireHistory"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7fcef53d9899d77c8bdda1b868eb1f9c5cf81fd184f19e6031803c528c520dd0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history"
+  content_hash: "b458fcac24c966040f82d64c80bffae0f5926e230ecd6dbe6c4571c1bbb35bf5"
+  source_hash: "131a884bebcc8d6378ae2687f158cbd94c42bc0360a186f213375fa8d2dab4c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-policy"
+  content_hash: "8ffd23a02bb3f02416e72023bfab11a30095e30001849f3ed9e7d8c76fc104af"
+  source_hash: "0713cd834c539da1c6eb4c037882fe1046f0e2a617af7e6b18ab1845d8fb0e72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.HistoryPolicy"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d143c94267a3079538d9d8c51356559261d1bf31662503c729932963e67df916"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-policy"
+  content_hash: "8ffd23a02bb3f02416e72023bfab11a30095e30001849f3ed9e7d8c76fc104af"
+  source_hash: "0713cd834c539da1c6eb4c037882fe1046f0e2a617af7e6b18ab1845d8fb0e72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.DefaultHistoryPolicy"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "35586cc487c2baa75fa469e9794d1d3f06152d0ebd35dba61153a1ce07d828fc"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-policy"
+  content_hash: "8ffd23a02bb3f02416e72023bfab11a30095e30001849f3ed9e7d8c76fc104af"
+  source_hash: "0713cd834c539da1c6eb4c037882fe1046f0e2a617af7e6b18ab1845d8fb0e72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-policy"
+  content_hash: "8ffd23a02bb3f02416e72023bfab11a30095e30001849f3ed9e7d8c76fc104af"
+  source_hash: "0713cd834c539da1c6eb4c037882fe1046f0e2a617af7e6b18ab1845d8fb0e72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-predicate"
+  content_hash: "cfa06ede903c278d64e412426116e0b0f874c6a4f2b8918c4a55e321397f3ffb"
+  source_hash: "dc338034fcc913661e101f53e1b3b035000afec383d2c1dc6adb43006eda6a86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ExpireHistory"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7fcef53d9899d77c8bdda1b868eb1f9c5cf81fd184f19e6031803c528c520dd0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-predicate"
+  content_hash: "cfa06ede903c278d64e412426116e0b0f874c6a4f2b8918c4a55e321397f3ffb"
+  source_hash: "dc338034fcc913661e101f53e1b3b035000afec383d2c1dc6adb43006eda6a86"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-reachability"
+  content_hash: "26bd0725bd6a69b237e4bc8adecb8cd92824fe78863c192dbe84d0e5252461a8"
+  source_hash: "78ffd29049cebcc5ceba12623b688a642ebf1c5c846554116e1e2914058cd213"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ExpireHistory"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7fcef53d9899d77c8bdda1b868eb1f9c5cf81fd184f19e6031803c528c520dd0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-reachability"
+  content_hash: "26bd0725bd6a69b237e4bc8adecb8cd92824fe78863c192dbe84d0e5252461a8"
+  source_hash: "78ffd29049cebcc5ceba12623b688a642ebf1c5c846554116e1e2914058cd213"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-stale"
+  content_hash: "9f19100ff91d89d3181e6b17ba99cad84489142c59fe62569f64b7520c8dc6b6"
+  source_hash: "07f7b49655a6f3d4927d9d40cf7624e8b79cd1fa9d027abe8c2eb307bd67dc52"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ExpireHistory"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7fcef53d9899d77c8bdda1b868eb1f9c5cf81fd184f19e6031803c528c520dd0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-history-stale"
+  content_hash: "9f19100ff91d89d3181e6b17ba99cad84489142c59fe62569f64b7520c8dc6b6"
+  source_hash: "07f7b49655a6f3d4927d9d40cf7624e8b79cd1fa9d027abe8c2eb307bd67dc52"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prune-worktrees"
+  content_hash: "735aa9bfb921141069a5d6b8c27df60d7b9eb506a538bfe913678b6d02215ce0"
+  source_hash: "54cb24778d69bced626afead06c64a10f1646aa36e76e13e645ad61fd20a46f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PruneWorktrees"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7c4dc77344b2d1a65fb89723b5176905f86419f2bffc94d63b3a61d834bc9388"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prune-worktrees"
+  content_hash: "735aa9bfb921141069a5d6b8c27df60d7b9eb506a538bfe913678b6d02215ce0"
+  source_hash: "54cb24778d69bced626afead06c64a10f1646aa36e76e13e645ad61fd20a46f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-refresh"
+  content_hash: "491f5af8844ea7225deffd0ebd18e31c669b69b85b044aa2b45a6247dfd5b490"
+  source_hash: "635364b9e8730e4ab8bc3bb58bf8fc9c286b16b2075837ad802407d157ab8f17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RefreshIndex"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "69c2ae21ba30ff8298e028631c374bf93f4b5f154409eece6506efa473fedbb6"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-refresh"
+  content_hash: "491f5af8844ea7225deffd0ebd18e31c669b69b85b044aa2b45a6247dfd5b490"
+  source_hash: "635364b9e8730e4ab8bc3bb58bf8fc9c286b16b2075837ad802407d157ab8f17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-rerere"
+  content_hash: "92d6bb938fc67d71b96a9b35b46d1a8319ce85496a6d9e28f37a425619326df8"
+  source_hash: "74c7163bac205bd7701ca02e0eada98ba987c449c9621b693d1acdb47200d5e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.ExpireRerere"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fe7996092a0205f758239be52184af6390aad5d0eb3a33f95010482c190c33a9"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-rerere"
+  content_hash: "92d6bb938fc67d71b96a9b35b46d1a8319ce85496a6d9e28f37a425619326df8"
+  source_hash: "74c7163bac205bd7701ca02e0eada98ba987c449c9621b693d1acdb47200d5e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestExpireHistoryWorktreePruneRefreshRerereAndRegister"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2772d67bc84170376f6e4fd593d195f7c19e5e15dff62be783f6077bf3b07e89"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-explicit"
+  content_hash: "652969781cfb89c26a5bf0f116897fbfd2a956074f53f4551096e8f3a9abf74a"
+  source_hash: "a921bed629e2a66a1e88cebea7a3f888ad8af50e5ef64c9fa39860d588768359"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.UpdateServerInfo"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ad02e310cd9c450514a615e417d29e34a6e2cdd3e2f8a38c15dc9b056d3bd912"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-explicit"
+  content_hash: "652969781cfb89c26a5bf0f116897fbfd2a956074f53f4551096e8f3a9abf74a"
+  source_hash: "a921bed629e2a66a1e88cebea7a3f888ad8af50e5ef64c9fa39860d588768359"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPackRefsFilesAndReftableAndServerInfo"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ead17b6cb3f962831f99cb9e86a8f6a89e24dca752998aca7971b440138ec0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-compose"
+  content_hash: "2b467234ec9f9db53d5f9cd278819c886f47f01248a26b6fabf6e0cee07e1c3e"
+  source_hash: "58a7de92cfcbe7ace02a5085f89cf6ade11ae29037bbd8e4553a63608fd9281d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.UpdateServerInfo"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ad02e310cd9c450514a615e417d29e34a6e2cdd3e2f8a38c15dc9b056d3bd912"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-compose"
+  content_hash: "2b467234ec9f9db53d5f9cd278819c886f47f01248a26b6fabf6e0cee07e1c3e"
+  source_hash: "58a7de92cfcbe7ace02a5085f89cf6ade11ae29037bbd8e4553a63608fd9281d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPackRefsFilesAndReftableAndServerInfo"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ead17b6cb3f962831f99cb9e86a8f6a89e24dca752998aca7971b440138ec0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-compose"
+  content_hash: "2b467234ec9f9db53d5f9cd278819c886f47f01248a26b6fabf6e0cee07e1c3e"
+  source_hash: "58a7de92cfcbe7ace02a5085f89cf6ade11ae29037bbd8e4553a63608fd9281d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-authority"
+  content_hash: "b8a83e0b495a2d81b88c6c6f0510d1bb5c28da6a626dc47cc05c7bd429f9226f"
+  source_hash: "ac0dd3a22a9fe12e277fe7683f45ef2603743c1fc72cbb0bd8993156136909d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.UpdateServerInfo"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ad02e310cd9c450514a615e417d29e34a6e2cdd3e2f8a38c15dc9b056d3bd912"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-static-authority"
+  content_hash: "b8a83e0b495a2d81b88c6c6f0510d1bb5c28da6a626dc47cc05c7bd429f9226f"
+  source_hash: "ac0dd3a22a9fe12e277fe7683f45ef2603743c1fc72cbb0bd8993156136909d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPackRefsFilesAndReftableAndServerInfo"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ead17b6cb3f962831f99cb9e86a8f6a89e24dca752998aca7971b440138ec0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-config"
+  content_hash: "55d147659392396133030316e9cd62a613ca139554fb31d834e8268995ad4c4c"
+  source_hash: "4635aa740f569e7c79c58053975c8884b299afadf2e72e0facdca1bab1ddf9bb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-config"
+  content_hash: "55d147659392396133030316e9cd62a613ca139554fb31d834e8268995ad4c4c"
+  source_hash: "4635aa740f569e7c79c58053975c8884b299afadf2e72e0facdca1bab1ddf9bb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.MaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "65b69b87410572845ddc4c6cce2d99636b8e6786df2dcdafc6b01193fe7505d0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-config"
+  content_hash: "55d147659392396133030316e9cd62a613ca139554fb31d834e8268995ad4c4c"
+  source_hash: "4635aa740f569e7c79c58053975c8884b299afadf2e72e0facdca1bab1ddf9bb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-config"
+  content_hash: "fe1e893a23f8779d0a3a0be5ff4726f90d69112d2dd2a0c101ce458970dbbbb3"
+  source_hash: "d213ef7e1d0b20e8cd4577d4e8716a57d4dcac9d097cf998bd0d8eb3d4d67778"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-pack-config"
+  content_hash: "fe1e893a23f8779d0a3a0be5ff4726f90d69112d2dd2a0c101ce458970dbbbb3"
+  source_hash: "d213ef7e1d0b20e8cd4577d4e8716a57d4dcac9d097cf998bd0d8eb3d4d67778"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-recent-hook"
+  content_hash: "1cc6395f0f60a8ed49094aa1bd921e988ed6a2e4d9349b250c9d15dd6a0ab57f"
+  source_hash: "9180e5162897813f1acfcf6d8cd4fc7e6cebd958a1a7f7986d7d30d8441acf74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.NewRecentObjectsHook"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cc8b28b3ea31a41fdc30564f48d50952d261aa38a3b2757c89972aed3fca50d9"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-recent-hook"
+  content_hash: "1cc6395f0f60a8ed49094aa1bd921e988ed6a2e4d9349b250c9d15dd6a0ab57f"
+  source_hash: "9180e5162897813f1acfcf6d8cd4fc7e6cebd958a1a7f7986d7d30d8441acf74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-recent-hook"
+  content_hash: "1cc6395f0f60a8ed49094aa1bd921e988ed6a2e4d9349b250c9d15dd6a0ab57f"
+  source_hash: "9180e5162897813f1acfcf6d8cd4fc7e6cebd958a1a7f7986d7d30d8441acf74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestPreAutoGCHookAndRecentObjectsHook"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de042deb17125bc431a531136c0812b9a1d92a44b110115623ee1bce5eba7b68"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-recent-hook"
+  content_hash: "1cc6395f0f60a8ed49094aa1bd921e988ed6a2e4d9349b250c9d15dd6a0ab57f"
+  source_hash: "9180e5162897813f1acfcf6d8cd4fc7e6cebd958a1a7f7986d7d30d8441acf74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prune-options"
+  content_hash: "f45f4e1ddb11d3a86c2734ef09ac7ed42c0798873aacfd873a6eac9289bc53fb"
+  source_hash: "60e8933a67a97b9fb2768b5ea69d4dda669d01f42948a4662d6496f42cba4122"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PruneOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1fbd6174826f49d73d391a5c6b1bffd932e828afb55dbb812b248e62a2aceae9"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prune-options"
+  content_hash: "f45f4e1ddb11d3a86c2734ef09ac7ed42c0798873aacfd873a6eac9289bc53fb"
+  source_hash: "60e8933a67a97b9fb2768b5ea69d4dda669d01f42948a4662d6496f42cba4122"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "36339552ae4bbfe7fab020530add2ad2ebd45202f4b753ac9499124fb95ea710"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-prune-options"
+  content_hash: "f45f4e1ddb11d3a86c2734ef09ac7ed42c0798873aacfd873a6eac9289bc53fb"
+  source_hash: "60e8933a67a97b9fb2768b5ea69d4dda669d01f42948a4662d6496f42cba4122"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expiry"
+  content_hash: "1f53de5704c47bccf9cbd25087b921bd12399f54e67b87e9b1a8859e9ca59fdb"
+  source_hash: "e6d3bf37755fbdf855b640277a3f622091db189bc004e02b1b2741aa9c4a5fe7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.ResolvePruneGrace"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6c7aa4828abf955e202c02f904cc34d404af815f1cc7c664ce66fd8c8571156c"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expiry"
+  content_hash: "1f53de5704c47bccf9cbd25087b921bd12399f54e67b87e9b1a8859e9ca59fdb"
+  source_hash: "e6d3bf37755fbdf855b640277a3f622091db189bc004e02b1b2741aa9c4a5fe7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expiry"
+  content_hash: "1f53de5704c47bccf9cbd25087b921bd12399f54e67b87e9b1a8859e9ca59fdb"
+  source_hash: "e6d3bf37755fbdf855b640277a3f622091db189bc004e02b1b2741aa9c4a5fe7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-expiry"
+  content_hash: "1f53de5704c47bccf9cbd25087b921bd12399f54e67b87e9b1a8859e9ca59fdb"
+  source_hash: "e6d3bf37755fbdf855b640277a3f622091db189bc004e02b1b2741aa9c4a5fe7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestResolvePruneGraceProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8a6d2ba54c209872cf584b17f3378e9400470811d575a6f002ca0d2450e32a20"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-config-execution"
+  content_hash: "2cc6362fdd6289b1ad4880cc0a9d61cb70505146d2617b0412cdc68814dc48ac"
+  source_hash: "f337f88990e9a3c605a8b37b22931ba641341d7f09f214f9001caed51a4fc6b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-config-execution"
+  content_hash: "2cc6362fdd6289b1ad4880cc0a9d61cb70505146d2617b0412cdc68814dc48ac"
+  source_hash: "f337f88990e9a3c605a8b37b22931ba641341d7f09f214f9001caed51a4fc6b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-options"
+  content_hash: "4ea64b02b8f87a5fd60ab8fc73e3e2d3b2364deb04ac64db922a7b82618d198c"
+  source_hash: "5b9807f502585b99f799022e70ae134a1562529223be303a8d11b62fd71269e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PlanOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "45e5230c30823a8577e561bedbf763d8bd782328e1a7dc574cac5648a3d722f1"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-options"
+  content_hash: "4ea64b02b8f87a5fd60ab8fc73e3e2d3b2364deb04ac64db922a7b82618d198c"
+  source_hash: "5b9807f502585b99f799022e70ae134a1562529223be303a8d11b62fd71269e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1c7b6535e5adf5cc3a37f739407ba8f46daba59828e252f525b43290fdce5572"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-options"
+  content_hash: "4ea64b02b8f87a5fd60ab8fc73e3e2d3b2364deb04ac64db922a7b82618d198c"
+  source_hash: "5b9807f502585b99f799022e70ae134a1562529223be303a8d11b62fd71269e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.CommitGraphTaskOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23463249931f3bd90b6ee7a94e592dc0c8e709e500dd5721a614d325d9388cb6"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-options"
+  content_hash: "4ea64b02b8f87a5fd60ab8fc73e3e2d3b2364deb04ac64db922a7b82618d198c"
+  source_hash: "5b9807f502585b99f799022e70ae134a1562529223be303a8d11b62fd71269e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-options"
+  content_hash: "4ea64b02b8f87a5fd60ab8fc73e3e2d3b2364deb04ac64db922a7b82618d198c"
+  source_hash: "5b9807f502585b99f799022e70ae134a1562529223be303a8d11b62fd71269e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-translation"
+  content_hash: "c216c3f1b1332309c5a40277c12b86eb603bb45874d7613a74a6767eba40b81b"
+  source_hash: "7c5b1b4ff9f63f6fff30760e1987208bcc376423f3f1216b059e88d9ef5dfeb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepackOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "89441f782f4491cd8ee369d9897d4a333992c9fe33699d25c983de30892302ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-translation"
+  content_hash: "c216c3f1b1332309c5a40277c12b86eb603bb45874d7613a74a6767eba40b81b"
+  source_hash: "7c5b1b4ff9f63f6fff30760e1987208bcc376423f3f1216b059e88d9ef5dfeb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-translation"
+  content_hash: "c216c3f1b1332309c5a40277c12b86eb603bb45874d7613a74a6767eba40b81b"
+  source_hash: "7c5b1b4ff9f63f6fff30760e1987208bcc376423f3f1216b059e88d9ef5dfeb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-translation"
+  content_hash: "c216c3f1b1332309c5a40277c12b86eb603bb45874d7613a74a6767eba40b81b"
+  source_hash: "7c5b1b4ff9f63f6fff30760e1987208bcc376423f3f1216b059e88d9ef5dfeb3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-retirement"
+  content_hash: "e8eea77539b801c0b06244b3c37cd0386c7988f4886de840f377f757b118d848"
+  source_hash: "5bfbfc1bb27d28233d9f68fc4dec25413754afb72e32649202b5c184988b8ae7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepackOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "89441f782f4491cd8ee369d9897d4a333992c9fe33699d25c983de30892302ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-retirement"
+  content_hash: "e8eea77539b801c0b06244b3c37cd0386c7988f4886de840f377f757b118d848"
+  source_hash: "5bfbfc1bb27d28233d9f68fc4dec25413754afb72e32649202b5c184988b8ae7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.DefaultRepackOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "61171eac4af9831bf3758d1861dd3ce9126200102190d26088b648f6c7d7e3f6"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-retirement"
+  content_hash: "e8eea77539b801c0b06244b3c37cd0386c7988f4886de840f377f757b118d848"
+  source_hash: "5bfbfc1bb27d28233d9f68fc4dec25413754afb72e32649202b5c184988b8ae7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-retirement"
+  content_hash: "e8eea77539b801c0b06244b3c37cd0386c7988f4886de840f377f757b118d848"
+  source_hash: "5bfbfc1bb27d28233d9f68fc4dec25413754afb72e32649202b5c184988b8ae7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-retirement"
+  content_hash: "e8eea77539b801c0b06244b3c37cd0386c7988f4886de840f377f757b118d848"
+  source_hash: "5bfbfc1bb27d28233d9f68fc4dec25413754afb72e32649202b5c184988b8ae7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-alternates"
+  content_hash: "4e594beb2fa2ec2dcf7afccbdf73fce80ca9ca3576c1c1b0d926ba3fc1971e49"
+  source_hash: "c06c1afd20ad6eb2260f0897ef8028b89472d359c918d4d916f79b6dee264f36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-alternates"
+  content_hash: "4e594beb2fa2ec2dcf7afccbdf73fce80ca9ca3576c1c1b0d926ba3fc1971e49"
+  source_hash: "c06c1afd20ad6eb2260f0897ef8028b89472d359c918d4d916f79b6dee264f36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.ImportAlternateObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b7e7cc05a63b96d15c69f6262c47a1e623a136dd19e425a0f5002bb7695a7c4a"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-alternates"
+  content_hash: "4e594beb2fa2ec2dcf7afccbdf73fce80ca9ca3576c1c1b0d926ba3fc1971e49"
+  source_hash: "c06c1afd20ad6eb2260f0897ef8028b89472d359c918d4d916f79b6dee264f36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-keep-choice"
+  content_hash: "3270ee04aa129283349c75e4be32d6ed6ce1e5207c70f6df99450e5a0a039436"
+  source_hash: "9feb9112cf835a5413101e4271ecc6fdc15fbc1630cd781a6dec0d6ce851dc89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.KeepPackMode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "69e0a0b6c65bcb58ff9fab2299bea96c1d0f47d21a8c2891f71c8b2cb6103f38"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-keep-choice"
+  content_hash: "3270ee04aa129283349c75e4be32d6ed6ce1e5207c70f6df99450e5a0a039436"
+  source_hash: "9feb9112cf835a5413101e4271ecc6fdc15fbc1630cd781a6dec0d6ce851dc89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-keep-choice"
+  content_hash: "3270ee04aa129283349c75e4be32d6ed6ce1e5207c70f6df99450e5a0a039436"
+  source_hash: "9feb9112cf835a5413101e4271ecc6fdc15fbc1630cd781a6dec0d6ce851dc89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-keep-choice"
+  content_hash: "3270ee04aa129283349c75e4be32d6ed6ce1e5207c70f6df99450e5a0a039436"
+  source_hash: "9feb9112cf835a5413101e4271ecc6fdc15fbc1630cd781a6dec0d6ce851dc89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-keep-choice"
+  content_hash: "3270ee04aa129283349c75e4be32d6ed6ce1e5207c70f6df99450e5a0a039436"
+  source_hash: "9feb9112cf835a5413101e4271ecc6fdc15fbc1630cd781a6dec0d6ce851dc89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanGCThresholdExactBoundariesAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5884cf6eb0766e3a416e34bcae7d43126cc1b29b7aa5e4a0fce7dea0d8bf1812"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-excluded-options"
+  content_hash: "f6a87e382a8286af8994352648a59693c9ad5fe45db15d3152b0167c3f8bb67b"
+  source_hash: "da6972bf533317d17fdaf2348000d6f2a12195933714230d7a597fcdff7d84d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepackOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "89441f782f4491cd8ee369d9897d4a333992c9fe33699d25c983de30892302ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-excluded-options"
+  content_hash: "f6a87e382a8286af8994352648a59693c9ad5fe45db15d3152b0167c3f8bb67b"
+  source_hash: "da6972bf533317d17fdaf2348000d6f2a12195933714230d7a597fcdff7d84d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-excluded-options"
+  content_hash: "f6a87e382a8286af8994352648a59693c9ad5fe45db15d3152b0167c3f8bb67b"
+  source_hash: "da6972bf533317d17fdaf2348000d6f2a12195933714230d7a597fcdff7d84d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-excluded-options"
+  content_hash: "f6a87e382a8286af8994352648a59693c9ad5fe45db15d3152b0167c3f8bb67b"
+  source_hash: "da6972bf533317d17fdaf2348000d6f2a12195933714230d7a597fcdff7d84d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-search"
+  content_hash: "17ccc7f44608bc168bfd8e53a55ebeeb42c0a4f1319860dd8261c96903328bd6"
+  source_hash: "e625869a1eb5e71e805d55e67eb7298c324bedcbd7313be084c8f4b82cfc147b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PackWriterSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a64bc6e7af26cbf80c6b53663897fbb355393cdd1bcf88271896c0163b96cd9b"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-search"
+  content_hash: "17ccc7f44608bc168bfd8e53a55ebeeb42c0a4f1319860dd8261c96903328bd6"
+  source_hash: "e625869a1eb5e71e805d55e67eb7298c324bedcbd7313be084c8f4b82cfc147b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-search"
+  content_hash: "17ccc7f44608bc168bfd8e53a55ebeeb42c0a4f1319860dd8261c96903328bd6"
+  source_hash: "e625869a1eb5e71e805d55e67eb7298c324bedcbd7313be084c8f4b82cfc147b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-search"
+  content_hash: "17ccc7f44608bc168bfd8e53a55ebeeb42c0a4f1319860dd8261c96903328bd6"
+  source_hash: "e625869a1eb5e71e805d55e67eb7298c324bedcbd7313be084c8f4b82cfc147b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-search"
+  content_hash: "17ccc7f44608bc168bfd8e53a55ebeeb42c0a4f1319860dd8261c96903328bd6"
+  source_hash: "e625869a1eb5e71e805d55e67eb7298c324bedcbd7313be084c8f4b82cfc147b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-path-walk-filter"
+  content_hash: "ad00ef5494647c3befbbaa676c72baff940d92dce676d3a7d2c6c06a249128dd"
+  source_hash: "730d1ac56697a90443cd525ada7aefa4bce743cf1d2263bed1fcea921061a5ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-path-walk-filter"
+  content_hash: "ad00ef5494647c3befbbaa676c72baff940d92dce676d3a7d2c6c06a249128dd"
+  source_hash: "730d1ac56697a90443cd525ada7aefa4bce743cf1d2263bed1fcea921061a5ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-switches"
+  content_hash: "41b3e8c18f1ad054bc0f6494b2d6d2bbef157b8719babb4c825cd0548ede8b09"
+  source_hash: "07fc1721b1c6103b8e1ceb5a28f89868c61a8b2468b671beed0450ac2e56983a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RepackOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "89441f782f4491cd8ee369d9897d4a333992c9fe33699d25c983de30892302ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-switches"
+  content_hash: "41b3e8c18f1ad054bc0f6494b2d6d2bbef157b8719babb4c825cd0548ede8b09"
+  source_hash: "07fc1721b1c6103b8e1ceb5a28f89868c61a8b2468b671beed0450ac2e56983a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-switches"
+  content_hash: "41b3e8c18f1ad054bc0f6494b2d6d2bbef157b8719babb4c825cd0548ede8b09"
+  source_hash: "07fc1721b1c6103b8e1ceb5a28f89868c61a8b2468b671beed0450ac2e56983a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-switches"
+  content_hash: "41b3e8c18f1ad054bc0f6494b2d6d2bbef157b8719babb4c825cd0548ede8b09"
+  source_hash: "07fc1721b1c6103b8e1ceb5a28f89868c61a8b2468b671beed0450ac2e56983a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-unmapped-config"
+  content_hash: "9b32d47500278c4157245f78d7e53f0d9d77ac396c2bb738f093adba7c6bc855"
+  source_hash: "d4d811c5c15e37054f2ecec9f92b7ef520cd2253401f9becc60a0d8be4ef0644"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-unmapped-config"
+  content_hash: "9b32d47500278c4157245f78d7e53f0d9d77ac396c2bb738f093adba7c6bc855"
+  source_hash: "d4d811c5c15e37054f2ecec9f92b7ef520cd2253401f9becc60a0d8be4ef0644"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-admission"
+  content_hash: "2c1b1f358128248d53fda419cd2bbfb118641a820c19b17d2018407dba038771"
+  source_hash: "92aa630c6ae93542fd6bd0d736cf4449107da3d52e104bd9c4d95352fa623d2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-repack-admission"
+  content_hash: "2c1b1f358128248d53fda419cd2bbfb118641a820c19b17d2018407dba038771"
+  source_hash: "92aa630c6ae93542fd6bd0d736cf4449107da3d52e104bd9c4d95352fa623d2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-layer-options"
+  content_hash: "baebee4bd83cbcde1916e4c27763acf8ed65491627954f21723236c57aeb775f"
+  source_hash: "5a76f97f9267497c7a66fe6fed9f51be8a57183a673b54ece579ad0d65818d98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunMIDX"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bb0136434a9a592efb78f1ec5e4cd121526406593f9cb914e659d14020fff79d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-layer-options"
+  content_hash: "baebee4bd83cbcde1916e4c27763acf8ed65491627954f21723236c57aeb775f"
+  source_hash: "5a76f97f9267497c7a66fe6fed9f51be8a57183a673b54ece579ad0d65818d98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-layer-options"
+  content_hash: "baebee4bd83cbcde1916e4c27763acf8ed65491627954f21723236c57aeb775f"
+  source_hash: "5a76f97f9267497c7a66fe6fed9f51be8a57183a673b54ece579ad0d65818d98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateMaintenanceConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8220ee8074ae467e83dceea054dcd8afd844123015f329ee9f6a2c6f0b796ce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-layer-options"
+  content_hash: "baebee4bd83cbcde1916e4c27763acf8ed65491627954f21723236c57aeb775f"
+  source_hash: "5a76f97f9267497c7a66fe6fed9f51be8a57183a673b54ece579ad0d65818d98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-layer-options"
+  content_hash: "baebee4bd83cbcde1916e4c27763acf8ed65491627954f21723236c57aeb775f"
+  source_hash: "5a76f97f9267497c7a66fe6fed9f51be8a57183a673b54ece579ad0d65818d98"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateMaintenanceConfigFullCatalogPrecedenceAndOrigins"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ad77dcf61a63275828b44216a610fe9e347a7937684fad7b0d4d6e274c337477"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-big-pack-count"
+  content_hash: "455c8c8fac71f11ddded648b993ee6eed87dcc325250e0d03b21f7738d3afe4d"
+  source_hash: "3c4851ad82a02db6d16aa72c988292471d461dc5d63950e9cf1907cf48d7912d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-big-pack-count"
+  content_hash: "455c8c8fac71f11ddded648b993ee6eed87dcc325250e0d03b21f7738d3afe4d"
+  source_hash: "3c4851ad82a02db6d16aa72c988292471d461dc5d63950e9cf1907cf48d7912d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-big-pack-count"
+  content_hash: "455c8c8fac71f11ddded648b993ee6eed87dcc325250e0d03b21f7738d3afe4d"
+  source_hash: "3c4851ad82a02db6d16aa72c988292471d461dc5d63950e9cf1907cf48d7912d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-exclusion"
+  content_hash: "18a35b1644c5f2c0932ff45b33c1e73baeabc2f079d4ca75ec3bc264b5fc90df"
+  source_hash: "44d78e56c678de6b77bda2c337792dfe49cef674880a71d37fa8de92a9ab5c57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-exclusion"
+  content_hash: "18a35b1644c5f2c0932ff45b33c1e73baeabc2f079d4ca75ec3bc264b5fc90df"
+  source_hash: "44d78e56c678de6b77bda2c337792dfe49cef674880a71d37fa8de92a9ab5c57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-exclusion"
+  content_hash: "18a35b1644c5f2c0932ff45b33c1e73baeabc2f079d4ca75ec3bc264b5fc90df"
+  source_hash: "44d78e56c678de6b77bda2c337792dfe49cef674880a71d37fa8de92a9ab5c57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-exclusion"
+  content_hash: "18a35b1644c5f2c0932ff45b33c1e73baeabc2f079d4ca75ec3bc264b5fc90df"
+  source_hash: "44d78e56c678de6b77bda2c337792dfe49cef674880a71d37fa8de92a9ab5c57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-native-lock"
+  content_hash: "1f8d53b1407e51e4d27b895c06cc836ff72bee917c2cba4fbfd7ac4b424bdf0f"
+  source_hash: "44b718db1ee32adc6efc67d70ffd10d18f2c31b8aaf19bd3f2d01e974c538bcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-native-lock"
+  content_hash: "1f8d53b1407e51e4d27b895c06cc836ff72bee917c2cba4fbfd7ac4b424bdf0f"
+  source_hash: "44b718db1ee32adc6efc67d70ffd10d18f2c31b8aaf19bd3f2d01e974c538bcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-native-lock"
+  content_hash: "1f8d53b1407e51e4d27b895c06cc836ff72bee917c2cba4fbfd7ac4b424bdf0f"
+  source_hash: "44b718db1ee32adc6efc67d70ffd10d18f2c31b8aaf19bd3f2d01e974c538bcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-native-lock"
+  content_hash: "1f8d53b1407e51e4d27b895c06cc836ff72bee917c2cba4fbfd7ac4b424bdf0f"
+  source_hash: "44b718db1ee32adc6efc67d70ffd10d18f2c31b8aaf19bd3f2d01e974c538bcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-guarantee"
+  content_hash: "e1bd5755ffdd11ea7f43a83da8110a95073ef447e10cce60770e782bf36a62fa"
+  source_hash: "7c13942a49bd2c779f58e0170651416e2a4b0be2f6e4bd7ae4609a43e6d02928"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TaskRecord"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "90a28c40e9b62b8cddc53c6159c2c661752516296256fc566376c863084a0ce8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-guarantee"
+  content_hash: "e1bd5755ffdd11ea7f43a83da8110a95073ef447e10cce60770e782bf36a62fa"
+  source_hash: "7c13942a49bd2c779f58e0170651416e2a4b0be2f6e4bd7ae4609a43e6d02928"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-guarantee"
+  content_hash: "e1bd5755ffdd11ea7f43a83da8110a95073ef447e10cce60770e782bf36a62fa"
+  source_hash: "7c13942a49bd2c779f58e0170651416e2a4b0be2f6e4bd7ae4609a43e6d02928"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.GC"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed7c862af132bdc475f8437ffe375d512c3968438fac1a35dcbe7625ab3268d8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-guarantee"
+  content_hash: "e1bd5755ffdd11ea7f43a83da8110a95073ef447e10cce60770e782bf36a62fa"
+  source_hash: "7c13942a49bd2c779f58e0170651416e2a4b0be2f6e4bd7ae4609a43e6d02928"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestLooseIncrementalGeometricMIDXGraphAndGCTasks"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "12ca273813102e6a5360488af108345d05f48ee381b8ba65e44bc4c2ccb8db8d"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-task-guarantee"
+  content_hash: "e1bd5755ffdd11ea7f43a83da8110a95073ef447e10cce60770e782bf36a62fa"
+  source_hash: "7c13942a49bd2c779f58e0170651416e2a4b0be2f6e4bd7ae4609a43e6d02928"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-guarantee"
+  content_hash: "1ec8d2dfff26826e1f2ad520d64ce4fa9431a16b77fa492dbdf439d49f100c09"
+  source_hash: "9561f669efc52647db9aa870b075114d9f767f33343dc9a389efe7d1a8122592"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2e6bc0e2f5479363f260b03d51c506bcddc361164a200c8245b1df0fa82f22ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-guarantee"
+  content_hash: "1ec8d2dfff26826e1f2ad520d64ce4fa9431a16b77fa492dbdf439d49f100c09"
+  source_hash: "9561f669efc52647db9aa870b075114d9f767f33343dc9a389efe7d1a8122592"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-guarantee"
+  content_hash: "1ec8d2dfff26826e1f2ad520d64ce4fa9431a16b77fa492dbdf439d49f100c09"
+  source_hash: "9561f669efc52647db9aa870b075114d9f767f33343dc9a389efe7d1a8122592"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-success"
+  content_hash: "63ddee65990bd4077d06a912b437b2cd7a7b9b535662a1f7cad329b68b80c3a1"
+  source_hash: "c9767931b19f454e3253d5fbca573512071a4ef985efbc81bce8aeae132bc7d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TaskRecord"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "90a28c40e9b62b8cddc53c6159c2c661752516296256fc566376c863084a0ce8"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-success"
+  content_hash: "63ddee65990bd4077d06a912b437b2cd7a7b9b535662a1f7cad329b68b80c3a1"
+  source_hash: "c9767931b19f454e3253d5fbca573512071a4ef985efbc81bce8aeae132bc7d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.RunResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2e6bc0e2f5479363f260b03d51c506bcddc361164a200c8245b1df0fa82f22ab"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-success"
+  content_hash: "63ddee65990bd4077d06a912b437b2cd7a7b9b535662a1f7cad329b68b80c3a1"
+  source_hash: "c9767931b19f454e3253d5fbca573512071a4ef985efbc81bce8aeae132bc7d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-success"
+  content_hash: "63ddee65990bd4077d06a912b437b2cd7a7b9b535662a1f7cad329b68b80c3a1"
+  source_hash: "c9767931b19f454e3253d5fbca573512071a4ef985efbc81bce8aeae132bc7d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-success"
+  content_hash: "63ddee65990bd4077d06a912b437b2cd7a7b9b535662a1f7cad329b68b80c3a1"
+  source_hash: "c9767931b19f454e3253d5fbca573512071a4ef985efbc81bce8aeae132bc7d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-stop"
+  content_hash: "5cd647248e11c7f850efa8e069d27587d2bd0d6f0ecec65a1c61ed77cd1ead3f"
+  source_hash: "f2341f52eb014572d5519ca7bbcc69e5cb7d21e8b3432ab448f73137efc17545"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PartialRunError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "75b84382206706408a3a484e277e4a05c636e644b1c8f216c567a3244d6b7ee7"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-stop"
+  content_hash: "5cd647248e11c7f850efa8e069d27587d2bd0d6f0ecec65a1c61ed77cd1ead3f"
+  source_hash: "f2341f52eb014572d5519ca7bbcc69e5cb7d21e8b3432ab448f73137efc17545"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-stop"
+  content_hash: "5cd647248e11c7f850efa8e069d27587d2bd0d6f0ecec65a1c61ed77cd1ead3f"
+  source_hash: "f2341f52eb014572d5519ca7bbcc69e5cb7d21e8b3432ab448f73137efc17545"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-run-stop"
+  content_hash: "5cd647248e11c7f850efa8e069d27587d2bd0d6f0ecec65a1c61ed77cd1ead3f"
+  source_hash: "f2341f52eb014572d5519ca7bbcc69e5cb7d21e8b3432ab448f73137efc17545"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestErrorSentinelsAndTypedErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b94b77bb2994713926283b606c7cb4ae53aecd8bb014e75cd28dfbb4cc3cbbce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-outcomes"
+  content_hash: "26e7aa5faf2a29f7d12adff1c3562aba49e2eebbac0e949ea03729d3fdf9e842"
+  source_hash: "19cbc3c3bb138fcbc0f756fcffb0490dd9b942cd8e4e038ad314c96c22e1c60a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.InvalidOptionsError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e4a9e4fcbb2c220fb224d89a6a81a1293308280d7c47439d47b0ca357d9f40dd"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-outcomes"
+  content_hash: "26e7aa5faf2a29f7d12adff1c3562aba49e2eebbac0e949ea03729d3fdf9e842"
+  source_hash: "19cbc3c3bb138fcbc0f756fcffb0490dd9b942cd8e4e038ad314c96c22e1c60a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.PreconditionFailedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3b93fc746690f7be9944bb93d59929d3e5296fcab61aebbfd4535d03040c7305"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-outcomes"
+  content_hash: "26e7aa5faf2a29f7d12adff1c3562aba49e2eebbac0e949ea03729d3fdf9e842"
+  source_hash: "19cbc3c3bb138fcbc0f756fcffb0490dd9b942cd8e4e038ad314c96c22e1c60a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.HookRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3e5d70fc21ea99e092a94a3b31f9788fa613fa1193a9dddb7ca8c13cf891cb97"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-outcomes"
+  content_hash: "26e7aa5faf2a29f7d12adff1c3562aba49e2eebbac0e949ea03729d3fdf9e842"
+  source_hash: "19cbc3c3bb138fcbc0f756fcffb0490dd9b942cd8e4e038ad314c96c22e1c60a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestErrorSentinelsAndTypedErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b94b77bb2994713926283b606c7cb4ae53aecd8bb014e75cd28dfbb4cc3cbbce"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-outcomes"
+  content_hash: "26e7aa5faf2a29f7d12adff1c3562aba49e2eebbac0e949ea03729d3fdf9e842"
+  source_hash: "19cbc3c3bb138fcbc0f756fcffb0490dd9b942cd8e4e038ad314c96c22e1c60a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-precedence"
+  content_hash: "34d5ee91d08eaf769de9c0ef262a838052786536e2144d949e28d3ece4c7d215"
+  source_hash: "b6e805579c1a1f0a5054e7315720d28e26c0280b5b5ad6b26a7858c7e50f6d37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-precedence"
+  content_hash: "34d5ee91d08eaf769de9c0ef262a838052786536e2144d949e28d3ece4c7d215"
+  source_hash: "b6e805579c1a1f0a5054e7315720d28e26c0280b5b5ad6b26a7858c7e50f6d37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-precedence"
+  content_hash: "34d5ee91d08eaf769de9c0ef262a838052786536e2144d949e28d3ece4c7d215"
+  source_hash: "b6e805579c1a1f0a5054e7315720d28e26c0280b5b5ad6b26a7858c7e50f6d37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Repack"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ad405215fb957d28fb3952c4745310c536356c3a9d53bd56d5eb67183d6e212"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-precedence"
+  content_hash: "34d5ee91d08eaf769de9c0ef262a838052786536e2144d949e28d3ece4c7d215"
+  source_hash: "b6e805579c1a1f0a5054e7315720d28e26c0280b5b5ad6b26a7858c7e50f6d37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestScheduleStrategyAndExplicitPhaseSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04a791e1e47660f9f29bb9c883ba084b48d237e8d03dff940a77fe96a5ff801"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-precedence"
+  content_hash: "34d5ee91d08eaf769de9c0ef262a838052786536e2144d949e28d3ece4c7d215"
+  source_hash: "b6e805579c1a1f0a5054e7315720d28e26c0280b5b5ad6b26a7858c7e50f6d37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRepackAdmissionNoticesAndPathWalkFilters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "04315ea4639b4a4ca2525e39777be0ad48c35f4edf332e3676c1ea75c75fcc90"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-precedence"
+  content_hash: "34d5ee91d08eaf769de9c0ef262a838052786536e2144d949e28d3ece4c7d215"
+  source_hash: "b6e805579c1a1f0a5054e7315720d28e26c0280b5b5ad6b26a7858c7e50f6d37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-live-plan"
+  content_hash: "967c637b8f6d1222af303ea9e7094880af968d556b3aa6503b27445197d356ac"
+  source_hash: "906f0615290d18dd3f4ce783e1f20f87c83797a454f16dacff2b4620f5531bc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-live-plan"
+  content_hash: "967c637b8f6d1222af303ea9e7094880af968d556b3aa6503b27445197d356ac"
+  source_hash: "906f0615290d18dd3f4ce783e1f20f87c83797a454f16dacff2b4620f5531bc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-live-plan"
+  content_hash: "967c637b8f6d1222af303ea9e7094880af968d556b3aa6503b27445197d356ac"
+  source_hash: "906f0615290d18dd3f4ce783e1f20f87c83797a454f16dacff2b4620f5531bc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPerTaskThresholdSemanticsProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9cc3f0f794a1b91982cbf48a764be8ce690f9646e2b5be3863c855426084c0b7"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-live-run"
+  content_hash: "94f82961c580d36ea83c277749b94bf1fe462edd85ac1d165dec0827ef3ab1ed"
+  source_hash: "de59bd1bbd1369c65cd5ae236424ad52dbd2f33b86f3f735a3dbd28997e1abe4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-live-run"
+  content_hash: "94f82961c580d36ea83c277749b94bf1fe462edd85ac1d165dec0827ef3ab1ed"
+  source_hash: "de59bd1bbd1369c65cd5ae236424ad52dbd2f33b86f3f735a3dbd28997e1abe4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-live-run"
+  content_hash: "94f82961c580d36ea83c277749b94bf1fe462edd85ac1d165dec0827ef3ab1ed"
+  source_hash: "de59bd1bbd1369c65cd5ae236424ad52dbd2f33b86f3f735a3dbd28997e1abe4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestOracleMaintenanceGCAcceleratorsLostFoundAndRepairInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bd31d70003cf42422445d27bb058618cec772fa85ca2812165ba6b709a9fe499"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-finite"
+  content_hash: "1de0ac0b78d2179ddc5ecf061d6e243218d6af2783bbc605102eb63c3ad5018b"
+  source_hash: "2cfbb90dbb31f7a27c2f9ddb20c600ece612de9201086101adb4fa9b032f3ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Plan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d7a1adbad53afd858e29220fba6620ba652434aa94bec5430ca6dc20d7d481b0"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-finite"
+  content_hash: "1de0ac0b78d2179ddc5ecf061d6e243218d6af2783bbc605102eb63c3ad5018b"
+  source_hash: "2cfbb90dbb31f7a27c2f9ddb20c600ece612de9201086101adb4fa9b032f3ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3cc3f42836ffb3a9ecfdabf9cc0e21f7336f1196cb321bddbfc843220d179e63"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-finite"
+  content_hash: "1de0ac0b78d2179ddc5ecf061d6e243218d6af2783bbc605102eb63c3ad5018b"
+  source_hash: "2cfbb90dbb31f7a27c2f9ddb20c600ece612de9201086101adb4fa9b032f3ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestPlanNativeTasksHistoryPolicyAndPartialFailure"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ae90ff69f163886e219c38ebcd5d27eb082fd56caee5ba466d2d6fc3dc90278"
+}
+
+bindings {
+  requirement_id: "REQ-maintenance-finite"
+  content_hash: "1de0ac0b78d2179ddc5ecf061d6e243218d6af2783bbc605102eb63c3ad5018b"
+  source_hash: "2cfbb90dbb31f7a27c2f9ddb20c600ece612de9201086101adb4fa9b032f3ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/maintenance.TestRunAutoHooksGCReevaluationStoppingAndPostCommand"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de41f5c12b5ab1dbb23891d83adec5370d83e193467ab990e65614c849203dd2"
+}

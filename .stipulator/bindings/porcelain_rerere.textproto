@@ -1,0 +1,2012 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-rerere-inputs"
+  content_hash: "30e08cee01f5d71c1d3f7ad1d98ff65d62c15675caf527a0b2ce6a6a405673f3"
+  source_hash: "f2ddd70b07023cc76853906391f6061139447db85f53071b377bce31461535f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.NormalizeOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c05c83244289181c2283149f59070e9c3a003efd054e90ab8809e141a8f24cfe"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-inputs"
+  content_hash: "30e08cee01f5d71c1d3f7ad1d98ff65d62c15675caf527a0b2ce6a6a405673f3"
+  source_hash: "f2ddd70b07023cc76853906391f6061139447db85f53071b377bce31461535f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.ResolveOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b6283e47f09d8dad6e45b973b244575cd66a34ef125634be8a3e3c4c05d29259"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-inputs"
+  content_hash: "30e08cee01f5d71c1d3f7ad1d98ff65d62c15675caf527a0b2ce6a6a405673f3"
+  source_hash: "f2ddd70b07023cc76853906391f6061139447db85f53071b377bce31461535f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecorderOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23ced60677eeb8a97ab08efd6f12e0af70cc25b6ddec4989f212320620613701"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-inputs"
+  content_hash: "30e08cee01f5d71c1d3f7ad1d98ff65d62c15675caf527a0b2ce6a6a405673f3"
+  source_hash: "f2ddd70b07023cc76853906391f6061139447db85f53071b377bce31461535f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRerereReplaceBisectBlameDescribeArchiveStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "94a87db4081804929b2945b8913e3d4850243a2f84799299aa9e6ee61ed694f5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-inputs"
+  content_hash: "30e08cee01f5d71c1d3f7ad1d98ff65d62c15675caf527a0b2ce6a6a405673f3"
+  source_hash: "f2ddd70b07023cc76853906391f6061139447db85f53071b377bce31461535f0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-explicit"
+  content_hash: "7170dc59499a7aaa1bca58ba494c33987cea4c914c9d3b36eab316bda8be59b3"
+  source_hash: "753dcd27c923e1f9f9b7c476791883761dac7031195c81d6e93635b1a40d6a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.NewRecorder"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b981549040985884a756d22de79e5a8c31476f14a263afb0590e923d2b0c0413"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-explicit"
+  content_hash: "7170dc59499a7aaa1bca58ba494c33987cea4c914c9d3b36eab316bda8be59b3"
+  source_hash: "753dcd27c923e1f9f9b7c476791883761dac7031195c81d6e93635b1a40d6a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRerereReplaceBisectBlameDescribeArchiveStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "94a87db4081804929b2945b8913e3d4850243a2f84799299aa9e6ee61ed694f5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-explicit"
+  content_hash: "7170dc59499a7aaa1bca58ba494c33987cea4c914c9d3b36eab316bda8be59b3"
+  source_hash: "753dcd27c923e1f9f9b7c476791883761dac7031195c81d6e93635b1a40d6a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-enable"
+  content_hash: "ebd0f42461806b8ff35ef1613c09339420f80518ec3a840d7f3a2ef12fa02ffe"
+  source_hash: "90a24e65da4feba3ded8571905a7c273c705877a4f607a4c9702034541b62f2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateRerereConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c757fd75f9e8d8f447cc0d1e9b49c0587a94d6196eb0146688cbf53fd967c29f"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-enable"
+  content_hash: "ebd0f42461806b8ff35ef1613c09339420f80518ec3a840d7f3a2ef12fa02ffe"
+  source_hash: "90a24e65da4feba3ded8571905a7c273c705877a4f607a4c9702034541b62f2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateRerereConfigAndCutoffs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e170ef5b924360dfde2074ff4c631ace755420e5d24edca7c4304bda108ffb98"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-enable"
+  content_hash: "ebd0f42461806b8ff35ef1613c09339420f80518ec3a840d7f3a2ef12fa02ffe"
+  source_hash: "90a24e65da4feba3ded8571905a7c273c705877a4f607a4c9702034541b62f2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-disabled"
+  content_hash: "8823b45d2d9481e0c706d9e4b52967c7a67717f1a36673404107bec38e0289ac"
+  source_hash: "3f8d9f2912920d5b98479fd0ad794026e9b24c018415bb82033a57e7f27b3015"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-disabled"
+  content_hash: "8823b45d2d9481e0c706d9e4b52967c7a67717f1a36673404107bec38e0289ac"
+  source_hash: "3f8d9f2912920d5b98479fd0ad794026e9b24c018415bb82033a57e7f27b3015"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-disabled"
+  content_hash: "8823b45d2d9481e0c706d9e4b52967c7a67717f1a36673404107bec38e0289ac"
+  source_hash: "3f8d9f2912920d5b98479fd0ad794026e9b24c018415bb82033a57e7f27b3015"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-disabled"
+  content_hash: "8823b45d2d9481e0c706d9e4b52967c7a67717f1a36673404107bec38e0289ac"
+  source_hash: "3f8d9f2912920d5b98479fd0ad794026e9b24c018415bb82033a57e7f27b3015"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-config"
+  content_hash: "7404a3a0c4fcaf966bcdae146da6b6a7a87a85d00bc0245217f19a16f207945a"
+  source_hash: "83fb3e823b418c6941dee36bbbcc1876fbdff0df1ee0a651cc022526c47f22be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateRerereConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c757fd75f9e8d8f447cc0d1e9b49c0587a94d6196eb0146688cbf53fd967c29f"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-config"
+  content_hash: "7404a3a0c4fcaf966bcdae146da6b6a7a87a85d00bc0245217f19a16f207945a"
+  source_hash: "83fb3e823b418c6941dee36bbbcc1876fbdff0df1ee0a651cc022526c47f22be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateRerereCutoffs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "33b5479f31502cae94d5d89036a5fd99556613a519d13a3d0ff81c9233936e13"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-config"
+  content_hash: "7404a3a0c4fcaf966bcdae146da6b6a7a87a85d00bc0245217f19a16f207945a"
+  source_hash: "83fb3e823b418c6941dee36bbbcc1876fbdff0df1ee0a651cc022526c47f22be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateRerereConfigAndCutoffs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e170ef5b924360dfde2074ff4c631ace755420e5d24edca7c4304bda108ffb98"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-config"
+  content_hash: "7404a3a0c4fcaf966bcdae146da6b6a7a87a85d00bc0245217f19a16f207945a"
+  source_hash: "83fb3e823b418c6941dee36bbbcc1876fbdff0df1ee0a651cc022526c47f22be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-marker"
+  content_hash: "fe63994b94f660e47aa9c64726e17b30576b583fb8d2b4172468b962bfaa65a1"
+  source_hash: "3e2ecfdfe64a93ed70614d65163040c7ec2c09dab35c8266d837db426acd870d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecognizeMarkerLine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b3f79bdb78233e614a8624a2ffbe6d7af9ce7cf8765cfd2d95e312e327185b1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-marker"
+  content_hash: "fe63994b94f660e47aa9c64726e17b30576b583fb8d2b4172468b962bfaa65a1"
+  source_hash: "3e2ecfdfe64a93ed70614d65163040c7ec2c09dab35c8266d837db426acd870d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-marker"
+  content_hash: "fe63994b94f660e47aa9c64726e17b30576b583fb8d2b4172468b962bfaa65a1"
+  source_hash: "3e2ecfdfe64a93ed70614d65163040c7ec2c09dab35c8266d837db426acd870d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeSymmetryAndInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e948f181592774802d13b3f97fe8138ab91eadc40568b86a1fc534ffe591ea3"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-structure"
+  content_hash: "f13c56d742dba2889600f4e1dc98e459a55fa518899d5af08934446668c62548"
+  source_hash: "2f3fd44dcc4388342d910bd0207f178f3469ac42550d7ef474f81343a0e330da"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-structure"
+  content_hash: "f13c56d742dba2889600f4e1dc98e459a55fa518899d5af08934446668c62548"
+  source_hash: "2f3fd44dcc4388342d910bd0207f178f3469ac42550d7ef474f81343a0e330da"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-nested"
+  content_hash: "1ad74bc19614e226d69cfde6363945abc0111cabe2f5724e02948ce5df322329"
+  source_hash: "b74fc2720512c22570b44c9a1d70a2a01bd422a8cd30461ddcab28df4b45c9ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-nested"
+  content_hash: "1ad74bc19614e226d69cfde6363945abc0111cabe2f5724e02948ce5df322329"
+  source_hash: "b74fc2720512c22570b44c9a1d70a2a01bd422a8cd30461ddcab28df4b45c9ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-nested"
+  content_hash: "1ad74bc19614e226d69cfde6363945abc0111cabe2f5724e02948ce5df322329"
+  source_hash: "b74fc2720512c22570b44c9a1d70a2a01bd422a8cd30461ddcab28df4b45c9ed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-side-order"
+  content_hash: "55357fcc4e3e198c078305c026d3bffdd159b07eb650e16aa555d080c6f72400"
+  source_hash: "d67957390eb41b0262886812bbe7680bab62ca3dfc951397e7ffeec214eb7c0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-side-order"
+  content_hash: "55357fcc4e3e198c078305c026d3bffdd159b07eb650e16aa555d080c6f72400"
+  source_hash: "d67957390eb41b0262886812bbe7680bab62ca3dfc951397e7ffeec214eb7c0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-side-order"
+  content_hash: "55357fcc4e3e198c078305c026d3bffdd159b07eb650e16aa555d080c6f72400"
+  source_hash: "d67957390eb41b0262886812bbe7680bab62ca3dfc951397e7ffeec214eb7c0f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeSymmetryAndInvariantsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e948f181592774802d13b3f97fe8138ab91eadc40568b86a1fc534ffe591ea3"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-preimage"
+  content_hash: "56a5804b2f47e180410f6b92f15082e0adf628e19844e12ff22622816b184535"
+  source_hash: "2efde03e7370b5d6862df6204d8d030bbe4d278e4494d48ac9746000f4e66067"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-preimage"
+  content_hash: "56a5804b2f47e180410f6b92f15082e0adf628e19844e12ff22622816b184535"
+  source_hash: "2efde03e7370b5d6862df6204d8d030bbe4d278e4494d48ac9746000f4e66067"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-preimage"
+  content_hash: "56a5804b2f47e180410f6b92f15082e0adf628e19844e12ff22622816b184535"
+  source_hash: "2efde03e7370b5d6862df6204d8d030bbe4d278e4494d48ac9746000f4e66067"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hash"
+  content_hash: "97e9074fd7cd55704aafd5bfe01c85dc26d3a96d085d8758504a02ddd5331fa6"
+  source_hash: "5a6b87f4856b380d71176e911bd03a3fdc8d9cde5a30a500f76a67bb3166590c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hash"
+  content_hash: "97e9074fd7cd55704aafd5bfe01c85dc26d3a96d085d8758504a02ddd5331fa6"
+  source_hash: "5a6b87f4856b380d71176e911bd03a3fdc8d9cde5a30a500f76a67bb3166590c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hash"
+  content_hash: "97e9074fd7cd55704aafd5bfe01c85dc26d3a96d085d8758504a02ddd5331fa6"
+  source_hash: "5a6b87f4856b380d71176e911bd03a3fdc8d9cde5a30a500f76a67bb3166590c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-conflict"
+  content_hash: "6bfe55091da54cc035b4b9014e6eb1e4c8ea86b6dea8ccd879e72134f780ae93"
+  source_hash: "a56d3c6c544aa21e4da3ea47f309b7a90bae6d4c20bcc8b9dc52322094edde5d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-conflict"
+  content_hash: "6bfe55091da54cc035b4b9014e6eb1e4c8ea86b6dea8ccd879e72134f780ae93"
+  source_hash: "a56d3c6c544aa21e4da3ea47f309b7a90bae6d4c20bcc8b9dc52322094edde5d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-context-nul"
+  content_hash: "a96485a57b92bf33bba1e76900fc6b55ff2cc38909d9bce1f1d85c48a2ee5b2e"
+  source_hash: "b5248b3d9dbc5d6f892285e7b0560376eb496ce2be1ad3a273c36a273db62395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-context-nul"
+  content_hash: "a96485a57b92bf33bba1e76900fc6b55ff2cc38909d9bce1f1d85c48a2ee5b2e"
+  source_hash: "b5248b3d9dbc5d6f892285e7b0560376eb496ce2be1ad3a273c36a273db62395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-context-nul"
+  content_hash: "a96485a57b92bf33bba1e76900fc6b55ff2cc38909d9bce1f1d85c48a2ee5b2e"
+  source_hash: "b5248b3d9dbc5d6f892285e7b0560376eb496ce2be1ad3a273c36a273db62395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-seam"
+  content_hash: "506dfeef1ace68f8ced8c393d542c4740c412ab3ed8af5bb229b40f0f597cd21"
+  source_hash: "f6a4ae09352f1d5d000f24779e3106512a9adfc7a428595bb2e29bd97261d5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2fad2aaf974646f3e61b4b9ca1debd68d4a2d09bcf9c44ab8dbdaa9f5f63267d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-seam"
+  content_hash: "506dfeef1ace68f8ced8c393d542c4740c412ab3ed8af5bb229b40f0f597cd21"
+  source_hash: "f6a4ae09352f1d5d000f24779e3106512a9adfc7a428595bb2e29bd97261d5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.NewMemStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "499607d85bb4e287dfc18fa9febee6612fbafe794241fa37ee3099332d4a8be4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-seam"
+  content_hash: "506dfeef1ace68f8ced8c393d542c4740c412ab3ed8af5bb229b40f0f597cd21"
+  source_hash: "f6a4ae09352f1d5d000f24779e3106512a9adfc7a428595bb2e29bd97261d5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.NewTreeStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5915c849f665102b80d0753290977bc33ff54469cd0575e1629b2011807ebfd1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-seam"
+  content_hash: "506dfeef1ace68f8ced8c393d542c4740c412ab3ed8af5bb229b40f0f597cd21"
+  source_hash: "f6a4ae09352f1d5d000f24779e3106512a9adfc7a428595bb2e29bd97261d5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRerereReplaceBisectBlameDescribeArchiveStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "94a87db4081804929b2945b8913e3d4850243a2f84799299aa9e6ee61ed694f5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-seam"
+  content_hash: "506dfeef1ace68f8ced8c393d542c4740c412ab3ed8af5bb229b40f0f597cd21"
+  source_hash: "f6a4ae09352f1d5d000f24779e3106512a9adfc7a428595bb2e29bd97261d5dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestMemAndTreeStoreDifferentialRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "14ad3d22b05e4c6eede58052e1e963c661260f119f7c96cbb511bd35007f7b4d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-layout"
+  content_hash: "e463ec7a709f613a4cf10202c27b53615adf5476f40fad9362c42ef39f61eb69"
+  source_hash: "fc9217240f1f29c584d21eed7e954fa6f9464e11827e0b5a82e7e3a10edfe8fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.NewTreeStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5915c849f665102b80d0753290977bc33ff54469cd0575e1629b2011807ebfd1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-layout"
+  content_hash: "e463ec7a709f613a4cf10202c27b53615adf5476f40fad9362c42ef39f61eb69"
+  source_hash: "fc9217240f1f29c584d21eed7e954fa6f9464e11827e0b5a82e7e3a10edfe8fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-layout"
+  content_hash: "e463ec7a709f613a4cf10202c27b53615adf5476f40fad9362c42ef39f61eb69"
+  source_hash: "fc9217240f1f29c584d21eed7e954fa6f9464e11827e0b5a82e7e3a10edfe8fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-variant-state"
+  content_hash: "f717c675ffdbfa3529764eabf323dde2e35aabd49eda750630b5c91234511835"
+  source_hash: "5a8ebedc740095395a2ae083bed4cdc687a549de206365e3da113a67bc567405"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.ListVariants"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9da26d0aade8ba37c775b8f5918d00ffa97042a183cba720c959635b07b19553"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-variant-state"
+  content_hash: "f717c675ffdbfa3529764eabf323dde2e35aabd49eda750630b5c91234511835"
+  source_hash: "5a8ebedc740095395a2ae083bed4cdc687a549de206365e3da113a67bc567405"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-variant-select"
+  content_hash: "50fbfe3b5b85a5f88c57c28862f2dd6c3be949e2d3d083aa85579fead48b249f"
+  source_hash: "1d2536b5fdd9a2bf5a2695e86a5dda3637caa6d30e196706b9ec93dc7f9db934"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.ClaimPreimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "218e8380b93f0e0acc18d16d708c03450367b473358b96cd0eb0f96ecff13e29"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-variant-select"
+  content_hash: "50fbfe3b5b85a5f88c57c28862f2dd6c3be949e2d3d083aa85579fead48b249f"
+  source_hash: "1d2536b5fdd9a2bf5a2695e86a5dda3637caa6d30e196706b9ec93dc7f9db934"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-variant-select"
+  content_hash: "50fbfe3b5b85a5f88c57c28862f2dd6c3be949e2d3d083aa85579fead48b249f"
+  source_hash: "1d2536b5fdd9a2bf5a2695e86a5dda3637caa6d30e196706b9ec93dc7f9db934"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestMemAndTreeStoreDifferentialRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "14ad3d22b05e4c6eede58052e1e963c661260f119f7c96cbb511bd35007f7b4d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking"
+  content_hash: "4b1b7bea3fd94345ea22e23cfeb4c577047b7eb4b5b09cae47a4c8b885c0148a"
+  source_hash: "64846da4761812b9f19a1d21973bbcf6ed07a32a477cc915cafc2841af467a4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.EncodeTracking"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "474e2ddf50ac2a9d79793c0d57799eee16e1562841d8a3e03add9f8bd0690eeb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking"
+  content_hash: "4b1b7bea3fd94345ea22e23cfeb4c577047b7eb4b5b09cae47a4c8b885c0148a"
+  source_hash: "64846da4761812b9f19a1d21973bbcf6ed07a32a477cc915cafc2841af467a4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestTrackingEncodeDecodeRejectionAndStateProjection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75209953b336a07371031f4074e34861225619d900937d47ef5919004332aaf7"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking"
+  content_hash: "4b1b7bea3fd94345ea22e23cfeb4c577047b7eb4b5b09cae47a4c8b885c0148a"
+  source_hash: "64846da4761812b9f19a1d21973bbcf6ed07a32a477cc915cafc2841af467a4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestTrackingRoundTripRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ea178d9dc81757f20ff42658c4c90b7596e727708b7be4b84b3dbe942bb2f175"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking"
+  content_hash: "4b1b7bea3fd94345ea22e23cfeb4c577047b7eb4b5b09cae47a4c8b885c0148a"
+  source_hash: "64846da4761812b9f19a1d21973bbcf6ed07a32a477cc915cafc2841af467a4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking-read"
+  content_hash: "7d359b40ab306ae95c206b5f0528b46ca9abccaad337739cfd1c3f3f481f10e2"
+  source_hash: "c35661ea56ddb03508fa6205ead9db648fdba1cbd29d7f453b108cfc57f26103"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.DecodeTracking"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d725a4a20cf4c39e1fd08882709e724be0ae5809299b4ea3a128ca2525d59a1b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking-read"
+  content_hash: "7d359b40ab306ae95c206b5f0528b46ca9abccaad337739cfd1c3f3f481f10e2"
+  source_hash: "c35661ea56ddb03508fa6205ead9db648fdba1cbd29d7f453b108cfc57f26103"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.ReadStateTracking"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d74f989f4e4fe6d2ef2527d6fdb368d84002c6724187aae14648229c9a2a786"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking-read"
+  content_hash: "7d359b40ab306ae95c206b5f0528b46ca9abccaad337739cfd1c3f3f481f10e2"
+  source_hash: "c35661ea56ddb03508fa6205ead9db648fdba1cbd29d7f453b108cfc57f26103"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestTrackingEncodeDecodeRejectionAndStateProjection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75209953b336a07371031f4074e34861225619d900937d47ef5919004332aaf7"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking-read"
+  content_hash: "7d359b40ab306ae95c206b5f0528b46ca9abccaad337739cfd1c3f3f481f10e2"
+  source_hash: "c35661ea56ddb03508fa6205ead9db648fdba1cbd29d7f453b108cfc57f26103"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestTrackingRoundTripRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ea178d9dc81757f20ff42658c4c90b7596e727708b7be4b84b3dbe942bb2f175"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking-project"
+  content_hash: "a2cd5edd19ff815a86dc5218abc01fcb320b42d2ada0be46c5772340d875a9a3"
+  source_hash: "ae4c5a0c390f9823f8830352d0e06789fd4b1af4e31764592dd1dd83da30339f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.WriteStateTracking"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a166414896c923da5203d7f2778a4b6febefae9935c3e1589859423f624f8fdd"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-tracking-project"
+  content_hash: "a2cd5edd19ff815a86dc5218abc01fcb320b42d2ada0be46c5772340d875a9a3"
+  source_hash: "ae4c5a0c390f9823f8830352d0e06789fd4b1af4e31764592dd1dd83da30339f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestTrackingEncodeDecodeRejectionAndStateProjection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "75209953b336a07371031f4074e34861225619d900937d47ef5919004332aaf7"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stopped-tracking"
+  content_hash: "cf2cd1580ecab62d2ca040c39fb2d28532300966604c4866735e058b55f1ddae"
+  source_hash: "5daefd013f641a34281f3f20a1902a97cb01bc7d6a73400669898edc6dd2c923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stopped-tracking"
+  content_hash: "cf2cd1580ecab62d2ca040c39fb2d28532300966604c4866735e058b55f1ddae"
+  source_hash: "5daefd013f641a34281f3f20a1902a97cb01bc7d6a73400669898edc6dd2c923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.RunRerere"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31fa268e4a121d03bd7cbb3fd4017d33f59c58683e74f7175ea53cc615801c9b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stopped-tracking"
+  content_hash: "cf2cd1580ecab62d2ca040c39fb2d28532300966604c4866735e058b55f1ddae"
+  source_hash: "5daefd013f641a34281f3f20a1902a97cb01bc7d6a73400669898edc6dd2c923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-consistency"
+  content_hash: "09931af2cd5e1477f1cc40d900beb648cbb8eaac56d2cff48b50489c76913807"
+  source_hash: "ff09695c596de872c85a0bc38c0b38df140444e366572c4e836dec1f5e9d14cd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.ReadPreimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "324512dbd9766fd2eb5b132dec03af9a03e3833f0f45a7b5fc5606f1adcd05ba"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-consistency"
+  content_hash: "09931af2cd5e1477f1cc40d900beb648cbb8eaac56d2cff48b50489c76913807"
+  source_hash: "ff09695c596de872c85a0bc38c0b38df140444e366572c4e836dec1f5e9d14cd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.ReadPostimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef99410d7763278b59a820e1bcbf7ee54410a61dab9d418f698c0feabb00da91"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-consistency"
+  content_hash: "09931af2cd5e1477f1cc40d900beb648cbb8eaac56d2cff48b50489c76913807"
+  source_hash: "ff09695c596de872c85a0bc38c0b38df140444e366572c4e836dec1f5e9d14cd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-guarantee"
+  content_hash: "fb399a5d1b3ed98f7fc669c1948af083554dbe88e5a2f46fe54e4778eb05a9b3"
+  source_hash: "7c626d98b39c2e85acfc6d544a087b88f97dda3fb8145118b6e787f53b798ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.ClaimPreimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "218e8380b93f0e0acc18d16d708c03450367b473358b96cd0eb0f96ecff13e29"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-guarantee"
+  content_hash: "fb399a5d1b3ed98f7fc669c1948af083554dbe88e5a2f46fe54e4778eb05a9b3"
+  source_hash: "7c626d98b39c2e85acfc6d544a087b88f97dda3fb8145118b6e787f53b798ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.PublishPostimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "94c6f5a52ae6ab9a18fe694c05efa53b6d50fbc6e07909816d856d43829cb803"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-guarantee"
+  content_hash: "fb399a5d1b3ed98f7fc669c1948af083554dbe88e5a2f46fe54e4778eb05a9b3"
+  source_hash: "7c626d98b39c2e85acfc6d544a087b88f97dda3fb8145118b6e787f53b798ae6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-new-lock"
+  content_hash: "0d4a3d3479d28947da2f268f1cdfc78a58945e650d1051b470871896e7aa1633"
+  source_hash: "fb526470eca7157d154de27597525f592b85490ab755068114bd7f5024ebb8d5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.ClaimPreimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "218e8380b93f0e0acc18d16d708c03450367b473358b96cd0eb0f96ecff13e29"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-new-lock"
+  content_hash: "0d4a3d3479d28947da2f268f1cdfc78a58945e650d1051b470871896e7aa1633"
+  source_hash: "fb526470eca7157d154de27597525f592b85490ab755068114bd7f5024ebb8d5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-lock-order"
+  content_hash: "5ee112c2fb1579768a06af87b5cb10c05bb9c2e76c14f066a800605b46c943df"
+  source_hash: "af69dafb227569a5f977b80b743244fd9650e2f12e348f895df711ea8159eefd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-lock-order"
+  content_hash: "5ee112c2fb1579768a06af87b5cb10c05bb9c2e76c14f066a800605b46c943df"
+  source_hash: "af69dafb227569a5f977b80b743244fd9650e2f12e348f895df711ea8159eefd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.RunRerere"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31fa268e4a121d03bd7cbb3fd4017d33f59c58683e74f7175ea53cc615801c9b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-lock-order"
+  content_hash: "5ee112c2fb1579768a06af87b5cb10c05bb9c2e76c14f066a800605b46c943df"
+  source_hash: "af69dafb227569a5f977b80b743244fd9650e2f12e348f895df711ea8159eefd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-image-time"
+  content_hash: "44f607e949020bafd7dec27230fe6543d2fa45e02b19494a49c2f5f45e143daa"
+  source_hash: "ce0764918a8b2617546c93887bb40fd815659489b11f5dceb6983f0ec756369f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.TouchPostimage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dd03cdfb50e3f8bf2a01c172e75e0715648c0a978197c6929028418edaf9d286"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-image-time"
+  content_hash: "44f607e949020bafd7dec27230fe6543d2fa45e02b19494a49c2f5f45e143daa"
+  source_hash: "ce0764918a8b2617546c93887bb40fd815659489b11f5dceb6983f0ec756369f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-order"
+  content_hash: "57be19a409d76abc7e3ab2103a772675b7eafed95b49f0acaf6483129fbd8636"
+  source_hash: "4dc13b1517181ae04ab97a2a1f34252f1090723e1044ad08415ff94237c06d57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-order"
+  content_hash: "57be19a409d76abc7e3ab2103a772675b7eafed95b49f0acaf6483129fbd8636"
+  source_hash: "4dc13b1517181ae04ab97a2a1f34252f1090723e1044ad08415ff94237c06d57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-merge"
+  content_hash: "5d33163a902dae303daeae0994b605ee2125940a510959297e1ce434e8ef7ac6"
+  source_hash: "4f237956c9e874f98db60141af742953ffb74f22694d69f87a958f01f534633b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-merge"
+  content_hash: "5d33163a902dae303daeae0994b605ee2125940a510959297e1ce434e8ef7ac6"
+  source_hash: "4f237956c9e874f98db60141af742953ffb74f22694d69f87a958f01f534633b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-merge"
+  content_hash: "5d33163a902dae303daeae0994b605ee2125940a510959297e1ce434e8ef7ac6"
+  source_hash: "4f237956c9e874f98db60141af742953ffb74f22694d69f87a958f01f534633b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-installed-input"
+  content_hash: "139f49d10543e27997343f5d2d4c9e43430b34800e7e203029c42ee85bf78126"
+  source_hash: "69cc697d5238fee4d5b9d447e17e636e4fa91deb223f4e2715972aff9bce63fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-installed-input"
+  content_hash: "139f49d10543e27997343f5d2d4c9e43430b34800e7e203029c42ee85bf78126"
+  source_hash: "69cc697d5238fee4d5b9d447e17e636e4fa91deb223f4e2715972aff9bce63fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-installed-input"
+  content_hash: "139f49d10543e27997343f5d2d4c9e43430b34800e7e203029c42ee85bf78126"
+  source_hash: "69cc697d5238fee4d5b9d447e17e636e4fa91deb223f4e2715972aff9bce63fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveReplayPreservesSurroundingContextRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8980968de36104b71974a545687ee783a0d1d9dcc063d3e0f481fb8b2a6b7d52"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-result"
+  content_hash: "868d14c1de69bc16229c74ea83a20a5fe8659aa93535837b3c8653cec9ef17ea"
+  source_hash: "5f810c465173bcc567ef15215062b37abb51fe86a8ac3d6074c655268ab299b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-result"
+  content_hash: "868d14c1de69bc16229c74ea83a20a5fe8659aa93535837b3c8653cec9ef17ea"
+  source_hash: "5f810c465173bcc567ef15215062b37abb51fe86a8ac3d6074c655268ab299b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-only"
+  content_hash: "6edb0533bf70bbf13ef4e157f0c7fd4c57e37d559509ff7184909e3e68f251df"
+  source_hash: "25e13c8a2c3164c0acfc84dffcadcfa46a992679d240e743102671912b97fb54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-only"
+  content_hash: "6edb0533bf70bbf13ef4e157f0c7fd4c57e37d559509ff7184909e3e68f251df"
+  source_hash: "25e13c8a2c3164c0acfc84dffcadcfa46a992679d240e743102671912b97fb54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-only"
+  content_hash: "6edb0533bf70bbf13ef4e157f0c7fd4c57e37d559509ff7184909e3e68f251df"
+  source_hash: "25e13c8a2c3164c0acfc84dffcadcfa46a992679d240e743102671912b97fb54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Status"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "60ecbc34fb8c59f204446e2a1c4606e6830ec9d1284a89cd24dfbf82884aa768"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-only"
+  content_hash: "6edb0533bf70bbf13ef4e157f0c7fd4c57e37d559509ff7184909e3e68f251df"
+  source_hash: "25e13c8a2c3164c0acfc84dffcadcfa46a992679d240e743102671912b97fb54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Remaining"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "83c6f7c701acca59c9b144821bf31c1babd90abd6610065526351232e5eae0e9"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-only"
+  content_hash: "6edb0533bf70bbf13ef4e157f0c7fd4c57e37d559509ff7184909e3e68f251df"
+  source_hash: "25e13c8a2c3164c0acfc84dffcadcfa46a992679d240e743102671912b97fb54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Diff"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7da0e48ae8995486f18a9a94d88a933433aba071751e671de9c61972dedbb57a"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-read-only"
+  content_hash: "6edb0533bf70bbf13ef4e157f0c7fd4c57e37d559509ff7184909e3e68f251df"
+  source_hash: "25e13c8a2c3164c0acfc84dffcadcfa46a992679d240e743102671912b97fb54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-use"
+  content_hash: "80e45a3571ab0889dcf8d7dbecf6b05b60e52a5291a57ced9e72be8b44a4b8be"
+  source_hash: "5c4e055117a5235bf2e6701ef5dcb399c7ab3bb2bd307f042040c03bc423792a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-use"
+  content_hash: "80e45a3571ab0889dcf8d7dbecf6b05b60e52a5291a57ced9e72be8b44a4b8be"
+  source_hash: "5c4e055117a5235bf2e6701ef5dcb399c7ab3bb2bd307f042040c03bc423792a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-failure"
+  content_hash: "9f198a5e46facc9765bda480517ebf8898118dca9f40bbba8c43ba8914fdcbd2"
+  source_hash: "709118cf7f0aaeabaaebb42e844d2db3b3c00a7bf5ded45395ea95d7b3282932"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-replay-failure"
+  content_hash: "9f198a5e46facc9765bda480517ebf8898118dca9f40bbba8c43ba8914fdcbd2"
+  source_hash: "709118cf7f0aaeabaaebb42e844d2db3b3c00a7bf5ded45395ea95d7b3282932"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestResolveVariantOrderContextAdaptationReadOnlyAndFailures"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2c92fdad9f8c5349a50dd3577356c855ba4b128f217816d59c767360798c5d17"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-eligible"
+  content_hash: "6d86776bcaf02dd8525fffae45048683cf77152e25a76a3a6181f4aab266a0b9"
+  source_hash: "7e4fe84e78c459278b3d7979e691baa901f120f648f6b1e8b32d8f7a7c49cd6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-eligible"
+  content_hash: "6d86776bcaf02dd8525fffae45048683cf77152e25a76a3a6181f4aab266a0b9"
+  source_hash: "7e4fe84e78c459278b3d7979e691baa901f120f648f6b1e8b32d8f7a7c49cd6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-capture"
+  content_hash: "808ff9cb70b490b352638c21091dd83c3eaffe1a5029c191626b55868a3f6614"
+  source_hash: "f34ff6ab51872798f67b9fd06e37b7c5ceeb4edb66b0d329e30786901c205836"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-capture"
+  content_hash: "808ff9cb70b490b352638c21091dd83c3eaffe1a5029c191626b55868a3f6614"
+  source_hash: "f34ff6ab51872798f67b9fd06e37b7c5ceeb4edb66b0d329e30786901c205836"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-resolution"
+  content_hash: "b171fdb6fbe80afc12edfe239b17c2be503555a7f159f4268660af85d5f5d208"
+  source_hash: "9857f78b9767055d6bb2f88aba138f095254f72ec0b42b1daba57f12aa484570"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordResolved"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "92ed03334eefdffef30b1459aa2e71e556166dd0d52f873a8b74b704ebe80a24"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-resolution"
+  content_hash: "b171fdb6fbe80afc12edfe239b17c2be503555a7f159f4268660af85d5f5d208"
+  source_hash: "9857f78b9767055d6bb2f88aba138f095254f72ec0b42b1daba57f12aa484570"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-resolution"
+  content_hash: "b171fdb6fbe80afc12edfe239b17c2be503555a7f159f4268660af85d5f5d208"
+  source_hash: "9857f78b9767055d6bb2f88aba138f095254f72ec0b42b1daba57f12aa484570"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-idempotent"
+  content_hash: "2553bcfe37a1b2ddd6e2d5bd41801465c21595c5eed0cc1e9bf1d132bc1aeae3"
+  source_hash: "80ab790220e5388225a2d138b17985da4fc2f4b13ae71f04db7f0e4d6a932b3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-record-idempotent"
+  content_hash: "2553bcfe37a1b2ddd6e2d5bd41801465c21595c5eed0cc1e9bf1d132bc1aeae3"
+  source_hash: "80ab790220e5388225a2d138b17985da4fc2f4b13ae71f04db7f0e4d6a932b3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderIdempotenceRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a70a67f3567a28992508ada7d8f166369d4c7dfef29ad13174e9906340578ddc"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-scan-malformed"
+  content_hash: "7e9c43b8fbfeb52fa43f89ba8d03ddfaa99e55c55808be75c0b83b0b68b3ac7d"
+  source_hash: "9b4d2b5820f8924a328ccb0361dccebb1ea4691a8ccd766a2bd9d77f30b84634"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-scan-malformed"
+  content_hash: "7e9c43b8fbfeb52fa43f89ba8d03ddfaa99e55c55808be75c0b83b0b68b3ac7d"
+  source_hash: "9b4d2b5820f8924a328ccb0361dccebb1ea4691a8ccd766a2bd9d77f30b84634"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-recapture"
+  content_hash: "3bd9c80ea1400ebc95e1d4d1f5f7610e1bba512fe0abef5e1d39bf75b57afbfd"
+  source_hash: "1a18d0d181cf1707ea3c8b4e25f0f8dea49c667071bd705a1e13b338df8234f6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-recapture"
+  content_hash: "3bd9c80ea1400ebc95e1d4d1f5f7610e1bba512fe0abef5e1d39bf75b57afbfd"
+  source_hash: "1a18d0d181cf1707ea3c8b4e25f0f8dea49c667071bd705a1e13b338df8234f6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-install"
+  content_hash: "9ac0630299363c41c13b264f722d4eaea5a18fff9199348a67d237db9fd83a52"
+  source_hash: "b729e5083ad1ec6e4d5073ee49ffacb67465e4ea9dd49271964f3f034e0905ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-install"
+  content_hash: "9ac0630299363c41c13b264f722d4eaea5a18fff9199348a67d237db9fd83a52"
+  source_hash: "b729e5083ad1ec6e4d5073ee49ffacb67465e4ea9dd49271964f3f034e0905ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-autoupdate"
+  content_hash: "32cb70fef2e19201177f41a3a7a98c656be05957f2b6679caed99293f4d3aa09"
+  source_hash: "af66ecaa537d562b335e090b1b839d98cbc1172977472d6e8c123b98ae2c8cc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-autoupdate"
+  content_hash: "32cb70fef2e19201177f41a3a7a98c656be05957f2b6679caed99293f4d3aa09"
+  source_hash: "af66ecaa537d562b335e090b1b839d98cbc1172977472d6e8c123b98ae2c8cc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stash-hook"
+  content_hash: "0b7ae42248aa433cc24fece40b6d7944a927165135553558f810fcd0ae9ccf08"
+  source_hash: "0ca0de8efe1deb8a327e73859f90811f61923bd4f42b1dc53881415a3e3318a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stash-hook"
+  content_hash: "0b7ae42248aa433cc24fece40b6d7944a927165135553558f810fcd0ae9ccf08"
+  source_hash: "0ca0de8efe1deb8a327e73859f90811f61923bd4f42b1dc53881415a3e3318a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hooks"
+  content_hash: "15947fd062db04d0dc4e79e752e2830e440010dcf9c5a497cb26ada37671cc8b"
+  source_hash: "4627fc27ef820d6009ce18084d4a2dfcd9e19b150e50ab11f51660698260a2af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "648e1ea3ddf6e23295c6fcfd159aed6417c6523d5e43d5e44904d139b5bc1ce5"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hooks"
+  content_hash: "15947fd062db04d0dc4e79e752e2830e440010dcf9c5a497cb26ada37671cc8b"
+  source_hash: "4627fc27ef820d6009ce18084d4a2dfcd9e19b150e50ab11f51660698260a2af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.RecordResolved"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "92ed03334eefdffef30b1459aa2e71e556166dd0d52f873a8b74b704ebe80a24"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hooks"
+  content_hash: "15947fd062db04d0dc4e79e752e2830e440010dcf9c5a497cb26ada37671cc8b"
+  source_hash: "4627fc27ef820d6009ce18084d4a2dfcd9e19b150e50ab11f51660698260a2af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.ClearConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "798318fa9776a7702af2764a449b9081d838809be7762d7da030fe363b30ba94"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-hooks"
+  content_hash: "15947fd062db04d0dc4e79e752e2830e440010dcf9c5a497cb26ada37671cc8b"
+  source_hash: "4627fc27ef820d6009ce18084d4a2dfcd9e19b150e50ab11f51660698260a2af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-worktree"
+  content_hash: "10421baef8e09ace9d53c999a6c1e07627bcfc7f4566f4cb00a7eb5a9f03872f"
+  source_hash: "b286c66bcf25494a2251d59171b69cb5a1a828559f8797cd9aa5730d510535d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-worktree"
+  content_hash: "10421baef8e09ace9d53c999a6c1e07627bcfc7f4566f4cb00a7eb5a9f03872f"
+  source_hash: "b286c66bcf25494a2251d59171b69cb5a1a828559f8797cd9aa5730d510535d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Resolve"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cda6bcf86bb326d32ec7b0f4167da66bdf51a75c9d9d6557710e048e389c2d53"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-no-worktree"
+  content_hash: "10421baef8e09ace9d53c999a6c1e07627bcfc7f4566f4cb00a7eb5a9f03872f"
+  source_hash: "b286c66bcf25494a2251d59171b69cb5a1a828559f8797cd9aa5730d510535d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-worktree-guarantee"
+  content_hash: "ec5d5df3a1db4df94e992ab159a952be606b1d605fe91e9fc532f406a0e35fdb"
+  source_hash: "756b7f336f527f67d103fbdc915944d8afad3e310db44efd4270301ec0ed2ee3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-worktree-guarantee"
+  content_hash: "ec5d5df3a1db4df94e992ab159a952be606b1d605fe91e9fc532f406a0e35fdb"
+  source_hash: "756b7f336f527f67d103fbdc915944d8afad3e310db44efd4270301ec0ed2ee3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRecorderWorktreeLifecycleStashStoppedRecaptureMalformedAndAutoupdate"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37727d8ab068e897745d6ef7dd9bdf7a04dc3b62ff3238824d1dbb8d11e197cb"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-status"
+  content_hash: "2b8c860872df0a940ad299e093e364c13670de7b213caf2df9fab7f05da08b4c"
+  source_hash: "47ad16436db2fb2ecc244bea314f9f744cff9b8b7dc3951898aeffc0479e8c4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Status"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "60ecbc34fb8c59f204446e2a1c4606e6830ec9d1284a89cd24dfbf82884aa768"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-status"
+  content_hash: "2b8c860872df0a940ad299e093e364c13670de7b213caf2df9fab7f05da08b4c"
+  source_hash: "47ad16436db2fb2ecc244bea314f9f744cff9b8b7dc3951898aeffc0479e8c4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.StatusWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "274049f26c8aa875478d735e493f548ee5017bca842842776f1bb732b7f5ba82"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-status"
+  content_hash: "2b8c860872df0a940ad299e093e364c13670de7b213caf2df9fab7f05da08b4c"
+  source_hash: "47ad16436db2fb2ecc244bea314f9f744cff9b8b7dc3951898aeffc0479e8c4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-status"
+  content_hash: "2b8c860872df0a940ad299e093e364c13670de7b213caf2df9fab7f05da08b4c"
+  source_hash: "47ad16436db2fb2ecc244bea314f9f744cff9b8b7dc3951898aeffc0479e8c4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-remaining"
+  content_hash: "b4c2ee8d382791083cc8fd607993a4345f72b5950833a815e2377c704cd65461"
+  source_hash: "47d1613a0656b0c0ce1f2d722d5551bfcc3cb2aa9b16b0dfd41873d5ecd40535"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Remaining"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "83c6f7c701acca59c9b144821bf31c1babd90abd6610065526351232e5eae0e9"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-remaining"
+  content_hash: "b4c2ee8d382791083cc8fd607993a4345f72b5950833a815e2377c704cd65461"
+  source_hash: "47d1613a0656b0c0ce1f2d722d5551bfcc3cb2aa9b16b0dfd41873d5ecd40535"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RemainingWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a4cb06cf83317185bfd5059755a720fe1c611629d557ea9db5f2ec27e35d483f"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-remaining"
+  content_hash: "b4c2ee8d382791083cc8fd607993a4345f72b5950833a815e2377c704cd65461"
+  source_hash: "47d1613a0656b0c0ce1f2d722d5551bfcc3cb2aa9b16b0dfd41873d5ecd40535"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-remaining"
+  content_hash: "b4c2ee8d382791083cc8fd607993a4345f72b5950833a815e2377c704cd65461"
+  source_hash: "47d1613a0656b0c0ce1f2d722d5551bfcc3cb2aa9b16b0dfd41873d5ecd40535"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestRemainingExcludesReplayedRegularAndResolvedPathsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1057ce75dbb4a8798bbf9145ac3eceab15b0f9a95d7e0dffbe0982d7b9fc5d8a"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-remaining"
+  content_hash: "b4c2ee8d382791083cc8fd607993a4345f72b5950833a815e2377c704cd65461"
+  source_hash: "47d1613a0656b0c0ce1f2d722d5551bfcc3cb2aa9b16b0dfd41873d5ecd40535"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-diff"
+  content_hash: "203e7d0b93e0a53f66524ebffe8cbc846375886284d9a85ccde3f7f98a3f2ece"
+  source_hash: "407dca57d767f02168a014c02f0cfd71506b39b20a2dd30e5492cf7766f4ee48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Diff"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7da0e48ae8995486f18a9a94d88a933433aba071751e671de9c61972dedbb57a"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-diff"
+  content_hash: "203e7d0b93e0a53f66524ebffe8cbc846375886284d9a85ccde3f7f98a3f2ece"
+  source_hash: "407dca57d767f02168a014c02f0cfd71506b39b20a2dd30e5492cf7766f4ee48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.DiffWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "93a1b6e37224e287dd746e4b6d1c33f71fa76c00fa4d22a6c636c0ba98e019df"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-diff"
+  content_hash: "203e7d0b93e0a53f66524ebffe8cbc846375886284d9a85ccde3f7f98a3f2ece"
+  source_hash: "407dca57d767f02168a014c02f0cfd71506b39b20a2dd30e5492cf7766f4ee48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-diff"
+  content_hash: "203e7d0b93e0a53f66524ebffe8cbc846375886284d9a85ccde3f7f98a3f2ece"
+  source_hash: "407dca57d767f02168a014c02f0cfd71506b39b20a2dd30e5492cf7766f4ee48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear"
+  content_hash: "fa6f941edb7ff869d9bae136c6613fbf646f08206ba7986c2548d23596716bd1"
+  source_hash: "b2c0a3c4f10524cae7134664d3244e8714cff8bc8cfbebedf5b44e6b626b71fc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Clear"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23d32a7716204fb93d0c2be27bea3f9cf0d59ecd432b2b0d8f59d3f8dcc574c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear"
+  content_hash: "fa6f941edb7ff869d9bae136c6613fbf646f08206ba7986c2548d23596716bd1"
+  source_hash: "b2c0a3c4f10524cae7134664d3244e8714cff8bc8cfbebedf5b44e6b626b71fc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.ClearWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6d7efc3d2bdc5eb32eef5afdc099bb2ba61d80a6c2bf70a1373e910053524399"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear"
+  content_hash: "fa6f941edb7ff869d9bae136c6613fbf646f08206ba7986c2548d23596716bd1"
+  source_hash: "b2c0a3c4f10524cae7134664d3244e8714cff8bc8cfbebedf5b44e6b626b71fc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-forget"
+  content_hash: "f13f08e3fcc4d77f329c466c349413ae20e54ae6c9a1d5eadcad7b15e0312692"
+  source_hash: "b5c4997dd9f682582c1719462861b58a459da38895e6c086bcf94e6fcffbe406"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Forget"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "00ea42b69790c729068143b2204fa8ab4503b41b9ab49673c4166fcb9fb321e1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-forget"
+  content_hash: "f13f08e3fcc4d77f329c466c349413ae20e54ae6c9a1d5eadcad7b15e0312692"
+  source_hash: "b5c4997dd9f682582c1719462861b58a459da38895e6c086bcf94e6fcffbe406"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.ForgetWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b8192c51ea1cf8deb18f1aa5215cf63679a3659ca7a5b98e9cd3b3c70f15d19d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-forget"
+  content_hash: "f13f08e3fcc4d77f329c466c349413ae20e54ae6c9a1d5eadcad7b15e0312692"
+  source_hash: "b5c4997dd9f682582c1719462861b58a459da38895e6c086bcf94e6fcffbe406"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-forget"
+  content_hash: "f13f08e3fcc4d77f329c466c349413ae20e54ae6c9a1d5eadcad7b15e0312692"
+  source_hash: "b5c4997dd9f682582c1719462861b58a459da38895e6c086bcf94e6fcffbe406"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestOracleRerereSHA1AndSHA256IdentityReplayInspectAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0f2d21e5283300528a588f06840baae104e51962ed9b863bc17eb390684b5ed"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-forget-absent"
+  content_hash: "18d61c9ef5e2089e1eae252c0e80cfd60b6df15bf011e20c740bb10f95266e35"
+  source_hash: "3a6d1413f64b5cafe4dd64a59ac976d818996357fd04d703493af2737fb250b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Forget"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "00ea42b69790c729068143b2204fa8ab4503b41b9ab49673c4166fcb9fb321e1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-forget-absent"
+  content_hash: "18d61c9ef5e2089e1eae252c0e80cfd60b6df15bf011e20c740bb10f95266e35"
+  source_hash: "3a6d1413f64b5cafe4dd64a59ac976d818996357fd04d703493af2737fb250b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear-guarantee"
+  content_hash: "990f5b5243f9e88826215e08d68d8e40c7e0a4273c1c85bc8f7f80ee2c2bbd6c"
+  source_hash: "3562a621477e0c733423e23a46b031077aecdf1e65a2cadc100d6ccff283de87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Clear"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23d32a7716204fb93d0c2be27bea3f9cf0d59ecd432b2b0d8f59d3f8dcc574c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear-guarantee"
+  content_hash: "990f5b5243f9e88826215e08d68d8e40c7e0a4273c1c85bc8f7f80ee2c2bbd6c"
+  source_hash: "3562a621477e0c733423e23a46b031077aecdf1e65a2cadc100d6ccff283de87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Forget"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "00ea42b69790c729068143b2204fa8ab4503b41b9ab49673c4166fcb9fb321e1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear-guarantee"
+  content_hash: "990f5b5243f9e88826215e08d68d8e40c7e0a4273c1c85bc8f7f80ee2c2bbd6c"
+  source_hash: "3562a621477e0c733423e23a46b031077aecdf1e65a2cadc100d6ccff283de87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear-recovery"
+  content_hash: "eaf7009985e1a1309d141d48c439af492c452574246dd411e27a21ac0fbb258e"
+  source_hash: "9218d741d219a5ecc272f999c78cee53d357aa15fb75ee5a9c28d4644e9e8850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Recorder.ClearConflicts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "798318fa9776a7702af2764a449b9081d838809be7762d7da030fe363b30ba94"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear-recovery"
+  content_hash: "eaf7009985e1a1309d141d48c439af492c452574246dd411e27a21ac0fbb258e"
+  source_hash: "9218d741d219a5ecc272f999c78cee53d357aa15fb75ee5a9c28d4644e9e8850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStatusRemainingDiffClearAndForget"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e6e143adb69c4394799bf9d02d60ef970a5f8ab935a9ae8ed15535f87bfdf42b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-clear-recovery"
+  content_hash: "eaf7009985e1a1309d141d48c439af492c452574246dd411e27a21ac0fbb258e"
+  source_hash: "9218d741d219a5ecc272f999c78cee53d357aa15fb75ee5a9c28d4644e9e8850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestRebaseAndCherryPickRerereSlotsAndClearRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cb1deb45ddd382d484ebbcafe6fd0253282fc7c2a156fc29fac15d6f20da1a5a"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cutoffs"
+  content_hash: "ccd427d2f03b70c2371f210a7bba7fe431214473802f3e2a0186a33bad5aa25d"
+  source_hash: "57c633d85d06c127b393c80f1ab6f8a3fa5beae2fa5b24ee8d9a550fa38c3132"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.DefaultCutoffs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bbc513c017e5df3088fbe005b3b6b1cd64726a176d35f732bf659c78ed61631a"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cutoffs"
+  content_hash: "ccd427d2f03b70c2371f210a7bba7fe431214473802f3e2a0186a33bad5aa25d"
+  source_hash: "57c633d85d06c127b393c80f1ab6f8a3fa5beae2fa5b24ee8d9a550fa38c3132"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateRerereCutoffs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "33b5479f31502cae94d5d89036a5fd99556613a519d13a3d0ff81c9233936e13"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cutoffs"
+  content_hash: "ccd427d2f03b70c2371f210a7bba7fe431214473802f3e2a0186a33bad5aa25d"
+  source_hash: "57c633d85d06c127b393c80f1ab6f8a3fa5beae2fa5b24ee8d9a550fa38c3132"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateRerereConfigAndCutoffs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e170ef5b924360dfde2074ff4c631ace755420e5d24edca7c4304bda108ffb98"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cutoffs"
+  content_hash: "ccd427d2f03b70c2371f210a7bba7fe431214473802f3e2a0186a33bad5aa25d"
+  source_hash: "57c633d85d06c127b393c80f1ab6f8a3fa5beae2fa5b24ee8d9a550fa38c3132"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateRerereCutoffsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "02dbb17ac56cd3705db54b43cdb8a53a0ea2c1f0cc9c34584c379ad81626886f"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cutoff-invalid"
+  content_hash: "4f5d1858ef229e2a760a269abdb18ebdda16a1a6480da5af9775f80861c86b64"
+  source_hash: "7febf5bb33ab9bd3906da4c95755008873f70f8ba2f2cee84a9d0d742e6f5632"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.ParseRerereCutoffEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d524d0477c6d52b8b1b3ad014b60b9658d4a22097b62c2db3835d522e3263949"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cutoff-invalid"
+  content_hash: "4f5d1858ef229e2a760a269abdb18ebdda16a1a6480da5af9775f80861c86b64"
+  source_hash: "7febf5bb33ab9bd3906da4c95755008873f70f8ba2f2cee84a9d0d742e6f5632"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateRerereConfigAndCutoffs"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e170ef5b924360dfde2074ff4c631ace755420e5d24edca7c4304bda108ffb98"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stale"
+  content_hash: "b6bc40cd5a5c12cdcde37f7414b67b61c8f4fb5e7c63b690786128089356f1a0"
+  source_hash: "d8523c979ce3ecafaaa64c8225b5989f697bd855d081905753e014510032b4cb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.IsVariantStale"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0d3cf55336abbb634bdf03ab0ce5cc41575443f55cc75fd5cb81a22bd2a630c0"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stale"
+  content_hash: "b6bc40cd5a5c12cdcde37f7414b67b61c8f4fb5e7c63b690786128089356f1a0"
+  source_hash: "d8523c979ce3ecafaaa64c8225b5989f697bd855d081905753e014510032b4cb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-stale"
+  content_hash: "b6bc40cd5a5c12cdcde37f7414b67b61c8f4fb5e7c63b690786128089356f1a0"
+  source_hash: "d8523c979ce3ecafaaa64c8225b5989f697bd855d081905753e014510032b4cb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestMemAndTreeStoreDifferentialRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "14ad3d22b05e4c6eede58052e1e963c661260f119f7c96cbb511bd35007f7b4d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expiry-stat"
+  content_hash: "032e58bcbb20f13dd317dcb396e70e7eb968a79787141923adeb5a8d33fd4158"
+  source_hash: "a1e9661b0386655f457e104d7c28933e0e8b4cd6c1eb14d6b3f88df32f521075"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.CountStale"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9089232c25248500f521c6f03ed873d68f1f8d75caf6d1d55f000131009043ab"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expiry-stat"
+  content_hash: "032e58bcbb20f13dd317dcb396e70e7eb968a79787141923adeb5a8d33fd4158"
+  source_hash: "a1e9661b0386655f457e104d7c28933e0e8b4cd6c1eb14d6b3f88df32f521075"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.Expire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "45558f76dd97deeba40e0c23c24bc9e58e79bbc5c270dda80b2cc229cb6c4fb1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expiry-stat"
+  content_hash: "032e58bcbb20f13dd317dcb396e70e7eb968a79787141923adeb5a8d33fd4158"
+  source_hash: "a1e9661b0386655f457e104d7c28933e0e8b4cd6c1eb14d6b3f88df32f521075"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire"
+  content_hash: "2309ce933bda56e204d5522b782157e4f691567f153cb0c7a963994ff33f7a42"
+  source_hash: "53514d6653cd2c9e2ce97b6d8cd39740c546ee218bdff3a63bebbf2945a08940"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.Expire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "45558f76dd97deeba40e0c23c24bc9e58e79bbc5c270dda80b2cc229cb6c4fb1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire"
+  content_hash: "2309ce933bda56e204d5522b782157e4f691567f153cb0c7a963994ff33f7a42"
+  source_hash: "53514d6653cd2c9e2ce97b6d8cd39740c546ee218bdff3a63bebbf2945a08940"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire"
+  content_hash: "2309ce933bda56e204d5522b782157e4f691567f153cb0c7a963994ff33f7a42"
+  source_hash: "53514d6653cd2c9e2ce97b6d8cd39740c546ee218bdff3a63bebbf2945a08940"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestMemAndTreeStoreDifferentialRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "14ad3d22b05e4c6eede58052e1e963c661260f119f7c96cbb511bd35007f7b4d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire-tracking"
+  content_hash: "4696424a3e1bc08a97a898f220cb02a88c28e02bf5f471aa002beb63147149e8"
+  source_hash: "36efc8e4d07a9a4e4088d0402c2f4c5aadd27028394db7ed24df7fa2fa09f7ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.Expire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "45558f76dd97deeba40e0c23c24bc9e58e79bbc5c270dda80b2cc229cb6c4fb1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire-tracking"
+  content_hash: "4696424a3e1bc08a97a898f220cb02a88c28e02bf5f471aa002beb63147149e8"
+  source_hash: "36efc8e4d07a9a4e4088d0402c2f4c5aadd27028394db7ed24df7fa2fa09f7ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire-guarantee"
+  content_hash: "efb13856c9318712da3321825e605d66412ca282afd1ace635737eb60685c4b2"
+  source_hash: "1e9ddfa7a86e23bfdb2e166545f05af9987c1f518e5554dcfeca12705f1f5e31"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.Expire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "45558f76dd97deeba40e0c23c24bc9e58e79bbc5c270dda80b2cc229cb6c4fb1"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-expire-guarantee"
+  content_hash: "efb13856c9318712da3321825e605d66412ca282afd1ace635737eb60685c4b2"
+  source_hash: "1e9ddfa7a86e23bfdb2e166545f05af9987c1f518e5554dcfeca12705f1f5e31"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample"
+  content_hash: "679843eed88d641ac57b5041ed55e1d702be536b5e759a488384ba57918cdda9"
+  source_hash: "6e4897dfcb491230f094af24f87b112686fb695d48a7c5dc5a2b65506c3e9c63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.CountStale"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9089232c25248500f521c6f03ed873d68f1f8d75caf6d1d55f000131009043ab"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample"
+  content_hash: "679843eed88d641ac57b5041ed55e1d702be536b5e759a488384ba57918cdda9"
+  source_hash: "6e4897dfcb491230f094af24f87b112686fb695d48a7c5dc5a2b65506c3e9c63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample"
+  content_hash: "679843eed88d641ac57b5041ed55e1d702be536b5e759a488384ba57918cdda9"
+  source_hash: "6e4897dfcb491230f094af24f87b112686fb695d48a7c5dc5a2b65506c3e9c63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestCountStaleValidationBoundariesUnreadableStorageAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b8d599ee11ab2d80721ff2d0e65803a91def6d0148878bd257f3e471a2e9fc9d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample-stop"
+  content_hash: "6749d7bcd6e7a8bab69119acd9fa21a90214c4e23f878e40649351d26c3b848a"
+  source_hash: "84f29defa43dd540ef4d74998d5e2da585602116f2f91e5aa279e33fee3e5187"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.CountStale"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9089232c25248500f521c6f03ed873d68f1f8d75caf6d1d55f000131009043ab"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample-stop"
+  content_hash: "6749d7bcd6e7a8bab69119acd9fa21a90214c4e23f878e40649351d26c3b848a"
+  source_hash: "84f29defa43dd540ef4d74998d5e2da585602116f2f91e5aa279e33fee3e5187"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample-stop"
+  content_hash: "6749d7bcd6e7a8bab69119acd9fa21a90214c4e23f878e40649351d26c3b848a"
+  source_hash: "84f29defa43dd540ef4d74998d5e2da585602116f2f91e5aa279e33fee3e5187"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestCountStaleValidationBoundariesUnreadableStorageAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b8d599ee11ab2d80721ff2d0e65803a91def6d0148878bd257f3e471a2e9fc9d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample-absence"
+  content_hash: "738baa2529a570401172b04ead3a77936aba5517387e4a93657ba905d3316de7"
+  source_hash: "00233ded84d5e820eb87a6f3093bf9d98af2bbfea89c999dadb20df728b3fdf7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TreeStore.CountStale"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9089232c25248500f521c6f03ed873d68f1f8d75caf6d1d55f000131009043ab"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample-absence"
+  content_hash: "738baa2529a570401172b04ead3a77936aba5517387e4a93657ba905d3316de7"
+  source_hash: "00233ded84d5e820eb87a6f3093bf9d98af2bbfea89c999dadb20df728b3fdf7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-sample-absence"
+  content_hash: "738baa2529a570401172b04ead3a77936aba5517387e4a93657ba905d3316de7"
+  source_hash: "00233ded84d5e820eb87a6f3093bf9d98af2bbfea89c999dadb20df728b3fdf7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestCountStaleValidationBoundariesUnreadableStorageAndCancel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b8d599ee11ab2d80721ff2d0e65803a91def6d0148878bd257f3e471a2e9fc9d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-maintenance"
+  content_hash: "df2bebfbd5b2c41c970e2e7f586c0cac67e88062a7143f37811838811f3ae15e"
+  source_hash: "0342e1b065728cacce046c129155973a6f0f7db144dfa0cbe00663827e692e8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2fad2aaf974646f3e61b4b9ca1debd68d4a2d09bcf9c44ab8dbdaa9f5f63267d"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-maintenance"
+  content_hash: "df2bebfbd5b2c41c970e2e7f586c0cac67e88062a7143f37811838811f3ae15e"
+  source_hash: "0342e1b065728cacce046c129155973a6f0f7db144dfa0cbe00663827e692e8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestStoreSymmetryVariantSelectionLocksSampleAndExpire"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d7c706efe0e032d35beb6283a21c8ff56454a040b0141e7e9c564a704f0ee5e"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-success"
+  content_hash: "ee66940741dbf0801af3d82f83067cb7674774041e2429390f63fa07c374f224"
+  source_hash: "9fcf94549fd25c57eb54340e5db663ce066600a9db2e4b04d190b9e666b20650"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordSummary"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6822f80dd3f25609bef48dbded4427236e274097a827acd3366ecdb213f42d84"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-success"
+  content_hash: "ee66940741dbf0801af3d82f83067cb7674774041e2429390f63fa07c374f224"
+  source_hash: "9fcf94549fd25c57eb54340e5db663ce066600a9db2e4b04d190b9e666b20650"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-outcomes"
+  content_hash: "eb22a958e35c93312590f4b97433f22cb774981383634f86cba49cc0995fc96e"
+  source_hash: "0409ff98e41478ec630192e67f245d64c84220651c7cd95d450928d1cdd5ec4e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.ErrorKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fc415de1847863ced72b676b652be922ea66c405ae4d660a866df9bd8929fc91"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-outcomes"
+  content_hash: "eb22a958e35c93312590f4b97433f22cb774981383634f86cba49cc0995fc96e"
+  source_hash: "0409ff98e41478ec630192e67f245d64c84220651c7cd95d450928d1cdd5ec4e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestErrorKindsNilGuardsAndUnwrap"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "88adf48bb90bfce5919f90568ca26a2a7ae2282ae7b987f1b26ca5309c937035"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-precedence"
+  content_hash: "e264f2e47db325e64a473590084c142c608b6fadcab14afa90ae211350630db9"
+  source_hash: "57bd87d7a5c13fe01e7a0264e8ebe8dd150b4e7fd195baac25c30268c9234f62"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.RecordWorktree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "da18284dccd6ed680e4a3a3e97e8f6f85386800409521c8b4e3270deeeea259b"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-precedence"
+  content_hash: "e264f2e47db325e64a473590084c142c608b6fadcab14afa90ae211350630db9"
+  source_hash: "57bd87d7a5c13fe01e7a0264e8ebe8dd150b4e7fd195baac25c30268c9234f62"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-live"
+  content_hash: "51444269823a79cc003e048d70f196528a4e5fdfdd3a9420a68089ea2723b6e4"
+  source_hash: "415adff64e38e846f685f2a29eab2e829688d3b7eb3f8bbdaacd619bb79437ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-live"
+  content_hash: "51444269823a79cc003e048d70f196528a4e5fdfdd3a9420a68089ea2723b6e4"
+  source_hash: "415adff64e38e846f685f2a29eab2e829688d3b7eb3f8bbdaacd619bb79437ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cancel"
+  content_hash: "830009057bf525907e009c190a705d01308fdcc06b10ffd4ce813fd1275d6bcd"
+  source_hash: "20b95b36a67bd8215b6c6d7bdb52dc38e65c56e75e865b75c207c028edbd6cba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-cancel"
+  content_hash: "830009057bf525907e009c190a705d01308fdcc06b10ffd4ce813fd1275d6bcd"
+  source_hash: "20b95b36a67bd8215b6c6d7bdb52dc38e65c56e75e865b75c207c028edbd6cba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-error-data"
+  content_hash: "b7d1d9e4ceb4f446b027e14fc6073c4568eafa22705d9e2a5a33363a1f889d43"
+  source_hash: "4ae0296e642d65d4963ee49522d34ca87f37d9f524813004a25183060c396ccb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.MalformedDataError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0c996e35e74c0c34b8930b2bcdcbd728797196eae8fa037a7a4e983d1aaaf879"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-error-data"
+  content_hash: "b7d1d9e4ceb4f446b027e14fc6073c4568eafa22705d9e2a5a33363a1f889d43"
+  source_hash: "4ae0296e642d65d4963ee49522d34ca87f37d9f524813004a25183060c396ccb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.ResolutionAbsentError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ebd52c0c6efcf5167f8542aa7f7e5bb7bdcf2c5d7a128c3f471d0173f0381c33"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-error-data"
+  content_hash: "b7d1d9e4ceb4f446b027e14fc6073c4568eafa22705d9e2a5a33363a1f889d43"
+  source_hash: "4ae0296e642d65d4963ee49522d34ca87f37d9f524813004a25183060c396ccb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestErrorKindsNilGuardsAndUnwrap"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "88adf48bb90bfce5919f90568ca26a2a7ae2282ae7b987f1b26ca5309c937035"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-finite"
+  content_hash: "36ec2c428bbf0d02c2d52e7184ab66945bec3cb2b740a9dd88d153b7d98eaf9c"
+  source_hash: "d09d3b4c89b1ceebf507a20a9f9056f6a540a006d9d2bcc07b2c509a7ca89b05"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.Normalize"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3798a33901b06cc8d1ac16817d09440b22fa80fe80179f4108aaa392330ccb89"
+}
+
+bindings {
+  requirement_id: "REQ-rerere-finite"
+  content_hash: "36ec2c428bbf0d02c2d52e7184ab66945bec3cb2b740a9dd88d153b7d98eaf9c"
+  source_hash: "d09d3b4c89b1ceebf507a20a9f9056f6a540a006d9d2bcc07b2c509a7ca89b05"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/rerere.TestNormalizeProbesNestedMarkersContextNULAndMalformed"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba54e6f8db3ae5530b006d529ff2e930348885930c50130caecc022ceb21d7c4"
+}

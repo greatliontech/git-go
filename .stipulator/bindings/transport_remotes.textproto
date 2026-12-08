@@ -1,0 +1,3382 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cbff3c5547abad50298306cb106f9b7d18666832521ced04dd32fd847abbfca8"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50cc684a22a0b5a5fb827d3fa1536b8de3372289fd5f35f5812f27914eea8133"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestCredentialAndRefspecStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "1a20f93fc07e210de5195a48f59b27a90c414b4d14ca2a4bd9e74df98b7eca37"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Construct"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "160801e40ffe2abc7e2ef5afcea1ed1b9afd1fced6ad3caf0e78843c56bfcf14"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestCredentialAndRefspecStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "1a20f93fc07e210de5195a48f59b27a90c414b4d14ca2a4bd9e74df98b7eca37"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.SourceKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1e365e9cda717cb4e1bc35bef1728afe2f6f1c65f7b0adb95feba8c285753138"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.DestinationKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0775c27232a3c1eba7398467a85bb523247886a54d256dac14a262e797ec2f32"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parser-model"
+  content_hash: "80d22df793c89bfc353c41eb73406b345aee943b7b2318f61c5361953d437afb"
+  source_hash: "56c9336808e5d74b52a0eb13d40ad5cd034eaae63ce7f6e045d528a45f25716c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Parse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96703cae3bd2a41109f65269a9b2859a65afcb8e4af8d9ae6a13f42cbd114c27"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parser-model"
+  content_hash: "80d22df793c89bfc353c41eb73406b345aee943b7b2318f61c5361953d437afb"
+  source_hash: "56c9336808e5d74b52a0eb13d40ad5cd034eaae63ce7f6e045d528a45f25716c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Spec.Provenance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0d1dc3b023ea00218007834cf3015695eec1a8bb20bf5729b4e3ad11ee63d31e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parser-model"
+  content_hash: "80d22df793c89bfc353c41eb73406b345aee943b7b2318f61c5361953d437afb"
+  source_hash: "56c9336808e5d74b52a0eb13d40ad5cd034eaae63ce7f6e045d528a45f25716c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-mapping-construction"
+  content_hash: "207da57d7188546eb1e8dc6897e0ebe1c8b19c1d9c3594938fd589d2e0c08398"
+  source_hash: "c78f7eab5ae9dbd68ab93662c4ed355e7a216827cc393925df550c73e14fa707"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Construct"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "160801e40ffe2abc7e2ef5afcea1ed1b9afd1fced6ad3caf0e78843c56bfcf14"
+}
+
+bindings {
+  requirement_id: "REQ-remote-mapping-construction"
+  content_hash: "207da57d7188546eb1e8dc6897e0ebe1c8b19c1d9c3594938fd589d2e0c08398"
+  source_hash: "c78f7eab5ae9dbd68ab93662c4ed355e7a216827cc393925df550c73e14fa707"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parse"
+  content_hash: "916a08c51b695091396acb4e95a6c1c1671d2b235a034be239ff6f3bbd9b7380"
+  source_hash: "cd1a508d7e0155402d77963c5206eaed70bcfce36cd69f5ac4f921e02c179356"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Parse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96703cae3bd2a41109f65269a9b2859a65afcb8e4af8d9ae6a13f42cbd114c27"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parse"
+  content_hash: "916a08c51b695091396acb4e95a6c1c1671d2b235a034be239ff6f3bbd9b7380"
+  source_hash: "cd1a508d7e0155402d77963c5206eaed70bcfce36cd69f5ac4f921e02c179356"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parse-invalid"
+  content_hash: "b2ecfa359df8adac0c310c85bda1228a7e83cddfd3743dab8eb17d1cad61f898"
+  source_hash: "28eecc4464a3d70edf97642042d63b1489e30d6098e371cdadfcaea39eb89173"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.InvalidRefspecError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e5ef75271e10157098debb509c1f766be19d1f5f304c3c6d872bedec67428906"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parse-invalid"
+  content_hash: "b2ecfa359df8adac0c310c85bda1228a7e83cddfd3743dab8eb17d1cad61f898"
+  source_hash: "28eecc4464a3d70edf97642042d63b1489e30d6098e371cdadfcaea39eb89173"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestErrorsNilSafetyAndSentinels"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ea6d1f01a2a7f7ddf9c675e1ff4104ac023c8103b677cf21f8e7356be3436191"
+}
+
+bindings {
+  requirement_id: "REQ-remote-parse-invalid"
+  content_hash: "b2ecfa359df8adac0c310c85bda1228a7e83cddfd3743dab8eb17d1cad61f898"
+  source_hash: "28eecc4464a3d70edf97642042d63b1489e30d6098e371cdadfcaea39eb89173"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-grammar"
+  content_hash: "c547755a9928aa2d175bddbcdf7ee9c8695521ebebd5aef5c8c1a552c160daf9"
+  source_hash: "132ff6c705cff71142bf1953fc42ebd7d5f53c584f386de84e6c6b2e3cdab90c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Parse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96703cae3bd2a41109f65269a9b2859a65afcb8e4af8d9ae6a13f42cbd114c27"
+}
+
+bindings {
+  requirement_id: "REQ-remote-grammar"
+  content_hash: "c547755a9928aa2d175bddbcdf7ee9c8695521ebebd5aef5c8c1a552c160daf9"
+  source_hash: "132ff6c705cff71142bf1953fc42ebd7d5f53c584f386de84e6c6b2e3cdab90c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-grammar"
+  content_hash: "c547755a9928aa2d175bddbcdf7ee9c8695521ebebd5aef5c8c1a552c160daf9"
+  source_hash: "132ff6c705cff71142bf1953fc42ebd7d5f53c584f386de84e6c6b2e3cdab90c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-wildcard"
+  content_hash: "5b10ff10f66ac6b6e884fe4b22ae580432fe03c5849b8385c515d0b1a3029768"
+  source_hash: "c6138fdc8d384ffeed8e25265523644dd29e5dd330068f7bb46a0e3aa77dce54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.WildcardPattern.Match"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05b9b794a5d75cf2f0f3cd245f5549f2e1c007614478de21ba19ed4f86a2002e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-wildcard"
+  content_hash: "5b10ff10f66ac6b6e884fe4b22ae580432fe03c5849b8385c515d0b1a3029768"
+  source_hash: "c6138fdc8d384ffeed8e25265523644dd29e5dd330068f7bb46a0e3aa77dce54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.WildcardPattern.Expand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a51ffb731b16851671b5e9fcb7dbe44307124e6f78adbc3134650b16579bc9b6"
+}
+
+bindings {
+  requirement_id: "REQ-remote-wildcard"
+  content_hash: "5b10ff10f66ac6b6e884fe4b22ae580432fe03c5849b8385c515d0b1a3029768"
+  source_hash: "c6138fdc8d384ffeed8e25265523644dd29e5dd330068f7bb46a0e3aa77dce54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-wildcard"
+  content_hash: "5b10ff10f66ac6b6e884fe4b22ae580432fe03c5849b8385c515d0b1a3029768"
+  source_hash: "c6138fdc8d384ffeed8e25265523644dd29e5dd330068f7bb46a0e3aa77dce54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-forms"
+  content_hash: "8aded531eef4bfe69db73c3ec8faef8001ea8b5981962dfbfe4acc486e4a8d64"
+  source_hash: "58a4dcd531bd78262cbe390d476eefd7c12169f2077548308435ce1f9c049caf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Parse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96703cae3bd2a41109f65269a9b2859a65afcb8e4af8d9ae6a13f42cbd114c27"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-forms"
+  content_hash: "8aded531eef4bfe69db73c3ec8faef8001ea8b5981962dfbfe4acc486e4a8d64"
+  source_hash: "58a4dcd531bd78262cbe390d476eefd7c12169f2077548308435ce1f9c049caf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-forms"
+  content_hash: "8aded531eef4bfe69db73c3ec8faef8001ea8b5981962dfbfe4acc486e4a8d64"
+  source_hash: "58a4dcd531bd78262cbe390d476eefd7c12169f2077548308435ce1f9c049caf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-forms"
+  content_hash: "6836353579407b9e660f2091350daf9f330a56856ef919bb2f907736faaa383c"
+  source_hash: "7e4157d7a6bd009f9666f572bfe63ed8d9d0223020f63aacf5ac7cb06ba2e310"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.Parse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "96703cae3bd2a41109f65269a9b2859a65afcb8e4af8d9ae6a13f42cbd114c27"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-forms"
+  content_hash: "6836353579407b9e660f2091350daf9f330a56856ef919bb2f907736faaa383c"
+  source_hash: "7e4157d7a6bd009f9666f572bfe63ed8d9d0223020f63aacf5ac7cb06ba2e310"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestRefspecParseConstructAndWildcards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "43acfa0740479e8d7f2cc8cd5fc2350178ff7d1fc92757863e8beb349dfe597e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-forms"
+  content_hash: "6836353579407b9e660f2091350daf9f330a56856ef919bb2f907736faaa383c"
+  source_hash: "7e4157d7a6bd009f9666f572bfe63ed8d9d0223020f63aacf5ac7cb06ba2e310"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negative"
+  content_hash: "d6ce779733574f404c2f96e478df99d41917a9a5cc5360d27a977f05ed10a06b"
+  source_hash: "fbb3bf468fce91cd9784f38bbfa2c83bdd1465177537b48492f6accd899a930a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.IsExcludedByNegative"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ff4945e1c1c3706f592160829a05b0d46546306c01eeffc3b2563ac4cbe2fb8"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negative"
+  content_hash: "d6ce779733574f404c2f96e478df99d41917a9a5cc5360d27a977f05ed10a06b"
+  source_hash: "fbb3bf468fce91cd9784f38bbfa2c83bdd1465177537b48492f6accd899a930a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negative"
+  content_hash: "d6ce779733574f404c2f96e478df99d41917a9a5cc5360d27a977f05ed10a06b"
+  source_hash: "fbb3bf468fce91cd9784f38bbfa2c83bdd1465177537b48492f6accd899a930a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map"
+  content_hash: "cdc197f40a5c5df685aa70de03836f972d5f9f3dcd89bbbe846bf8e955106150"
+  source_hash: "95a6c1114a2ddcbce474c0fb217ecf9ab665a6ac0721c6c5002d220d21e70544"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cbff3c5547abad50298306cb106f9b7d18666832521ced04dd32fd847abbfca8"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map"
+  content_hash: "cdc197f40a5c5df685aa70de03836f972d5f9f3dcd89bbbe846bf8e955106150"
+  source_hash: "95a6c1114a2ddcbce474c0fb217ecf9ab665a6ac0721c6c5002d220d21e70544"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50cc684a22a0b5a5fb827d3fa1536b8de3372289fd5f35f5812f27914eea8133"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map"
+  content_hash: "cdc197f40a5c5df685aa70de03836f972d5f9f3dcd89bbbe846bf8e955106150"
+  source_hash: "95a6c1114a2ddcbce474c0fb217ecf9ab665a6ac0721c6c5002d220d21e70544"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-match"
+  content_hash: "b936d9fa8426bfae23a9c200dde87915d393e2185cab2cecb138728cb1520741"
+  source_hash: "53ef6a7e4d8252a0ed6c9c920a0760b26aaeb1fdbd9f0a22fab2b57961932de2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cbff3c5547abad50298306cb106f9b7d18666832521ced04dd32fd847abbfca8"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-match"
+  content_hash: "b936d9fa8426bfae23a9c200dde87915d393e2185cab2cecb138728cb1520741"
+  source_hash: "53ef6a7e4d8252a0ed6c9c920a0760b26aaeb1fdbd9f0a22fab2b57961932de2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.QualifyFetchDestination"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d5eca42f26978c37719b6d2e766bd67de29f2376493f4adbf1a76ef1f3ba17d1"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-match"
+  content_hash: "b936d9fa8426bfae23a9c200dde87915d393e2185cab2cecb138728cb1520741"
+  source_hash: "53ef6a7e4d8252a0ed6c9c920a0760b26aaeb1fdbd9f0a22fab2b57961932de2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-match"
+  content_hash: "b936d9fa8426bfae23a9c200dde87915d393e2185cab2cecb138728cb1520741"
+  source_hash: "53ef6a7e4d8252a0ed6c9c920a0760b26aaeb1fdbd9f0a22fab2b57961932de2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-match"
+  content_hash: "22371c30f24dc49853fdd8044433a176007145bd7a1f2aeb266fcd9aef8adb3c"
+  source_hash: "938e582358f599899bac8a8f4bf4a82e57ab952ad7da099d925eb703ceb095fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50cc684a22a0b5a5fb827d3fa1536b8de3372289fd5f35f5812f27914eea8133"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-match"
+  content_hash: "22371c30f24dc49853fdd8044433a176007145bd7a1f2aeb266fcd9aef8adb3c"
+  source_hash: "938e582358f599899bac8a8f4bf4a82e57ab952ad7da099d925eb703ceb095fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-match"
+  content_hash: "22371c30f24dc49853fdd8044433a176007145bd7a1f2aeb266fcd9aef8adb3c"
+  source_hash: "938e582358f599899bac8a8f4bf4a82e57ab952ad7da099d925eb703ceb095fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestOracleRefspecGrammarAndMappingParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6d65ac802e70ec1968471686249dad848010780905bf6a68ad3833bc6c7fc80f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-expression-source"
+  content_hash: "f0650eb155fcc66d5069cc0c8f47ba89374671928ec3176c3bc0b2040d7dd0b1"
+  source_hash: "b00fa633a9d1f0d161427566ba6e9c1d5a56a15e38b52fac9761ad37ac65771a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50cc684a22a0b5a5fb827d3fa1536b8de3372289fd5f35f5812f27914eea8133"
+}
+
+bindings {
+  requirement_id: "REQ-remote-expression-source"
+  content_hash: "f0650eb155fcc66d5069cc0c8f47ba89374671928ec3176c3bc0b2040d7dd0b1"
+  source_hash: "b00fa633a9d1f0d161427566ba6e9c1d5a56a15e38b52fac9761ad37ac65771a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map-conflict"
+  content_hash: "45ae7c744cc13cf2b2992574d7c1de40dd05d6eac6adb15637b878e0e19038b0"
+  source_hash: "fa8f68389b325bf6bc85817d06a294eec7562a24e58e37fbfb986da532536ddb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cbff3c5547abad50298306cb106f9b7d18666832521ced04dd32fd847abbfca8"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map-conflict"
+  content_hash: "45ae7c744cc13cf2b2992574d7c1de40dd05d6eac6adb15637b878e0e19038b0"
+  source_hash: "fa8f68389b325bf6bc85817d06a294eec7562a24e58e37fbfb986da532536ddb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.MapPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50cc684a22a0b5a5fb827d3fa1536b8de3372289fd5f35f5812f27914eea8133"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map-conflict"
+  content_hash: "45ae7c744cc13cf2b2992574d7c1de40dd05d6eac6adb15637b878e0e19038b0"
+  source_hash: "fa8f68389b325bf6bc85817d06a294eec7562a24e58e37fbfb986da532536ddb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map-names"
+  content_hash: "48729ba28fb0bba98853468e020d0e0006481fc1498bb0c1604c30dab048ea6d"
+  source_hash: "fe36882dd9cdbe384a887d1cab452ad3b18a25c6537872ae92545f909dca5e4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.QualifyFetchDestination"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d5eca42f26978c37719b6d2e766bd67de29f2376493f4adbf1a76ef1f3ba17d1"
+}
+
+bindings {
+  requirement_id: "REQ-remote-map-names"
+  content_hash: "48729ba28fb0bba98853468e020d0e0006481fc1498bb0c1604c30dab048ea6d"
+  source_hash: "fe36882dd9cdbe384a887d1cab452ad3b18a25c6537872ae92545f909dca5e4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune"
+  content_hash: "155b3b6532e0f294fd91ab9530ea27d47af3e8e79fa0e9dd04e950bd9b8bde53"
+  source_hash: "d8fb2992c603549443911641bdd5115726bd22e1fef293c10d429767643094d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.PlanFetchPrune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8c79983a6287fe420c6626108ba793d0953a68122145bff85f8e2d7538fdc9c0"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune"
+  content_hash: "155b3b6532e0f294fd91ab9530ea27d47af3e8e79fa0e9dd04e950bd9b8bde53"
+  source_hash: "d8fb2992c603549443911641bdd5115726bd22e1fef293c10d429767643094d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.TestMapFetchPushPruneAndConflictCoalescing"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "de555e8a824abdbdc613bc2809357a36c59d139af8e56706b265a31491415c44"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-atomic"
+  content_hash: "4a4e811d6484d0613b22d20963d4fc9b03a7bdf92dde9cd258ac9c92c5841e7b"
+  source_hash: "30f02d8262cc5d9eb1dac20c4f9eaa8cd564d09daa66cc98b9566753dcdd2e6e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-atomic"
+  content_hash: "4a4e811d6484d0613b22d20963d4fc9b03a7bdf92dde9cd258ac9c92c5841e7b"
+  source_hash: "30f02d8262cc5d9eb1dac20c4f9eaa8cd564d09daa66cc98b9566753dcdd2e6e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-atomic"
+  content_hash: "4a4e811d6484d0613b22d20963d4fc9b03a7bdf92dde9cd258ac9c92c5841e7b"
+  source_hash: "30f02d8262cc5d9eb1dac20c4f9eaa8cd564d09daa66cc98b9566753dcdd2e6e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-default"
+  content_hash: "a177fa2a82294e53fb145b439ed2380efd596a0b8fe59933c281b44f8e6f2dc1"
+  source_hash: "77ce71e26b9344de0a26dcce0d5e59cf0d9196f8680589318406d449b0f58e54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-default"
+  content_hash: "a177fa2a82294e53fb145b439ed2380efd596a0b8fe59933c281b44f8e6f2dc1"
+  source_hash: "77ce71e26b9344de0a26dcce0d5e59cf0d9196f8680589318406d449b0f58e54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-default"
+  content_hash: "a177fa2a82294e53fb145b439ed2380efd596a0b8fe59933c281b44f8e6f2dc1"
+  source_hash: "77ce71e26b9344de0a26dcce0d5e59cf0d9196f8680589318406d449b0f58e54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-expect"
+  content_hash: "aca8a3c3f1416208cb1ac8c29b99d042c77d834e195cae2f23456e7cee3bd228"
+  source_hash: "834004421c2292f44d0dd2ee11ebea958802a6ba799504b4ff70c2ef5d0d4470"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-expect"
+  content_hash: "aca8a3c3f1416208cb1ac8c29b99d042c77d834e195cae2f23456e7cee3bd228"
+  source_hash: "834004421c2292f44d0dd2ee11ebea958802a6ba799504b4ff70c2ef5d0d4470"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-expect"
+  content_hash: "aca8a3c3f1416208cb1ac8c29b99d042c77d834e195cae2f23456e7cee3bd228"
+  source_hash: "834004421c2292f44d0dd2ee11ebea958802a6ba799504b4ff70c2ef5d0d4470"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-guarantee"
+  content_hash: "4f04a4e3c2f3f19db8c9790a2924fe717af19f688b3ba9df086ec05cdc8ae238"
+  source_hash: "533622dc03bcfa4dee0df5cc14e3dcd58132acb0a88df0ad22b38e90b69e258d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-guarantee"
+  content_hash: "4f04a4e3c2f3f19db8c9790a2924fe717af19f688b3ba9df086ec05cdc8ae238"
+  source_hash: "533622dc03bcfa4dee0df5cc14e3dcd58132acb0a88df0ad22b38e90b69e258d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-guarantee"
+  content_hash: "4f04a4e3c2f3f19db8c9790a2924fe717af19f688b3ba9df086ec05cdc8ae238"
+  source_hash: "533622dc03bcfa4dee0df5cc14e3dcd58132acb0a88df0ad22b38e90b69e258d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-head"
+  content_hash: "db93d3c1a4f68dea0b5e35cddc1882d049968d7b41b1fc25c845ebd8d1b39f1f"
+  source_hash: "e9161f7d7628609b99b726da52298e45096efa3c68788e2b721c0fbdca6a4f68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-head"
+  content_hash: "db93d3c1a4f68dea0b5e35cddc1882d049968d7b41b1fc25c845ebd8d1b39f1f"
+  source_hash: "e9161f7d7628609b99b726da52298e45096efa3c68788e2b721c0fbdca6a4f68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-head"
+  content_hash: "db93d3c1a4f68dea0b5e35cddc1882d049968d7b41b1fc25c845ebd8d1b39f1f"
+  source_hash: "e9161f7d7628609b99b726da52298e45096efa3c68788e2b721c0fbdca6a4f68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-publish"
+  content_hash: "eb624e6fa79409bff509b79fe1436797db34b4510eff449413aa589a64d186d8"
+  source_hash: "c5ce6efbdf6d11e11fa662d0f99bf5d85b7404ffa4c4b0300ff6c4ca99e57ecf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-publish"
+  content_hash: "eb624e6fa79409bff509b79fe1436797db34b4510eff449413aa589a64d186d8"
+  source_hash: "c5ce6efbdf6d11e11fa662d0f99bf5d85b7404ffa4c4b0300ff6c4ca99e57ecf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-publish"
+  content_hash: "eb624e6fa79409bff509b79fe1436797db34b4510eff449413aa589a64d186d8"
+  source_hash: "c5ce6efbdf6d11e11fa662d0f99bf5d85b7404ffa4c4b0300ff6c4ca99e57ecf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-record"
+  content_hash: "171ab550abaaec83c6166930dc001e3c3b0c7617b82f98e6b9f96c937781bd65"
+  source_hash: "0a984b6a37e1ba736df12d6e5251bd07d77213fdb7f4267c9d62e2c7ad2d3f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-record"
+  content_hash: "171ab550abaaec83c6166930dc001e3c3b0c7617b82f98e6b9f96c937781bd65"
+  source_hash: "0a984b6a37e1ba736df12d6e5251bd07d77213fdb7f4267c9d62e2c7ad2d3f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-record"
+  content_hash: "171ab550abaaec83c6166930dc001e3c3b0c7617b82f98e6b9f96c937781bd65"
+  source_hash: "0a984b6a37e1ba736df12d6e5251bd07d77213fdb7f4267c9d62e2c7ad2d3f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-refusals"
+  content_hash: "b52c7db046473749cae81e89d2479326a9862c45eaf567d534aea0777f919a5a"
+  source_hash: "4e23ad1ad7cd7278d9e041fbe31f5644ebb5df8a4c3117638c4599f74217dac3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-refusals"
+  content_hash: "b52c7db046473749cae81e89d2479326a9862c45eaf567d534aea0777f919a5a"
+  source_hash: "4e23ad1ad7cd7278d9e041fbe31f5644ebb5df8a4c3117638c4599f74217dac3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-apply-refusals"
+  content_hash: "b52c7db046473749cae81e89d2479326a9862c45eaf567d534aea0777f919a5a"
+  source_hash: "4e23ad1ad7cd7278d9e041fbe31f5644ebb5df8a4c3117638c4599f74217dac3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-batches"
+  content_hash: "08819eb17e1c61ba0841895ef737933cac57fb6ba290fc96f7d829e84bbe8b6d"
+  source_hash: "28995993aa2867dcc5775948430c43f5f0eee25cd9c8859a76e0d4f040647c43"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Backfill"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5771816e475c9b67a5041ab61d76c8c2f954312585250631eb1f314e30cbe707"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-batches"
+  content_hash: "08819eb17e1c61ba0841895ef737933cac57fb6ba290fc96f7d829e84bbe8b6d"
+  source_hash: "28995993aa2867dcc5775948430c43f5f0eee25cd9c8859a76e0d4f040647c43"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestBackfillLazyTreesWithoutOneByOneBlobFetchSparseFilteringAndBatching"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "03b76a857bdcea951325c890aaf3038f63f9a35cd1e0426de32dc54a3cd093ac"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-guarantee"
+  content_hash: "801b91a67f3ac1b39f1dbe20feb0e0cd8b84967dfa072ff584c7bcc4b8e06012"
+  source_hash: "122009d1f9455fbbe93975baead1157ad2942033c8b8f87d16e8406fc0f66796"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Backfill"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5771816e475c9b67a5041ab61d76c8c2f954312585250631eb1f314e30cbe707"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-guarantee"
+  content_hash: "801b91a67f3ac1b39f1dbe20feb0e0cd8b84967dfa072ff584c7bcc4b8e06012"
+  source_hash: "122009d1f9455fbbe93975baead1157ad2942033c8b8f87d16e8406fc0f66796"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestBackfillLazyTreesWithoutOneByOneBlobFetchSparseFilteringAndBatching"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "03b76a857bdcea951325c890aaf3038f63f9a35cd1e0426de32dc54a3cd093ac"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-inputs"
+  content_hash: "1c8233e6084ab3abbea63a48520cbd964e2af59e379b75c38dcbafee59670d61"
+  source_hash: "1edd662b15db46a0a926832b3be235900d90dbcfdc45c7e8769fa9902b272e48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Backfill"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5771816e475c9b67a5041ab61d76c8c2f954312585250631eb1f314e30cbe707"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-inputs"
+  content_hash: "1c8233e6084ab3abbea63a48520cbd964e2af59e379b75c38dcbafee59670d61"
+  source_hash: "1edd662b15db46a0a926832b3be235900d90dbcfdc45c7e8769fa9902b272e48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-inputs"
+  content_hash: "1c8233e6084ab3abbea63a48520cbd964e2af59e379b75c38dcbafee59670d61"
+  source_hash: "1edd662b15db46a0a926832b3be235900d90dbcfdc45c7e8769fa9902b272e48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestBackfillLazyTreesWithoutOneByOneBlobFetchSparseFilteringAndBatching"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "03b76a857bdcea951325c890aaf3038f63f9a35cd1e0426de32dc54a3cd093ac"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-selection"
+  content_hash: "337b7bd21f8bf1d46449c0c2c63d6f0ce71957ac4445edc966711763dc738064"
+  source_hash: "f3769655c642e21fd2cf6e1a82583c07fa6a2c73e495e32ebf5d516ea30b9ef2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Backfill"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5771816e475c9b67a5041ab61d76c8c2f954312585250631eb1f314e30cbe707"
+}
+
+bindings {
+  requirement_id: "REQ-remote-backfill-selection"
+  content_hash: "337b7bd21f8bf1d46449c0c2c63d6f0ce71957ac4445edc966711763dc738064"
+  source_hash: "f3769655c642e21fd2cf6e1a82583c07fa6a2c73e495e32ebf5d516ea30b9ef2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestBackfillLazyTreesWithoutOneByOneBlobFetchSparseFilteringAndBatching"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "03b76a857bdcea951325c890aaf3038f63f9a35cd1e0426de32dc54a3cd093ac"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Remote"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5e8373aade1b41315773723db1cc3e8163beb418721f58fc6cc35eda917a28a4"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Default"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bbc4ab1fd5d121a6db38db286ed186b04625d85aaed1c991dc4042a6ed011994"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.DefaultPushOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1fccfbfe494657144d0dab88d6588339e8c0815b764c2ca8d7033f7d8b9d54ee"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-remote-construct"
+  content_hash: "2d28bc3ef37c76af59bea3d647664200d1c3870e9138db758d0898e2bbcd3e05"
+  source_hash: "696507a8b25cd019d1e2aab7e859ddcd0bcc1ca107a1101c89261c8c7a362136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-errors"
+  content_hash: "90d52b3541c0ff118e345432a228b46f4a023c37c95162c282f02e6bda82353a"
+  source_hash: "9bc70544a8757259d0f2d54163f6eb37c4cf223180f1c27e3c4d354481f61fa7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.InvalidRemotePlanError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "10d1a14fd381ad5bbca28f0efd9dc7c8d6073ac8fe7614713804c3a51d780d71"
+}
+
+bindings {
+  requirement_id: "REQ-remote-errors"
+  content_hash: "90d52b3541c0ff118e345432a228b46f4a023c37c95162c282f02e6bda82353a"
+  source_hash: "9bc70544a8757259d0f2d54163f6eb37c4cf223180f1c27e3c4d354481f61fa7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ChangeRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c6815da3b36c17cdbed27f7f06e7ea500f2b27b406aee07e13504b8f1c240d9a"
+}
+
+bindings {
+  requirement_id: "REQ-remote-errors"
+  content_hash: "90d52b3541c0ff118e345432a228b46f4a023c37c95162c282f02e6bda82353a"
+  source_hash: "9bc70544a8757259d0f2d54163f6eb37c4cf223180f1c27e3c4d354481f61fa7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplicationRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "01f86e5dcda1bd82fe112bd248211195ed1b7ab85d8bd3d79e6d0b5ace0487b7"
+}
+
+bindings {
+  requirement_id: "REQ-remote-errors"
+  content_hash: "90d52b3541c0ff118e345432a228b46f4a023c37c95162c282f02e6bda82353a"
+  source_hash: "9bc70544a8757259d0f2d54163f6eb37c4cf223180f1c27e3c4d354481f61fa7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRemoteErrorTypesNilSafetyAndRedaction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8c8ad6c66e875bc71fca2924d866e6d8dcf48602bc9ad5e4d79cf28beafe7910"
+}
+
+bindings {
+  requirement_id: "REQ-remote-errors"
+  content_hash: "90d52b3541c0ff118e345432a228b46f4a023c37c95162c282f02e6bda82353a"
+  source_hash: "9bc70544a8757259d0f2d54163f6eb37c4cf223180f1c27e3c4d354481f61fa7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-expression-source"
+  content_hash: "f0650eb155fcc66d5069cc0c8f47ba89374671928ec3176c3bc0b2040d7dd0b1"
+  source_hash: "b00fa633a9d1f0d161427566ba6e9c1d5a56a15e38b52fac9761ad37ac65771a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-expression-source"
+  content_hash: "f0650eb155fcc66d5069cc0c8f47ba89374671928ec3176c3bc0b2040d7dd0b1"
+  source_hash: "b00fa633a9d1f0d161427566ba6e9c1d5a56a15e38b52fac9761ad37ac65771a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-expression-source"
+  content_hash: "f0650eb155fcc66d5069cc0c8f47ba89374671928ec3176c3bc0b2040d7dd0b1"
+  source_hash: "b00fa633a9d1f0d161427566ba6e9c1d5a56a15e38b52fac9761ad37ac65771a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-ancestry"
+  content_hash: "786557c41e935fe00903cdb9946f79ba3a32c568667b92a3430eb57699e699e3"
+  source_hash: "eb56fc12c1c4915b309504c5959eb769fa298047f1aa3feeb8889c51488bfaef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-ancestry"
+  content_hash: "786557c41e935fe00903cdb9946f79ba3a32c568667b92a3430eb57699e699e3"
+  source_hash: "eb56fc12c1c4915b309504c5959eb769fa298047f1aa3feeb8889c51488bfaef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-ancestry"
+  content_hash: "786557c41e935fe00903cdb9946f79ba3a32c568667b92a3430eb57699e699e3"
+  source_hash: "eb56fc12c1c4915b309504c5959eb769fa298047f1aa3feeb8889c51488bfaef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-dry"
+  content_hash: "aad7c12b6682f7434afe92028bd36f1106e7c08373a3eec9de37aba87215ac6f"
+  source_hash: "1730ce4b028f93b4c8219d35be05a428e7932aa21415f2cd65f58af693dd371d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-dry"
+  content_hash: "aad7c12b6682f7434afe92028bd36f1106e7c08373a3eec9de37aba87215ac6f"
+  source_hash: "1730ce4b028f93b4c8219d35be05a428e7932aa21415f2cd65f58af693dd371d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-dry"
+  content_hash: "aad7c12b6682f7434afe92028bd36f1106e7c08373a3eec9de37aba87215ac6f"
+  source_hash: "1730ce4b028f93b4c8219d35be05a428e7932aa21415f2cd65f58af693dd371d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-equal"
+  content_hash: "8bf360c21634df8610ab8e76bd30a3cd38b716b3be521c621d7031cc41fcbf05"
+  source_hash: "72b11f07ff11fb238dc620bd947dafce560b68577b10b1f2933cf0b0bef41fbe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-equal"
+  content_hash: "8bf360c21634df8610ab8e76bd30a3cd38b716b3be521c621d7031cc41fcbf05"
+  source_hash: "72b11f07ff11fb238dc620bd947dafce560b68577b10b1f2933cf0b0bef41fbe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-equal"
+  content_hash: "8bf360c21634df8610ab8e76bd30a3cd38b716b3be521c621d7031cc41fcbf05"
+  source_hash: "72b11f07ff11fb238dc620bd947dafce560b68577b10b1f2933cf0b0bef41fbe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head"
+  content_hash: "12e08f6ca0f8b874f64eefd406351d6d8d9e6ae30481be144178fef554273e50"
+  source_hash: "65d1918ecc80a3bc42fc86c4d7c7b626e6230687192dedd31e7ee7e0e764d676"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head"
+  content_hash: "12e08f6ca0f8b874f64eefd406351d6d8d9e6ae30481be144178fef554273e50"
+  source_hash: "65d1918ecc80a3bc42fc86c4d7c7b626e6230687192dedd31e7ee7e0e764d676"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head"
+  content_hash: "12e08f6ca0f8b874f64eefd406351d6d8d9e6ae30481be144178fef554273e50"
+  source_hash: "65d1918ecc80a3bc42fc86c4d7c7b626e6230687192dedd31e7ee7e0e764d676"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head"
+  content_hash: "12e08f6ca0f8b874f64eefd406351d6d8d9e6ae30481be144178fef554273e50"
+  source_hash: "65d1918ecc80a3bc42fc86c4d7c7b626e6230687192dedd31e7ee7e0e764d676"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestFetchHeadFormatSanitizeOrderAndRoundTripRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "80a02da14b4d9051a721fae99ab4125a3e04b83713dcc92c3e543002b8d78fbe"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-file"
+  content_hash: "0abd6656a5c303c27687338cb913fccb12484ab808294524d79033870e597041"
+  source_hash: "5f7ffd427ca27704c6a3e9a58ddbb8c0710c05916aa4e8382be58ad599bd4018"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.WriteFetchHead"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "22566edfd465414b1816666c82861d7f74c5a96cd6e3e9a186ed987d275b364a"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-file"
+  content_hash: "0abd6656a5c303c27687338cb913fccb12484ab808294524d79033870e597041"
+  source_hash: "5f7ffd427ca27704c6a3e9a58ddbb8c0710c05916aa4e8382be58ad599bd4018"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.WriteFetchHeadTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c28f998fade6bd098d5f0c9c74281169ec71c1d2ff1a013b6f805bc82f11b5db"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-file"
+  content_hash: "0abd6656a5c303c27687338cb913fccb12484ab808294524d79033870e597041"
+  source_hash: "5f7ffd427ca27704c6a3e9a58ddbb8c0710c05916aa4e8382be58ad599bd4018"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestWriteFetchHeadReplaceAppendWorktreeIsolationAndErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f93cfd3a8d9140343cb6f4cd9142966fef9e142773cc8518dc6ce017678d13dd"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-file"
+  content_hash: "0abd6656a5c303c27687338cb913fccb12484ab808294524d79033870e597041"
+  source_hash: "5f7ffd427ca27704c6a3e9a58ddbb8c0710c05916aa4e8382be58ad599bd4018"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestWriteFetchHeadNativeGitOracleParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c8cb4305cb49f1030594e723dc59c6646bddf81718a8ec9dfe428eaae6a2c852"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-format"
+  content_hash: "e556a5691bd6a6d04cf7dd899854367dfc88502b67e96adff0bfa4178c29ab5b"
+  source_hash: "db58d46fdc9f2749d9c74184370e4228406949fa19b1dcf7c25924c4046151ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.FormatFetchHead"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c84b32684c4e53719c2a23089a534b446366ca73404fd74bb9bf1210efe9d42b"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-format"
+  content_hash: "e556a5691bd6a6d04cf7dd899854367dfc88502b67e96adff0bfa4178c29ab5b"
+  source_hash: "db58d46fdc9f2749d9c74184370e4228406949fa19b1dcf7c25924c4046151ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ParseFetchHead"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "848a4f9da3237b32e091a9167edb5b0742bf27b4415198ac1fa51ab19b6b306a"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-format"
+  content_hash: "e556a5691bd6a6d04cf7dd899854367dfc88502b67e96adff0bfa4178c29ab5b"
+  source_hash: "db58d46fdc9f2749d9c74184370e4228406949fa19b1dcf7c25924c4046151ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.SanitizeFetchHeadURL"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8ead883508bf388322038aa91c0eb71c3c160606b7db622048ad2129193f2be5"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-format"
+  content_hash: "e556a5691bd6a6d04cf7dd899854367dfc88502b67e96adff0bfa4178c29ab5b"
+  source_hash: "db58d46fdc9f2749d9c74184370e4228406949fa19b1dcf7c25924c4046151ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestFetchHeadFormatSanitizeOrderAndRoundTripRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "80a02da14b4d9051a721fae99ab4125a3e04b83713dcc92c3e543002b8d78fbe"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-format"
+  content_hash: "e556a5691bd6a6d04cf7dd899854367dfc88502b67e96adff0bfa4178c29ab5b"
+  source_hash: "db58d46fdc9f2749d9c74184370e4228406949fa19b1dcf7c25924c4046151ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestWriteFetchHeadReplaceAppendWorktreeIsolationAndErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f93cfd3a8d9140343cb6f4cd9142966fef9e142773cc8518dc6ce017678d13dd"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-head-format"
+  content_hash: "e556a5691bd6a6d04cf7dd899854367dfc88502b67e96adff0bfa4178c29ab5b"
+  source_hash: "db58d46fdc9f2749d9c74184370e4228406949fa19b1dcf7c25924c4046151ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestWriteFetchHeadNativeGitOracleParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c8cb4305cb49f1030594e723dc59c6646bddf81718a8ec9dfe428eaae6a2c852"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-new"
+  content_hash: "a7f4bc3e31f95c4a6c451d1130c98d19c19600736e176dd28ad644b383bb6be3"
+  source_hash: "f2cd2a1ee3ebefce6c2a4252c8ba73fed47c646744fb34d627d8b192c6515261"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-new"
+  content_hash: "a7f4bc3e31f95c4a6c451d1130c98d19c19600736e176dd28ad644b383bb6be3"
+  source_hash: "f2cd2a1ee3ebefce6c2a4252c8ba73fed47c646744fb34d627d8b192c6515261"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-new"
+  content_hash: "a7f4bc3e31f95c4a6c451d1130c98d19c19600736e176dd28ad644b383bb6be3"
+  source_hash: "f2cd2a1ee3ebefce6c2a4252c8ba73fed47c646744fb34d627d8b192c6515261"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-noncommit"
+  content_hash: "bfe88538dd3f7326633a659f99c295688d1ba6c100ef38fa680162f25ec8e9a6"
+  source_hash: "12164580a4e276cdb197d43e4ad78c68d202a8b32c899081b96036d10d0bd163"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-noncommit"
+  content_hash: "bfe88538dd3f7326633a659f99c295688d1ba6c100ef38fa680162f25ec8e9a6"
+  source_hash: "12164580a4e276cdb197d43e4ad78c68d202a8b32c899081b96036d10d0bd163"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-noncommit"
+  content_hash: "bfe88538dd3f7326633a659f99c295688d1ba6c100ef38fa680162f25ec8e9a6"
+  source_hash: "12164580a4e276cdb197d43e4ad78c68d202a8b32c899081b96036d10d0bd163"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-old"
+  content_hash: "b9f40ec4b3c8682507749e717370bc9bf5609caa02f091f18ae6b21022d39807"
+  source_hash: "9e9e51c98fa8f796bc1bb307b8b3c301444e10c055ef01ca7316ea84e41dc3f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-old"
+  content_hash: "b9f40ec4b3c8682507749e717370bc9bf5609caa02f091f18ae6b21022d39807"
+  source_hash: "9e9e51c98fa8f796bc1bb307b8b3c301444e10c055ef01ca7316ea84e41dc3f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-old"
+  content_hash: "b9f40ec4b3c8682507749e717370bc9bf5609caa02f091f18ae6b21022d39807"
+  source_hash: "9e9e51c98fa8f796bc1bb307b8b3c301444e10c055ef01ca7316ea84e41dc3f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-protection"
+  content_hash: "c0543101634f38cb4aa836e97504780c10868fcfa0189216198a3ca86e76e0a2"
+  source_hash: "f8202613d1af5d6619c87316c550a2fe5d72bdbe115617b8a42e5e6c00635a23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-protection"
+  content_hash: "c0543101634f38cb4aa836e97504780c10868fcfa0189216198a3ca86e76e0a2"
+  source_hash: "f8202613d1af5d6619c87316c550a2fe5d72bdbe115617b8a42e5e6c00635a23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-protection"
+  content_hash: "c0543101634f38cb4aa836e97504780c10868fcfa0189216198a3ca86e76e0a2"
+  source_hash: "f8202613d1af5d6619c87316c550a2fe5d72bdbe115617b8a42e5e6c00635a23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestFetchFollowRemoteHeadMirrorProtectionAndCoalescedDirectIntents"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fcb675c1b443be6e66ff760dba8bb03100b60f315e4fa567fe0a22b0f5a26258"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-refmap"
+  content_hash: "920339c4b8c4d4d6f4caf05d6e687e2267f7b14784655d5de1c1c5f603a5a4f4"
+  source_hash: "4061b1998aebda8f9f6b16699c723d7d73c855a710c4dd8523219b4efb7b152d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-refmap"
+  content_hash: "920339c4b8c4d4d6f4caf05d6e687e2267f7b14784655d5de1c1c5f603a5a4f4"
+  source_hash: "4061b1998aebda8f9f6b16699c723d7d73c855a710c4dd8523219b4efb7b152d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-refmap"
+  content_hash: "920339c4b8c4d4d6f4caf05d6e687e2267f7b14784655d5de1c1c5f603a5a4f4"
+  source_hash: "4061b1998aebda8f9f6b16699c723d7d73c855a710c4dd8523219b4efb7b152d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-sequence"
+  content_hash: "b82d9a3ccd37a42ab879b6aedb28cf1bd31c61e2062ec3cc64caf1df48072eea"
+  source_hash: "ebb39d2347d77c937d32a95d9013836fdaf5b3d0d76cc45c9f05029fd315d7e2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-sequence"
+  content_hash: "b82d9a3ccd37a42ab879b6aedb28cf1bd31c61e2062ec3cc64caf1df48072eea"
+  source_hash: "ebb39d2347d77c937d32a95d9013836fdaf5b3d0d76cc45c9f05029fd315d7e2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-sequence"
+  content_hash: "b82d9a3ccd37a42ab879b6aedb28cf1bd31c61e2062ec3cc64caf1df48072eea"
+  source_hash: "ebb39d2347d77c937d32a95d9013836fdaf5b3d0d76cc45c9f05029fd315d7e2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-shallow"
+  content_hash: "cd9996539971061c1ee1661bf827a2d03ad24a34b2eeada66970f6442d145843"
+  source_hash: "74f98a95696eb7d79430d8420214f5804c5d0047e02d0e72a2e3c21cb5106467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-shallow"
+  content_hash: "cd9996539971061c1ee1661bf827a2d03ad24a34b2eeada66970f6442d145843"
+  source_hash: "74f98a95696eb7d79430d8420214f5804c5d0047e02d0e72a2e3c21cb5106467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-shallow"
+  content_hash: "cd9996539971061c1ee1661bf827a2d03ad24a34b2eeada66970f6442d145843"
+  source_hash: "74f98a95696eb7d79430d8420214f5804c5d0047e02d0e72a2e3c21cb5106467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-tags"
+  content_hash: "f975d557e01bd0228ad825c4b5c6fdce3b29ffc180d14ebf1a6995156130496b"
+  source_hash: "98ff1aa217e5364fc04b20c90aa784b247c3fa8a4ff9182cc28fc7d5710b4d67"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-tags"
+  content_hash: "f975d557e01bd0228ad825c4b5c6fdce3b29ffc180d14ebf1a6995156130496b"
+  source_hash: "98ff1aa217e5364fc04b20c90aa784b247c3fa8a4ff9182cc28fc7d5710b4d67"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-tags"
+  content_hash: "f975d557e01bd0228ad825c4b5c6fdce3b29ffc180d14ebf1a6995156130496b"
+  source_hash: "98ff1aa217e5364fc04b20c90aa784b247c3fa8a4ff9182cc28fc7d5710b4d67"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head"
+  content_hash: "ed379ad45d10c67a9fb7ac435055fbc3b9a5f90878aadffcd704b79137f65f7c"
+  source_hash: "7c7aef7be65e5a3bb9fd213ee01f783b7ffac919b47083c795c530d1ad7c79c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head"
+  content_hash: "ed379ad45d10c67a9fb7ac435055fbc3b9a5f90878aadffcd704b79137f65f7c"
+  source_hash: "7c7aef7be65e5a3bb9fd213ee01f783b7ffac919b47083c795c530d1ad7c79c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head"
+  content_hash: "ed379ad45d10c67a9fb7ac435055fbc3b9a5f90878aadffcd704b79137f65f7c"
+  source_hash: "7c7aef7be65e5a3bb9fd213ee01f783b7ffac919b47083c795c530d1ad7c79c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-mirror"
+  content_hash: "f3294527e09863fc0ffa46127d6e3bfb0e792a8eef0ace94faa65fbf580f77c2"
+  source_hash: "8f84bb816276c65a6f9e11d2ddf947152bc9c4e23be1156a78e406c97c932d10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-mirror"
+  content_hash: "f3294527e09863fc0ffa46127d6e3bfb0e792a8eef0ace94faa65fbf580f77c2"
+  source_hash: "8f84bb816276c65a6f9e11d2ddf947152bc9c4e23be1156a78e406c97c932d10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-mirror"
+  content_hash: "f3294527e09863fc0ffa46127d6e3bfb0e792a8eef0ace94faa65fbf580f77c2"
+  source_hash: "8f84bb816276c65a6f9e11d2ddf947152bc9c4e23be1156a78e406c97c932d10"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-notice"
+  content_hash: "06acbe193271fc82257477f7ac9a93fe7085a4a75d2ff32ce40422625a973743"
+  source_hash: "36ddf1c59c40047d988ff0f596a5bc147de30431a89b17b3dc6b4ff03a570029"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-notice"
+  content_hash: "06acbe193271fc82257477f7ac9a93fe7085a4a75d2ff32ce40422625a973743"
+  source_hash: "36ddf1c59c40047d988ff0f596a5bc147de30431a89b17b3dc6b4ff03a570029"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-notice"
+  content_hash: "06acbe193271fc82257477f7ac9a93fe7085a4a75d2ff32ce40422625a973743"
+  source_hash: "36ddf1c59c40047d988ff0f596a5bc147de30431a89b17b3dc6b4ff03a570029"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history"
+  content_hash: "67252bf190099c3801ea1bf807385576c30c4736b769c46956c8b0f6437882ca"
+  source_hash: "02e4d0a3dfac3817f4c0fb6402fcb265de8e08a8542d6fa77adceef09023203b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history"
+  content_hash: "67252bf190099c3801ea1bf807385576c30c4736b769c46956c8b0f6437882ca"
+  source_hash: "02e4d0a3dfac3817f4c0fb6402fcb265de8e08a8542d6fa77adceef09023203b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history"
+  content_hash: "67252bf190099c3801ea1bf807385576c30c4736b769c46956c8b0f6437882ca"
+  source_hash: "02e4d0a3dfac3817f4c0fb6402fcb265de8e08a8542d6fa77adceef09023203b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-head"
+  content_hash: "5636339b4ba20a2ea806929abbc85ed1543d0411fff7422e7fc5e3cd3ee079ae"
+  source_hash: "714f93297984b3599bf50902df64f2a8d49a560dad3dceef0fdc02a5d3dacb2a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-head"
+  content_hash: "5636339b4ba20a2ea806929abbc85ed1543d0411fff7422e7fc5e3cd3ee079ae"
+  source_hash: "714f93297984b3599bf50902df64f2a8d49a560dad3dceef0fdc02a5d3dacb2a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-head"
+  content_hash: "5636339b4ba20a2ea806929abbc85ed1543d0411fff7422e7fc5e3cd3ee079ae"
+  source_hash: "714f93297984b3599bf50902df64f2a8d49a560dad3dceef0fdc02a5d3dacb2a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-prune"
+  content_hash: "62a8984a0134a3fcfbb6009a56e95c2b64ad72894c0f671ad698c9f546ddca7f"
+  source_hash: "36505332f41969fa7e7aa60bf97db17eb3d729f3caac1b70959f7e97e757d50a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplyFetchPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d18fce8c7ec51e268c5b1080fdbb619acc98c15ddb1c9af5593b19bf450907"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-prune"
+  content_hash: "62a8984a0134a3fcfbb6009a56e95c2b64ad72894c0f671ad698c9f546ddca7f"
+  source_hash: "36505332f41969fa7e7aa60bf97db17eb3d729f3caac1b70959f7e97e757d50a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-prune"
+  content_hash: "62a8984a0134a3fcfbb6009a56e95c2b64ad72894c0f671ad698c9f546ddca7f"
+  source_hash: "36505332f41969fa7e7aa60bf97db17eb3d729f3caac1b70959f7e97e757d50a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-live"
+  content_hash: "85dbabc50f41e1ada9df623b48e05801fffb76d909dfb85d9297b2adcc874c9b"
+  source_hash: "eb0f7634fca567b3b3327e8481142cc5e4b364575940b6f2bc31fa5b2f74ce8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-live"
+  content_hash: "85dbabc50f41e1ada9df623b48e05801fffb76d909dfb85d9297b2adcc874c9b"
+  source_hash: "eb0f7634fca567b3b3327e8481142cc5e4b364575940b6f2bc31fa5b2f74ce8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-live"
+  content_hash: "85dbabc50f41e1ada9df623b48e05801fffb76d909dfb85d9297b2adcc874c9b"
+  source_hash: "eb0f7634fca567b3b3327e8481142cc5e4b364575940b6f2bc31fa5b2f74ce8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-moved-tag"
+  content_hash: "353d7914626d86af898db3ab38b19b710f65e8e8ef54f3a90f4e0dc09ab05ef6"
+  source_hash: "dda41615eef4c2a5635ba6e4f93fe3e205ad29b70c1c012ca831e88911f9992e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-moved-tag"
+  content_hash: "353d7914626d86af898db3ab38b19b710f65e8e8ef54f3a90f4e0dc09ab05ef6"
+  source_hash: "dda41615eef4c2a5635ba6e4f93fe3e205ad29b70c1c012ca831e88911f9992e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-moved-tag"
+  content_hash: "353d7914626d86af898db3ab38b19b710f65e8e8ef54f3a90f4e0dc09ab05ef6"
+  source_hash: "dda41615eef4c2a5635ba6e4f93fe3e205ad29b70c1c012ca831e88911f9992e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-native"
+  content_hash: "73cca15e02ce239db90308aaa6fcc772a897dbfe2a6e3578fec97cfd03328fd1"
+  source_hash: "23dbc8f7f857184e190dbd0c041b43136f15be27c21f6d95997c45e7378c4691"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-native"
+  content_hash: "73cca15e02ce239db90308aaa6fcc772a897dbfe2a6e3578fec97cfd03328fd1"
+  source_hash: "23dbc8f7f857184e190dbd0c041b43136f15be27c21f6d95997c45e7378c4691"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-native"
+  content_hash: "73cca15e02ce239db90308aaa6fcc772a897dbfe2a6e3578fec97cfd03328fd1"
+  source_hash: "23dbc8f7f857184e190dbd0c041b43136f15be27c21f6d95997c45e7378c4691"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestOracleRemoteFetchPushPrefetchAndBackfillWithNativeGit"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a4032077bf9aef071bc5372a9d5aff0074123c01c1d90d3e73f94c039773ee6e"
+}
+
+bindings {
+  requirement_id: "REQ-remote-no-config-write"
+  content_hash: "68813a10e1ee9099f07c05941c4bffed8ded9237d070867c25f2d174d95e641c"
+  source_hash: "356d419f85ad9628a13d500252bc08d94b911fda7eb41f5d167add1d205ced58"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-no-config-write"
+  content_hash: "68813a10e1ee9099f07c05941c4bffed8ded9237d070867c25f2d174d95e641c"
+  source_hash: "356d419f85ad9628a13d500252bc08d94b911fda7eb41f5d167add1d205ced58"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-no-config-write"
+  content_hash: "68813a10e1ee9099f07c05941c4bffed8ded9237d070867c25f2d174d95e641c"
+  source_hash: "356d419f85ad9628a13d500252bc08d94b911fda7eb41f5d167add1d205ced58"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Remote"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5e8373aade1b41315773723db1cc3e8163beb418721f58fc6cc35eda917a28a4"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Default"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bbc4ab1fd5d121a6db38db286ed186b04625d85aaed1c991dc4042a6ed011994"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.DefaultPushOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1fccfbfe494657144d0dab88d6588339e8c0815b764c2ca8d7033f7d8b9d54ee"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operand-kinds"
+  content_hash: "313bd5fce668f91d93d302554f7aaccce082d3b11a606133790c2e84a215a537"
+  source_hash: "ec495d98f6c42bde4614187425be80446e25921bf84dbafb27899c510678aa4b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-outcomes"
+  content_hash: "ff11a72f94c6c3a68a39c9d415ca615db7507b367c4fdeb235b7d1e9c294e65f"
+  source_hash: "43db2fbc6f9b96e4b9bb926bdf783f76245eb47c51f38662097a157db78997b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/refspec.InvalidRemotePlanError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "10d1a14fd381ad5bbca28f0efd9dc7c8d6073ac8fe7614713804c3a51d780d71"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-outcomes"
+  content_hash: "ff11a72f94c6c3a68a39c9d415ca615db7507b367c4fdeb235b7d1e9c294e65f"
+  source_hash: "43db2fbc6f9b96e4b9bb926bdf783f76245eb47c51f38662097a157db78997b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ChangeRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c6815da3b36c17cdbed27f7f06e7ea500f2b27b406aee07e13504b8f1c240d9a"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-outcomes"
+  content_hash: "ff11a72f94c6c3a68a39c9d415ca615db7507b367c4fdeb235b7d1e9c294e65f"
+  source_hash: "43db2fbc6f9b96e4b9bb926bdf783f76245eb47c51f38662097a157db78997b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ApplicationRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "01f86e5dcda1bd82fe112bd248211195ed1b7ab85d8bd3d79e6d0b5ace0487b7"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-outcomes"
+  content_hash: "ff11a72f94c6c3a68a39c9d415ca615db7507b367c4fdeb235b7d1e9c294e65f"
+  source_hash: "43db2fbc6f9b96e4b9bb926bdf783f76245eb47c51f38662097a157db78997b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRemoteErrorTypesNilSafetyAndRedaction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8c8ad6c66e875bc71fca2924d866e6d8dcf48602bc9ad5e4d79cf28beafe7910"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-outcomes"
+  content_hash: "ff11a72f94c6c3a68a39c9d415ca615db7507b367c4fdeb235b7d1e9c294e65f"
+  source_hash: "43db2fbc6f9b96e4b9bb926bdf783f76245eb47c51f38662097a157db78997b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-release"
+  content_hash: "01837b76cf75b78653444eb68461fca3fad1f6489f274d8e02bf4185ee288445"
+  source_hash: "509e2fa8a1aa709f355fe76eb8cc0a21644576912e571f9c7bb26d303ad33dc3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-release"
+  content_hash: "01837b76cf75b78653444eb68461fca3fad1f6489f274d8e02bf4185ee288445"
+  source_hash: "509e2fa8a1aa709f355fe76eb8cc0a21644576912e571f9c7bb26d303ad33dc3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-operation-release"
+  content_hash: "01837b76cf75b78653444eb68461fca3fad1f6489f274d8e02bf4185ee288445"
+  source_hash: "509e2fa8a1aa709f355fe76eb8cc0a21644576912e571f9c7bb26d303ad33dc3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-remote-policy-boundary"
+  content_hash: "70ff50a0608cf3781158566661a2155601c0d377c71becdec2f21cc7fe8f8936"
+  source_hash: "e440f486fd64173371c8439ab9c9d860a7616761e5e9375110af18425dc20257"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-precedence"
+  content_hash: "9f1597e4e2fa96ba71a9c58fb09a2907d58c8a74889ea42ac9024ad3df989412"
+  source_hash: "116df47703640800e08a5bf9002d44055f554d1933d52df09e258aa6330f3792"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-precedence"
+  content_hash: "9f1597e4e2fa96ba71a9c58fb09a2907d58c8a74889ea42ac9024ad3df989412"
+  source_hash: "116df47703640800e08a5bf9002d44055f554d1933d52df09e258aa6330f3792"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-precedence"
+  content_hash: "9f1597e4e2fa96ba71a9c58fb09a2907d58c8a74889ea42ac9024ad3df989412"
+  source_hash: "116df47703640800e08a5bf9002d44055f554d1933d52df09e258aa6330f3792"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promised-fetch"
+  content_hash: "71a0e5cb208a16618f4697260c6ea62dfd7de016e013984ca7f2728372fba89e"
+  source_hash: "56f3edb8aa01faa7755b0cc572e985b0d628f1060107c04eeae5a37c3fe2faa4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.NewPromisorFetcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4510bcca5b9c5d933016e72ac9c5f4a18ce1a29079d4ef730a313c43ecee5b59"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promised-fetch"
+  content_hash: "71a0e5cb208a16618f4697260c6ea62dfd7de016e013984ca7f2728372fba89e"
+  source_hash: "56f3edb8aa01faa7755b0cc572e985b0d628f1060107c04eeae5a37c3fe2faa4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRewritePrefetchSpecsPrefetchAndPromisorFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "55c8ffdf27df1d23f957ac04d658b611a387a31f45c6312f9bc4a3822c0ba745"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune"
+  content_hash: "155b3b6532e0f294fd91ab9530ea27d47af3e8e79fa0e9dd04e950bd9b8bde53"
+  source_hash: "d8fb2992c603549443911641bdd5115726bd22e1fef293c10d429767643094d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune"
+  content_hash: "155b3b6532e0f294fd91ab9530ea27d47af3e8e79fa0e9dd04e950bd9b8bde53"
+  source_hash: "d8fb2992c603549443911641bdd5115726bd22e1fef293c10d429767643094d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune"
+  content_hash: "155b3b6532e0f294fd91ab9530ea27d47af3e8e79fa0e9dd04e950bd9b8bde53"
+  source_hash: "d8fb2992c603549443911641bdd5115726bd22e1fef293c10d429767643094d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune-tags"
+  content_hash: "fa79f476e6217bc3626d37097fbd9eb41d88b00cebf7dcd4da1c77f57fe32670"
+  source_hash: "e48985bd1d3877750e45043782731eb3d36132651a98431069f9a9ccd4b6c24d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune-tags"
+  content_hash: "fa79f476e6217bc3626d37097fbd9eb41d88b00cebf7dcd4da1c77f57fe32670"
+  source_hash: "e48985bd1d3877750e45043782731eb3d36132651a98431069f9a9ccd4b6c24d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-prune-tags"
+  content_hash: "fa79f476e6217bc3626d37097fbd9eb41d88b00cebf7dcd4da1c77f57fe32670"
+  source_hash: "e48985bd1d3877750e45043782731eb3d36132651a98431069f9a9ccd4b6c24d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-atomic-local"
+  content_hash: "1ed10d81b3de0e03898122573e2166d985e62500a86d215d9ca6cc220d784bb2"
+  source_hash: "f217e1b1e3a4b115ba8ad95aa2d97ef9ee2bcf8e817771e1c3ed713795643695"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-atomic-local"
+  content_hash: "1ed10d81b3de0e03898122573e2166d985e62500a86d215d9ca6cc220d784bb2"
+  source_hash: "f217e1b1e3a4b115ba8ad95aa2d97ef9ee2bcf8e817771e1c3ed713795643695"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-atomic-local"
+  content_hash: "1ed10d81b3de0e03898122573e2166d985e62500a86d215d9ca6cc220d784bb2"
+  source_hash: "f217e1b1e3a4b115ba8ad95aa2d97ef9ee2bcf8e817771e1c3ed713795643695"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-client"
+  content_hash: "3024935c374b5aabf5c4693f7cae2af21ac3664f946d6de1ad4a24af0a0b133a"
+  source_hash: "779afd7b8f9c1f5bd74938edaac57cfc479b22b69afe5f9d1bef7317a3e9d157"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-client"
+  content_hash: "3024935c374b5aabf5c4693f7cae2af21ac3664f946d6de1ad4a24af0a0b133a"
+  source_hash: "779afd7b8f9c1f5bd74938edaac57cfc479b22b69afe5f9d1bef7317a3e9d157"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-client"
+  content_hash: "3024935c374b5aabf5c4693f7cae2af21ac3664f946d6de1ad4a24af0a0b133a"
+  source_hash: "779afd7b8f9c1f5bd74938edaac57cfc479b22b69afe5f9d1bef7317a3e9d157"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-compile-commands"
+  content_hash: "07220bfe8f4352b41b4ff01495adbd3f77cb2c3da3741357f77214766b1a9a6b"
+  source_hash: "53e44f5b1557bca64a2b8643a3908a9c76d5c1f1698a8934c7c0374611960723"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-compile-commands"
+  content_hash: "07220bfe8f4352b41b4ff01495adbd3f77cb2c3da3741357f77214766b1a9a6b"
+  source_hash: "53e44f5b1557bca64a2b8643a3908a9c76d5c1f1698a8934c7c0374611960723"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-compile-commands"
+  content_hash: "07220bfe8f4352b41b4ff01495adbd3f77cb2c3da3741357f77214766b1a9a6b"
+  source_hash: "53e44f5b1557bca64a2b8643a3908a9c76d5c1f1698a8934c7c0374611960723"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-compile-commands"
+  content_hash: "07220bfe8f4352b41b4ff01495adbd3f77cb2c3da3741357f77214766b1a9a6b"
+  source_hash: "53e44f5b1557bca64a2b8643a3908a9c76d5c1f1698a8934c7c0374611960723"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-default"
+  content_hash: "f79e9484d5a162c2d5ed84e88a67061abc21b04eeb9e8ff1078dbace8bfed982"
+  source_hash: "ac9fc053c2bb7014cb656204ccfb83a94e5240fcd9ebbacaa10e578b30600458"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-default"
+  content_hash: "f79e9484d5a162c2d5ed84e88a67061abc21b04eeb9e8ff1078dbace8bfed982"
+  source_hash: "ac9fc053c2bb7014cb656204ccfb83a94e5240fcd9ebbacaa10e578b30600458"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-default"
+  content_hash: "f79e9484d5a162c2d5ed84e88a67061abc21b04eeb9e8ff1078dbace8bfed982"
+  source_hash: "ac9fc053c2bb7014cb656204ccfb83a94e5240fcd9ebbacaa10e578b30600458"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-default-context"
+  content_hash: "6dcdf2d7f637a706327a4ab23bd236bce1e30438211a5c2059351f5397fdf284"
+  source_hash: "ffbf220814012eae2ce367470d4812199f07a15e0ac19d830f7629490408dce7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-default-context"
+  content_hash: "6dcdf2d7f637a706327a4ab23bd236bce1e30438211a5c2059351f5397fdf284"
+  source_hash: "ffbf220814012eae2ce367470d4812199f07a15e0ac19d830f7629490408dce7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-default-context"
+  content_hash: "6dcdf2d7f637a706327a4ab23bd236bce1e30438211a5c2059351f5397fdf284"
+  source_hash: "ffbf220814012eae2ce367470d4812199f07a15e0ac19d830f7629490408dce7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-direct-cas"
+  content_hash: "a08d2a40b3dc7159b94f381c6dece7f20a943b8f1a7c669eaad9efe774b4109b"
+  source_hash: "6924db04cdf0cfb7c7344a2f819f889ca0f3154d6ae9385a2ffeff813a1637d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-direct-cas"
+  content_hash: "a08d2a40b3dc7159b94f381c6dece7f20a943b8f1a7c669eaad9efe774b4109b"
+  source_hash: "6924db04cdf0cfb7c7344a2f819f889ca0f3154d6ae9385a2ffeff813a1637d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-direct-cas"
+  content_hash: "a08d2a40b3dc7159b94f381c6dece7f20a943b8f1a7c669eaad9efe774b4109b"
+  source_hash: "6924db04cdf0cfb7c7344a2f819f889ca0f3154d6ae9385a2ffeff813a1637d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-dry"
+  content_hash: "2f9da3df01cd20d6a30ccc5cb8fbcd7f6a93e7fad1f9ec001298ab9395be1641"
+  source_hash: "4915fbeb5e7203626e51f785371d673a29e564f1d1c33178b1807c6406adafcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-dry"
+  content_hash: "2f9da3df01cd20d6a30ccc5cb8fbcd7f6a93e7fad1f9ec001298ab9395be1641"
+  source_hash: "4915fbeb5e7203626e51f785371d673a29e564f1d1c33178b1807c6406adafcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-dry"
+  content_hash: "2f9da3df01cd20d6a30ccc5cb8fbcd7f6a93e7fad1f9ec001298ab9395be1641"
+  source_hash: "4915fbeb5e7203626e51f785371d673a29e564f1d1c33178b1807c6406adafcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-follow-tags"
+  content_hash: "89ecb693d7eae1cc7fef5db98882d3c77b1b49272554b80ba8b7f9ebb661958c"
+  source_hash: "50ea986a74d9617c9ef2a978574a46d32a94f35b425ffa2a52c6bcc67b113d36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-follow-tags"
+  content_hash: "89ecb693d7eae1cc7fef5db98882d3c77b1b49272554b80ba8b7f9ebb661958c"
+  source_hash: "50ea986a74d9617c9ef2a978574a46d32a94f35b425ffa2a52c6bcc67b113d36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-follow-tags"
+  content_hash: "89ecb693d7eae1cc7fef5db98882d3c77b1b49272554b80ba8b7f9ebb661958c"
+  source_hash: "50ea986a74d9617c9ef2a978574a46d32a94f35b425ffa2a52c6bcc67b113d36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-force"
+  content_hash: "75747a5b58246e1637a88d214197147f5079bd78905e8a23706e3ebb631c09a5"
+  source_hash: "fa7aa859451a6c7107d0b8029b3e783bcd0d21431fbf2920e466a17173f5ea4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-force"
+  content_hash: "75747a5b58246e1637a88d214197147f5079bd78905e8a23706e3ebb631c09a5"
+  source_hash: "fa7aa859451a6c7107d0b8029b3e783bcd0d21431fbf2920e466a17173f5ea4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-force"
+  content_hash: "75747a5b58246e1637a88d214197147f5079bd78905e8a23706e3ebb631c09a5"
+  source_hash: "fa7aa859451a6c7107d0b8029b3e783bcd0d21431fbf2920e466a17173f5ea4d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-guarantee"
+  content_hash: "b5bdf1d02e84ee6550a5785d8a49a4e8044b8a4806a7d6e35c769c69f866502b"
+  source_hash: "7374d8370d4ec35118d7af920c648f916434bfc7e978a2b7b47de7f35036b790"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-guarantee"
+  content_hash: "b5bdf1d02e84ee6550a5785d8a49a4e8044b8a4806a7d6e35c769c69f866502b"
+  source_hash: "7374d8370d4ec35118d7af920c648f916434bfc7e978a2b7b47de7f35036b790"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-guarantee"
+  content_hash: "b5bdf1d02e84ee6550a5785d8a49a4e8044b8a4806a7d6e35c769c69f866502b"
+  source_hash: "7374d8370d4ec35118d7af920c648f916434bfc7e978a2b7b47de7f35036b790"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-history"
+  content_hash: "19c76d82d5b6f285e86978ec6426f836e22e26950d192d5c965f65206ed47424"
+  source_hash: "e2b71be872147ef07d96509ec6bc0e82882fc9cc04d2346de2c59c209257dd5f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-history"
+  content_hash: "19c76d82d5b6f285e86978ec6426f836e22e26950d192d5c965f65206ed47424"
+  source_hash: "e2b71be872147ef07d96509ec6bc0e82882fc9cc04d2346de2c59c209257dd5f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-history"
+  content_hash: "19c76d82d5b6f285e86978ec6426f836e22e26950d192d5c965f65206ed47424"
+  source_hash: "e2b71be872147ef07d96509ec6bc0e82882fc9cc04d2346de2c59c209257dd5f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-includes"
+  content_hash: "448bac5cbdcf52f04a03e0bf2e34daeff0a0032b04442705c219d95165520e7d"
+  source_hash: "d01ccadabb21a760ecf0612a5354c0ec855a20fc9c765dad153eb6e0144d2abd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-includes"
+  content_hash: "448bac5cbdcf52f04a03e0bf2e34daeff0a0032b04442705c219d95165520e7d"
+  source_hash: "d01ccadabb21a760ecf0612a5354c0ec855a20fc9c765dad153eb6e0144d2abd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-includes"
+  content_hash: "448bac5cbdcf52f04a03e0bf2e34daeff0a0032b04442705c219d95165520e7d"
+  source_hash: "d01ccadabb21a760ecf0612a5354c0ec855a20fc9c765dad153eb6e0144d2abd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-lease"
+  content_hash: "34f3f47b250660eee54517ccf2bd5ecb067e6818b2e84ee05f3554030b32701f"
+  source_hash: "dd2fac3bb8cf0df7862455f34337a96dc22b4ab5cebd5df74a635b56c2da88f2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-lease"
+  content_hash: "34f3f47b250660eee54517ccf2bd5ecb067e6818b2e84ee05f3554030b32701f"
+  source_hash: "dd2fac3bb8cf0df7862455f34337a96dc22b4ab5cebd5df74a635b56c2da88f2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-lease"
+  content_hash: "34f3f47b250660eee54517ccf2bd5ecb067e6818b2e84ee05f3554030b32701f"
+  source_hash: "dd2fac3bb8cf0df7862455f34337a96dc22b4ab5cebd5df74a635b56c2da88f2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-local-check"
+  content_hash: "92b684bae6ea11c4847d2bc73f2968cdc62e4c5a5512e761028de17fda77236f"
+  source_hash: "977b20f927e633e2473b8ef3d7014d7aabde834b4cda302a485f80b5fdf2d120"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-local-check"
+  content_hash: "92b684bae6ea11c4847d2bc73f2968cdc62e4c5a5512e761028de17fda77236f"
+  source_hash: "977b20f927e633e2473b8ef3d7014d7aabde834b4cda302a485f80b5fdf2d120"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-local-check"
+  content_hash: "92b684bae6ea11c4847d2bc73f2968cdc62e4c5a5512e761028de17fda77236f"
+  source_hash: "977b20f927e633e2473b8ef3d7014d7aabde834b4cda302a485f80b5fdf2d120"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-refused"
+  content_hash: "397dc9bb56444156844bbc64d8a855ee38cd7f6a23bcea8bfa28a06a051a34ee"
+  source_hash: "38793b344de597079be829e7b156678f038f76f1b94b37a5423c0ed7f6b4d106"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-refused"
+  content_hash: "397dc9bb56444156844bbc64d8a855ee38cd7f6a23bcea8bfa28a06a051a34ee"
+  source_hash: "38793b344de597079be829e7b156678f038f76f1b94b37a5423c0ed7f6b4d106"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-refused"
+  content_hash: "397dc9bb56444156844bbc64d8a855ee38cd7f6a23bcea8bfa28a06a051a34ee"
+  source_hash: "38793b344de597079be829e7b156678f038f76f1b94b37a5423c0ed7f6b4d106"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-selections"
+  content_hash: "b486e8836267aeae4ffb19f9a911b35a8fc0e40d4b0ed572508a04a3b83e3eff"
+  source_hash: "6ed9b4ae32be07cba8d75ffaafdbea7e7790951e566badaff1ab3bbbc2bb89b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-selections"
+  content_hash: "b486e8836267aeae4ffb19f9a911b35a8fc0e40d4b0ed572508a04a3b83e3eff"
+  source_hash: "6ed9b4ae32be07cba8d75ffaafdbea7e7790951e566badaff1ab3bbbc2bb89b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-selections"
+  content_hash: "b486e8836267aeae4ffb19f9a911b35a8fc0e40d4b0ed572508a04a3b83e3eff"
+  source_hash: "6ed9b4ae32be07cba8d75ffaafdbea7e7790951e566badaff1ab3bbbc2bb89b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-tracking"
+  content_hash: "fc7196e876e3dbeefc0040b7850629c2fd9fdeee9cc8c7b5df715e4f17ae772d"
+  source_hash: "c6c4fc1567a74585eadadd75a4cdda16186d4e474517a259ba094b14806ffe19"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-tracking"
+  content_hash: "fc7196e876e3dbeefc0040b7850629c2fd9fdeee9cc8c7b5df715e4f17ae772d"
+  source_hash: "c6c4fc1567a74585eadadd75a4cdda16186d4e474517a259ba094b14806ffe19"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-tracking"
+  content_hash: "fc7196e876e3dbeefc0040b7850629c2fd9fdeee9cc8c7b5df715e4f17ae772d"
+  source_hash: "c6c4fc1567a74585eadadd75a4cdda16186d4e474517a259ba094b14806ffe19"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-tracking-expect"
+  content_hash: "f2350242a41d9ab65ff36a4ca59b275fd87362cad806f21d8458f9c4bf4d50ab"
+  source_hash: "c266217a3a0ac51388e5d0cd380611e9c02f4ce34a107256db516a548120ebed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanPush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea9404253b5128caec36b6c451fdbc5720d2c3534f7f0ae4a12f579ca987ce7f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-tracking-expect"
+  content_hash: "f2350242a41d9ab65ff36a4ca59b275fd87362cad806f21d8458f9c4bf4d50ab"
+  source_hash: "c266217a3a0ac51388e5d0cd380611e9c02f4ce34a107256db516a548120ebed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f47bd4f7f747cf789ee3604fff41a4aeef5b8446ab6e05dc2ae41448c80ffdfa"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-tracking-expect"
+  content_hash: "f2350242a41d9ab65ff36a4ca59b275fd87362cad806f21d8458f9c4bf4d50ab"
+  source_hash: "c266217a3a0ac51388e5d0cd380611e9c02f4ce34a107256db516a548120ebed"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-refetch-setting"
+  content_hash: "e533ad70a785d7afa1aa31a336853ad7be6e2bab7dd2fec0fdfaf92bf19aa4ef"
+  source_hash: "96e2cff537b324b520b799e640403a23bd0cb24938860531985281aa99ff02ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-refetch-setting"
+  content_hash: "e533ad70a785d7afa1aa31a336853ad7be6e2bab7dd2fec0fdfaf92bf19aa4ef"
+  source_hash: "96e2cff537b324b520b799e640403a23bd0cb24938860531985281aa99ff02ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-refetch-setting"
+  content_hash: "e533ad70a785d7afa1aa31a336853ad7be6e2bab7dd2fec0fdfaf92bf19aa4ef"
+  source_hash: "96e2cff537b324b520b799e640403a23bd0cb24938860531985281aa99ff02ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-success"
+  content_hash: "c045e855a082e79992c29faf580254c94dff18b9821f6d527894a1595e9f37cf"
+  source_hash: "8c8e0f6c9552f87788433bfc995fb786ebde1dd171de6a794e9c3e2bad155e26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-success"
+  content_hash: "c045e855a082e79992c29faf580254c94dff18b9821f6d527894a1595e9f37cf"
+  source_hash: "8c8e0f6c9552f87788433bfc995fb786ebde1dd171de6a794e9c3e2bad155e26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-success"
+  content_hash: "c045e855a082e79992c29faf580254c94dff18b9821f6d527894a1595e9f37cf"
+  source_hash: "8c8e0f6c9552f87788433bfc995fb786ebde1dd171de6a794e9c3e2bad155e26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tag-backfill"
+  content_hash: "ab3e6dd6a4270dd464457746b5adad3db6ad66940bd91035ad523d2f11ff451c"
+  source_hash: "e78afe8e8e0c7428e20332c9787a6cd693e562c3e8bcf97fb331edb229a7164e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tag-backfill"
+  content_hash: "ab3e6dd6a4270dd464457746b5adad3db6ad66940bd91035ad523d2f11ff451c"
+  source_hash: "e78afe8e8e0c7428e20332c9787a6cd693e562c3e8bcf97fb331edb229a7164e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tag-backfill"
+  content_hash: "ab3e6dd6a4270dd464457746b5adad3db6ad66940bd91035ad523d2f11ff451c"
+  source_hash: "e78afe8e8e0c7428e20332c9787a6cd693e562c3e8bcf97fb331edb229a7164e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tag-selection"
+  content_hash: "ac59f0d1e08bd70ed76637e2ca0bd594366ae725b6bce20082f5d28d3420db20"
+  source_hash: "a986632dec5c75940fe0a4fc426a2148fb5300b688c49ef88bbb80b6822bd248"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.PlanFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9caaa862f0cc8221db489a16249f2db2c7a0a5989b727cbb6a8e5829fd58645c"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tag-selection"
+  content_hash: "ac59f0d1e08bd70ed76637e2ca0bd594366ae725b6bce20082f5d28d3420db20"
+  source_hash: "a986632dec5c75940fe0a4fc426a2148fb5300b688c49ef88bbb80b6822bd248"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tag-selection"
+  content_hash: "ac59f0d1e08bd70ed76637e2ca0bd594366ae725b6bce20082f5d28d3420db20"
+  source_hash: "a986632dec5c75940fe0a4fc426a2148fb5300b688c49ef88bbb80b6822bd248"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-urls"
+  content_hash: "00958ccbb9b987a8f9296e64c0e365dd9750924d62a45504ba7a3365ad9cf61d"
+  source_hash: "a8f65ba2353ee70c5f7f9133262e259dd98fa32e12d110826a774b73b7f91146"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.EffectivePushURLs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c5f719123879f9fed067fbfe46f5c28ffc318197ceb7ba3ba20a430930e37857"
+}
+
+bindings {
+  requirement_id: "REQ-remote-urls"
+  content_hash: "00958ccbb9b987a8f9296e64c0e365dd9750924d62a45504ba7a3365ad9cf61d"
+  source_hash: "a8f65ba2353ee70c5f7f9133262e259dd98fa32e12d110826a774b73b7f91146"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecutePushAll"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8b77f56ac3c96d0af738b3cde1555ca1e68a1ece15a01f68697ad45974736fe"
+}
+
+bindings {
+  requirement_id: "REQ-remote-urls"
+  content_hash: "00958ccbb9b987a8f9296e64c0e365dd9750924d62a45504ba7a3365ad9cf61d"
+  source_hash: "a8f65ba2353ee70c5f7f9133262e259dd98fa32e12d110826a774b73b7f91146"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-urls"
+  content_hash: "00958ccbb9b987a8f9296e64c0e365dd9750924d62a45504ba7a3365ad9cf61d"
+  source_hash: "a8f65ba2353ee70c5f7f9133262e259dd98fa32e12d110826a774b73b7f91146"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-values"
+  content_hash: "96584f2de5f3eee1b65d8f0fb3ee4d89bd15178bda407bea38afb5cc5edebc82"
+  source_hash: "0965ab07737f81519112d88baff74e49a66131272e6da406629fbac121f649ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Remote"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5e8373aade1b41315773723db1cc3e8163beb418721f58fc6cc35eda917a28a4"
+}
+
+bindings {
+  requirement_id: "REQ-remote-values"
+  content_hash: "96584f2de5f3eee1b65d8f0fb3ee4d89bd15178bda407bea38afb5cc5edebc82"
+  source_hash: "0965ab07737f81519112d88baff74e49a66131272e6da406629fbac121f649ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Default"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bbc4ab1fd5d121a6db38db286ed186b04625d85aaed1c991dc4042a6ed011994"
+}
+
+bindings {
+  requirement_id: "REQ-remote-values"
+  content_hash: "96584f2de5f3eee1b65d8f0fb3ee4d89bd15178bda407bea38afb5cc5edebc82"
+  source_hash: "0965ab07737f81519112d88baff74e49a66131272e6da406629fbac121f649ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.DefaultPushOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1fccfbfe494657144d0dab88d6588339e8c0815b764c2ca8d7033f7d8b9d54ee"
+}
+
+bindings {
+  requirement_id: "REQ-remote-values"
+  content_hash: "96584f2de5f3eee1b65d8f0fb3ee4d89bd15178bda407bea38afb5cc5edebc82"
+  source_hash: "0965ab07737f81519112d88baff74e49a66131272e6da406629fbac121f649ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-remote-values"
+  content_hash: "96584f2de5f3eee1b65d8f0fb3ee4d89bd15178bda407bea38afb5cc5edebc82"
+  source_hash: "0965ab07737f81519112d88baff74e49a66131272e6da406629fbac121f649ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-config"
+  content_hash: "ced71bd2ef924f66e245a9a828c37870070339ec177dffe38d0735749e15b155"
+  source_hash: "8b44df20f20302188b805f8cf867f05fe806e7cff94af7569d4609211ceff915"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateRemotes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "21e21300eb9008741fc4e70428d24cd13e59dd64539bcba2d38320fce974f510"
+}
+
+bindings {
+  requirement_id: "REQ-remote-config"
+  content_hash: "ced71bd2ef924f66e245a9a828c37870070339ec177dffe38d0735749e15b155"
+  source_hash: "8b44df20f20302188b805f8cf867f05fe806e7cff94af7569d4609211ceff915"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.Config"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea828266401118abfd32b2e26adf9dcd7fa9a22a64f005593140c49f3ac3af15"
+}
+
+bindings {
+  requirement_id: "REQ-remote-config"
+  content_hash: "ced71bd2ef924f66e245a9a828c37870070339ec177dffe38d0735749e15b155"
+  source_hash: "8b44df20f20302188b805f8cf867f05fe806e7cff94af7569d4609211ceff915"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteConfigStanzasURLsRewritesVCSAndCredentialsInURL"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e695f0af3ebb086bedd9aa56449748a3efe112bbbc54f5a00c14229949fcec41"
+}
+
+bindings {
+  requirement_id: "REQ-remote-lookup-order"
+  content_hash: "9d9b62a78217a32763ed79dfe6391b4f843ad6cfeb3d7e2042249997a6d319d0"
+  source_hash: "eaae6374c630e1bcaea1ce60c6ae8b5915de541cbbd636804b6a31814f5e7fba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ResolveOperand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8567172d5de4608755d140740cef9241e33983860e5d068254c7db9569468a09"
+}
+
+bindings {
+  requirement_id: "REQ-remote-lookup-order"
+  content_hash: "9d9b62a78217a32763ed79dfe6391b4f843ad6cfeb3d7e2042249997a6d319d0"
+  source_hash: "eaae6374c630e1bcaea1ce60c6ae8b5915de541cbbd636804b6a31814f5e7fba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteLookupOrderLegacyFilesSelectionAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5215cbec9534ee20a4eedf8898ca153e4fc49524b216e4c8f6d47520f5ae2eff"
+}
+
+bindings {
+  requirement_id: "REQ-remote-remotes-file"
+  content_hash: "54a410be822738c576a3c6436f3d22477ac74488b9fce0cd80df6e15846ef8c6"
+  source_hash: "4dab45de57680d53626cdbec8668df4f7c78c90971b2e30874c2008e51919eb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ParseLegacyFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1b3dd4de0093cdb618f587c6b36fa1504f6f30f6565fdc6cd4386fcace7f490f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-remotes-file"
+  content_hash: "54a410be822738c576a3c6436f3d22477ac74488b9fce0cd80df6e15846ef8c6"
+  source_hash: "4dab45de57680d53626cdbec8668df4f7c78c90971b2e30874c2008e51919eb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteLookupOrderLegacyFilesSelectionAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5215cbec9534ee20a4eedf8898ca153e4fc49524b216e4c8f6d47520f5ae2eff"
+}
+
+bindings {
+  requirement_id: "REQ-remote-branches-file"
+  content_hash: "a24bda6a601a6845a64075e8daab6e2de46caeb0e0afb3855121d9060ddc21b0"
+  source_hash: "790199b8379944f38ce5ecfb833b5a3d4707b69d1aceb4a74a60c20aec79100c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ParseBranchesFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d34187163c5bd3335916d3a314699efa15680c24f934e0612bf5e4d5378d2685"
+}
+
+bindings {
+  requirement_id: "REQ-remote-branches-file"
+  content_hash: "a24bda6a601a6845a64075e8daab6e2de46caeb0e0afb3855121d9060ddc21b0"
+  source_hash: "790199b8379944f38ce5ecfb833b5a3d4707b69d1aceb4a74a60c20aec79100c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteLookupOrderLegacyFilesSelectionAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5215cbec9534ee20a4eedf8898ca153e4fc49524b216e4c8f6d47520f5ae2eff"
+}
+
+bindings {
+  requirement_id: "REQ-remote-credentials-in-url"
+  content_hash: "3d64128a3c55743fa55434d5b0d0138d97a71d240e148962c008825d65c7e7d9"
+  source_hash: "9120d7cff10d010795b53de8b44a4afa6f6d4381ed71e2b58c42ea56274290b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ParseCredentialsInURL"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c18243c61993e031484a8d5dfec6e28bd7738a63e5e8f765e5f7254ef1367841"
+}
+
+bindings {
+  requirement_id: "REQ-remote-credentials-in-url"
+  content_hash: "3d64128a3c55743fa55434d5b0d0138d97a71d240e148962c008825d65c7e7d9"
+  source_hash: "9120d7cff10d010795b53de8b44a4afa6f6d4381ed71e2b58c42ea56274290b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ResolveOperand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8567172d5de4608755d140740cef9241e33983860e5d068254c7db9569468a09"
+}
+
+bindings {
+  requirement_id: "REQ-remote-credentials-in-url"
+  content_hash: "3d64128a3c55743fa55434d5b0d0138d97a71d240e148962c008825d65c7e7d9"
+  source_hash: "9120d7cff10d010795b53de8b44a4afa6f6d4381ed71e2b58c42ea56274290b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestInvalidConfigErrorNilGuardsMatchingAndRedaction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d12d463c8a890b2ef5e46a4ec876cac32821bcde20f3b3d67bab8e61356736e3"
+}
+
+bindings {
+  requirement_id: "REQ-remote-credentials-in-url"
+  content_hash: "3d64128a3c55743fa55434d5b0d0138d97a71d240e148962c008825d65c7e7d9"
+  source_hash: "9120d7cff10d010795b53de8b44a4afa6f6d4381ed71e2b58c42ea56274290b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteConfigStanzasURLsRewritesVCSAndCredentialsInURL"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e695f0af3ebb086bedd9aa56449748a3efe112bbbc54f5a00c14229949fcec41"
+}
+
+bindings {
+  requirement_id: "REQ-remote-vcs"
+  content_hash: "4a0c10ee4636c5bbc6853d13f6e2f18364c6efa1743f56d46e06784ba9a336d1"
+  source_hash: "6e5010d3946db885fb783d1715db074712748c1ab451da9cc811c871ff17c2cd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.Config.EffectiveAddressForCarrier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9631031da09ca39a56b4788d9d507f198a573aa04dd2d17d56ef0d26421cf6f3"
+}
+
+bindings {
+  requirement_id: "REQ-remote-vcs"
+  content_hash: "4a0c10ee4636c5bbc6853d13f6e2f18364c6efa1743f56d46e06784ba9a336d1"
+  source_hash: "6e5010d3946db885fb783d1715db074712748c1ab451da9cc811c871ff17c2cd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ResolveOperand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8567172d5de4608755d140740cef9241e33983860e5d068254c7db9569468a09"
+}
+
+bindings {
+  requirement_id: "REQ-remote-vcs"
+  content_hash: "4a0c10ee4636c5bbc6853d13f6e2f18364c6efa1743f56d46e06784ba9a336d1"
+  source_hash: "6e5010d3946db885fb783d1715db074712748c1ab451da9cc811c871ff17c2cd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteConfigStanzasURLsRewritesVCSAndCredentialsInURL"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e695f0af3ebb086bedd9aa56449748a3efe112bbbc54f5a00c14229949fcec41"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promisor-settings"
+  content_hash: "2e89d266375cbc67e11447b0c010a74b56f61668b0d951adf53366f76fab0575"
+  source_hash: "7953c3a49b78c80ece262a351e86754a292a646c65cab536b29ed6aa00237243"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslatePromisorSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8c62ea53a008a5802b48e684c1d495251b0a71382678593622415e169b6d126"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promisor-settings"
+  content_hash: "2e89d266375cbc67e11447b0c010a74b56f61668b0d951adf53366f76fab0575"
+  source_hash: "7953c3a49b78c80ece262a351e86754a292a646c65cab536b29ed6aa00237243"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promisor-settings"
+  content_hash: "2e89d266375cbc67e11447b0c010a74b56f61668b0d951adf53366f76fab0575"
+  source_hash: "7953c3a49b78c80ece262a351e86754a292a646c65cab536b29ed6aa00237243"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestPromisorOrderAndLongestRewriteProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "954e0d33a027f3fe298af217773e7769a6c73b1521babcc4dd6ed65ae8c2d9e6"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promisor-settings"
+  content_hash: "2e89d266375cbc67e11447b0c010a74b56f61668b0d951adf53366f76fab0575"
+  source_hash: "7953c3a49b78c80ece262a351e86754a292a646c65cab536b29ed6aa00237243"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRewritePrefetchSpecsPrefetchAndPromisorFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "55c8ffdf27df1d23f957ac04d658b611a387a31f45c6312f9bc4a3822c0ba745"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promisor-edits"
+  content_hash: "1b711753d592a2b2060d9b85e6b6ce56d077320716c2ea6a1377c79a476fea9d"
+  source_hash: "e195bc09145d60216114eabf6e2cc7953a06886a775513c8b96f6c8e09a32085"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ApplyProposedPromisorEdits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8e86cccb0ce38263c18ddd28d8676d34a41679c5bbac498c29d08414f6df7156"
+}
+
+bindings {
+  requirement_id: "REQ-remote-promisor-edits"
+  content_hash: "1b711753d592a2b2060d9b85e6b6ce56d077320716c2ea6a1377c79a476fea9d"
+  source_hash: "e195bc09145d60216114eabf6e2cc7953a06886a775513c8b96f6c8e09a32085"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-partial-register"
+  content_hash: "3793afa6306c4eab1e2501b5eff48c8c68250534ec5605d97ee4781b210bacb7"
+  source_hash: "fdda18f49fef80cb5bf3cfd2a6a96fbf4722d6a927f18df614404dee63a84753"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ProposePartialCloneRegistration"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab360a0f1133664bdc4d43aa1cf046bc0d5b3cfaa917a2d2820c4e6785d25a24"
+}
+
+bindings {
+  requirement_id: "REQ-remote-partial-register"
+  content_hash: "3793afa6306c4eab1e2501b5eff48c8c68250534ec5605d97ee4781b210bacb7"
+  source_hash: "fdda18f49fef80cb5bf3cfd2a6a96fbf4722d6a927f18df614404dee63a84753"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-rewrite"
+  content_hash: "307a5cee272690460c4c2b6a91cb27a88df155b6b34d06668f9a7a0a9ccfb0df"
+  source_hash: "d6fd4a4bf5f15205f2f44f72f8cec14d0fc4a74dc48c609ff241fb2f6210e4b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.ResolveOperand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8567172d5de4608755d140740cef9241e33983860e5d068254c7db9569468a09"
+}
+
+bindings {
+  requirement_id: "REQ-remote-rewrite"
+  content_hash: "307a5cee272690460c4c2b6a91cb27a88df155b6b34d06668f9a7a0a9ccfb0df"
+  source_hash: "d6fd4a4bf5f15205f2f44f72f8cec14d0fc4a74dc48c609ff241fb2f6210e4b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateRemotes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "21e21300eb9008741fc4e70428d24cd13e59dd64539bcba2d38320fce974f510"
+}
+
+bindings {
+  requirement_id: "REQ-remote-rewrite"
+  content_hash: "307a5cee272690460c4c2b6a91cb27a88df155b6b34d06668f9a7a0a9ccfb0df"
+  source_hash: "d6fd4a4bf5f15205f2f44f72f8cec14d0fc4a74dc48c609ff241fb2f6210e4b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteConfigStanzasURLsRewritesVCSAndCredentialsInURL"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e695f0af3ebb086bedd9aa56449748a3efe112bbbc54f5a00c14229949fcec41"
+}
+
+bindings {
+  requirement_id: "REQ-remote-rewrite"
+  content_hash: "307a5cee272690460c4c2b6a91cb27a88df155b6b34d06668f9a7a0a9ccfb0df"
+  source_hash: "d6fd4a4bf5f15205f2f44f72f8cec14d0fc4a74dc48c609ff241fb2f6210e4b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestPromisorOrderAndLongestRewriteProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "954e0d33a027f3fe298af217773e7769a6c73b1521babcc4dd6ed65ae8c2d9e6"
+}
+
+bindings {
+  requirement_id: "REQ-remote-select"
+  content_hash: "7d3bd34edac23acd830bae4730f09b7ac363f99052ce0b01a187d87bd5a668bb"
+  source_hash: "8e3bd146b26ff9a8bee400e43fb6d8d6a6cd83cefe341c81f2bf0a276696f6ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.SelectRemoteName"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "83d004ebd590f3f9f0f5e8fe28b5673aaa128ce562982e0bfdf6995b944684cc"
+}
+
+bindings {
+  requirement_id: "REQ-remote-select"
+  content_hash: "7d3bd34edac23acd830bae4730f09b7ac363f99052ce0b01a187d87bd5a668bb"
+  source_hash: "8e3bd146b26ff9a8bee400e43fb6d8d6a6cd83cefe341c81f2bf0a276696f6ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteLookupOrderLegacyFilesSelectionAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5215cbec9534ee20a4eedf8898ca153e4fc49524b216e4c8f6d47520f5ae2eff"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tracking"
+  content_hash: "b68ab399f25d1ac51e28821d93545f4e87e7e4d4e33db1487a19b35021961d12"
+  source_hash: "33a0115b424c91c05d851608b11a7795318f3ca46d90de464479cef46fb12399"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateTracking"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fc7dbf5f9136c4fc38de4b7c3904e0f33049f0d71240f7cc92dbc4a9dd452fe6"
+}
+
+bindings {
+  requirement_id: "REQ-remote-tracking"
+  content_hash: "b68ab399f25d1ac51e28821d93545f4e87e7e4d4e33db1487a19b35021961d12"
+  source_hash: "33a0115b424c91c05d851608b11a7795318f3ca46d90de464479cef46fb12399"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestRemoteLookupOrderLegacyFilesSelectionAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5215cbec9534ee20a4eedf8898ca153e4fc49524b216e4c8f6d47520f5ae2eff"
+}
+
+bindings {
+  requirement_id: "REQ-remote-options"
+  content_hash: "744c876eacda94f896bd01651b7a5c32e3b5947ae31c9b2804bb81a68bf25c2a"
+  source_hash: "d924f96d4bef244aa68fa17465b6a2d4970668928e7a85b84fd99f56b081cfc4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-options"
+  content_hash: "744c876eacda94f896bd01651b7a5c32e3b5947ae31c9b2804bb81a68bf25c2a"
+  source_hash: "d924f96d4bef244aa68fa17465b6a2d4970668928e7a85b84fd99f56b081cfc4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-server-options"
+  content_hash: "7cc4c14b6755c55c040e687ce8421da3471411efe077b68c5cb88864633420c7"
+  source_hash: "62e94114b954884bc587c812975d074131f4568f1b2a8a6115dade1fa5f45b66"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-server-options"
+  content_hash: "7cc4c14b6755c55c040e687ce8421da3471411efe077b68c5cb88864633420c7"
+  source_hash: "62e94114b954884bc587c812975d074131f4568f1b2a8a6115dade1fa5f45b66"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negotiation-options"
+  content_hash: "0f6bb4751a4a547b140b4c8892b96eeb6087dae79b08be878d2721d2f11d0ab3"
+  source_hash: "3e110c4a7bf14acf958d1f3377ecff4012ad12a45cc75e209326f34ed8a8ce25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negotiation-options"
+  content_hash: "0f6bb4751a4a547b140b4c8892b96eeb6087dae79b08be878d2721d2f11d0ab3"
+  source_hash: "3e110c4a7bf14acf958d1f3377ecff4012ad12a45cc75e209326f34ed8a8ce25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negotiation-default"
+  content_hash: "ee1880b8149e1fef0e89aa18a9fc0bd5e947b9c6dc0455e73777c37b09a5bc28"
+  source_hash: "dd8fce758013fb7aa820091dd25ff7ac3153763ab7c4bcc663126dc20ef05953"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-negotiation-default"
+  content_hash: "ee1880b8149e1fef0e89aa18a9fc0bd5e947b9c6dc0455e73777c37b09a5bc28"
+  source_hash: "dd8fce758013fb7aa820091dd25ff7ac3153763ab7c4bcc663126dc20ef05953"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-negotiation"
+  content_hash: "37e84822d61e04de67b9f17548f5f2c0ca67703b68f3ac3ea9a4b6f180dc3bbc"
+  source_hash: "5f561d54c349424c09cb46a40126b3c6c767e21e9fba2d8dc88b3b067e2bff96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslatePushSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a839ab3176b55673e27096374e0475f80f14bc69554f89a49ef093da5f9784f7"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-negotiation"
+  content_hash: "37e84822d61e04de67b9f17548f5f2c0ca67703b68f3ac3ea9a4b6f180dc3bbc"
+  source_hash: "5f561d54c349424c09cb46a40126b3c6c767e21e9fba2d8dc88b3b067e2bff96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-negotiation"
+  content_hash: "37e84822d61e04de67b9f17548f5f2c0ca67703b68f3ac3ea9a4b6f180dc3bbc"
+  source_hash: "5f561d54c349424c09cb46a40126b3c6c767e21e9fba2d8dc88b3b067e2bff96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecutePushDefaultsLeasesIncludesFollowTagsNegotiateAndTracking"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4eae8a957fe44d3a3546e4fd0367727c4d6211f7b69ffb2fab4d35c5b604d290"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-mode"
+  content_hash: "28c5facbf1f02d3415d05fa8390f4a6c3f32810e1c050de17a1f282672276ec6"
+  source_hash: "875301e6c5d12d2e511f86c1428073843617f7da0aa09435dea4ca7c67816b57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-mode"
+  content_hash: "28c5facbf1f02d3415d05fa8390f4a6c3f32810e1c050de17a1f282672276ec6"
+  source_hash: "875301e6c5d12d2e511f86c1428073843617f7da0aa09435dea4ca7c67816b57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-follow-head-mode"
+  content_hash: "28c5facbf1f02d3415d05fa8390f4a6c3f32810e1c050de17a1f282672276ec6"
+  source_hash: "875301e6c5d12d2e511f86c1428073843617f7da0aa09435dea4ca7c67816b57"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestFetchFollowRemoteHeadMirrorProtectionAndCoalescedDirectIntents"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fcb675c1b443be6e66ff760dba8bb03100b60f315e4fa567fe0a22b0f5a26258"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-storage"
+  content_hash: "773a737af7a2ec4f214b447de2ab1bd80090a1b1c8817012e87e4605d1a2c730"
+  source_hash: "efdafffa367701019771e595860ae366933f1d67a911f4c7b0c4773727167882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-storage"
+  content_hash: "773a737af7a2ec4f214b447de2ab1bd80090a1b1c8817012e87e4605d1a2c730"
+  source_hash: "efdafffa367701019771e595860ae366933f1d67a911f4c7b0c4773727167882"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-forced-updates-setting"
+  content_hash: "5ca4fd007f935382dc148fd5d6a12249715eab4b6bd836774027445fff4f23ee"
+  source_hash: "59e45cd0b8571989280f54c3fea821c44fcd22443624c67418e6f3c19484a0c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-forced-updates-setting"
+  content_hash: "5ca4fd007f935382dc148fd5d6a12249715eab4b6bd836774027445fff4f23ee"
+  source_hash: "59e45cd0b8571989280f54c3fea821c44fcd22443624c67418e6f3c19484a0c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-object-check-settings"
+  content_hash: "a5cc40ccc5ddbe17fc99d9c54a8da42e07698f4191541ea85c8967cd6c9a6b5e"
+  source_hash: "c89328be6cda8c9059c77826b4fa3c2aada7391f8873b6167b924b06c487d298"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-fetch-object-check-settings"
+  content_hash: "a5cc40ccc5ddbe17fc99d9c54a8da42e07698f4191541ea85c8967cd6c9a6b5e"
+  source_hash: "c89328be6cda8c9059c77826b4fa3c2aada7391f8873b6167b924b06c487d298"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-prefix"
+  content_hash: "9c9194844ed794c5f93d19e60a1bf787a1754afa4a2ab3299187720a973947ea"
+  source_hash: "11dd0321240a04146898fe7c5b2203839d8e763e10688477ecd875b775500b94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFetchSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a8a918dc52a38e4bfac209570ece8da4529d835e41f3d2da95c5a76a169b1f3f"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-prefix"
+  content_hash: "9c9194844ed794c5f93d19e60a1bf787a1754afa4a2ab3299187720a973947ea"
+  source_hash: "11dd0321240a04146898fe7c5b2203839d8e763e10688477ecd875b775500b94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-remote-history-prefix"
+  content_hash: "9c9194844ed794c5f93d19e60a1bf787a1754afa4a2ab3299187720a973947ea"
+  source_hash: "11dd0321240a04146898fe7c5b2203839d8e763e10688477ecd875b775500b94"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestPlanAndExecuteFetchTagBackfillChainedTagsFetchHeadAndPublisherOnly"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b40fbf2ee1ccab2331daea71004eae0f97c5e3c6a9dbfd74ab380c5e97938697"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-settings"
+  content_hash: "f43f8f15055961ca4746fc33e4ba66c2c1b38490a67afdf8f00fc18e1a50bfc5"
+  source_hash: "a67733dd344cc0af4055c29b788cc174ea81196690bba09d4246b0e951105073"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslatePushSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a839ab3176b55673e27096374e0475f80f14bc69554f89a49ef093da5f9784f7"
+}
+
+bindings {
+  requirement_id: "REQ-remote-push-settings"
+  content_hash: "f43f8f15055961ca4746fc33e4ba66c2c1b38490a67afdf8f00fc18e1a50bfc5"
+  source_hash: "a67733dd344cc0af4055c29b788cc174ea81196690bba09d4246b0e951105073"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}

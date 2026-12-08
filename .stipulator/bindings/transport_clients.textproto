@@ -1,0 +1,2592 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-transport-client-consecutive"
+  content_hash: "b027c5f3eeca97a862c72efda29f5e997620deb1ef4114025b5b91f60b766cad"
+  source_hash: "d3f55328ee4221f96691476c23fbadd44700bade0a3f34da86243a0312a1690a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-consecutive"
+  content_hash: "b027c5f3eeca97a862c72efda29f5e997620deb1ef4114025b5b91f60b766cad"
+  source_hash: "d3f55328ee4221f96691476c23fbadd44700bade0a3f34da86243a0312a1690a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-empty-fetch"
+  content_hash: "d089ec11276662ac823cf969a95e44d8321cc4cbbe81204014318ed5347c7c18"
+  source_hash: "3acb69975445d1cba26b69a56bdcfa5e3137045c41637532b70e34c25bb9146d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-empty-fetch"
+  content_hash: "d089ec11276662ac823cf969a95e44d8321cc4cbbe81204014318ed5347c7c18"
+  source_hash: "3acb69975445d1cba26b69a56bdcfa5e3137045c41637532b70e34c25bb9146d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-error-data"
+  content_hash: "7af8744b9367405bfeb54366209fb8871cfbb59c7752f29e3e436efb74a87499"
+  source_hash: "f26cc735ac659fdedf965bd15f9a162fffddf276ef044b3148dd29cf33573693"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.CapabilityMissingError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "63338040d8327bfb61f996fda97377db32985ce412ad4a252ee27aaf12759dcb"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-error-data"
+  content_hash: "7af8744b9367405bfeb54366209fb8871cfbb59c7752f29e3e436efb74a87499"
+  source_hash: "f26cc735ac659fdedf965bd15f9a162fffddf276ef044b3148dd29cf33573693"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.InvalidClientRequestError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f674a521bd800a947f7b57650b8cae43532e311354bc07968d86c57d0116c4de"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-error-data"
+  content_hash: "7af8744b9367405bfeb54366209fb8871cfbb59c7752f29e3e436efb74a87499"
+  source_hash: "f26cc735ac659fdedf965bd15f9a162fffddf276ef044b3148dd29cf33573693"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.FetchIncompleteError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70946edd1de45e476974e72d597522424a0da29b03042161842d9431a562bd2f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-error-data"
+  content_hash: "7af8744b9367405bfeb54366209fb8871cfbb59c7752f29e3e436efb74a87499"
+  source_hash: "f26cc735ac659fdedf965bd15f9a162fffddf276ef044b3148dd29cf33573693"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientErrorKindsAndNilSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3c3990ebf16c1d281d08cf5acff9cc2b9c73fa85f79cfcde8da4fb8b002f6e93"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-error-data"
+  content_hash: "7af8744b9367405bfeb54366209fb8871cfbb59c7752f29e3e436efb74a87499"
+  source_hash: "f26cc735ac659fdedf965bd15f9a162fffddf276ef044b3148dd29cf33573693"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-error-data"
+  content_hash: "7af8744b9367405bfeb54366209fb8871cfbb59c7752f29e3e436efb74a87499"
+  source_hash: "f26cc735ac659fdedf965bd15f9a162fffddf276ef044b3148dd29cf33573693"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestInMemoryCarrierRedactionAndEvents"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "21ad836b704a87c9c6a3eabe5c2388ee9f09fba03dcf8ef67c9dd28206ab5b3b"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-events"
+  content_hash: "8fc42acb4f436de84b9f820f3eb994bdd80bfb7af5ed0903352fa593a451d70d"
+  source_hash: "dd2fc01bd33d6dc66af43b85a49ceecd6a9bddd737ec486a664503e4390e21e2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-events"
+  content_hash: "8fc42acb4f436de84b9f820f3eb994bdd80bfb7af5ed0903352fa593a451d70d"
+  source_hash: "dd2fc01bd33d6dc66af43b85a49ceecd6a9bddd737ec486a664503e4390e21e2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-events"
+  content_hash: "8fc42acb4f436de84b9f820f3eb994bdd80bfb7af5ed0903352fa593a451d70d"
+  source_hash: "dd2fc01bd33d6dc66af43b85a49ceecd6a9bddd737ec486a664503e4390e21e2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestInMemoryCarrierRedactionAndEvents"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "21ad836b704a87c9c6a3eabe5c2388ee9f09fba03dcf8ef67c9dd28206ab5b3b"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-boundary"
+  content_hash: "bacac1d118b69784082ada9963e0362fa2fad745424d2eb9ab4f320f6c317480"
+  source_hash: "a2d18bbc488c9cd4a91c18068df6ca19d086c5d321ab7bb85fccd34961fb5c8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-boundary"
+  content_hash: "bacac1d118b69784082ada9963e0362fa2fad745424d2eb9ab4f320f6c317480"
+  source_hash: "a2d18bbc488c9cd4a91c18068df6ca19d086c5d321ab7bb85fccd34961fb5c8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-bounded"
+  content_hash: "917d53c08bace1e1393f857459a40ad87ee50a42f79b5e9bd5c44181dc7c3fd4"
+  source_hash: "4fac3c9c8c07d3434b40d041c10ae3d307f4a7494c1f589a38719923f73bc2d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-bounded"
+  content_hash: "917d53c08bace1e1393f857459a40ad87ee50a42f79b5e9bd5c44181dc7c3fd4"
+  source_hash: "4fac3c9c8c07d3434b40d041c10ae3d307f4a7494c1f589a38719923f73bc2d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-complete"
+  content_hash: "cdd13b4717fa62ecedf64bf7ad1ba276bb2873be4c47bcd10589122abcf4cad3"
+  source_hash: "16e32424fcbdf85477ef29c3503150fbdbbe3d299b98465fd410d23c5359a0bf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-complete"
+  content_hash: "cdd13b4717fa62ecedf64bf7ad1ba276bb2873be4c47bcd10589122abcf4cad3"
+  source_hash: "16e32424fcbdf85477ef29c3503150fbdbbe3d299b98465fd410d23c5359a0bf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-depth"
+  content_hash: "791cf08ebf9950b8a78fc2e5339a659c6ac89ffaa6895cbaea5e49a10cdf4da5"
+  source_hash: "1d124478f321dc0f55630f02a86af58f91f55502cfd530a6b649277d24bba2cb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-depth"
+  content_hash: "791cf08ebf9950b8a78fc2e5339a659c6ac89ffaa6895cbaea5e49a10cdf4da5"
+  source_hash: "1d124478f321dc0f55630f02a86af58f91f55502cfd530a6b649277d24bba2cb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-failure"
+  content_hash: "d91058feec52012215a2050d85a3bda020470ac5bb29807f0fd47e77929b18bc"
+  source_hash: "053ae940e4d1e33ca5a25458aa858a225b7d9b85126561f4bb909ba16a5c40d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-failure"
+  content_hash: "d91058feec52012215a2050d85a3bda020470ac5bb29807f0fd47e77929b18bc"
+  source_hash: "053ae940e4d1e33ca5a25458aa858a225b7d9b85126561f4bb909ba16a5c40d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-features"
+  content_hash: "4411cd3cdbb7cc79165f201f95acb18bf35efd97c7a9515a5e10c2be8e470d5d"
+  source_hash: "bd8d4258088da84f38ccc86ab9c6ee9cfe73e795651d510537836060e5fa29e3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-features"
+  content_hash: "4411cd3cdbb7cc79165f201f95acb18bf35efd97c7a9515a5e10c2be8e470d5d"
+  source_hash: "bd8d4258088da84f38ccc86ab9c6ee9cfe73e795651d510537836060e5fa29e3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-filter"
+  content_hash: "6c5935ebd3a211b64b327e132e6601115fc697576d77079150bb470de1b37270"
+  source_hash: "b34fe3e40298e453c8682c164b02061dc41dd70e2528118147da5ec1e9e1a3b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-filter"
+  content_hash: "6c5935ebd3a211b64b327e132e6601115fc697576d77079150bb470de1b37270"
+  source_hash: "b34fe3e40298e453c8682c164b02061dc41dd70e2528118147da5ec1e9e1a3b8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-filter-auto"
+  content_hash: "2d484e6698524104d071538902a21bd7773505fbcdb07026234fd9c24652e73a"
+  source_hash: "fbd3af41c9e794ac75ef3a3401cc0b187bbecd435e8b3549205c54164adaf87e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ResolveAutoFilterSpec"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e4b549b82f0f5a6ee1a23d391eb58c4f48a1cf8465f82cec132e1adf57b70564"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-filter-auto"
+  content_hash: "2d484e6698524104d071538902a21bd7773505fbcdb07026234fd9c24652e73a"
+  source_hash: "fbd3af41c9e794ac75ef3a3401cc0b187bbecd435e8b3549205c54164adaf87e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-filter-auto"
+  content_hash: "2d484e6698524104d071538902a21bd7773505fbcdb07026234fd9c24652e73a"
+  source_hash: "fbd3af41c9e794ac75ef3a3401cc0b187bbecd435e8b3549205c54164adaf87e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-format"
+  content_hash: "41d62e50292e95ee7c4acdf80c721e3386fdf500bfe89a4a0d2f7f8c302c0f4a"
+  source_hash: "c3cd78022080bc142f8e45d8e358d1a77cee9d8bc38d8435edaee533a56361d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-format"
+  content_hash: "41d62e50292e95ee7c4acdf80c721e3386fdf500bfe89a4a0d2f7f8c302c0f4a"
+  source_hash: "c3cd78022080bc142f8e45d8e358d1a77cee9d8bc38d8435edaee533a56361d7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-guarantee"
+  content_hash: "e67d93d79c6e75001122321ae2a0fe7e4194d3d34cf576262067a21e378a82a2"
+  source_hash: "f863e0c5d74d6b578f4b1564df95de3f4bca8d1e48566e878d8735cd687ba18e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-guarantee"
+  content_hash: "e67d93d79c6e75001122321ae2a0fe7e4194d3d34cf576262067a21e378a82a2"
+  source_hash: "f863e0c5d74d6b578f4b1564df95de3f4bca8d1e48566e878d8735cd687ba18e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-id"
+  content_hash: "b5473b851f6e27bcd422d593e5c2f2fe6efd661c5980fce9001e85bb42d9e7c5"
+  source_hash: "0e9d6cd075717e7e4c343d815231c245101088d0761552a4d5a1c04798870f2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-id"
+  content_hash: "b5473b851f6e27bcd422d593e5c2f2fe6efd661c5980fce9001e85bb42d9e7c5"
+  source_hash: "0e9d6cd075717e7e4c343d815231c245101088d0761552a4d5a1c04798870f2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-name"
+  content_hash: "74776bd82fe714e11d54483def655e800c32b439d5dda7cd767b79d7167d7966"
+  source_hash: "7db2092c3e27b7fa273effb6bf9d9aaae1be3dc036111be9df31cc5e1a5f386c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-name"
+  content_hash: "74776bd82fe714e11d54483def655e800c32b439d5dda7cd767b79d7167d7966"
+  source_hash: "7db2092c3e27b7fa273effb6bf9d9aaae1be3dc036111be9df31cc5e1a5f386c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-no-refs"
+  content_hash: "231446338be79c692067d7c7af6449a8367a76740185b1e103574bbd098c8e51"
+  source_hash: "e539e26bfbca8865a6cc8532393a738b3b83f752681784297af23573d0f87221"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-no-refs"
+  content_hash: "231446338be79c692067d7c7af6449a8367a76740185b1e103574bbd098c8e51"
+  source_hash: "e539e26bfbca8865a6cc8532393a738b3b83f752681784297af23573d0f87221"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-no-widen"
+  content_hash: "9273f5dae5d1586f895ea829b753ea72fe0bcec427decc6fbe810ea5b78100f9"
+  source_hash: "90132fe8b52f05bbbe42c7083d382888dbcd9904af4d828d1bca388e5800c9d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-no-widen"
+  content_hash: "9273f5dae5d1586f895ea829b753ea72fe0bcec427decc6fbe810ea5b78100f9"
+  source_hash: "90132fe8b52f05bbbe42c7083d382888dbcd9904af4d828d1bca388e5800c9d8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-object-check"
+  content_hash: "7546d7f2c9aa5df83960d6a755648b2c6983276ef95a7633c7817262a638503a"
+  source_hash: "312382eb78d6d7c4672e0fd20343357a52463e3918d4b4fcf548e7c14da36d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-object-check"
+  content_hash: "7546d7f2c9aa5df83960d6a755648b2c6983276ef95a7633c7817262a638503a"
+  source_hash: "312382eb78d6d7c4672e0fd20343357a52463e3918d4b4fcf548e7c14da36d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-promisor"
+  content_hash: "6f7b26774a29c0ff2c77104a72a65027e23ac9f5aa73bf34c99fc7f9532d8bd2"
+  source_hash: "dd8eb1034fe824a78ab8d7d8b5bcbcb173fc685d7e19058d9ac1b9e329ae1305"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-promisor"
+  content_hash: "6f7b26774a29c0ff2c77104a72a65027e23ac9f5aa73bf34c99fc7f9532d8bd2"
+  source_hash: "dd8eb1034fe824a78ab8d7d8b5bcbcb173fc685d7e19058d9ac1b9e329ae1305"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-publish"
+  content_hash: "5736cc7e0b4eb4f5997c036d30cc47477377a33d360978fce0694bcc8713ef22"
+  source_hash: "b65ce0ecd48968c032902074b215420293f694b551c13ae9ea241c310a4c03fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-publish"
+  content_hash: "5736cc7e0b4eb4f5997c036d30cc47477377a33d360978fce0694bcc8713ef22"
+  source_hash: "b65ce0ecd48968c032902074b215420293f694b551c13ae9ea241c310a4c03fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.PromoteFetchQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "abf2c2200093729e474b3ee78f27327128e314f2ee9b2cd1cb0d2994619798f9"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-publish"
+  content_hash: "5736cc7e0b4eb4f5997c036d30cc47477377a33d360978fce0694bcc8713ef22"
+  source_hash: "b65ce0ecd48968c032902074b215420293f694b551c13ae9ea241c310a4c03fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-quarantine"
+  content_hash: "186b3abd7bee9b514e71bb0db7ce836d4d424c689cdb80335c6111b5c07d5143"
+  source_hash: "c0d0c826fdff9c8f5e0e2e7741cb4620b41fd7c4608080b75598fd46ab62ddc6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-quarantine"
+  content_hash: "186b3abd7bee9b514e71bb0db7ce836d4d424c689cdb80335c6111b5c07d5143"
+  source_hash: "c0d0c826fdff9c8f5e0e2e7741cb4620b41fd7c4608080b75598fd46ab62ddc6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-receipt"
+  content_hash: "6c45d9e5bd5ed933b01676cd05ec5cfa39784efcd2e3f4a571a7d342ed0d774e"
+  source_hash: "e1aab9140e332680f8290170303d1e63cb7ea1356e7fd8280ef8815ed2f4ae77"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-receipt"
+  content_hash: "6c45d9e5bd5ed933b01676cd05ec5cfa39784efcd2e3f4a571a7d342ed0d774e"
+  source_hash: "e1aab9140e332680f8290170303d1e63cb7ea1356e7fd8280ef8815ed2f4ae77"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-refetch"
+  content_hash: "942a995dc31ac80402abe6c0b0735afc906e6c2e4d7e8b327222ece3d1ad27ee"
+  source_hash: "1c2e2c6b748c22014152c69a1a06cc05a07fcadee1d97ba300c353ccc1786ee1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-refetch"
+  content_hash: "942a995dc31ac80402abe6c0b0735afc906e6c2e4d7e8b327222ece3d1ad27ee"
+  source_hash: "1c2e2c6b748c22014152c69a1a06cc05a07fcadee1d97ba300c353ccc1786ee1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-reject-shallow"
+  content_hash: "1693d7be45849bb379ea0e1f0ec824598344b3019b60e8473bb106201b9deb75"
+  source_hash: "122f9c9f4c13e75617d654fba05f676469754e28af2adcf428961a005d3fb8a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-reject-shallow"
+  content_hash: "1693d7be45849bb379ea0e1f0ec824598344b3019b60e8473bb106201b9deb75"
+  source_hash: "122f9c9f4c13e75617d654fba05f676469754e28af2adcf428961a005d3fb8a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-shallow-publication"
+  content_hash: "458587578ff157f8ce5e6d82985868147b09116290bf10a77ae2ca31e15b593d"
+  source_hash: "44f18b2ab23be342d2aa40f249f8b27bd9c5fcb44615aff72d3256b43fa18052"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-shallow-publication"
+  content_hash: "458587578ff157f8ce5e6d82985868147b09116290bf10a77ae2ca31e15b593d"
+  source_hash: "44f18b2ab23be342d2aa40f249f8b27bd9c5fcb44615aff72d3256b43fa18052"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-tags"
+  content_hash: "20fd559b1059c690c5a1485878f8f1c13eac3df8c7d6c0f22a38d19bf1066bd5"
+  source_hash: "1b93924861fb8d75eb87dbb22a0bb072d0250b6c4ce27766ad562902544ac353"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-tags"
+  content_hash: "20fd559b1059c690c5a1485878f8f1c13eac3df8c7d6c0f22a38d19bf1066bd5"
+  source_hash: "1b93924861fb8d75eb87dbb22a0bb072d0250b6c4ce27766ad562902544ac353"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-unpublished"
+  content_hash: "a0b13ebebf3517df0916f54a5f41db27775252468f8687fa9b424e161c5acf4b"
+  source_hash: "22797d0a3b863c326c136af6033448c91ab9e78ef99f5a6cba78ffa2db6effb1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-unpublished"
+  content_hash: "a0b13ebebf3517df0916f54a5f41db27775252468f8687fa9b424e161c5acf4b"
+  source_hash: "22797d0a3b863c326c136af6033448c91ab9e78ef99f5a6cba78ffa2db6effb1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.PromoteFetchQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "abf2c2200093729e474b3ee78f27327128e314f2ee9b2cd1cb0d2994619798f9"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-unpublished"
+  content_hash: "a0b13ebebf3517df0916f54a5f41db27775252468f8687fa9b424e161c5acf4b"
+  source_hash: "22797d0a3b863c326c136af6033448c91ab9e78ef99f5a6cba78ffa2db6effb1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-update-shallow"
+  content_hash: "59c22904d05111bdfebb0cf94e74f1c5d49a7ad21a412b0324da7db3b39bde43"
+  source_hash: "12ecca797dba76ad2f910e4390821c82e50399c1524467688d9748b66a10f3c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-fetch-update-shallow"
+  content_hash: "59c22904d05111bdfebb0cf94e74f1c5d49a7ad21a412b0324da7db3b39bde43"
+  source_hash: "12ecca797dba76ad2f910e4390821c82e50399c1524467688d9748b66a10f3c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-acks"
+  content_hash: "5333742e1f221231ad634a9b99f8cfd48d74ac08b5be88d2e2e11a8224d2a3ba"
+  source_hash: "21dce622992a33521b5f12bd1e9e5b64d0aa03cd87921af1de5eb04e22d929ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-acks"
+  content_hash: "5333742e1f221231ad634a9b99f8cfd48d74ac08b5be88d2e2e11a8224d2a3ba"
+  source_hash: "21dce622992a33521b5f12bd1e9e5b64d0aa03cd87921af1de5eb04e22d929ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-rhythm"
+  content_hash: "1d6a445c62d99cd9c9ab3f4987a278976af5186905dc285d5270e68bb8ba552d"
+  source_hash: "16433ec398903465c629bcb7547671fbd35d3728e0d8658d20943c3d9d20aada"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-rhythm"
+  content_hash: "1d6a445c62d99cd9c9ab3f4987a278976af5186905dc285d5270e68bb8ba552d"
+  source_hash: "16433ec398903465c629bcb7547671fbd35d3728e0d8658d20943c3d9d20aada"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-stop"
+  content_hash: "4217f122e5f286d7009ad7618fb4e5642d1c2ab814d36f683650236e043d0901"
+  source_hash: "118f19e14525c6c66c82ee63b733ca3f9ac6c17744b34dad0302589521018a0c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-stop"
+  content_hash: "4217f122e5f286d7009ad7618fb4e5642d1c2ab814d36f683650236e043d0901"
+  source_hash: "118f19e14525c6c66c82ee63b733ca3f9ac6c17744b34dad0302589521018a0c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-v2"
+  content_hash: "61e86fe6fb25d597241298414f40bb8dbcb19b5632a18f717a219b649f971452"
+  source_hash: "ec5641ed55d404431e461c9ed5689d3307eb636bd78adf479bdee439cd1e5774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-v2"
+  content_hash: "61e86fe6fb25d597241298414f40bb8dbcb19b5632a18f717a219b649f971452"
+  source_hash: "ec5641ed55d404431e461c9ed5689d3307eb636bd78adf479bdee439cd1e5774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-inputs"
+  content_hash: "ac9ba90b9a71c114889286d139dab2ae3fa145eb60b7612b512f23cf9e404893"
+  source_hash: "907012cee0b4a04dad5cebd3df99fe9aaeb7157b576cc739fc474cf2048fc96a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-inputs"
+  content_hash: "ac9ba90b9a71c114889286d139dab2ae3fa145eb60b7612b512f23cf9e404893"
+  source_hash: "907012cee0b4a04dad5cebd3df99fe9aaeb7157b576cc739fc474cf2048fc96a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-inputs"
+  content_hash: "ac9ba90b9a71c114889286d139dab2ae3fa145eb60b7612b512f23cf9e404893"
+  source_hash: "907012cee0b4a04dad5cebd3df99fe9aaeb7157b576cc739fc474cf2048fc96a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-invalid"
+  content_hash: "fad67d289cb925bad873f208574a69d80537322bad7f704a7464d8808b3f9d3a"
+  source_hash: "f5f800c1b33215512596bb770688f65034a057188245795008c9ed2c410a6547"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-invalid"
+  content_hash: "fad67d289cb925bad873f208574a69d80537322bad7f704a7464d8808b3f9d3a"
+  source_hash: "f5f800c1b33215512596bb770688f65034a057188245795008c9ed2c410a6547"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list"
+  content_hash: "2cb4558b04826e60d59b0f8475a188a1412f1fec0ce3b237b7a299924a8e4d4f"
+  source_hash: "72e5640dc1fc22ae36931bf44c98936cdea19ce9d1772d01607d3604468e4301"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list"
+  content_hash: "2cb4558b04826e60d59b0f8475a188a1412f1fec0ce3b237b7a299924a8e4d4f"
+  source_hash: "72e5640dc1fc22ae36931bf44c98936cdea19ce9d1772d01607d3604468e4301"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-options"
+  content_hash: "c12dc5aac840e76ea27f56759fc07f7e075ac4ee343075ab5800a0c910afbb8d"
+  source_hash: "7f457e5648fe8f3a07a8e1bd6ffc54fcf42ce93da6d3e6a64133c982cbcaed8b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-options"
+  content_hash: "c12dc5aac840e76ea27f56759fc07f7e075ac4ee343075ab5800a0c910afbb8d"
+  source_hash: "7f457e5648fe8f3a07a8e1bd6ffc54fcf42ce93da6d3e6a64133c982cbcaed8b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-prefix"
+  content_hash: "72c6f73d069a6b61928c7e56ba3409a959915c93375e1a6ed3eaf57dd9043394"
+  source_hash: "70b8038eeb7f451a4dcfd43c83bbaa0dba419d92c72c9f11e01f1091d2bbd348"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-prefix"
+  content_hash: "72c6f73d069a6b61928c7e56ba3409a959915c93375e1a6ed3eaf57dd9043394"
+  source_hash: "70b8038eeb7f451a4dcfd43c83bbaa0dba419d92c72c9f11e01f1091d2bbd348"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-readonly"
+  content_hash: "b0b3a38a94e2997412fcf32acf267af855a5a21d98b9278962712817d3cd1a2c"
+  source_hash: "d88abeca1a355441de0e736829362c1d23510dc27bc428f917b24a56b0172c64"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-readonly"
+  content_hash: "b0b3a38a94e2997412fcf32acf267af855a5a21d98b9278962712817d3cd1a2c"
+  source_hash: "d88abeca1a355441de0e736829362c1d23510dc27bc428f917b24a56b0172c64"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-refs"
+  content_hash: "c2739055e138b9a3211066bddd9feb791f4f5a1912b2e5d682f2c6aaa1a4b28e"
+  source_hash: "891f35c52596fe41235a101ee140937dadca71aa8daee0aa7e0db1b0b07f115a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-refs"
+  content_hash: "c2739055e138b9a3211066bddd9feb791f4f5a1912b2e5d682f2c6aaa1a4b28e"
+  source_hash: "891f35c52596fe41235a101ee140937dadca71aa8daee0aa7e0db1b0b07f115a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-list-refs"
+  content_hash: "c2739055e138b9a3211066bddd9feb791f4f5a1912b2e5d682f2c6aaa1a4b28e"
+  source_hash: "891f35c52596fe41235a101ee140937dadca71aa8daee0aa7e0db1b0b07f115a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-live"
+  content_hash: "e2d0a76c56109a89a6a966bfae571d5329703736a498ecbb258e20ce7027a6ed"
+  source_hash: "cfdc368a200136fd7f637ec7b12f7d41e54e965628a547782a3512bcac256f72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-live"
+  content_hash: "e2d0a76c56109a89a6a966bfae571d5329703736a498ecbb258e20ce7027a6ed"
+  source_hash: "cfdc368a200136fd7f637ec7b12f7d41e54e965628a547782a3512bcac256f72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-memory-dialer"
+  content_hash: "54512a5c6f9c88e33ac2a0980087c25c5219096aaa4d4592b5092ac5b56dabef"
+  source_hash: "9231aa7cfbc9ebae15eea4e43daf643f24971279b08fae186a6198b0b1196fc5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.InMemoryDialer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "79f79f7eeab03607cfa9366760f31006a7ac9df1a4e7f0d67e3b67ca81a68330"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-memory-dialer"
+  content_hash: "54512a5c6f9c88e33ac2a0980087c25c5219096aaa4d4592b5092ac5b56dabef"
+  source_hash: "9231aa7cfbc9ebae15eea4e43daf643f24971279b08fae186a6198b0b1196fc5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.NewInMemoryCarrier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3585a38f3b5f24caa3059e0105c2571db939e9e1bd4ccf876febe62f19229ff3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-memory-dialer"
+  content_hash: "54512a5c6f9c88e33ac2a0980087c25c5219096aaa4d4592b5092ac5b56dabef"
+  source_hash: "9231aa7cfbc9ebae15eea4e43daf643f24971279b08fae186a6198b0b1196fc5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-memory-dialer"
+  content_hash: "54512a5c6f9c88e33ac2a0980087c25c5219096aaa4d4592b5092ac5b56dabef"
+  source_hash: "9231aa7cfbc9ebae15eea4e43daf643f24971279b08fae186a6198b0b1196fc5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-native"
+  content_hash: "7fa923c791f7f97804c1dae6504a367f0bd6e9536c86c1d336ce633851a876e8"
+  source_hash: "b3676436522c105d8279d94482be2697bf31ee37a4a8cb451ff599f2ebd06467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-native"
+  content_hash: "7fa923c791f7f97804c1dae6504a367f0bd6e9536c86c1d336ce633851a876e8"
+  source_hash: "b3676436522c105d8279d94482be2697bf31ee37a4a8cb451ff599f2ebd06467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-native"
+  content_hash: "7fa923c791f7f97804c1dae6504a367f0bd6e9536c86c1d336ce633851a876e8"
+  source_hash: "b3676436522c105d8279d94482be2697bf31ee37a4a8cb451ff599f2ebd06467"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestOracleClientListRefsObjectInfoFetchAndPushWithNativeGit"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "502287d5e2eee023d5a3c132077c819ceefd18002d3be6c6f1f33ad7de4701b2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-negotiation-graph"
+  content_hash: "f05a5962568ee97f85c89dde47a0cd79773b0e55f716cfee813290a4e341a628"
+  source_hash: "5607d1e41967202d6ddec0ce3d61c1911ac37cd960b98d6956832fe9e2c1cb1a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-negotiation-graph"
+  content_hash: "f05a5962568ee97f85c89dde47a0cd79773b0e55f716cfee813290a4e341a628"
+  source_hash: "5607d1e41967202d6ddec0ce3d61c1911ac37cd960b98d6956832fe9e2c1cb1a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-negotiation-include"
+  content_hash: "c62ddfd7c731a3e23944920d4201adf7b8f321e65bf60b368d2ca0d6ab886572"
+  source_hash: "1c42498bc2f4295335419bc2674a7daacfb6556098a0bc44cd52df80e31aa25a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-negotiation-include"
+  content_hash: "c62ddfd7c731a3e23944920d4201adf7b8f321e65bf60b368d2ca0d6ab886572"
+  source_hash: "1c42498bc2f4295335419bc2674a7daacfb6556098a0bc44cd52df80e31aa25a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-negotiation-seeds"
+  content_hash: "f431fad06c25c18f19f73d4e7448df9655fea490745603cb1dc9696b9cbbf7c2"
+  source_hash: "65c7ffa2d9421420d06a1b2e28fa6eec699c4e1db5740157f16cf85b05e3ad79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-negotiation-seeds"
+  content_hash: "f431fad06c25c18f19f73d4e7448df9655fea490745603cb1dc9696b9cbbf7c2"
+  source_hash: "65c7ffa2d9421420d06a1b2e28fa6eec699c4e1db5740157f16cf85b05e3ad79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-no-repository"
+  content_hash: "541887b25d06964c9dabd495fbff001080cc290d4fc7a3ae1210e80763572d76"
+  source_hash: "22cb282c2fe8f89e5142ce350b5d1c0b2169c08c1070fc9f244725fe89abd7c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-no-repository"
+  content_hash: "541887b25d06964c9dabd495fbff001080cc290d4fc7a3ae1210e80763572d76"
+  source_hash: "22cb282c2fe8f89e5142ce350b5d1c0b2169c08c1070fc9f244725fe89abd7c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-no-repository"
+  content_hash: "541887b25d06964c9dabd495fbff001080cc290d4fc7a3ae1210e80763572d76"
+  source_hash: "22cb282c2fe8f89e5142ce350b5d1c0b2169c08c1070fc9f244725fe89abd7c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-noop"
+  content_hash: "842e75917034fa4bf239042bc92d999b32a8925ad470649294e7b8269e748087"
+  source_hash: "6183b1f9352d1cf6b410978e7894496e8ff6dd8a8fa2851fde995da1b5ea3af0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-noop"
+  content_hash: "842e75917034fa4bf239042bc92d999b32a8925ad470649294e7b8269e748087"
+  source_hash: "6183b1f9352d1cf6b410978e7894496e8ff6dd8a8fa2851fde995da1b5ea3af0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-object-info"
+  content_hash: "79fcef83484fd77b721bde8a9390f9cf3a314e65387dffd6512ef319eb156241"
+  source_hash: "14cdf09f34cc74ae3e049e3186f1509e3ab5a49a6481bffc630fef24926972ae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ObjectInfo"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a4ffa3f7c6df2ba0aa2c96c48eeaec9b1909dab4e1fc7eb8cd933c9e77f7bd80"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-object-info"
+  content_hash: "79fcef83484fd77b721bde8a9390f9cf3a314e65387dffd6512ef319eb156241"
+  source_hash: "14cdf09f34cc74ae3e049e3186f1509e3ab5a49a6481bffc630fef24926972ae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.NewPeerSizeFetcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dbb6ee51308ac76746b246ed6de259c36cf4cb0e890be7110340f67510898f97"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-object-info"
+  content_hash: "79fcef83484fd77b721bde8a9390f9cf3a314e65387dffd6512ef319eb156241"
+  source_hash: "14cdf09f34cc74ae3e049e3186f1509e3ab5a49a6481bffc630fef24926972ae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerObjectInfoAndSizeFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7d59111b5115a9f8cc5cc48e3feffe0d4dc2715aefc90b1cfba8782cfb37c225"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-object-info-batch"
+  content_hash: "3a28bebf7754374a353a33734f5c3d3622c8c802b0a02da507704eb3766e0de9"
+  source_hash: "4e506df086c3c307f343c24c0bc3147cd03edf0ded9282a22816f8e38799c7ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ObjectInfo"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a4ffa3f7c6df2ba0aa2c96c48eeaec9b1909dab4e1fc7eb8cd933c9e77f7bd80"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-object-info-batch"
+  content_hash: "3a28bebf7754374a353a33734f5c3d3622c8c802b0a02da507704eb3766e0de9"
+  source_hash: "4e506df086c3c307f343c24c0bc3147cd03edf0ded9282a22816f8e38799c7ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.NewPeerSizeFetcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dbb6ee51308ac76746b246ed6de259c36cf4cb0e890be7110340f67510898f97"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-object-info-batch"
+  content_hash: "3a28bebf7754374a353a33734f5c3d3622c8c802b0a02da507704eb3766e0de9"
+  source_hash: "4e506df086c3c307f343c24c0bc3147cd03edf0ded9282a22816f8e38799c7ab"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerObjectInfoAndSizeFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7d59111b5115a9f8cc5cc48e3feffe0d4dc2715aefc90b1cfba8782cfb37c225"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-outcomes"
+  content_hash: "72c78e0130d013854a0003dd6b111aca563262bb5a17a7168839062f914f2b26"
+  source_hash: "31aa191bccd03d81c8d0a586074069d4864689f75c0ead453fc9be8246c6de93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.CapabilityMissingError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "63338040d8327bfb61f996fda97377db32985ce412ad4a252ee27aaf12759dcb"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-outcomes"
+  content_hash: "72c78e0130d013854a0003dd6b111aca563262bb5a17a7168839062f914f2b26"
+  source_hash: "31aa191bccd03d81c8d0a586074069d4864689f75c0ead453fc9be8246c6de93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.InvalidClientRequestError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f674a521bd800a947f7b57650b8cae43532e311354bc07968d86c57d0116c4de"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-outcomes"
+  content_hash: "72c78e0130d013854a0003dd6b111aca563262bb5a17a7168839062f914f2b26"
+  source_hash: "31aa191bccd03d81c8d0a586074069d4864689f75c0ead453fc9be8246c6de93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.FetchIncompleteError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70946edd1de45e476974e72d597522424a0da29b03042161842d9431a562bd2f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-outcomes"
+  content_hash: "72c78e0130d013854a0003dd6b111aca563262bb5a17a7168839062f914f2b26"
+  source_hash: "31aa191bccd03d81c8d0a586074069d4864689f75c0ead453fc9be8246c6de93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientErrorKindsAndNilSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3c3990ebf16c1d281d08cf5acff9cc2b9c73fa85f79cfcde8da4fb8b002f6e93"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-outcomes"
+  content_hash: "72c78e0130d013854a0003dd6b111aca563262bb5a17a7168839062f914f2b26"
+  source_hash: "31aa191bccd03d81c8d0a586074069d4864689f75c0ead453fc9be8246c6de93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-outcomes"
+  content_hash: "72c78e0130d013854a0003dd6b111aca563262bb5a17a7168839062f914f2b26"
+  source_hash: "31aa191bccd03d81c8d0a586074069d4864689f75c0ead453fc9be8246c6de93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerObjectInfoAndSizeFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7d59111b5115a9f8cc5cc48e3feffe0d4dc2715aefc90b1cfba8782cfb37c225"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-precedence"
+  content_hash: "63ccde9253d0610aa23338bbae3a1c70ae0e5714915c9442fc384356851202d5"
+  source_hash: "96f8d05920671dd3263337b899322a0d468c8dbb3efcab9190ba2af07987c040"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-precedence"
+  content_hash: "63ccde9253d0610aa23338bbae3a1c70ae0e5714915c9442fc384356851202d5"
+  source_hash: "96f8d05920671dd3263337b899322a0d468c8dbb3efcab9190ba2af07987c040"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch"
+  content_hash: "86d2144ab8894596f50cfe5adb74341974ff0e32f7d167b414f21f2f7628d82c"
+  source_hash: "71a4f5ffcb9a8be148af1444902554d1b681bb47a74b678c0d463baad90c4290"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Prefetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1232762f05d000b4e7d85604cf2627b2d03ae724f1ca502f1d19c35ebc6ae2f2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch"
+  content_hash: "86d2144ab8894596f50cfe5adb74341974ff0e32f7d167b414f21f2f7628d82c"
+  source_hash: "71a4f5ffcb9a8be148af1444902554d1b681bb47a74b678c0d463baad90c4290"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch"
+  content_hash: "86d2144ab8894596f50cfe5adb74341974ff0e32f7d167b414f21f2f7628d82c"
+  source_hash: "71a4f5ffcb9a8be148af1444902554d1b681bb47a74b678c0d463baad90c4290"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRewritePrefetchSpecsPrefetchAndPromisorFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "55c8ffdf27df1d23f957ac04d658b611a387a31f45c6312f9bc4a3822c0ba745"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch-effects"
+  content_hash: "ce3ce004b3391f341cffabfbb14d470fafee02fcbc9f566f823896ac3647ccfa"
+  source_hash: "a26fb18b734114a67164081b35f3e4cdfba5d6de3af56db645a1f6ed89f91cee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Prefetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1232762f05d000b4e7d85604cf2627b2d03ae724f1ca502f1d19c35ebc6ae2f2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch-effects"
+  content_hash: "ce3ce004b3391f341cffabfbb14d470fafee02fcbc9f566f823896ac3647ccfa"
+  source_hash: "a26fb18b734114a67164081b35f3e4cdfba5d6de3af56db645a1f6ed89f91cee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRewritePrefetchSpecsPrefetchAndPromisorFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "55c8ffdf27df1d23f957ac04d658b611a387a31f45c6312f9bc4a3822c0ba745"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch-endings"
+  content_hash: "2c82f1e72b80ac79ba3f8076d2adf5d7956a78bee884075a4c8a6d49c7456de7"
+  source_hash: "b9e4e3005045d92ac66e2c073f892a17f536b8d5328c789fd0959ee97c2d4fcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Prefetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1232762f05d000b4e7d85604cf2627b2d03ae724f1ca502f1d19c35ebc6ae2f2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch-endings"
+  content_hash: "2c82f1e72b80ac79ba3f8076d2adf5d7956a78bee884075a4c8a6d49c7456de7"
+  source_hash: "b9e4e3005045d92ac66e2c073f892a17f536b8d5328c789fd0959ee97c2d4fcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRewritePrefetchSpecsPrefetchAndPromisorFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "55c8ffdf27df1d23f957ac04d658b611a387a31f45c6312f9bc4a3822c0ba745"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch-mapping"
+  content_hash: "3816ce49b313d5ce00140c35682491205fa52578098022ddfc120f7f99e5e070"
+  source_hash: "8fcd5b717d734ce24870c1fb22fe9c8e9ccec7e23a1ac640c7b29b8d5d4ffe27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.RewritePrefetchSpecs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e2837c666a2f26438e551225f910bda893162c33418de33aa30d1208a8d7e330"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-prefetch-mapping"
+  content_hash: "3816ce49b313d5ce00140c35682491205fa52578098022ddfc120f7f99e5e070"
+  source_hash: "8fcd5b717d734ce24870c1fb22fe9c8e9ccec7e23a1ac640c7b29b8d5d4ffe27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestRewritePrefetchSpecsPrefetchAndPromisorFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "55c8ffdf27df1d23f957ac04d658b611a387a31f45c6312f9bc4a3822c0ba745"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-effects"
+  content_hash: "5d235114e7add00c3e477c1d7d0b51ed73e7264d05f4c6afa6f371de7be4a59b"
+  source_hash: "79ac78af39c65f925cbab452c25637f9eba8b49f21201442b0ff91a4b48eeccd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.EvaluatePromisorAcceptance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4432265acdc787d10d63596dba3eaf2c146eee2bc3749e83680a8f305af13ed"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-effects"
+  content_hash: "5d235114e7add00c3e477c1d7d0b51ed73e7264d05f4c6afa6f371de7be4a59b"
+  source_hash: "79ac78af39c65f925cbab452c25637f9eba8b49f21201442b0ff91a4b48eeccd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-fields"
+  content_hash: "66372e07e4ba84790a4b97232bc9c1123f896781f424d1477801826629fc3485"
+  source_hash: "c105eb8cf5c5f8acf74b6568fe3de868a472f1a0d4785aaf38de8df9d4f5e5e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.EvaluatePromisorAcceptance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4432265acdc787d10d63596dba3eaf2c146eee2bc3749e83680a8f305af13ed"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-fields"
+  content_hash: "66372e07e4ba84790a4b97232bc9c1123f896781f424d1477801826629fc3485"
+  source_hash: "c105eb8cf5c5f8acf74b6568fe3de868a472f1a0d4785aaf38de8df9d4f5e5e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-inputs"
+  content_hash: "763568d18f2497946ba2a30928df9532e8912ada69f8010d5d4343ebb90e3a59"
+  source_hash: "fcdf3de1fd7bde52a42a6c47043b8af821b67d22ce616b4a2d35d25fbc0c270a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.EvaluatePromisorAcceptance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4432265acdc787d10d63596dba3eaf2c146eee2bc3749e83680a8f305af13ed"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-inputs"
+  content_hash: "763568d18f2497946ba2a30928df9532e8912ada69f8010d5d4343ebb90e3a59"
+  source_hash: "fcdf3de1fd7bde52a42a6c47043b8af821b67d22ce616b4a2d35d25fbc0c270a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportClientAndRemotesStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "59061fa4d1f95681f415d461b2d3feb40965f2bd040931c682ea8b40520f5e75"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-inputs"
+  content_hash: "763568d18f2497946ba2a30928df9532e8912ada69f8010d5d4343ebb90e3a59"
+  source_hash: "fcdf3de1fd7bde52a42a6c47043b8af821b67d22ce616b4a2d35d25fbc0c270a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-known"
+  content_hash: "863bf3f65b4a1b97856de6594f4e5a75fccc9360bab1caabb29574442dba3670"
+  source_hash: "76455861a3f39dc37177ac86504a497e3dfc582cf286a9e703bf12bfca0fcbee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.EvaluatePromisorAcceptance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4432265acdc787d10d63596dba3eaf2c146eee2bc3749e83680a8f305af13ed"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-known"
+  content_hash: "863bf3f65b4a1b97856de6594f4e5a75fccc9360bab1caabb29574442dba3670"
+  source_hash: "76455861a3f39dc37177ac86504a497e3dfc582cf286a9e703bf12bfca0fcbee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-store"
+  content_hash: "8cfa3471bc9582d9cbef2fffccf1e8222a4f0ebf8aaf14f39624a19eb06909b4"
+  source_hash: "ca4981057a144aa5f1cff669572962a9778153ad37e25aefe0451e6bafb1b8f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.EvaluatePromisorAcceptance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4432265acdc787d10d63596dba3eaf2c146eee2bc3749e83680a8f305af13ed"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-store"
+  content_hash: "8cfa3471bc9582d9cbef2fffccf1e8222a4f0ebf8aaf14f39624a19eb06909b4"
+  source_hash: "ca4981057a144aa5f1cff669572962a9778153ad37e25aefe0451e6bafb1b8f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-unknown"
+  content_hash: "8800eb39c38282f8f84644749412b26f9b45be2320a542746ac60072335e15be"
+  source_hash: "d789580614eba2bf28bdc996433461b76208d350ff8e8b436d6a60f8756d3eeb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.EvaluatePromisorAcceptance"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f4432265acdc787d10d63596dba3eaf2c146eee2bc3749e83680a8f305af13ed"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-unknown"
+  content_hash: "8800eb39c38282f8f84644749412b26f9b45be2320a542746ac60072335e15be"
+  source_hash: "d789580614eba2bf28bdc996433461b76208d350ff8e8b436d6a60f8756d3eeb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPromisorAcceptanceAndAutoFilterRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "619dce5b228ad212e277c102b99faba4ccb39c17910a188309c3f9728f2d1e8f"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-cas"
+  content_hash: "52e0b693cc10c3f3ca61a2cbfe4ecf4366814ea56f499063a8c0ebe75deffdcb"
+  source_hash: "501e28b1a7411851c90c9afe21b3ff4e34bd41fe3e227871241c787f3d9fbe77"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-cas"
+  content_hash: "52e0b693cc10c3f3ca61a2cbfe4ecf4366814ea56f499063a8c0ebe75deffdcb"
+  source_hash: "501e28b1a7411851c90c9afe21b3ff4e34bd41fe3e227871241c787f3d9fbe77"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-certificate"
+  content_hash: "29223355780e8cde0768bd63d1a68c26a7458ce68b1fd0ad1bac85dc4da1c3cd"
+  source_hash: "5b30a6027a13b475f6419717b250152840f932b43f722f1f9cd2343d85796cff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-certificate"
+  content_hash: "29223355780e8cde0768bd63d1a68c26a7458ce68b1fd0ad1bac85dc4da1c3cd"
+  source_hash: "5b30a6027a13b475f6419717b250152840f932b43f722f1f9cd2343d85796cff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-certified-options"
+  content_hash: "b883d8e99d64cafcff7a2f9c727f18dafea27e31a7cd8b27d63225d648d8b16e"
+  source_hash: "1763c0acdaa19621ac266b71875512b819e4dc16e02a45e9f9a072126b342556"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-certified-options"
+  content_hash: "b883d8e99d64cafcff7a2f9c727f18dafea27e31a7cd8b27d63225d648d8b16e"
+  source_hash: "1763c0acdaa19621ac266b71875512b819e4dc16e02a45e9f9a072126b342556"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-command"
+  content_hash: "49bec7f2f6ee5d3526648ab3e065b68d7f13518c0a15fc4aae0053dd5df4f49e"
+  source_hash: "1b4f0fb88a4d33dad31557ea52151693193824614a39bd62da357ccaeba933e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-command"
+  content_hash: "49bec7f2f6ee5d3526648ab3e065b68d7f13518c0a15fc4aae0053dd5df4f49e"
+  source_hash: "1b4f0fb88a4d33dad31557ea52151693193824614a39bd62da357ccaeba933e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-expect"
+  content_hash: "7388a5ef9401510042863f4c0efcc2b5e1b2d4c8f49145ec6a6b2c9e13b6333f"
+  source_hash: "6df9ebdbb5dd5bf12e7ff0151e927e46d17ee98a8a1a8c665c914051bb90ba54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-expect"
+  content_hash: "7388a5ef9401510042863f4c0efcc2b5e1b2d4c8f49145ec6a6b2c9e13b6333f"
+  source_hash: "6df9ebdbb5dd5bf12e7ff0151e927e46d17ee98a8a1a8c665c914051bb90ba54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-features"
+  content_hash: "c127e977bbd80680f5f5e8a58c0b0fcbd69dba1e06ed7db008997955cc661d24"
+  source_hash: "c3c0bb5e944f16fc273c8cea8ac6e37e8985f805dbfe7bb1487e6589896f6e49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-features"
+  content_hash: "c127e977bbd80680f5f5e8a58c0b0fcbd69dba1e06ed7db008997955cc661d24"
+  source_hash: "c3c0bb5e944f16fc273c8cea8ac6e37e8985f805dbfe7bb1487e6589896f6e49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-list"
+  content_hash: "942d6457aa22cc05103f0fd188acbe88e664dee08ad206001911ee27b3455b11"
+  source_hash: "ecdb49048cbd73c521433fa2b6fe8b085e50b026f348decd58ddbb1f173b7cbf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-list"
+  content_hash: "942d6457aa22cc05103f0fd188acbe88e664dee08ad206001911ee27b3455b11"
+  source_hash: "ecdb49048cbd73c521433fa2b6fe8b085e50b026f348decd58ddbb1f173b7cbf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-local"
+  content_hash: "1d1826e7e78b70edc466a3a8c7ab50dcd708039048a05c3cdeeede5b37128d5f"
+  source_hash: "5de0e0ba3d94b59c56a1094ab189a80ca06dede98a960f14f4bbadbfd53589dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Local"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "92fbfa58fec609c69773d622fb8ca7fa8499cf489317dbcf3000756048fdcb10"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-local"
+  content_hash: "1d1826e7e78b70edc466a3a8c7ab50dcd708039048a05c3cdeeede5b37128d5f"
+  source_hash: "5de0e0ba3d94b59c56a1094ab189a80ca06dede98a960f14f4bbadbfd53589dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-local"
+  content_hash: "1d1826e7e78b70edc466a3a8c7ab50dcd708039048a05c3cdeeede5b37128d5f"
+  source_hash: "5de0e0ba3d94b59c56a1094ab189a80ca06dede98a960f14f4bbadbfd53589dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-missing"
+  content_hash: "f16d3dcb36b021be57ba95feeff21c65ccdcd7dba70e39965c2b9c15d69fac1b"
+  source_hash: "942342439229cfc4cda5cedf1d4639868397fc0d6fae21c2e024cebed025b6b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-missing"
+  content_hash: "f16d3dcb36b021be57ba95feeff21c65ccdcd7dba70e39965c2b9c15d69fac1b"
+  source_hash: "942342439229cfc4cda5cedf1d4639868397fc0d6fae21c2e024cebed025b6b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-negotiate"
+  content_hash: "56b932c7ca920d57db06ffab95953bee56b15f1d1175e0d14771e6f4922d6fa8"
+  source_hash: "579a0f54d5c9c74dbde6437823318979c64614a04452cdd2de72200758a01e89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-negotiate"
+  content_hash: "56b932c7ca920d57db06ffab95953bee56b15f1d1175e0d14771e6f4922d6fa8"
+  source_hash: "579a0f54d5c9c74dbde6437823318979c64614a04452cdd2de72200758a01e89"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-noop"
+  content_hash: "be5e2b92c1af503a56ee05c9836e2b5d3d7d23386e1227db30797472046b1dc5"
+  source_hash: "d985edf9401fe563526143816da951d48a8a4a225d51c4c7fe9bae38d021d25b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-noop"
+  content_hash: "be5e2b92c1af503a56ee05c9836e2b5d3d7d23386e1227db30797472046b1dc5"
+  source_hash: "d985edf9401fe563526143816da951d48a8a4a225d51c4c7fe9bae38d021d25b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-pack"
+  content_hash: "b062a828f5c111f7fc3682de77febe3589b21a5ecde9f77127c78e00035d24dd"
+  source_hash: "1ce8cffc65d1443293bcc6f90a1a0c64d96fe97eb0ec5b4c93a561e8ba7d77c5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-pack"
+  content_hash: "b062a828f5c111f7fc3682de77febe3589b21a5ecde9f77127c78e00035d24dd"
+  source_hash: "1ce8cffc65d1443293bcc6f90a1a0c64d96fe97eb0ec5b4c93a561e8ba7d77c5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-rejected"
+  content_hash: "ca552cb7029eb84ca08bd11fc488d9abacb5060a944283c26fa6dadff13345fa"
+  source_hash: "e2fe5c5738c95a4452a4e670aa77d3eddb44d4d4290433d1ca6d1e5c79c0cbf4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-rejected"
+  content_hash: "ca552cb7029eb84ca08bd11fc488d9abacb5060a944283c26fa6dadff13345fa"
+  source_hash: "e2fe5c5738c95a4452a4e670aa77d3eddb44d4d4290433d1ca6d1e5c79c0cbf4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-report"
+  content_hash: "734eb54340b1d97f60e7c817489a1ba14905e94cad6e984850f67e15b4fbc38b"
+  source_hash: "65ae94ca4c9c8a9968d9de417845618be9552e7112c9ad6e3e63e7972af7d218"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-report"
+  content_hash: "734eb54340b1d97f60e7c817489a1ba14905e94cad6e984850f67e15b4fbc38b"
+  source_hash: "65ae94ca4c9c8a9968d9de417845618be9552e7112c9ad6e3e63e7972af7d218"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-report-feature"
+  content_hash: "6be5e27ea1ef602c71229ccd814814eb6e1e253454d8a0b17a2df97c1f485e31"
+  source_hash: "45a47931dcb067b9aa0522b440e35a7e62e7e56d96a3f3159f180fc688774c55"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-report-feature"
+  content_hash: "6be5e27ea1ef602c71229ccd814814eb6e1e253454d8a0b17a2df97c1f485e31"
+  source_hash: "45a47931dcb067b9aa0522b440e35a7e62e7e56d96a3f3159f180fc688774c55"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-report-valid"
+  content_hash: "5354fe508c2eef2d42d95894a889edffb8ca25816023fb4c615398cacfa23910"
+  source_hash: "46babb9b5355091e077104a2c7e755445ca349357cba16306097c3e2f3c4e69c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-report-valid"
+  content_hash: "5354fe508c2eef2d42d95894a889edffb8ca25816023fb4c615398cacfa23910"
+  source_hash: "46babb9b5355091e077104a2c7e755445ca349357cba16306097c3e2f3c4e69c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-uncertain"
+  content_hash: "29824a18805f57fd04689e95225ae2d85aad47e8af03be5d7fede14fe8d7c9d3"
+  source_hash: "4a0677416ac532ff49bf93ebad90cc9fd4b2772f0be0b0cdd29f26efb98b4e7e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-push-uncertain"
+  content_hash: "29824a18805f57fd04689e95225ae2d85aad47e8af03be5d7fede14fe8d7c9d3"
+  source_hash: "4a0677416ac532ff49bf93ebad90cc9fd4b2772f0be0b0cdd29f26efb98b4e7e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientPushCASExpectationsCertificatesNegotiateAndReportV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d116f5fdff41f33415a09de1bfa255536853087fd84ea1aeecfc8bc5e4e5265"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-recognition"
+  content_hash: "1ea3e942a9364c4816ca87e97272ee99a658463a36bfc9a3caab97bd2926e5c6"
+  source_hash: "ee5c1b4d5c75306bf37b738d363b12f9be85053049c7b471c662e0b8fcf5d111"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-recognition"
+  content_hash: "1ea3e942a9364c4816ca87e97272ee99a658463a36bfc9a3caab97bd2926e5c6"
+  source_hash: "ee5c1b4d5c75306bf37b738d363b12f9be85053049c7b471c662e0b8fcf5d111"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-release"
+  content_hash: "fba7a07315720baff197882d438378e8621e174215807805dff1220a8c0a01b4"
+  source_hash: "417635a1a816ef43b405478225ee909aa050945afaf8d30433e562d4b4419f75"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-release"
+  content_hash: "fba7a07315720baff197882d438378e8621e174215807805dff1220a8c0a01b4"
+  source_hash: "417635a1a816ef43b405478225ee909aa050945afaf8d30433e562d4b4419f75"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-server-options"
+  content_hash: "9878af116e073a78fb260b380be0d15b4cc4f6b3413975d9017e854985353d77"
+  source_hash: "a4b59a949c2162145f60cdfea7ac0fd8e221a480821188f14e62750933198a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-server-options"
+  content_hash: "9878af116e073a78fb260b380be0d15b4cc4f6b3413975d9017e854985353d77"
+  source_hash: "a4b59a949c2162145f60cdfea7ac0fd8e221a480821188f14e62750933198a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerDialInMemoryLocalListRefsAndRecognition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "069f5f11cb7b97428eaf26bf4ca0e98c270a87ef68706e607da19d9d2fd83ae0"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-server-options"
+  content_hash: "9878af116e073a78fb260b380be0d15b4cc4f6b3413975d9017e854985353d77"
+  source_hash: "a4b59a949c2162145f60cdfea7ac0fd8e221a480821188f14e62750933198a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestPeerObjectInfoAndSizeFetcher"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7d59111b5115a9f8cc5cc48e3feffe0d4dc2715aefc90b1cfba8782cfb37c225"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-skipping"
+  content_hash: "347fbb107cfce592fe9e8c643277676ea72b67492aa09e55ead8c46a11c0e395"
+  source_hash: "ce2bb84544c61dabd790389c57e70dc9db29abdd042ac3182c062da25f4484d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-skipping"
+  content_hash: "347fbb107cfce592fe9e8c643277676ea72b67492aa09e55ead8c46a11c0e395"
+  source_hash: "ce2bb84544c61dabd790389c57e70dc9db29abdd042ac3182c062da25f4484d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-skipping-merge"
+  content_hash: "7d3462203758150490bf0beb8272a26e339e7739b2008942f1b5e331ca8556aa"
+  source_hash: "01702c326262ceb6565a5cd4031724f5738fbb76482b65ef4ac6eac74ed4049f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-skipping-merge"
+  content_hash: "7d3462203758150490bf0beb8272a26e339e7739b2008942f1b5e331ca8556aa"
+  source_hash: "01702c326262ceb6565a5cd4031724f5738fbb76482b65ef4ac6eac74ed4049f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestClientFetchNegotiatorsRhythmShallowPromisorAndQuarantine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4400d4b6f0dfe1084a6f598569db3f6031cdca9a49195084b7930ef646587ae6"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-dispatch"
+  content_hash: "06e3ebd9ccc5788fd5d9b3c4004dcafc4758fb9e25eff80abd5c331a3bd4efe8"
+  source_hash: "c38351b1802b6ae685361d51b298cf6f733cec2d3ba37b7fa91587345022ff8c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/static.NewFTPCarrier"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9061ab77043b2ceb361e8415b1807343eecc0ed9b69bf1fdeb159b36ae5333d1"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-dispatch"
+  content_hash: "06e3ebd9ccc5788fd5d9b3c4004dcafc4758fb9e25eff80abd5c331a3bd4efe8"
+  source_hash: "c38351b1802b6ae685361d51b298cf6f733cec2d3ba37b7fa91587345022ff8c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-dispatch"
+  content_hash: "06e3ebd9ccc5788fd5d9b3c4004dcafc4758fb9e25eff80abd5c331a3bd4efe8"
+  source_hash: "c38351b1802b6ae685361d51b298cf6f733cec2d3ba37b7fa91587345022ff8c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-dispatch"
+  content_hash: "06e3ebd9ccc5788fd5d9b3c4004dcafc4758fb9e25eff80abd5c331a3bd4efe8"
+  source_hash: "c38351b1802b6ae685361d51b298cf6f733cec2d3ba37b7fa91587345022ff8c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-dispatch"
+  content_hash: "06e3ebd9ccc5788fd5d9b3c4004dcafc4758fb9e25eff80abd5c331a3bd4efe8"
+  source_hash: "c38351b1802b6ae685361d51b298cf6f733cec2d3ba37b7fa91587345022ff8c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/static.TestStaticClientDispatchListRefsFetchRawIDWantWebDAVPushAndFTPRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bb96b4d48826d28b8e58be1816e0b9f0a967c7b2072606b02c12daf50d8be83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-result"
+  content_hash: "6137e5377bc8c8581cb35e2fca0f0063990f7e5a41ef1a603951826dfd37e3d9"
+  source_hash: "ea01da7e2f96564736230ff7ab9d213003990ea67b516e2223e5443428eba681"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.ListRefs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384f3f2324856201c8e0205913815fadda57661643b3c2f2cc58e9def0ab3cc3"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-result"
+  content_hash: "6137e5377bc8c8581cb35e2fca0f0063990f7e5a41ef1a603951826dfd37e3d9"
+  source_hash: "ea01da7e2f96564736230ff7ab9d213003990ea67b516e2223e5443428eba681"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-result"
+  content_hash: "6137e5377bc8c8581cb35e2fca0f0063990f7e5a41ef1a603951826dfd37e3d9"
+  source_hash: "ea01da7e2f96564736230ff7ab9d213003990ea67b516e2223e5443428eba681"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-static-result"
+  content_hash: "6137e5377bc8c8581cb35e2fca0f0063990f7e5a41ef1a603951826dfd37e3d9"
+  source_hash: "ea01da7e2f96564736230ff7ab9d213003990ea67b516e2223e5443428eba681"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/static.TestStaticClientDispatchListRefsFetchRawIDWantWebDAVPushAndFTPRefusal"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bb96b4d48826d28b8e58be1816e0b9f0a967c7b2072606b02c12daf50d8be83"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-bootstrap"
+  content_hash: "2c67f2b87c76c3a235ea0fc83e10db699f2d02536d000a22d0bee265c9e2220c"
+  source_hash: "8edf6da45bd657a5193b682a639bb5137ebf8a7f59beb10beb8354031f719342"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-bootstrap"
+  content_hash: "2c67f2b87c76c3a235ea0fc83e10db699f2d02536d000a22d0bee265c9e2220c"
+  source_hash: "8edf6da45bd657a5193b682a639bb5137ebf8a7f59beb10beb8354031f719342"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportSSHBundleAndStaticStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "8cf600b9b19f592ac153d493f14a759d7e089cd177ccbbf1bb90056dfa1927f7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-bootstrap"
+  content_hash: "2c67f2b87c76c3a235ea0fc83e10db699f2d02536d000a22d0bee265c9e2220c"
+  source_hash: "8edf6da45bd657a5193b682a639bb5137ebf8a7f59beb10beb8354031f719342"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-list"
+  content_hash: "370c350e3e7821bf1cc1fa54c35a9ce735e16a7f1b9ae4c80fe64c5756c5d94f"
+  source_hash: "7276b37b0d2962bf15e7ab2487740f0428f8eee674fccf2b393684a0482e418b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/bundle.InterpretListPairs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b2bd969b0f515b87871473b5ce1466fd69ca01adf234ab795b9d991b53e312a"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-list"
+  content_hash: "370c350e3e7821bf1cc1fa54c35a9ce735e16a7f1b9ae4c80fe64c5756c5d94f"
+  source_hash: "7276b37b0d2962bf15e7ab2487740f0428f8eee674fccf2b393684a0482e418b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/bundle.ParseListConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fb17cb7ae0c61b7986cff13052976cc993c8634df14b8761761bf5326491291e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-list"
+  content_hash: "370c350e3e7821bf1cc1fa54c35a9ce735e16a7f1b9ae4c80fe64c5756c5d94f"
+  source_hash: "7276b37b0d2962bf15e7ab2487740f0428f8eee674fccf2b393684a0482e418b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/bundle.ResolveRelativeBundleURI"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dbaf6e79df0f60d0497e41e4f701335d447d16f19dd2c3f86d4980fe8fb50744"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-list"
+  content_hash: "370c350e3e7821bf1cc1fa54c35a9ce735e16a7f1b9ae4c80fe64c5756c5d94f"
+  source_hash: "7276b37b0d2962bf15e7ab2487740f0428f8eee674fccf2b393684a0482e418b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/bundle.TestParseBundleListConfigRelativeURIAndUnknownKeys"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "697f1c118894dfb9c5039e29f67d5d33d51f0b33335d7804e6d52df31fe6a01a"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-list"
+  content_hash: "370c350e3e7821bf1cc1fa54c35a9ce735e16a7f1b9ae4c80fe64c5756c5d94f"
+  source_hash: "7276b37b0d2962bf15e7ab2487740f0428f8eee674fccf2b393684a0482e418b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-list"
+  content_hash: "370c350e3e7821bf1cc1fa54c35a9ce735e16a7f1b9ae4c80fe64c5756c5d94f"
+  source_hash: "7276b37b0d2962bf15e7ab2487740f0428f8eee674fccf2b393684a0482e418b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/bundle.TestOracleBundleV2V3AndListInteropWithNativeGit"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a80bdbd214a42a81eb3e462c58867cd8ccf7fc65c9216d46b607b63783ba2619"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-modes"
+  content_hash: "045f1683d294a4957110469a5ff0cbddb379ec9a26a3b495f21fdec912f242db"
+  source_hash: "2340922866913d587e6aad5fce02b728b417cc05f0b2ea7599acb72e23ffbb28"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-modes"
+  content_hash: "045f1683d294a4957110469a5ff0cbddb379ec9a26a3b495f21fdec912f242db"
+  source_hash: "2340922866913d587e6aad5fce02b728b417cc05f0b2ea7599acb72e23ffbb28"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-token"
+  content_hash: "9c6d9c4b45930cd6b32348f14ff759fabfb357fc68f5d7557877b9a5c1a609c9"
+  source_hash: "a39c105198b1443c2a5a311a80bed3a4de3bcc241132cafba8d1b1ec2e440e5a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-token"
+  content_hash: "9c6d9c4b45930cd6b32348f14ff759fabfb357fc68f5d7557877b9a5c1a609c9"
+  source_hash: "a39c105198b1443c2a5a311a80bed3a4de3bcc241132cafba8d1b1ec2e440e5a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-policy"
+  content_hash: "7b67e109d0c1efc5cc0790dad8f8631022607970e4999f61260debf5a93741cd"
+  source_hash: "6319155e254aeca5334ee74547d1d11da137bb35db71751c9814370e8c861407"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-policy"
+  content_hash: "7b67e109d0c1efc5cc0790dad8f8631022607970e4999f61260debf5a93741cd"
+  source_hash: "6319155e254aeca5334ee74547d1d11da137bb35db71751c9814370e8c861407"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fallback"
+  content_hash: "40a6ffcd0f5e52c13bc4355bcaebba06211d4ec86530c4569e671b2bc5b80939"
+  source_hash: "ce54683a2851c75e5ca543cc3dccad7cbb9ff7f31a7462c44c3ea5ee391c4b68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fallback"
+  content_hash: "40a6ffcd0f5e52c13bc4355bcaebba06211d4ec86530c4569e671b2bc5b80939"
+  source_hash: "ce54683a2851c75e5ca543cc3dccad7cbb9ff7f31a7462c44c3ea5ee391c4b68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-advertised"
+  content_hash: "cece64eb541d6e3f2a85c1a4420b72ec715c3d7379c5fea88f0720e07f4eda0f"
+  source_hash: "9dc2daa495d2233d843e79fd419cad03dae8492d27f61a9027e5e0a3cb0c597f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-advertised"
+  content_hash: "cece64eb541d6e3f2a85c1a4420b72ec715c3d7379c5fea88f0720e07f4eda0f"
+  source_hash: "9dc2daa495d2233d843e79fd419cad03dae8492d27f61a9027e5e0a3cb0c597f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-result"
+  content_hash: "ada525940af2260fb60ab1ed29ccf68271b507ea66dea4cc920f530c453ec6ad"
+  source_hash: "93e4ed3ca2c4c5bd210d400902245a89c10a987cb39e41971b4720f152eee6b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-result"
+  content_hash: "ada525940af2260fb60ab1ed29ccf68271b507ea66dea4cc920f530c453ec6ad"
+  source_hash: "93e4ed3ca2c4c5bd210d400902245a89c10a987cb39e41971b4720f152eee6b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch"
+  content_hash: "23b5e6aa282258e15c99d0ed4076413b8e8431d865042e0241a554d0be5beabb"
+  source_hash: "95c03292d702d2f437213e568864682e84a653a0e8a1cd40c390c2238ed5ae2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteBundleBootstrap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f192203b52af1618e94285ebef0160ba5492e5baf633a5582d5df096da9aff2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch"
+  content_hash: "23b5e6aa282258e15c99d0ed4076413b8e8431d865042e0241a554d0be5beabb"
+  source_hash: "95c03292d702d2f437213e568864682e84a653a0e8a1cd40c390c2238ed5ae2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch"
+  content_hash: "23b5e6aa282258e15c99d0ed4076413b8e8431d865042e0241a554d0be5beabb"
+  source_hash: "95c03292d702d2f437213e568864682e84a653a0e8a1cd40c390c2238ed5ae2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetchMultiple"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6437565641851275bee2ed10f545b64b388eea09410869fceaa7b005fff35a06"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch"
+  content_hash: "23b5e6aa282258e15c99d0ed4076413b8e8431d865042e0241a554d0be5beabb"
+  source_hash: "95c03292d702d2f437213e568864682e84a653a0e8a1cd40c390c2238ed5ae2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.Prefetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1232762f05d000b4e7d85604cf2627b2d03ae724f1ca502f1d19c35ebc6ae2f2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch"
+  content_hash: "23b5e6aa282258e15c99d0ed4076413b8e8431d865042e0241a554d0be5beabb"
+  source_hash: "95c03292d702d2f437213e568864682e84a653a0e8a1cd40c390c2238ed5ae2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestExecuteFetchAndMultiRemoteBundleBootstrapOnceAndPhaseGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3a26c80d66a72984425299af6c3f975e0cbfd840f3413c4cd23379476ffb3fe"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch-guarantee"
+  content_hash: "ce1029a0cbc72e2d19a4ebde1b9833100679b6a7a54241a3e565911ea7a1d2b3"
+  source_hash: "049333a109d4dc4a13ab6289163e38e30d1f4976a6cf656e8fd44e49d95e043c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteBundleBootstrap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f192203b52af1618e94285ebef0160ba5492e5baf633a5582d5df096da9aff2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch-guarantee"
+  content_hash: "ce1029a0cbc72e2d19a4ebde1b9833100679b6a7a54241a3e565911ea7a1d2b3"
+  source_hash: "049333a109d4dc4a13ab6289163e38e30d1f4976a6cf656e8fd44e49d95e043c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9179dabed8addccd789125c9abb7996a620bc014aedafe8320a49f290d96cbb2"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch-guarantee"
+  content_hash: "ce1029a0cbc72e2d19a4ebde1b9833100679b6a7a54241a3e565911ea7a1d2b3"
+  source_hash: "049333a109d4dc4a13ab6289163e38e30d1f4976a6cf656e8fd44e49d95e043c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.ExecuteFetchMultiple"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6437565641851275bee2ed10f545b64b388eea09410869fceaa7b005fff35a06"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-fetch-guarantee"
+  content_hash: "ce1029a0cbc72e2d19a4ebde1b9833100679b6a7a54241a3e565911ea7a1d2b3"
+  source_hash: "049333a109d4dc4a13ab6289163e38e30d1f4976a6cf656e8fd44e49d95e043c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/remote.TestExecuteFetchAndMultiRemoteBundleBootstrapOnceAndPhaseGuarantees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3a26c80d66a72984425299af6c3f975e0cbfd840f3413c4cd23379476ffb3fe"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-guarantee"
+  content_hash: "c3777d199a2a553df0318574b6ae6d2e2572c80c887ba9eff28c1185e069138b"
+  source_hash: "9408308b932953ce87117eb57d455a90c6963e2382e3761c1141d7014485627c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-guarantee"
+  content_hash: "c3777d199a2a553df0318574b6ae6d2e2572c80c887ba9eff28c1185e069138b"
+  source_hash: "9408308b932953ce87117eb57d455a90c6963e2382e3761c1141d7014485627c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-guarantee"
+  content_hash: "c3777d199a2a553df0318574b6ae6d2e2572c80c887ba9eff28c1185e069138b"
+  source_hash: "9408308b932953ce87117eb57d455a90c6963e2382e3761c1141d7014485627c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-endings"
+  content_hash: "7104951a73b3ef7924aa2f4b5e5d6e4e7501bb92c5b3bfa0a656be1ba79e7c4d"
+  source_hash: "8fc6f7af6037e996345792f5eaed5d2ad5d461140ded82fe19ba1a29860254d5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.BootstrapBundles"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d09e20d79e0fdd51ae1305ad684231c6ecaccfe904525e4b70c997ecc40d47e7"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-bundle-endings"
+  content_hash: "7104951a73b3ef7924aa2f4b5e5d6e4e7501bb92c5b3bfa0a656be1ba79e7c4d"
+  source_hash: "8fc6f7af6037e996345792f5eaed5d2ad5d461140ded82fe19ba1a29860254d5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestBootstrapBundlesModesCreationTokenRetryPolicyFallbackAndAdvertisedV2"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d28a635721c18c6c499808ac2b3cf7915a61aaf873dcf0be6e59f2eeca1b5dbc"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-dispatch"
+  content_hash: "924d828677e0327ce0fee0bea0c8a8d35e8dc4e974b9850ddcdcf7728bb2488f"
+  source_hash: "2192742dfb7a5b62e64067a10cf7245fe8f16226abda0d1de17b6038149db283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Dial"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3deec352d0bb737583d406c1b868b9956eb9b2c7e4799ab2045841364d813502"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-dispatch"
+  content_hash: "924d828677e0327ce0fee0bea0c8a8d35e8dc4e974b9850ddcdcf7728bb2488f"
+  source_hash: "2192742dfb7a5b62e64067a10cf7245fe8f16226abda0d1de17b6038149db283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b093392655e2ddb7cbd38ec569154667646e8c7a227d6581b024510e63373399"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-dispatch"
+  content_hash: "924d828677e0327ce0fee0bea0c8a8d35e8dc4e974b9850ddcdcf7728bb2488f"
+  source_hash: "2192742dfb7a5b62e64067a10cf7245fe8f16226abda0d1de17b6038149db283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ca955335d7ff2297c2b6e4ebe43cf909afa4c2dcf30dad35837b5a5e8d7b7c5c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-dispatch"
+  content_hash: "924d828677e0327ce0fee0bea0c8a8d35e8dc4e974b9850ddcdcf7728bb2488f"
+  source_hash: "2192742dfb7a5b62e64067a10cf7245fe8f16226abda0d1de17b6038149db283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.HelperFallbackHandler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05abcb9f290bbe3f3e2a84138b33f958f2cb00a0b592849b4a6c244164ab019c"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-dispatch"
+  content_hash: "924d828677e0327ce0fee0bea0c8a8d35e8dc4e974b9850ddcdcf7728bb2488f"
+  source_hash: "2192742dfb7a5b62e64067a10cf7245fe8f16226abda0d1de17b6038149db283"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestHelperDispatchAndQuarantineSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2a7878f82169d2777bc09480ae8b72dc781c5c9bd2e5b26eaade4b201da89a71"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-delivery"
+  content_hash: "e9014b3c135eca4dd76808ae327dcdf7065cfa992ab17e2a047d97b3dac03787"
+  source_hash: "274b98bfae719a68fb14b94c75a261a57716cb536f8fd3171e5d60eae2fe83f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.NewHelperFetchQuarantine"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b4521c768c65f675bd5c2b5c3004eaf4750171e47a94dd3df58f652e39328904"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-delivery"
+  content_hash: "e9014b3c135eca4dd76808ae327dcdf7065cfa992ab17e2a047d97b3dac03787"
+  source_hash: "274b98bfae719a68fb14b94c75a261a57716cb536f8fd3171e5d60eae2fe83f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/remotehelper.Fetch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5abd4cde2a7a93e295df165b3f91786b3b7d13498c5c9b83af54adbefe77677e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-delivery"
+  content_hash: "e9014b3c135eca4dd76808ae327dcdf7065cfa992ab17e2a047d97b3dac03787"
+  source_hash: "274b98bfae719a68fb14b94c75a261a57716cb536f8fd3171e5d60eae2fe83f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestHelperDispatchAndQuarantineSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2a7878f82169d2777bc09480ae8b72dc781c5c9bd2e5b26eaade4b201da89a71"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-result"
+  content_hash: "7f89aaac4c386188c395c252e7a73f56a466c2b74a64e12b28c75636ab71ba0e"
+  source_hash: "8d45b76811fdd478779b9cfd015509902a9ada46e074dc3f67c77a4b22cef891"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.HelperCommandMode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "88c4e99c27ca5ec32a9f9ad63ad5a3b87b8db94645e5babedf07ce3221ad601e"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-result"
+  content_hash: "7f89aaac4c386188c395c252e7a73f56a466c2b74a64e12b28c75636ab71ba0e"
+  source_hash: "8d45b76811fdd478779b9cfd015509902a9ada46e074dc3f67c77a4b22cef891"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.FetchResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0a457fe72c71607498d451f55cd7f0333829e43e2e06392775f017a9e25c67bd"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-result"
+  content_hash: "7f89aaac4c386188c395c252e7a73f56a466c2b74a64e12b28c75636ab71ba0e"
+  source_hash: "8d45b76811fdd478779b9cfd015509902a9ada46e074dc3f67c77a4b22cef891"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.PushResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ccad002d0cd35505958edf4f7ca271c19a1f7bbf716f58236ed5d0ad002950de"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-helper-result"
+  content_hash: "7f89aaac4c386188c395c252e7a73f56a466c2b74a64e12b28c75636ab71ba0e"
+  source_hash: "8d45b76811fdd478779b9cfd015509902a9ada46e074dc3f67c77a4b22cef891"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestHelperDispatchAndQuarantineSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2a7878f82169d2777bc09480ae8b72dc781c5c9bd2e5b26eaade4b201da89a71"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-policy"
+  content_hash: "469373c80818e619ee2768fa12deb80f59cfb0d488db479152d581433a7a27cc"
+  source_hash: "d861cb354644d068db05403a366b4256f5651330643ef386e49b1b14729c03fe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslatePromisorSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8c62ea53a008a5802b48e684c1d495251b0a71382678593622415e169b6d126"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-policy"
+  content_hash: "469373c80818e619ee2768fa12deb80f59cfb0d488db479152d581433a7a27cc"
+  source_hash: "d861cb354644d068db05403a366b4256f5651330643ef386e49b1b14729c03fe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-url-list"
+  content_hash: "4784620850e49a83047c5a2748a73a98c1e1f1e69ddf1e7712164d84ef72e19f"
+  source_hash: "53658497eddf4e8f00eb3f2e01d3f605a1c8c4d22b062eaf8f3025d8c24ad50a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslatePromisorSettings"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8c62ea53a008a5802b48e684c1d495251b0a71382678593622415e169b6d126"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-promisor-url-list"
+  content_hash: "4784620850e49a83047c5a2748a73a98c1e1f1e69ddf1e7712164d84ef72e19f"
+  source_hash: "53658497eddf4e8f00eb3f2e01d3f605a1c8c4d22b062eaf8f3025d8c24ad50a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestTranslateFetchPushAndPromisorSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7066f6e46c04bdf369bb8e043454bbfa4ca7cba6f5640ce42afd2c0e6aa9993d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-consecutive"
+  content_hash: "b027c5f3eeca97a862c72efda29f5e997620deb1ef4114025b5b91f60b766cad"
+  source_hash: "d3f55328ee4221f96691476c23fbadd44700bade0a3f34da86243a0312a1690a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-skipping"
+  content_hash: "347fbb107cfce592fe9e8c643277676ea72b67492aa09e55ead8c46a11c0e395"
+  source_hash: "ce2bb84544c61dabd790389c57e70dc9db29abdd042ac3182c062da25f4484d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-skipping-merge"
+  content_hash: "7d3462203758150490bf0beb8272a26e339e7739b2008942f1b5e331ca8556aa"
+  source_hash: "01702c326262ceb6565a5cd4031724f5738fbb76482b65ef4ac6eac74ed4049f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-rhythm"
+  content_hash: "1d6a445c62d99cd9c9ab3f4987a278976af5186905dc285d5270e68bb8ba552d"
+  source_hash: "16433ec398903465c629bcb7547671fbd35d3728e0d8658d20943c3d9d20aada"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-v2"
+  content_hash: "61e86fe6fb25d597241298414f40bb8dbcb19b5632a18f717a219b649f971452"
+  source_hash: "ec5641ed55d404431e461c9ed5689d3307eb636bd78adf479bdee439cd1e5774"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-have-stop"
+  content_hash: "4217f122e5f286d7009ad7618fb4e5642d1c2ab814d36f683650236e043d0901"
+  source_hash: "118f19e14525c6c66c82ee63b733ca3f9ac6c17744b34dad0302589521018a0c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}
+
+bindings {
+  requirement_id: "REQ-transport-client-invalid"
+  content_hash: "fad67d289cb925bad873f208574a69d80537322bad7f704a7464d8808b3f9d3a"
+  source_hash: "f5f800c1b33215512596bb770688f65034a057188245795008c9ed2c410a6547"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestNegotiatorSeamCutoffAndSkippingMerge"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec7fcf146ea0fb4904611415d3134fc79fd6bc4216fa048a0b80deb5f282a70d"
+}

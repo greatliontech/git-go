@@ -1,0 +1,1492 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-grep-inputs"
+  content_hash: "2728de68bb178ad564ad6eee4e67a3ddc44fcec7bb198dc49b036489ee24cd53"
+  source_hash: "8c0bb0c229b33d41280c995b999db9a21a8fcc889e5c3b9e3e8523e5aa57b276"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "710af73da01b64b943355ff54b09335459e9a4b4969f3f1a68007b5166706f8e"
+}
+
+bindings {
+  requirement_id: "REQ-grep-inputs"
+  content_hash: "2728de68bb178ad564ad6eee4e67a3ddc44fcec7bb198dc49b036489ee24cd53"
+  source_hash: "8c0bb0c229b33d41280c995b999db9a21a8fcc889e5c3b9e3e8523e5aa57b276"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-inputs"
+  content_hash: "2728de68bb178ad564ad6eee4e67a3ddc44fcec7bb198dc49b036489ee24cd53"
+  source_hash: "8c0bb0c229b33d41280c995b999db9a21a8fcc889e5c3b9e3e8523e5aa57b276"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-tree"
+  content_hash: "6872276e22610bd960a4a596e4290cfaaa3b584c4aa92aad1dbfa03525e67805"
+  source_hash: "2c538e1aeacc5531617dc5de89ed6e81ebbe521e60f8d5d5547cf9508fdc9eb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-tree"
+  content_hash: "6872276e22610bd960a4a596e4290cfaaa3b584c4aa92aad1dbfa03525e67805"
+  source_hash: "2c538e1aeacc5531617dc5de89ed6e81ebbe521e60f8d5d5547cf9508fdc9eb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-index"
+  content_hash: "67852b4aa867e1d34c3b55e30b33f876035641e120a95e0a33ba3254d828b05d"
+  source_hash: "891114612643481784d688f605a072d42ea621b43b1a70f9ccd825f9fb74dd04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-index"
+  content_hash: "67852b4aa867e1d34c3b55e30b33f876035641e120a95e0a33ba3254d828b05d"
+  source_hash: "891114612643481784d688f605a072d42ea621b43b1a70f9ccd825f9fb74dd04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-index"
+  content_hash: "67852b4aa867e1d34c3b55e30b33f876035641e120a95e0a33ba3254d828b05d"
+  source_hash: "891114612643481784d688f605a072d42ea621b43b1a70f9ccd825f9fb74dd04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepRawBytesCleanFilterCRLFAndAssumeUnchangedOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d0b67b157b924c523e177f8fd73e7923973df5bdd8ed589cb4e61c02a8526922"
+}
+
+bindings {
+  requirement_id: "REQ-grep-tracked"
+  content_hash: "f91218ae7acd66639c00d4c5d609b4bc4d896761d7dadfd90f6874e61aa27e6c"
+  source_hash: "e835d4319f466afe684db0a52e50ae3b7bf425002869bd1d8b98ef0a41066222"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-tracked"
+  content_hash: "f91218ae7acd66639c00d4c5d609b4bc4d896761d7dadfd90f6874e61aa27e6c"
+  source_hash: "e835d4319f466afe684db0a52e50ae3b7bf425002869bd1d8b98ef0a41066222"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-tracked"
+  content_hash: "f91218ae7acd66639c00d4c5d609b4bc4d896761d7dadfd90f6874e61aa27e6c"
+  source_hash: "e835d4319f466afe684db0a52e50ae3b7bf425002869bd1d8b98ef0a41066222"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepRawBytesCleanFilterCRLFAndAssumeUnchangedOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d0b67b157b924c523e177f8fd73e7923973df5bdd8ed589cb4e61c02a8526922"
+}
+
+bindings {
+  requirement_id: "REQ-grep-file-selection"
+  content_hash: "7b3507455a6cfb686b665da66871f7cba9f3566d7e70b29a9c0812966b31840d"
+  source_hash: "d2f8ad5ed2bce07697332245d7942ccc8efd36a6ef825348dfef94eac8a13c39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-file-selection"
+  content_hash: "7b3507455a6cfb686b665da66871f7cba9f3566d7e70b29a9c0812966b31840d"
+  source_hash: "d2f8ad5ed2bce07697332245d7942ccc8efd36a6ef825348dfef94eac8a13c39"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-file-capabilities"
+  content_hash: "abd3a5743ae0a970c11062e579dd268b399fcdafd93f8926f7c6b914c2b96234"
+  source_hash: "11c5d8d887c793944248993e4259b25585ba00fc46646689d6a494983c98593a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-file-capabilities"
+  content_hash: "abd3a5743ae0a970c11062e579dd268b399fcdafd93f8926f7c6b914c2b96234"
+  source_hash: "11c5d8d887c793944248993e4259b25585ba00fc46646689d6a494983c98593a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-raw"
+  content_hash: "8273410f53536fad3c2fe276fe979b23aa0bdc7c69ae845d499d2f2f8e648c44"
+  source_hash: "e6d19077e82dc456d578b3ceacb1acc11233ebee87d362f50f4580033956c6b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Subject.ReadRaw"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "46337159340f5564534511f40b352c02cb3a2dc1761d0b47c86db0e9618825e4"
+}
+
+bindings {
+  requirement_id: "REQ-grep-raw"
+  content_hash: "8273410f53536fad3c2fe276fe979b23aa0bdc7c69ae845d499d2f2f8e648c44"
+  source_hash: "e6d19077e82dc456d578b3ceacb1acc11233ebee87d362f50f4580033956c6b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-raw"
+  content_hash: "8273410f53536fad3c2fe276fe979b23aa0bdc7c69ae845d499d2f2f8e648c44"
+  source_hash: "e6d19077e82dc456d578b3ceacb1acc11233ebee87d362f50f4580033956c6b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepRawBytesCleanFilterCRLFAndAssumeUnchangedOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d0b67b157b924c523e177f8fd73e7923973df5bdd8ed589cb4e61c02a8526922"
+}
+
+bindings {
+  requirement_id: "REQ-grep-textconv"
+  content_hash: "7fcf48072c6ff65ce60c60e00beb00d77d8f391bed93b83289391b3f8acc74af"
+  source_hash: "c87ca2b2a47eb51ee76f9197a44273389bb3495e4be30413d8b2055a51879a44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-textconv"
+  content_hash: "7fcf48072c6ff65ce60c60e00beb00d77d8f391bed93b83289391b3f8acc74af"
+  source_hash: "c87ca2b2a47eb51ee76f9197a44273389bb3495e4be30413d8b2055a51879a44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-textconv"
+  content_hash: "7fcf48072c6ff65ce60c60e00beb00d77d8f391bed93b83289391b3f8acc74af"
+  source_hash: "c87ca2b2a47eb51ee76f9197a44273389bb3495e4be30413d8b2055a51879a44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepRawBytesCleanFilterCRLFAndAssumeUnchangedOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d0b67b157b924c523e177f8fd73e7923973df5bdd8ed589cb4e61c02a8526922"
+}
+
+bindings {
+  requirement_id: "REQ-grep-attributes"
+  content_hash: "7e679d1473a0be97f583bb4227f9de7d6ab010459f9e5e36ef270d4de8e91494"
+  source_hash: "803415d3962364d763de5e324292115e9049ca7b7c1144f4f50d0af29242db02"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SourceOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5d26e63365a89e4bce67e8bf6854a400b7ce019a481ec866c0f854ff7aa4ef5c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-attributes"
+  content_hash: "7e679d1473a0be97f583bb4227f9de7d6ab010459f9e5e36ef270d4de8e91494"
+  source_hash: "803415d3962364d763de5e324292115e9049ca7b7c1144f4f50d0af29242db02"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-binary"
+  content_hash: "6dc5c5e41a85529e12d858eb2b6136cd78ef142adf4b4fdb84b0842e7c056180"
+  source_hash: "761e5a220f06f89d8a57e1cf2e64fe0291d042a430d537ac1b693fe48375d297"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-binary"
+  content_hash: "6dc5c5e41a85529e12d858eb2b6136cd78ef142adf4b4fdb84b0842e7c056180"
+  source_hash: "761e5a220f06f89d8a57e1cf2e64fe0291d042a430d537ac1b693fe48375d297"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-binary-mode"
+  content_hash: "de03f2eddf4b47ca1d0cb2147913955cb9f7168750a12e72284a6e1259f545ed"
+  source_hash: "c177aa1101d85051570ad50bbe242ff74a31f5be672e509b6979d6dc14a78aa5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.BinaryHandling"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54996423a8d928e83e6a48b2523e83221ec6271c3a8abcbcb2e90c592a74f1b6"
+}
+
+bindings {
+  requirement_id: "REQ-grep-binary-mode"
+  content_hash: "de03f2eddf4b47ca1d0cb2147913955cb9f7168750a12e72284a6e1259f545ed"
+  source_hash: "c177aa1101d85051570ad50bbe242ff74a31f5be672e509b6979d6dc14a78aa5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-paths"
+  content_hash: "e5167154837a53e677e6c21233291214876a26e7d360183bdc194b069099f37a"
+  source_hash: "49478dc490d90d59b10f92ac5c412281ef66de2e36b6694be06e4853ddb9841a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-paths"
+  content_hash: "e5167154837a53e677e6c21233291214876a26e7d360183bdc194b069099f37a"
+  source_hash: "49478dc490d90d59b10f92ac5c412281ef66de2e36b6694be06e4853ddb9841a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-paths"
+  content_hash: "e5167154837a53e677e6c21233291214876a26e7d360183bdc194b069099f37a"
+  source_hash: "49478dc490d90d59b10f92ac5c412281ef66de2e36b6694be06e4853ddb9841a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/pathspec.TestSelectTreeEntryMaxDepthPruningSoundnessRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2d4496c39407be9a54ec760b95c1a56d55a5f580d19a1c8f6eabb2e3cc1752a0"
+}
+
+bindings {
+  requirement_id: "REQ-grep-depth"
+  content_hash: "a7e66bf33e06a3414a944484aeed97718f65c6a8144c84893dde5fc1b11c13e4"
+  source_hash: "9ec51b8aecbfa0f6a2471e594ac1e7facd069f5ac3c75ac1fcf444524797c712"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/pathspec.Pathspec.MatchMaxDepth"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ddb30e42cdb508ce259d298bdc7caeb5a09249dfa2f1beb60f0f898d9dfcb842"
+}
+
+bindings {
+  requirement_id: "REQ-grep-depth"
+  content_hash: "a7e66bf33e06a3414a944484aeed97718f65c6a8144c84893dde5fc1b11c13e4"
+  source_hash: "9ec51b8aecbfa0f6a2471e594ac1e7facd069f5ac3c75ac1fcf444524797c712"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/pathspec.Pathspec.SelectTreeEntryMaxDepth"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "efbbd0416e1b6699cd8181d092fd5b78488786386d0b71ed200f848d776b7ca3"
+}
+
+bindings {
+  requirement_id: "REQ-grep-depth"
+  content_hash: "a7e66bf33e06a3414a944484aeed97718f65c6a8144c84893dde5fc1b11c13e4"
+  source_hash: "9ec51b8aecbfa0f6a2471e594ac1e7facd069f5ac3c75ac1fcf444524797c712"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/syntax/pathspec.TestMatchMaxDepthLiteralVsWildcard"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "afcb7d10294d38c0744c7123dd34469d70a65539c207259796606ac1bc0070b5"
+}
+
+bindings {
+  requirement_id: "REQ-grep-depth"
+  content_hash: "a7e66bf33e06a3414a944484aeed97718f65c6a8144c84893dde5fc1b11c13e4"
+  source_hash: "9ec51b8aecbfa0f6a2471e594ac1e7facd069f5ac3c75ac1fcf444524797c712"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-submodules"
+  content_hash: "9df132b4c521e68c8f8ceb00510d1fd9275fd616b64d2229be682cd25437c803"
+  source_hash: "b5547a199c496f75ad5160e6486b9c53177ca666876d626c5603a9b5a2f84b03"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SubmoduleResolver"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af554546d639f6ca7173b737f8201ee801832aa10759614ab72ab9541630a11d"
+}
+
+bindings {
+  requirement_id: "REQ-grep-submodules"
+  content_hash: "9df132b4c521e68c8f8ceb00510d1fd9275fd616b64d2229be682cd25437c803"
+  source_hash: "b5547a199c496f75ad5160e6486b9c53177ca666876d626c5603a9b5a2f84b03"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-submodule-scope"
+  content_hash: "7dd83f6ff88c8a6d1b197a9c08a738099fd9db0082195758cf898b1f3cd7c07c"
+  source_hash: "f03b1f14ddabe969470aa0399e557d705da7822cc30889a101e1884a3a1f7046"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SubmoduleRequest"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7815a9f82d26ea0172b7fcdc051e7b965d2176ad89b7f7f2f686f6b99525b03d"
+}
+
+bindings {
+  requirement_id: "REQ-grep-submodule-scope"
+  content_hash: "7dd83f6ff88c8a6d1b197a9c08a738099fd9db0082195758cf898b1f3cd7c07c"
+  source_hash: "f03b1f14ddabe969470aa0399e557d705da7822cc30889a101e1884a3a1f7046"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-engines"
+  content_hash: "5cfae748eaf8b0775e2ebf76636e42fa5d9ea650466e6851e43a976a5eb353fa"
+  source_hash: "370e6a61c30a143336bfd1cc413924b94d11861788ef4a4d7803bb3095b310b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "710af73da01b64b943355ff54b09335459e9a4b4969f3f1a68007b5166706f8e"
+}
+
+bindings {
+  requirement_id: "REQ-grep-engines"
+  content_hash: "5cfae748eaf8b0775e2ebf76636e42fa5d9ea650466e6851e43a976a5eb353fa"
+  source_hash: "370e6a61c30a143336bfd1cc413924b94d11861788ef4a4d7803bb3095b310b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-engines"
+  content_hash: "5cfae748eaf8b0775e2ebf76636e42fa5d9ea650466e6851e43a976a5eb353fa"
+  source_hash: "370e6a61c30a143336bfd1cc413924b94d11861788ef4a4d7803bb3095b310b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-construct"
+  content_hash: "2afd04d95e3420b0f5c2a9d2016b6e8062e0ce2aa0acfab884e97e3346834520"
+  source_hash: "5575ff51cc90aa71492d5144605781ba2a0b5212addbe2ef63903f09e9b2d255"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Expr"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7ece01210ac5c439d9393b9b14ba3867388eba27fd9d0bb580951223c4863a60"
+}
+
+bindings {
+  requirement_id: "REQ-grep-construct"
+  content_hash: "2afd04d95e3420b0f5c2a9d2016b6e8062e0ce2aa0acfab884e97e3346834520"
+  source_hash: "5575ff51cc90aa71492d5144605781ba2a0b5212addbe2ef63903f09e9b2d255"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-construct"
+  content_hash: "2afd04d95e3420b0f5c2a9d2016b6e8062e0ce2aa0acfab884e97e3346834520"
+  source_hash: "5575ff51cc90aa71492d5144605781ba2a0b5212addbe2ef63903f09e9b2d255"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-predicate-boolean"
+  content_hash: "73bc4a52878439514f6813326a0f7f8aaca07890dc91c3c780bce3b09373a913"
+  source_hash: "6f969cacdc88bc47dbb35ef50ea6260baef6c7a5c85f804ae8f7139f03991e54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Atom"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4d797148bb1d6c9cd6f48f5f8d4f118e508147277104204b32ec54790dfed8e0"
+}
+
+bindings {
+  requirement_id: "REQ-grep-predicate-boolean"
+  content_hash: "73bc4a52878439514f6813326a0f7f8aaca07890dc91c3c780bce3b09373a913"
+  source_hash: "6f969cacdc88bc47dbb35ef50ea6260baef6c7a5c85f804ae8f7139f03991e54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-predicate-boolean"
+  content_hash: "73bc4a52878439514f6813326a0f7f8aaca07890dc91c3c780bce3b09373a913"
+  source_hash: "6f969cacdc88bc47dbb35ef50ea6260baef6c7a5c85f804ae8f7139f03991e54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-predicate-ranges"
+  content_hash: "a2ed76878beaead8a088f1de3e7e815b6b7904c5c22222798e7da8e67249923d"
+  source_hash: "f97fb9318c9d8c95484fb71c31b595c89467fe130efe6a8500f442a5c24be234"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.LineResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c2fae8b8e050bb7d181ef7d975914bb2af773f70887fdfbce86dd1128e76cccd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-predicate-ranges"
+  content_hash: "a2ed76878beaead8a088f1de3e7e815b6b7904c5c22222798e7da8e67249923d"
+  source_hash: "f97fb9318c9d8c95484fb71c31b595c89467fe130efe6a8500f442a5c24be234"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-predicate-ranges"
+  content_hash: "a2ed76878beaead8a088f1de3e7e815b6b7904c5c22222798e7da8e67249923d"
+  source_hash: "f97fb9318c9d8c95484fb71c31b595c89467fe130efe6a8500f442a5c24be234"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-unavailable-ranges"
+  content_hash: "7437479f5e3166178c0386a07617dbb99efce7ab61c8841f8854b84d00b8bf85"
+  source_hash: "5794644a02b5b0b88df105f8b81226c585ec75b4603fe6cb34d1b72dc3460836"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.LineResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c2fae8b8e050bb7d181ef7d975914bb2af773f70887fdfbce86dd1128e76cccd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-unavailable-ranges"
+  content_hash: "7437479f5e3166178c0386a07617dbb99efce7ab61c8841f8854b84d00b8bf85"
+  source_hash: "5794644a02b5b0b88df105f8b81226c585ec75b4603fe6cb34d1b72dc3460836"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-fixed"
+  content_hash: "47e1e45d02fee8232bc4270ea60d26fa96d69503e275e5a14151cf1f62118be1"
+  source_hash: "86e575767afd17702c505c62559a3d47ded6868ccb00067e7b491ef1672ef55b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.CompileFixed"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7414eb1cb1603ff012146c982709037f7d0aec7f704a419e552266731d605930"
+}
+
+bindings {
+  requirement_id: "REQ-grep-fixed"
+  content_hash: "47e1e45d02fee8232bc4270ea60d26fa96d69503e275e5a14151cf1f62118be1"
+  source_hash: "86e575767afd17702c505c62559a3d47ded6868ccb00067e7b491ef1672ef55b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex.TestFixedCompilerCapabilitiesPrecedenceAndCaseFolding"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7848c2aaf153620fd7a837fd14cb8b5b51b6cf9ecabea7ea0ea46cb31028d98d"
+}
+
+bindings {
+  requirement_id: "REQ-grep-fixed"
+  content_hash: "47e1e45d02fee8232bc4270ea60d26fa96d69503e275e5a14151cf1f62118be1"
+  source_hash: "86e575767afd17702c505c62559a3d47ded6868ccb00067e7b491ef1672ef55b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-go-regexp"
+  content_hash: "f0c369da4d002abd67169531b3548749e7d073d3f9ff2473603ad089de877b44"
+  source_hash: "272b3bd3d52e8c432931531c8ef76d34ef5990de38d11ac194876df2e020ceb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.NewCompiler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12e5ed8a58ab5c195f57e315cb6f07b87cf3939a0425227d03a0b39d5c6d0338"
+}
+
+bindings {
+  requirement_id: "REQ-grep-go-regexp"
+  content_hash: "f0c369da4d002abd67169531b3548749e7d073d3f9ff2473603ad089de877b44"
+  source_hash: "272b3bd3d52e8c432931531c8ef76d34ef5990de38d11ac194876df2e020ceb9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/regex/stdlib.TestMatcherFlagsLongestCapturesAndWrapRegexp"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f6be92e57173a4dd26072c843642b5905a8125ffdfe581308ceec76cf5c07628"
+}
+
+bindings {
+  requirement_id: "REQ-grep-word"
+  content_hash: "b1204b7e9bb4b11088871c3126dadca0a0fbf8c300a391335fd88c915c790f0e"
+  source_hash: "fb89b85cd2b4a6a353e6d41f64658a1e18bc40c35ba2b622058b58005043dc0d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-word"
+  content_hash: "b1204b7e9bb4b11088871c3126dadca0a0fbf8c300a391335fd88c915c790f0e"
+  source_hash: "fb89b85cd2b4a6a353e6d41f64658a1e18bc40c35ba2b622058b58005043dc0d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-word"
+  content_hash: "b1204b7e9bb4b11088871c3126dadca0a0fbf8c300a391335fd88c915c790f0e"
+  source_hash: "fb89b85cd2b4a6a353e6d41f64658a1e18bc40c35ba2b622058b58005043dc0d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-dialect-selection"
+  content_hash: "619dd7bde8b0a4d269e7e853824eaf84363808833d7994f6d2d72095424b1cc0"
+  source_hash: "c62099df5ebd8db976aae17e7c561685422ae41d11b423963d1a4a6dfd1517ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateGrepConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50b9d416d84ef3444253cbadf19e701119525e676863290c57b0999ffe8db6e7"
+}
+
+bindings {
+  requirement_id: "REQ-grep-dialect-selection"
+  content_hash: "619dd7bde8b0a4d269e7e853824eaf84363808833d7994f6d2d72095424b1cc0"
+  source_hash: "c62099df5ebd8db976aae17e7c561685422ae41d11b423963d1a4a6dfd1517ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateGrepConfigAndFallbackToNoIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b728067b732ab5a4aada53ffb3d26379c1183f33148e60fe79de3c07e2f4551a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-dialect-selection"
+  content_hash: "619dd7bde8b0a4d269e7e853824eaf84363808833d7994f6d2d72095424b1cc0"
+  source_hash: "c62099df5ebd8db976aae17e7c561685422ae41d11b423963d1a4a6dfd1517ef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestGrepConfigOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9730998686e91fe59762a909277beb3ae2564caf7763a56433259dca0edfd92a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-perl"
+  content_hash: "d7d0bc842cc9e20bcf16115dd43f269ba5021f72b82e68946af9c7650cb3b436"
+  source_hash: "1df5a35a01adb55dcf6e0f2aa506c7d56bf0f197bb482a45260cf560d8d0f629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-perl"
+  content_hash: "d7d0bc842cc9e20bcf16115dd43f269ba5021f72b82e68946af9c7650cb3b436"
+  source_hash: "1df5a35a01adb55dcf6e0f2aa506c7d56bf0f197bb482a45260cf560d8d0f629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SearchCompatible"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8dddc981d7cd620db61f05075ce30ee83d3dc4a84e07f176bafb418fd5a1c22"
+}
+
+bindings {
+  requirement_id: "REQ-grep-perl"
+  content_hash: "d7d0bc842cc9e20bcf16115dd43f269ba5021f72b82e68946af9c7650cb3b436"
+  source_hash: "1df5a35a01adb55dcf6e0f2aa506c7d56bf0f197bb482a45260cf560d8d0f629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-pattern-lines"
+  content_hash: "e7d88a1742efafed7af16939d8e6579c89867ea1889e8ceeb1ee860893b399de"
+  source_hash: "e3203c8bcf33fa2ca4de50e57ab24edce4b7853bdda151edb270cdfe0d6cd563"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SplitPatternLines"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59fb7a3cbf96bc2b1955fc0caaabb07f6e21a7d936c4ddc54ac756952ccf2788"
+}
+
+bindings {
+  requirement_id: "REQ-grep-pattern-lines"
+  content_hash: "e7d88a1742efafed7af16939d8e6579c89867ea1889e8ceeb1ee860893b399de"
+  source_hash: "e3203c8bcf33fa2ca4de50e57ab24edce4b7853bdda151edb270cdfe0d6cd563"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.PatternsExpr"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "088f596f99b36cfdb5fd1a20f332bd9ee0bdf16855cef18b6716b37be6b21585"
+}
+
+bindings {
+  requirement_id: "REQ-grep-pattern-lines"
+  content_hash: "e7d88a1742efafed7af16939d8e6579c89867ea1889e8ceeb1ee860893b399de"
+  source_hash: "e3203c8bcf33fa2ca4de50e57ab24edce4b7853bdda151edb270cdfe0d6cd563"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-native-nul"
+  content_hash: "688635475f0082b8c4bd5378486e475076c65e143c249482e01d786fc89cdba9"
+  source_hash: "b683c17eade48d395e0240196e6e50514ce44df3f3995f1b860bca3a350bbca9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.InvalidPatternError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "56883a3ac0c71b9a0bb7458de225ac41652033f2e98c2a8cfb593657b1d9ce21"
+}
+
+bindings {
+  requirement_id: "REQ-grep-native-nul"
+  content_hash: "688635475f0082b8c4bd5378486e475076c65e143c249482e01d786fc89cdba9"
+  source_hash: "b683c17eade48d395e0240196e6e50514ce44df3f3995f1b860bca3a350bbca9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-expression"
+  content_hash: "885b36324cde1d79f5677f2335972b8aed6aac7dc4e0a5850a1eb82dd9a589dd"
+  source_hash: "0d641c80379296596b84fa82f5cdc54e3b7599e44772688978361a8515480511"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.BuildClauseExpr"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3eb5f6c99dafd736cd3b748381407399b1d086cdbd7aa62ccd31a39130e4dda5"
+}
+
+bindings {
+  requirement_id: "REQ-grep-expression"
+  content_hash: "885b36324cde1d79f5677f2335972b8aed6aac7dc4e0a5850a1eb82dd9a589dd"
+  source_hash: "0d641c80379296596b84fa82f5cdc54e3b7599e44772688978361a8515480511"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-all-match"
+  content_hash: "c447c59f76e054afefe72a5671d2ee65836af38f3f19003ec72812f553275ba3"
+  source_hash: "a6c360c671af9a82a81630d81c841829496b5191d59b67432fb81c81c21b2402"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-all-match"
+  content_hash: "c447c59f76e054afefe72a5671d2ee65836af38f3f19003ec72812f553275ba3"
+  source_hash: "a6c360c671af9a82a81630d81c841829496b5191d59b67432fb81c81c21b2402"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-all-match"
+  content_hash: "c447c59f76e054afefe72a5671d2ee65836af38f3f19003ec72812f553275ba3"
+  source_hash: "a6c360c671af9a82a81630d81c841829496b5191d59b67432fb81c81c21b2402"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-lines"
+  content_hash: "d97b56ef654d5f00f47d9cf4d585066a266cffe448ed3500ecda0b8d797cd798"
+  source_hash: "e25d4a0524296c5f5777bf2b0401a3459d830f6b36d99462e56d99dfb8512a29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SplitLines"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "91447e15d812b2f96f94a5d55c2a56cbbe41b90d644959555b2061fa13015a90"
+}
+
+bindings {
+  requirement_id: "REQ-grep-lines"
+  content_hash: "d97b56ef654d5f00f47d9cf4d585066a266cffe448ed3500ecda0b8d797cd798"
+  source_hash: "e25d4a0524296c5f5777bf2b0401a3459d830f6b36d99462e56d99dfb8512a29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestSplitLinesContextMergingShowFunctionAndWholeFunction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a85277528a2d82d24bcd6cfa97d4695cd820dd723527546c60df619a87c103b6"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-subjects"
+  content_hash: "59a18ab8c6afd195d53f56f4bef7da4600896008761f1f7ff8892809bc1d1d4c"
+  source_hash: "491102e7279c06e5ed18691d803bb289ca3d1c737bd0725be9c800652b05d67c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.EnumerateSubjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3f2f95effd460767a793c9b302c6bef18cac418543f380b1b475b9b6e7077dd"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-subjects"
+  content_hash: "59a18ab8c6afd195d53f56f4bef7da4600896008761f1f7ff8892809bc1d1d4c"
+  source_hash: "491102e7279c06e5ed18691d803bb289ca3d1c737bd0725be9c800652b05d67c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-subjects"
+  content_hash: "59a18ab8c6afd195d53f56f4bef7da4600896008761f1f7ff8892809bc1d1d4c"
+  source_hash: "491102e7279c06e5ed18691d803bb289ca3d1c737bd0725be9c800652b05d67c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-context"
+  content_hash: "eb3181cff056a819d7c66f01434759ea56de7908ada94d0fe9175a9e434404ae"
+  source_hash: "31d96b9f4e5a105442a088e4994e6ff37ab072a223eda95463a2eb9a9c2f4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.CompatibleOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4de3ce0680be2d31f93a019bf61e17c358b1249fdeae4a72e2a58d477fea02f3"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-context"
+  content_hash: "eb3181cff056a819d7c66f01434759ea56de7908ada94d0fe9175a9e434404ae"
+  source_hash: "31d96b9f4e5a105442a088e4994e6ff37ab072a223eda95463a2eb9a9c2f4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-context"
+  content_hash: "eb3181cff056a819d7c66f01434759ea56de7908ada94d0fe9175a9e434404ae"
+  source_hash: "31d96b9f4e5a105442a088e4994e6ff37ab072a223eda95463a2eb9a9c2f4a54"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-matches"
+  content_hash: "177ce2c2f7314f149d55619a11846ced1c8bc145c98bff73ad2c93ce233f9fe1"
+  source_hash: "4c3c1774cba1ad44c318541a3e7e9c926bd1ebd0d9b1026792249aaf46c63748"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SearchCompatible"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8dddc981d7cd620db61f05075ce30ee83d3dc4a84e07f176bafb418fd5a1c22"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-matches"
+  content_hash: "177ce2c2f7314f149d55619a11846ced1c8bc145c98bff73ad2c93ce233f9fe1"
+  source_hash: "4c3c1774cba1ad44c318541a3e7e9c926bd1ebd0d9b1026792249aaf46c63748"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-matches"
+  content_hash: "177ce2c2f7314f149d55619a11846ced1c8bc145c98bff73ad2c93ce233f9fe1"
+  source_hash: "4c3c1774cba1ad44c318541a3e7e9c926bd1ebd0d9b1026792249aaf46c63748"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-mechanism"
+  content_hash: "6cb9d316d25294df3d65daa80d2dc19d6114b0232fa438d6cdc8a18a118f8545"
+  source_hash: "087bb0fbf9aeb09d021a711337b11e82693437d8e7ddf90fe7c6a335a0dfaa93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SearchCompatible"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8dddc981d7cd620db61f05075ce30ee83d3dc4a84e07f176bafb418fd5a1c22"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-mechanism"
+  content_hash: "6cb9d316d25294df3d65daa80d2dc19d6114b0232fa438d6cdc8a18a118f8545"
+  source_hash: "087bb0fbf9aeb09d021a711337b11e82693437d8e7ddf90fe7c6a335a0dfaa93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestRegexAndPorcelainGrepStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "5d8de19d5a1fd4a81322f01977c191bf8ed4e87e2fe0c3ba6504f96b0ea49e18"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-mechanism"
+  content_hash: "6cb9d316d25294df3d65daa80d2dc19d6114b0232fa438d6cdc8a18a118f8545"
+  source_hash: "087bb0fbf9aeb09d021a711337b11e82693437d8e7ddf90fe7c6a335a0dfaa93"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-errors"
+  content_hash: "97aa449c6be7bd3f1ffe66df8fc32d15af4fff1435daafe73b31a47d3a03770e"
+  source_hash: "94a989fc11e8401d505dddda24c286f2536ffc3f32c92504582befae73a661e8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.CompatibleResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "010d565941fd8c5cf5872b20123c2cace2e189a072ff6c583bd0ea7f18f2fb0b"
+}
+
+bindings {
+  requirement_id: "REQ-grep-compatible-errors"
+  content_hash: "97aa449c6be7bd3f1ffe66df8fc32d15af4fff1435daafe73b31a47d3a03770e"
+  source_hash: "94a989fc11e8401d505dddda24c286f2536ffc3f32c92504582befae73a661e8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-column"
+  content_hash: "12be06444b81912dba733dc13fe99920bf7f014a7ca71d27b6b6e181f719ccc7"
+  source_hash: "38645bd05c570f598f2da3ac44e759b6e22b241dc0ed0a9b29bfc404d4bd6ff9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-column"
+  content_hash: "12be06444b81912dba733dc13fe99920bf7f014a7ca71d27b6b6e181f719ccc7"
+  source_hash: "38645bd05c570f598f2da3ac44e759b6e22b241dc0ed0a9b29bfc404d4bd6ff9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-column"
+  content_hash: "12be06444b81912dba733dc13fe99920bf7f014a7ca71d27b6b6e181f719ccc7"
+  source_hash: "38645bd05c570f598f2da3ac44e759b6e22b241dc0ed0a9b29bfc404d4bd6ff9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-ranges"
+  content_hash: "55c8a8b7e3cdcf2635cca97cf3565ad9b4a70cf5531b1ddc30b6a22c3312a5de"
+  source_hash: "817f5eeb09e98dd0997ac6295384afe71f416cb6c027d85d1f46c956cd323aa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.ByteRange"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "83fc667dd65ae61d91fa92ad43588f53816d4594569e6c920d94b677a817e9c8"
+}
+
+bindings {
+  requirement_id: "REQ-grep-ranges"
+  content_hash: "55c8a8b7e3cdcf2635cca97cf3565ad9b4a70cf5531b1ddc30b6a22c3312a5de"
+  source_hash: "817f5eeb09e98dd0997ac6295384afe71f416cb6c027d85d1f46c956cd323aa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-ranges"
+  content_hash: "55c8a8b7e3cdcf2635cca97cf3565ad9b4a70cf5531b1ddc30b6a22c3312a5de"
+  source_hash: "817f5eeb09e98dd0997ac6295384afe71f416cb6c027d85d1f46c956cd323aa9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-empty-range"
+  content_hash: "11b529c5cfb8024de2b1c1c25d0f4a1e29c3fc26260993e91876da8a8cb82457"
+  source_hash: "bc92433e9de59f048f7d5d756bba31037962143268618947f832247a89de92fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-empty-range"
+  content_hash: "11b529c5cfb8024de2b1c1c25d0f4a1e29c3fc26260993e91876da8a8cb82457"
+  source_hash: "bc92433e9de59f048f7d5d756bba31037962143268618947f832247a89de92fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestExprPrecedenceColumnsWordOnlyMatchingAndCapabilities"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5bd039f12c1963f35f4a5c83867f30a9a8c4a40904913d74646bc33edb514b5a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-empty-range"
+  content_hash: "11b529c5cfb8024de2b1c1c25d0f4a1e29c3fc26260993e91876da8a8cb82457"
+  source_hash: "bc92433e9de59f048f7d5d756bba31037962143268618947f832247a89de92fb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-size"
+  content_hash: "9e9e2d12e4415e05bf3885cc3c11080b490565b777ffc549b4568233b00ff20e"
+  source_hash: "67f1b116ed819ec3037eed105890d8e4e7c7754893f09768a49fbf8b15c12511"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.SizeExceededError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "41b5e5afa6781c45b94c554c7121b2f4442a17b04956e9d35f55fed146f2598f"
+}
+
+bindings {
+  requirement_id: "REQ-grep-size"
+  content_hash: "9e9e2d12e4415e05bf3885cc3c11080b490565b777ffc549b4568233b00ff20e"
+  source_hash: "67f1b116ed819ec3037eed105890d8e4e7c7754893f09768a49fbf8b15c12511"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-count-bound"
+  content_hash: "642766ffca99dac86bf84703b9a8af6a7a6ce499a1cc8d6573d139524e5c1fa9"
+  source_hash: "394adf86a75823f7eb87c5a0b138732680ea8551bb16763835b3213bf3a2778a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.FileResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b9d22b16f8cfc7235f473c55f13d154b768c73c2b708f0a9777c93813010595"
+}
+
+bindings {
+  requirement_id: "REQ-grep-count-bound"
+  content_hash: "642766ffca99dac86bf84703b9a8af6a7a6ce499a1cc8d6573d139524e5c1fa9"
+  source_hash: "394adf86a75823f7eb87c5a0b138732680ea8551bb16763835b3213bf3a2778a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-workers"
+  content_hash: "247060f40e885624ede4f15e7f1b33b8ce083bab91843cc0a940ee38162473db"
+  source_hash: "21857815614b3e503ec4dd5209e1e00ade166d2b8173a42fc0494f9a87eb7439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.OpenStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "594053a8583ecaf1e8c6dcff8852c3bcd5a05c76f1b8cdf88ed11caec7758da7"
+}
+
+bindings {
+  requirement_id: "REQ-grep-workers"
+  content_hash: "247060f40e885624ede4f15e7f1b33b8ce083bab91843cc0a940ee38162473db"
+  source_hash: "21857815614b3e503ec4dd5209e1e00ade166d2b8173a42fc0494f9a87eb7439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-order"
+  content_hash: "449c5291b43b2b80e2922755bbd2fbb5d07ec126dabd8d8bfbd0a0c03adecf1f"
+  source_hash: "95fb931eddd70d2a42e8e69d4e635da2e268d533d1db0be38874bc9296118c12"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.OpenStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "594053a8583ecaf1e8c6dcff8852c3bcd5a05c76f1b8cdf88ed11caec7758da7"
+}
+
+bindings {
+  requirement_id: "REQ-grep-order"
+  content_hash: "449c5291b43b2b80e2922755bbd2fbb5d07ec126dabd8d8bfbd0a0c03adecf1f"
+  source_hash: "95fb931eddd70d2a42e8e69d4e635da2e268d533d1db0be38874bc9296118c12"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-order"
+  content_hash: "449c5291b43b2b80e2922755bbd2fbb5d07ec126dabd8d8bfbd0a0c03adecf1f"
+  source_hash: "95fb931eddd70d2a42e8e69d4e635da2e268d533d1db0be38874bc9296118c12"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-stream"
+  content_hash: "ff3985e134c461048cda8ddd65f4c33de9b72cade22812ed3bff396c70ea620b"
+  source_hash: "229f4f55468e56b063298b8c4e9dd0774c845e41a76e1841d5549ae61a7a8ebe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Stream.Next"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e64c4c819f4e99b27c50322ae0cfc53ae9b598371478c2a94329535c449c6b61"
+}
+
+bindings {
+  requirement_id: "REQ-grep-stream"
+  content_hash: "ff3985e134c461048cda8ddd65f4c33de9b72cade22812ed3bff396c70ea620b"
+  source_hash: "229f4f55468e56b063298b8c4e9dd0774c845e41a76e1841d5549ae61a7a8ebe"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-context"
+  content_hash: "b9f3cdf3a215eba73ee295d30f642e39e61a3a75c99f7884179a3506b72c1253"
+  source_hash: "bada9f46956da8c412ba43083303ad479ad414c8ea1c977819c3f5f8d7e41923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.LineKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2cecec7566c9faad11e5112139b498544a442b76d57454c84346932a8cce0897"
+}
+
+bindings {
+  requirement_id: "REQ-grep-context"
+  content_hash: "b9f3cdf3a215eba73ee295d30f642e39e61a3a75c99f7884179a3506b72c1253"
+  source_hash: "bada9f46956da8c412ba43083303ad479ad414c8ea1c977819c3f5f8d7e41923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestSplitLinesContextMergingShowFunctionAndWholeFunction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a85277528a2d82d24bcd6cfa97d4695cd820dd723527546c60df619a87c103b6"
+}
+
+bindings {
+  requirement_id: "REQ-grep-function"
+  content_hash: "f8b4443b4df4721b66ece9f398e00428bfa91fb64bd4921588da0f9e542960d0"
+  source_hash: "bd8f3da802c5241b2acf33ab2957376fc765ef17208f4c8a764412d8329bdb29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "710af73da01b64b943355ff54b09335459e9a4b4969f3f1a68007b5166706f8e"
+}
+
+bindings {
+  requirement_id: "REQ-grep-function"
+  content_hash: "f8b4443b4df4721b66ece9f398e00428bfa91fb64bd4921588da0f9e542960d0"
+  source_hash: "bd8f3da802c5241b2acf33ab2957376fc765ef17208f4c8a764412d8329bdb29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestSplitLinesContextMergingShowFunctionAndWholeFunction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a85277528a2d82d24bcd6cfa97d4695cd820dd723527546c60df619a87c103b6"
+}
+
+bindings {
+  requirement_id: "REQ-grep-function-context"
+  content_hash: "3aa9ae959a508548a4d6dba7e5422e3f95622316af59d386b2d011700938fdd5"
+  source_hash: "4d4b77ca595feaa3c6db8b7339df7b8589f2d41a00c7683cbec49cd2b3766e83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "710af73da01b64b943355ff54b09335459e9a4b4969f3f1a68007b5166706f8e"
+}
+
+bindings {
+  requirement_id: "REQ-grep-function-context"
+  content_hash: "3aa9ae959a508548a4d6dba7e5422e3f95622316af59d386b2d011700938fdd5"
+  source_hash: "4d4b77ca595feaa3c6db8b7339df7b8589f2d41a00c7683cbec49cd2b3766e83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestSplitLinesContextMergingShowFunctionAndWholeFunction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a85277528a2d82d24bcd6cfa97d4695cd820dd723527546c60df619a87c103b6"
+}
+
+bindings {
+  requirement_id: "REQ-grep-function-context"
+  content_hash: "3aa9ae959a508548a4d6dba7e5422e3f95622316af59d386b2d011700938fdd5"
+  source_hash: "4d4b77ca595feaa3c6db8b7339df7b8589f2d41a00c7683cbec49cd2b3766e83"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-file-result"
+  content_hash: "c02f8046e6c25d696a8b9f7bf1df15a2dbc8365d9b490a1e0f35d7d33f712151"
+  source_hash: "ea4f604131d3f713d99ac8e9d73095897a61b86c0e2f714b08a553e01685e2d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.FileResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b9d22b16f8cfc7235f473c55f13d154b768c73c2b708f0a9777c93813010595"
+}
+
+bindings {
+  requirement_id: "REQ-grep-file-result"
+  content_hash: "c02f8046e6c25d696a8b9f7bf1df15a2dbc8365d9b490a1e0f35d7d33f712151"
+  source_hash: "ea4f604131d3f713d99ac8e9d73095897a61b86c0e2f714b08a553e01685e2d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestSplitLinesContextMergingShowFunctionAndWholeFunction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a85277528a2d82d24bcd6cfa97d4695cd820dd723527546c60df619a87c103b6"
+}
+
+bindings {
+  requirement_id: "REQ-grep-quiet"
+  content_hash: "942d59915614a464a6f710d14b973048fa4b180ff3bd30921050463e2710014f"
+  source_hash: "94351967d049afb30f87660d825c6d0d64c46f3a162adfa0b7cefdd91b835e72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Quiet"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5b8acff8fc72725aef15202cd936302fc3a9aaff01959c3954b99633c6707745"
+}
+
+bindings {
+  requirement_id: "REQ-grep-quiet"
+  content_hash: "942d59915614a464a6f710d14b973048fa4b180ff3bd30921050463e2710014f"
+  source_hash: "94351967d049afb30f87660d825c6d0d64c46f3a162adfa0b7cefdd91b835e72"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-config"
+  content_hash: "ecca2cb4c402abcea61f5a1ab1dfb0beb646c7ecae65cc8b34b8549b49b18603"
+  source_hash: "23050b7805e587cce045edc7c92240b2485c315d80969f00451acfa3a9b559c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateGrepConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50b9d416d84ef3444253cbadf19e701119525e676863290c57b0999ffe8db6e7"
+}
+
+bindings {
+  requirement_id: "REQ-grep-config"
+  content_hash: "ecca2cb4c402abcea61f5a1ab1dfb0beb646c7ecae65cc8b34b8549b49b18603"
+  source_hash: "23050b7805e587cce045edc7c92240b2485c315d80969f00451acfa3a9b559c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.ShouldFallbackToNoIndex"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f67a6432787a57388976aeeae6eb97da4ad95aa3b8c43ae5ae34792bab89e0d5"
+}
+
+bindings {
+  requirement_id: "REQ-grep-config"
+  content_hash: "ecca2cb4c402abcea61f5a1ab1dfb0beb646c7ecae65cc8b34b8549b49b18603"
+  source_hash: "23050b7805e587cce045edc7c92240b2485c315d80969f00451acfa3a9b559c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateGrepConfigAndFallbackToNoIndex"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b728067b732ab5a4aada53ffb3d26379c1183f33148e60fe79de3c07e2f4551a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-config"
+  content_hash: "ecca2cb4c402abcea61f5a1ab1dfb0beb646c7ecae65cc8b34b8549b49b18603"
+  source_hash: "23050b7805e587cce045edc7c92240b2485c315d80969f00451acfa3a9b559c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestGrepConfigOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9730998686e91fe59762a909277beb3ae2564caf7763a56433259dca0edfd92a"
+}
+
+bindings {
+  requirement_id: "REQ-grep-options"
+  content_hash: "41665b28cab3c80d008d65c3119a4c04805bad06f65e95acfb73a278db068643"
+  source_hash: "8e1c205c7940e9a5c3540b1b7e3776723b79e030209b32fce5c64144d30df9d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.ValidateOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "99bef2d2893beb25dbd6242d4b4d6228d3f85890bc8a569ab5d411a655152229"
+}
+
+bindings {
+  requirement_id: "REQ-grep-options"
+  content_hash: "41665b28cab3c80d008d65c3119a4c04805bad06f65e95acfb73a278db068643"
+  source_hash: "8e1c205c7940e9a5c3540b1b7e3776723b79e030209b32fce5c64144d30df9d6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-readonly"
+  content_hash: "5504d88b9d5b2988da89620a2752232945ec645682c03a930dc28ffbf4dfc4cb"
+  source_hash: "33d02bf8639f9a7c5c0d8e655fe209b5bc2174501d304f6fe97263acc3c0f297"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-readonly"
+  content_hash: "5504d88b9d5b2988da89620a2752232945ec645682c03a930dc28ffbf4dfc4cb"
+  source_hash: "33d02bf8639f9a7c5c0d8e655fe209b5bc2174501d304f6fe97263acc3c0f297"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestEnumerateSubjectsTreesIndexWorkspaceAndSubmodules"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a275875bfd6e0861ead7dbec4c396487f6050dd451b2fa175f447efbec4b162"
+}
+
+bindings {
+  requirement_id: "REQ-grep-outcomes"
+  content_hash: "98b3edf3cf59f1b381829909fb3ca480420f588bae61e967bf1ac94d896b24be"
+  source_hash: "31d7f263153ecadb9012cf2f956c82b2f3d205bc5ebb0912706e2bb66fd380c5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.ErrorKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "30f29db3731198bfb199618ec0a74d842bc0c94c6c0fa4dbc7f7477fb921359f"
+}
+
+bindings {
+  requirement_id: "REQ-grep-outcomes"
+  content_hash: "98b3edf3cf59f1b381829909fb3ca480420f588bae61e967bf1ac94d896b24be"
+  source_hash: "31d7f263153ecadb9012cf2f956c82b2f3d205bc5ebb0912706e2bb66fd380c5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestErrorKindsNilReceiversAndSentinels"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7520efefaf27ffa646bb0680f3e62477a9063a27c111f52e59bad7c6bd57c39e"
+}
+
+bindings {
+  requirement_id: "REQ-grep-outcomes"
+  content_hash: "98b3edf3cf59f1b381829909fb3ca480420f588bae61e967bf1ac94d896b24be"
+  source_hash: "31d7f263153ecadb9012cf2f956c82b2f3d205bc5ebb0912706e2bb66fd380c5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-read-errors"
+  content_hash: "1dfe0aa4ce6243d8880aa92fcdd670ec545027e46e09d2bd5adf44746be9d3e1"
+  source_hash: "7b056c810324d056a984fe3a42002f4a8515d4d955948d75951fca1e283ff2e9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.ReadError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7848bcbca9efd5bbc8325054913841259ff2a5f371831f152b099392e61e3060"
+}
+
+bindings {
+  requirement_id: "REQ-grep-read-errors"
+  content_hash: "1dfe0aa4ce6243d8880aa92fcdd670ec545027e46e09d2bd5adf44746be9d3e1"
+  source_hash: "7b056c810324d056a984fe3a42002f4a8515d4d955948d75951fca1e283ff2e9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-precedence"
+  content_hash: "4d3d09393640865e86d2c667f5350aa9fcd11190cfe71ed883a4302bc75794e0"
+  source_hash: "7529a8edfce7ad2e17521412db2099878ff40e382cfa3ed0e597a61ba49368f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.OpenStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "594053a8583ecaf1e8c6dcff8852c3bcd5a05c76f1b8cdf88ed11caec7758da7"
+}
+
+bindings {
+  requirement_id: "REQ-grep-precedence"
+  content_hash: "4d3d09393640865e86d2c667f5350aa9fcd11190cfe71ed883a4302bc75794e0"
+  source_hash: "7529a8edfce7ad2e17521412db2099878ff40e382cfa3ed0e597a61ba49368f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-live"
+  content_hash: "574dea62a10600c3f58f515c77bb71ab924300aacec23bb73a4875cefccab929"
+  source_hash: "1bace65bf27cbf4b3578bf17b154bd097004d889788124fd4fa61d167690095c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-live"
+  content_hash: "574dea62a10600c3f58f515c77bb71ab924300aacec23bb73a4875cefccab929"
+  source_hash: "1bace65bf27cbf4b3578bf17b154bd097004d889788124fd4fa61d167690095c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-cancel"
+  content_hash: "a854f360a4dd128fb6fc272fa4ee1eca1131aabc0a3d8d5a0f8ddc09550b4cfe"
+  source_hash: "1a307891227980d68854ff4f98e3ffc85d783b6b004243cc0637fd9225c14476"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.CanceledError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a0a8af58080c593271b26d5d736f17d55197743c1100e419df1502756fc90f8b"
+}
+
+bindings {
+  requirement_id: "REQ-grep-cancel"
+  content_hash: "a854f360a4dd128fb6fc272fa4ee1eca1131aabc0a3d8d5a0f8ddc09550b4cfe"
+  source_hash: "1a307891227980d68854ff4f98e3ffc85d783b6b004243cc0637fd9225c14476"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-terminal"
+  content_hash: "8cefcce0133f99eb27e96376e4bb8f0565e02bd6ac88e5779e1c21a0a64725ee"
+  source_hash: "6dd4159cc56e9d8eab036563634a88975ab1cda5a8de302e7f54834b37c9d595"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Stream.Close"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "78ccaf5ab135d634ebc2eb7a81b42249df88da6002b883ec43c734f389d51fbb"
+}
+
+bindings {
+  requirement_id: "REQ-grep-terminal"
+  content_hash: "8cefcce0133f99eb27e96376e4bb8f0565e02bd6ac88e5779e1c21a0a64725ee"
+  source_hash: "6dd4159cc56e9d8eab036563634a88975ab1cda5a8de302e7f54834b37c9d595"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-finite"
+  content_hash: "fbc2f68aa758e3c5269dd1319b6f1104a0884420ce790494e0e6ca55e4b4fb5c"
+  source_hash: "7236d8a23ea6c300f94a5ed77b5351613855c10355d1b73a19ac6fe9bda4b0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-finite"
+  content_hash: "fbc2f68aa758e3c5269dd1319b6f1104a0884420ce790494e0e6ca55e4b4fb5c"
+  source_hash: "7236d8a23ea6c300f94a5ed77b5351613855c10355d1b73a19ac6fe9bda4b0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestValidationPrecedenceBinaryTextconvAllMatchLimitsStreamAndCompatible"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2b88d602ea1b99c61b21f8b0bba2af44d96ae034e36e913478c35b42b8213c9c"
+}
+
+bindings {
+  requirement_id: "REQ-grep-oracle"
+  content_hash: "9d98797f183df8bdb1e29cbddf03c6df0078ba7ecd85fa8af828727413c36591"
+  source_hash: "107fcea3e1a9776a2b2f6525f0e3c5f3d2812cca0cdd0de6b39486c35671f9e8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.Search"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2da482e66945ae8ef1aa1271118d557264a7c56a3bad3b27a53143464f1da410"
+}
+
+bindings {
+  requirement_id: "REQ-grep-oracle"
+  content_hash: "9d98797f183df8bdb1e29cbddf03c6df0078ba7ecd85fa8af828727413c36591"
+  source_hash: "107fcea3e1a9776a2b2f6525f0e3c5f3d2812cca0cdd0de6b39486c35671f9e8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepDialectsSourcesContextAndLimitsOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "48886154a5f8c68ddbb2f86bfc9494734ab422eef8b403c3269ab23cdd3a0018"
+}
+
+bindings {
+  requirement_id: "REQ-grep-oracle"
+  content_hash: "9d98797f183df8bdb1e29cbddf03c6df0078ba7ecd85fa8af828727413c36591"
+  source_hash: "107fcea3e1a9776a2b2f6525f0e3c5f3d2812cca0cdd0de6b39486c35671f9e8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/grep.TestGrepRawBytesCleanFilterCRLFAndAssumeUnchangedOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d0b67b157b924c523e177f8fd73e7923973df5bdd8ed589cb4e61c02a8526922"
+}

@@ -1,0 +1,3742 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-lfs-boundary"
+  content_hash: "07adae084f23eff81fd9616c6b825375521b6e68bcd5fb3119cad6c617c9b02c"
+  source_hash: "38a23fb08bef324ee6f02709deb1d8cc948c8ca20f7c2c9970e6183da2a894ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Pointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cff926a5aa118c6633ff6a30b3ccafb48c88f8b058af9c23b2c2bb100177aa77"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-boundary"
+  content_hash: "07adae084f23eff81fd9616c6b825375521b6e68bcd5fb3119cad6c617c9b02c"
+  source_hash: "38a23fb08bef324ee6f02709deb1d8cc948c8ca20f7c2c9970e6183da2a894ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-boundary"
+  content_hash: "07adae084f23eff81fd9616c6b825375521b6e68bcd5fb3119cad6c617c9b02c"
+  source_hash: "38a23fb08bef324ee6f02709deb1d8cc948c8ca20f7c2c9970e6183da2a894ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-dependencies"
+  content_hash: "5affbe2f53cb668035906fb7469a0acc867a56284352253c26b8fded5a9dfede"
+  source_hash: "487cd34b2b2c3a5da6376faa6b09c0d700a0d15e812720c825c9ec31162a0ad6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewPayloadHasher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f93e285536a97cda61e7c04a151c45f33d05a6f0e46b4639bd2075a8b7f2534b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-dependencies"
+  content_hash: "5affbe2f53cb668035906fb7469a0acc867a56284352253c26b8fded5a9dfede"
+  source_hash: "487cd34b2b2c3a5da6376faa6b09c0d700a0d15e812720c825c9ec31162a0ad6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-dependencies"
+  content_hash: "5affbe2f53cb668035906fb7469a0acc867a56284352253c26b8fded5a9dfede"
+  source_hash: "487cd34b2b2c3a5da6376faa6b09c0d700a0d15e812720c825c9ec31162a0ad6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-resolved"
+  content_hash: "ece4f7e8b2e1879d72e17b4acf6b8d10f49f3166fdd562eb244a9a48fb90c8ef"
+  source_hash: "ab598d391f31b5f9f22b7a032eb144d021dce59174c606c05e94ae40bc114bad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.FilterOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d5c2e346dc4c9745e595c9ba0c0f34cccd7777c8ff576d2fce0ebaeaa4f84bbb"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-resolved"
+  content_hash: "ece4f7e8b2e1879d72e17b4acf6b8d10f49f3166fdd562eb244a9a48fb90c8ef"
+  source_hash: "ab598d391f31b5f9f22b7a032eb144d021dce59174c606c05e94ae40bc114bad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.PruneOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "387efd868786d1794abe38e444e7d67507632c4f6f47cb6afe61ae1eabfc9e6a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-resolved"
+  content_hash: "ece4f7e8b2e1879d72e17b4acf6b8d10f49f3166fdd562eb244a9a48fb90c8ef"
+  source_hash: "ab598d391f31b5f9f22b7a032eb144d021dce59174c606c05e94ae40bc114bad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-resolved"
+  content_hash: "ece4f7e8b2e1879d72e17b4acf6b8d10f49f3166fdd562eb244a9a48fb90c8ef"
+  source_hash: "ab598d391f31b5f9f22b7a032eb144d021dce59174c606c05e94ae40bc114bad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-ordinary-blob"
+  content_hash: "ab0f1e3fa395580ffc2d402150b5ffddb6436c89b502d065326201351ce56521"
+  source_hash: "bd2191eba0d1e45a04b47a68289c1471f29de713b323735c1b20b699b8436fc0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.RecognizePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c30cd6f575f8bc46b23d2de1dce01791c7516ac17e54abcc0ec88b1694eeac84"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-ordinary-blob"
+  content_hash: "ab0f1e3fa395580ffc2d402150b5ffddb6436c89b502d065326201351ce56521"
+  source_hash: "bd2191eba0d1e45a04b47a68289c1471f29de713b323735c1b20b699b8436fc0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-ordinary-blob"
+  content_hash: "ab0f1e3fa395580ffc2d402150b5ffddb6436c89b502d065326201351ce56521"
+  source_hash: "bd2191eba0d1e45a04b47a68289c1471f29de713b323735c1b20b699b8436fc0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator"
+  content_hash: "d15b5dea04b61805e52ab29b212f40180675d148b714f96572c6220974d75e8d"
+  source_hash: "dd0b62bed7777a5c25ff1620d19c576903fdc6d822a608fae3664acb3c423e0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.WrapValidator"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f2ed1607c71bc6211c0b9f6305e755ca2917ba77c1d2446c50d2e0073c7ae50"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator"
+  content_hash: "d15b5dea04b61805e52ab29b212f40180675d148b714f96572c6220974d75e8d"
+  source_hash: "dd0b62bed7777a5c25ff1620d19c576903fdc6d822a608fae3664acb3c423e0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object.WrapPersisterValidator"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6012183bfd9e361757bb7ecae2e89d2c90f084e4ef0f099501ddf9edb45cd037"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator"
+  content_hash: "d15b5dea04b61805e52ab29b212f40180675d148b714f96572c6220974d75e8d"
+  source_hash: "dd0b62bed7777a5c25ff1620d19c576903fdc6d822a608fae3664acb3c423e0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewResolvablePointerValidator"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "579c01f40f76368ce2c9d2b384cca052745ba00fc747169438bf8e6e3a340d93"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator"
+  content_hash: "d15b5dea04b61805e52ab29b212f40180675d148b714f96572c6220974d75e8d"
+  source_hash: "dd0b62bed7777a5c25ff1620d19c576903fdc6d822a608fae3664acb3c423e0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator"
+  content_hash: "d15b5dea04b61805e52ab29b212f40180675d148b714f96572c6220974d75e8d"
+  source_hash: "dd0b62bed7777a5c25ff1620d19c576903fdc6d822a608fae3664acb3c423e0e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestResolvablePointerValidator"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "616f50683650c28d65168fb429a50931043c19f86df509b4304e48bdde1df304"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator-check"
+  content_hash: "72d334de0e7207fc8498c6da049bf23bdd0da7ca170350285cfed85c37d519d4"
+  source_hash: "d47c61b13297a7e7e5f7df851ca73be21821130271f896f51f3c68c4f81add70"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewResolvablePointerValidator"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "579c01f40f76368ce2c9d2b384cca052745ba00fc747169438bf8e6e3a340d93"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator-check"
+  content_hash: "72d334de0e7207fc8498c6da049bf23bdd0da7ca170350285cfed85c37d519d4"
+  source_hash: "d47c61b13297a7e7e5f7df851ca73be21821130271f896f51f3c68c4f81add70"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ResolvablePointerValidatorOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5b1d77b31ff96640c0faf2db6c75f6220cb06dd570048e1e6bd1e9bc56dc2578"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pointer-validator-check"
+  content_hash: "72d334de0e7207fc8498c6da049bf23bdd0da7ca170350285cfed85c37d519d4"
+  source_hash: "d47c61b13297a7e7e5f7df851ca73be21821130271f896f51f3c68c4f81add70"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestResolvablePointerValidator"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "616f50683650c28d65168fb429a50931043c19f86df509b4304e48bdde1df304"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-text"
+  content_hash: "d8a454edba4e8d8d73bafff76729e97f838c1bb608212790ddad8bb2c9f4df1f"
+  source_hash: "5076bbaeba900cfe331d2980f87fe1ac1cdce7bca6cb9ea17c57c415307af4ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-text"
+  content_hash: "d8a454edba4e8d8d73bafff76729e97f838c1bb608212790ddad8bb2c9f4df1f"
+  source_hash: "5076bbaeba900cfe331d2980f87fe1ac1cdce7bca6cb9ea17c57c415307af4ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Pointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cff926a5aa118c6633ff6a30b3ccafb48c88f8b058af9c23b2c2bb100177aa77"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-text"
+  content_hash: "d8a454edba4e8d8d73bafff76729e97f838c1bb608212790ddad8bb2c9f4df1f"
+  source_hash: "5076bbaeba900cfe331d2980f87fe1ac1cdce7bca6cb9ea17c57c415307af4ec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-empty"
+  content_hash: "dcd400bf7fc8a4d418527073664ef53f950db794572da41f8cb4ae62e7623188"
+  source_hash: "e20c3d1ad396eb8b4ad41cb6a3e106055d0b8ff2ac86fcbf770e04c69bc15944"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-empty"
+  content_hash: "dcd400bf7fc8a4d418527073664ef53f950db794572da41f8cb4ae62e7623188"
+  source_hash: "e20c3d1ad396eb8b4ad41cb6a3e106055d0b8ff2ac86fcbf770e04c69bc15944"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.RecognizePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c30cd6f575f8bc46b23d2de1dce01791c7516ac17e54abcc0ec88b1694eeac84"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-empty"
+  content_hash: "dcd400bf7fc8a4d418527073664ef53f950db794572da41f8cb4ae62e7623188"
+  source_hash: "e20c3d1ad396eb8b4ad41cb6a3e106055d0b8ff2ac86fcbf770e04c69bc15944"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-version"
+  content_hash: "2c0459370dd22eee5f893c4b680adf6f1279c8dfa147c4af5dfc32cac3d2551b"
+  source_hash: "5cfb0acfb6e883998b08a7855cf2eec2d8a4e312cdf88197dcf501194db114fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-version"
+  content_hash: "2c0459370dd22eee5f893c4b680adf6f1279c8dfa147c4af5dfc32cac3d2551b"
+  source_hash: "5cfb0acfb6e883998b08a7855cf2eec2d8a4e312cdf88197dcf501194db114fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.VersionSpecV1"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5622f7dd3750e19d0bb61be165f0899d356fedae35e2fa79054b1c94b281691d"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-version"
+  content_hash: "2c0459370dd22eee5f893c4b680adf6f1279c8dfa147c4af5dfc32cac3d2551b"
+  source_hash: "5cfb0acfb6e883998b08a7855cf2eec2d8a4e312cdf88197dcf501194db114fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.VersionHawserV1"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2364f667507e65ec5ad956d3b0b615e383ab4d79229f6ce2fb99b80bd9aa14c5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-version"
+  content_hash: "2c0459370dd22eee5f893c4b680adf6f1279c8dfa147c4af5dfc32cac3d2551b"
+  source_hash: "5cfb0acfb6e883998b08a7855cf2eec2d8a4e312cdf88197dcf501194db114fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.VersionGitMediaV2"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70eb57fcdb60592d8154c8a3ad276f680ce68c5d00eeb7dfefac225857ea197c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-version"
+  content_hash: "2c0459370dd22eee5f893c4b680adf6f1279c8dfa147c4af5dfc32cac3d2551b"
+  source_hash: "5cfb0acfb6e883998b08a7855cf2eec2d8a4e312cdf88197dcf501194db114fa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-oid"
+  content_hash: "c9d2bde0c33cbb241b273b5dcf9e1bafacd6b9f0736c51eb6f059af6e1f4055c"
+  source_hash: "5347775d09218227331a5f74a0df3635843972d8c6c510f2ec9f72af6327575f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParseOID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73bfa633f1e836ddb5e18214b4d47c535e9a6d64df8c78812eab5e9009839489"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-oid"
+  content_hash: "c9d2bde0c33cbb241b273b5dcf9e1bafacd6b9f0736c51eb6f059af6e1f4055c"
+  source_hash: "5347775d09218227331a5f74a0df3635843972d8c6c510f2ec9f72af6327575f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePrefixedOID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e0a4d701331d4f852685e5250e5b25e9bda928a3db315ed6236cfcf252dd39d9"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-oid"
+  content_hash: "c9d2bde0c33cbb241b273b5dcf9e1bafacd6b9f0736c51eb6f059af6e1f4055c"
+  source_hash: "5347775d09218227331a5f74a0df3635843972d8c6c510f2ec9f72af6327575f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.OID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b87a6c4544d9dff0f08e67ea60fbb78f4d3fe1e214f4bf2c7943ef42c0ade3bd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-oid"
+  content_hash: "c9d2bde0c33cbb241b273b5dcf9e1bafacd6b9f0736c51eb6f059af6e1f4055c"
+  source_hash: "5347775d09218227331a5f74a0df3635843972d8c6c510f2ec9f72af6327575f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-size"
+  content_hash: "31382288c021a71464fdd9048ade56c445a3fdc779d2b51a5b63946a74897a35"
+  source_hash: "d2ba40133c6c23f88e9a1b12821495a938bcea9746b63d122f7d3bead2cb052f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-size"
+  content_hash: "31382288c021a71464fdd9048ade56c445a3fdc779d2b51a5b63946a74897a35"
+  source_hash: "d2ba40133c6c23f88e9a1b12821495a938bcea9746b63d122f7d3bead2cb052f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadPair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "77c18dbc1538150f59d6c14040f8a5bd4da7d774c427b8a04007445266c43922"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-size"
+  content_hash: "31382288c021a71464fdd9048ade56c445a3fdc779d2b51a5b63946a74897a35"
+  source_hash: "d2ba40133c6c23f88e9a1b12821495a938bcea9746b63d122f7d3bead2cb052f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-parse"
+  content_hash: "0f9044e1b0084433eb820f3e067cd99bb12dff4279bdc91e1e35b93dc15776ec"
+  source_hash: "23dd5c5d7420f9b7cbf54672c3ca5529b51b656298984a3d2c2268b330b0b970"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-parse"
+  content_hash: "0f9044e1b0084433eb820f3e067cd99bb12dff4279bdc91e1e35b93dc15776ec"
+  source_hash: "23dd5c5d7420f9b7cbf54672c3ca5529b51b656298984a3d2c2268b330b0b970"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ExtensionRecord"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f85c9d3abc7b207ba72b72643e5439f69bfca42dfde66e637a31debdf15aa503"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-parse"
+  content_hash: "0f9044e1b0084433eb820f3e067cd99bb12dff4279bdc91e1e35b93dc15776ec"
+  source_hash: "23dd5c5d7420f9b7cbf54672c3ca5529b51b656298984a3d2c2268b330b0b970"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-data"
+  content_hash: "2db6e0f97b7de292b232d5ebebf2e201ecf7166c50deda83612e255cdd36c09a"
+  source_hash: "08c323bfbe8e9501c5f3bb47550942bf97256dd8a7fe17c5853dd36180511dc0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Pointer.Extensions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b034faaee0bceccb6648ca41085bd1d0f137c22f19aab8737809dbf978dac3e5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-data"
+  content_hash: "2db6e0f97b7de292b232d5ebebf2e201ecf7166c50deda83612e255cdd36c09a"
+  source_hash: "08c323bfbe8e9501c5f3bb47550942bf97256dd8a7fe17c5853dd36180511dc0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ExtensionRecord"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f85c9d3abc7b207ba72b72643e5439f69bfca42dfde66e637a31debdf15aa503"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-data"
+  content_hash: "2db6e0f97b7de292b232d5ebebf2e201ecf7166c50deda83612e255cdd36c09a"
+  source_hash: "08c323bfbe8e9501c5f3bb47550942bf97256dd8a7fe17c5853dd36180511dc0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-order"
+  content_hash: "ddc043741f4a204fa34afbd5a88a47c898e4d911e6fd8ec339ae7b85ec0bc533"
+  source_hash: "79178f2e66b50634434646de82d60f501e974f1e29f944c6fd7696edb559ea5d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-order"
+  content_hash: "ddc043741f4a204fa34afbd5a88a47c898e4d911e6fd8ec339ae7b85ec0bc533"
+  source_hash: "79178f2e66b50634434646de82d60f501e974f1e29f944c6fd7696edb559ea5d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Pointer.Canonical"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "572f07ec5eca921fab3e538856d3ced572f989ba69c9fc2dc588d2dfe16edc53"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-order"
+  content_hash: "ddc043741f4a204fa34afbd5a88a47c898e4d911e6fd8ec339ae7b85ec0bc533"
+  source_hash: "79178f2e66b50634434646de82d60f501e974f1e29f944c6fd7696edb559ea5d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-write"
+  content_hash: "862dd609c14918c66b67f7c91fdfe5f4bd2f63310a8293dae4e044151fbcecec"
+  source_hash: "21adf07b376b5e1dcf4197869d41859cec6ec02df40143374eb5b4c0ebb536ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.EncodePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ead52f3aa094d5f025d5e4fd1e077984bb92c0a66da087f7836b86f248120f16"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-write"
+  content_hash: "862dd609c14918c66b67f7c91fdfe5f4bd2f63310a8293dae4e044151fbcecec"
+  source_hash: "21adf07b376b5e1dcf4197869d41859cec6ec02df40143374eb5b4c0ebb536ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-write"
+  content_hash: "862dd609c14918c66b67f7c91fdfe5f4bd2f63310a8293dae4e044151fbcecec"
+  source_hash: "21adf07b376b5e1dcf4197869d41859cec6ec02df40143374eb5b4c0ebb536ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerCanonicalRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0fa337f0bdf87d51e6c4ccff45ffd6b9a5537b3d9a44fde1b42ed8622d036e20"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-write-empty"
+  content_hash: "70357a3a9fd7dce217f9fd9f4413cbb6e6430fe2d9486666d48afe43093da3e5"
+  source_hash: "8e1df180f07752ee9c6fa685a3c45515f2598c990a740507a44dcb7595aefd3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.EncodePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ead52f3aa094d5f025d5e4fd1e077984bb92c0a66da087f7836b86f248120f16"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-write-empty"
+  content_hash: "70357a3a9fd7dce217f9fd9f4413cbb6e6430fe2d9486666d48afe43093da3e5"
+  source_hash: "8e1df180f07752ee9c6fa685a3c45515f2598c990a740507a44dcb7595aefd3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.EmptyPayloadOID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce4479004ba49d0d5acd22f104533e2bde75b70b889d0c0ab8da1694cf38f215"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-write-empty"
+  content_hash: "70357a3a9fd7dce217f9fd9f4413cbb6e6430fe2d9486666d48afe43093da3e5"
+  source_hash: "8e1df180f07752ee9c6fa685a3c45515f2598c990a740507a44dcb7595aefd3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-recognition"
+  content_hash: "8ca5f33f41cdefb318173185dc991ae7893b537aac09b153e20412e136e99a20"
+  source_hash: "544701aea01ba3aff98b4d5bd0b4cbad1f3373d8a1734e331974d53024bd4af9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.RecognizePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c30cd6f575f8bc46b23d2de1dce01791c7516ac17e54abcc0ec88b1694eeac84"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-recognition"
+  content_hash: "8ca5f33f41cdefb318173185dc991ae7893b537aac09b153e20412e136e99a20"
+  source_hash: "544701aea01ba3aff98b4d5bd0b4cbad1f3373d8a1734e331974d53024bd4af9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-codec-failure"
+  content_hash: "4ef64b773f7a22993b590f3c3aa1b12810b5e71ad2728e2325cf2e6b2a672b49"
+  source_hash: "ba74808801b6e3580a686f2d7d644ae808224c7cdf63b6b8765d9f2ebc9e9a96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.InvalidPointerError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e3a65a5ca625b7a6125a293be9af3ce280c7e4fb104c054ac7fa075a9e1caee5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-codec-failure"
+  content_hash: "4ef64b773f7a22993b590f3c3aa1b12810b5e71ad2728e2325cf2e6b2a672b49"
+  source_hash: "ba74808801b6e3580a686f2d7d644ae808224c7cdf63b6b8765d9f2ebc9e9a96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrInvalidPointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8c4e296ee274d1cb72873f6558aa8e2b4bbff6983249fcce6a74a15ea752f099"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-codec-failure"
+  content_hash: "4ef64b773f7a22993b590f3c3aa1b12810b5e71ad2728e2325cf2e6b2a672b49"
+  source_hash: "ba74808801b6e3580a686f2d7d644ae808224c7cdf63b6b8765d9f2ebc9e9a96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c9222460ead8eabdc6e826fb68700de530726e27fb393411cf87eea4db6f2940"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49663c60d2473a91823c5774ec5ad13ca372bfbec0f74e8b05d55b3f3591c11c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d72df61544d4fdb736268e053f485c399cf2ba0a6a709c1976e7348e06f3cd8e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadPresence"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "427988f07333442cd29842533fb0ee303b86df14fb62a30f20fba5ededabc0ff"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadDeleter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "06da48f69bff76ad18cf52835de0141ec3d6ac04b82692596e1aeb1603c4619c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-seam"
+  content_hash: "df0c79b55f89eab59ec3048f2affad8db50260628355734b54f1ad25236169f4"
+  source_hash: "880fb30c6dd3490661637e15aae91e413b0fa770ebb0eda6162b77d98a0e3969"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestVerifiedStreamBoundsOwnerCheckAndAdapters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "003beff4a50be1f998cfd6a0665e7797521f563f7ac422e581c45f54f0532a37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-forms"
+  content_hash: "8abafc1f251aef78957027c61695d3d2c774227e83db02304c965456fb0525f8"
+  source_hash: "1749b71bd57e8b2b623fca8d934923ddc4646c2f7ddd29852c9afb6c2a18d8ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.New"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e325c8148d25ac6b59c72d72f65ad6710976a19d2198f31fdd55516890cf67ca"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-forms"
+  content_hash: "8abafc1f251aef78957027c61695d3d2c774227e83db02304c965456fb0525f8"
+  source_hash: "1749b71bd57e8b2b623fca8d934923ddc4646c2f7ddd29852c9afb6c2a18d8ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3d459e997955c3b1eb5a71a980b099646d8a055ee6c9a4adfd9c00e9c29d522a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-forms"
+  content_hash: "8abafc1f251aef78957027c61695d3d2c774227e83db02304c965456fb0525f8"
+  source_hash: "1749b71bd57e8b2b623fca8d934923ddc4646c2f7ddd29852c9afb6c2a18d8ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.OpenTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dc0c41a931f88319d0394e0525fa0383cf4b2ba20759cc865b4415b3ff5a8d82"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-forms"
+  content_hash: "8abafc1f251aef78957027c61695d3d2c774227e83db02304c965456fb0525f8"
+  source_hash: "1749b71bd57e8b2b623fca8d934923ddc4646c2f7ddd29852c9afb6c2a18d8ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-forms"
+  content_hash: "8abafc1f251aef78957027c61695d3d2c774227e83db02304c965456fb0525f8"
+  source_hash: "1749b71bd57e8b2b623fca8d934923ddc4646c2f7ddd29852c9afb6c2a18d8ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-forms"
+  content_hash: "8abafc1f251aef78957027c61695d3d2c774227e83db02304c965456fb0525f8"
+  source_hash: "1749b71bd57e8b2b623fca8d934923ddc4646c2f7ddd29852c9afb6c2a18d8ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-layout"
+  content_hash: "b004d27e4846d7f5b7cce498c73850d6d9aed7bb14090c62d5957f31904b8fd0"
+  source_hash: "492ffe656d4d3c75aa97c8b0f36ec8e5b9d18ad5eeaa7dc77db960b7d1f95b79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.ObjectRelPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "239d493323e217483fcb1e20c0a58d85f106d88401e080806135f1444ecdbf69"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-layout"
+  content_hash: "b004d27e4846d7f5b7cce498c73850d6d9aed7bb14090c62d5957f31904b8fd0"
+  source_hash: "492ffe656d4d3c75aa97c8b0f36ec8e5b9d18ad5eeaa7dc77db960b7d1f95b79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b27341460f8115d95614d28216e1c032529a58168db4b9406e70d3f6e5ce3168"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-layout"
+  content_hash: "b004d27e4846d7f5b7cce498c73850d6d9aed7bb14090c62d5957f31904b8fd0"
+  source_hash: "492ffe656d4d3c75aa97c8b0f36ec8e5b9d18ad5eeaa7dc77db960b7d1f95b79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-layout"
+  content_hash: "b004d27e4846d7f5b7cce498c73850d6d9aed7bb14090c62d5957f31904b8fd0"
+  source_hash: "492ffe656d4d3c75aa97c8b0f36ec8e5b9d18ad5eeaa7dc77db960b7d1f95b79"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreRapidLayoutRoundTripAndResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d74884bc9c701056c8c688d9858cf58e03d6c9a98a7c7885db2bfb73417320e4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-temporary-layout"
+  content_hash: "dabde5f65efd808813ba1253050271c2c9e61b2e75f2abd4507393a6f6ffeec0"
+  source_hash: "0ea3e51707359d4bf5ebe20eea12dc22ca33c5a7b39f6f54700f1ed81e78d797"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.IncompleteRelPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3c165f9c441b7faacab596762629dc7cee81b13a8d953f29451c64b79fbdfa8"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-temporary-layout"
+  content_hash: "dabde5f65efd808813ba1253050271c2c9e61b2e75f2abd4507393a6f6ffeec0"
+  source_hash: "0ea3e51707359d4bf5ebe20eea12dc22ca33c5a7b39f6f54700f1ed81e78d797"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b27341460f8115d95614d28216e1c032529a58168db4b9406e70d3f6e5ce3168"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-temporary-layout"
+  content_hash: "dabde5f65efd808813ba1253050271c2c9e61b2e75f2abd4507393a6f6ffeec0"
+  source_hash: "0ea3e51707359d4bf5ebe20eea12dc22ca33c5a7b39f6f54700f1ed81e78d797"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-directory-confinement"
+  content_hash: "556847356a368504e1a23082ef7bc3cc83fa911428e3520a60c84f76715bc353"
+  source_hash: "d43f2ff7677c688472f5b31c477e9b18dd7c90ce42d4ef41cf993841da37c465"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3d459e997955c3b1eb5a71a980b099646d8a055ee6c9a4adfd9c00e9c29d522a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-directory-confinement"
+  content_hash: "556847356a368504e1a23082ef7bc3cc83fa911428e3520a60c84f76715bc353"
+  source_hash: "d43f2ff7677c688472f5b31c477e9b18dd7c90ce42d4ef41cf993841da37c465"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.OpenTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dc0c41a931f88319d0394e0525fa0383cf4b2ba20759cc865b4415b3ff5a8d82"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-directory-confinement"
+  content_hash: "556847356a368504e1a23082ef7bc3cc83fa911428e3520a60c84f76715bc353"
+  source_hash: "d43f2ff7677c688472f5b31c477e9b18dd7c90ce42d4ef41cf993841da37c465"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-scope"
+  content_hash: "b1d8b10b6c0d92989b33467c29be739fa115051c040018150cb4ea902797cc26"
+  source_hash: "a3739fafc380472b63e12aba4e23eaad2b99bacbf22aeb2322f42c3759726ff2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3d459e997955c3b1eb5a71a980b099646d8a055ee6c9a4adfd9c00e9c29d522a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-scope"
+  content_hash: "b1d8b10b6c0d92989b33467c29be739fa115051c040018150cb4ea902797cc26"
+  source_hash: "a3739fafc380472b63e12aba4e23eaad2b99bacbf22aeb2322f42c3759726ff2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.OpenTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dc0c41a931f88319d0394e0525fa0383cf4b2ba20759cc865b4415b3ff5a8d82"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-scope"
+  content_hash: "b1d8b10b6c0d92989b33467c29be739fa115051c040018150cb4ea902797cc26"
+  source_hash: "a3739fafc380472b63e12aba4e23eaad2b99bacbf22aeb2322f42c3759726ff2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-hash-domain"
+  content_hash: "d28fd9b5e52e356b0a2f333edbe270e9fb26a3c1498c1a142cdf7792d4d7c116"
+  source_hash: "241a4f6848d44b09a8608cd77199533d6d11036e40aab92963b2e56302284d60"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.MaxPayloadHashDomainBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "22a529907ba2caaaa7379ee1bb41eb72edf046a1d8ad158017c76104c8650813"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-hash-domain"
+  content_hash: "d28fd9b5e52e356b0a2f333edbe270e9fb26a3c1498c1a142cdf7792d4d7c116"
+  source_hash: "241a4f6848d44b09a8608cd77199533d6d11036e40aab92963b2e56302284d60"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadPair.ValidateForStorage"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c3f8e631e3d3422d8ce2b568aadec80483b651d962d3601ae2e155a0f5ba863e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-hash-domain"
+  content_hash: "d28fd9b5e52e356b0a2f333edbe270e9fb26a3c1498c1a142cdf7792d4d7c116"
+  source_hash: "241a4f6848d44b09a8608cd77199533d6d11036e40aab92963b2e56302284d60"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-hash-domain"
+  content_hash: "d28fd9b5e52e356b0a2f333edbe270e9fb26a3c1498c1a142cdf7792d4d7c116"
+  source_hash: "241a4f6848d44b09a8608cd77199533d6d11036e40aab92963b2e56302284d60"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestVerifiedStreamBoundsOwnerCheckAndAdapters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "003beff4a50be1f998cfd6a0665e7797521f563f7ac422e581c45f54f0532a37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put"
+  content_hash: "d08d4d0ebf156cb04ba3d716e1d0429b22239a13687802472f1566444bd070f8"
+  source_hash: "f44b10fcacb6f9ea95b7a15570efba09ea6f6d9243babe42b016487f749d1186"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ConsumeAndVerifyInput"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0bf459aadd5e861a2e7e490aebfb1610879c3d7be320b1821972c0258069957d"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put"
+  content_hash: "d08d4d0ebf156cb04ba3d716e1d0429b22239a13687802472f1566444bd070f8"
+  source_hash: "f44b10fcacb6f9ea95b7a15570efba09ea6f6d9243babe42b016487f749d1186"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.PutPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a295b33ad2e2416649313d05c16730b62d62d077fc8f02cc7143e68b494df59e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put"
+  content_hash: "d08d4d0ebf156cb04ba3d716e1d0429b22239a13687802472f1566444bd070f8"
+  source_hash: "f44b10fcacb6f9ea95b7a15570efba09ea6f6d9243babe42b016487f749d1186"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.PutPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "809e9459b6eeae12abbe9d4b55e42059b93bca8b2ec7e81ce4b089134d0b2541"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put"
+  content_hash: "d08d4d0ebf156cb04ba3d716e1d0429b22239a13687802472f1566444bd070f8"
+  source_hash: "f44b10fcacb6f9ea95b7a15570efba09ea6f6d9243babe42b016487f749d1186"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put"
+  content_hash: "d08d4d0ebf156cb04ba3d716e1d0429b22239a13687802472f1566444bd070f8"
+  source_hash: "f44b10fcacb6f9ea95b7a15570efba09ea6f6d9243babe42b016487f749d1186"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreRapidLayoutRoundTripAndResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d74884bc9c701056c8c688d9858cf58e03d6c9a98a7c7885db2bfb73417320e4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-bounds"
+  content_hash: "53d93d95d94fd32146c0a7280992ac2245faab83cc79a02869e66732d31c7ea4"
+  source_hash: "599079b615615af43ece85cc61dfba6fe0106d85d6bb53259ed9eda698c101c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.IOBounds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73f65d91e82a0701c60788eaa2af746c12fb1d6d3b64ab9031a633775bdbe1e8"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-bounds"
+  content_hash: "53d93d95d94fd32146c0a7280992ac2245faab83cc79a02869e66732d31c7ea4"
+  source_hash: "599079b615615af43ece85cc61dfba6fe0106d85d6bb53259ed9eda698c101c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ValidateIOBounds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "020e86d5fc35cfae4445a9b4be142a9bc4ee4d62cd84ea1a7bf930fc1b5c0fec"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-bounds"
+  content_hash: "53d93d95d94fd32146c0a7280992ac2245faab83cc79a02869e66732d31c7ea4"
+  source_hash: "599079b615615af43ece85cc61dfba6fe0106d85d6bb53259ed9eda698c101c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.CheckKnownSizeAdmission"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7a89d32095d4accaac0d807d5461c6111aefb46421f0efc7b0eda4401c039572"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-bounds"
+  content_hash: "53d93d95d94fd32146c0a7280992ac2245faab83cc79a02869e66732d31c7ea4"
+  source_hash: "599079b615615af43ece85cc61dfba6fe0106d85d6bb53259ed9eda698c101c7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestVerifiedStreamBoundsOwnerCheckAndAdapters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "003beff4a50be1f998cfd6a0665e7797521f563f7ac422e581c45f54f0532a37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-get"
+  content_hash: "0617c1444fe81750c09987a571a537709dd9e9d8020bbfc08326e7bfad042c83"
+  source_hash: "f4814838291309f8c5bc5ee12cf3ab38a6a769beec1dac39baa9ad9f5e268870"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewVerifiedPayloadReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "01d6ef1eed7b93bf879571180cd7d38de4559916fdaaa4cda9bfd7f68cd21f41"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-get"
+  content_hash: "0617c1444fe81750c09987a571a537709dd9e9d8020bbfc08326e7bfad042c83"
+  source_hash: "f4814838291309f8c5bc5ee12cf3ab38a6a769beec1dac39baa9ad9f5e268870"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.OpenPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b32f42a8eeb944f62f255e1f9c316e7dfc0a9906a051f6465ebcf927cb8052df"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-get"
+  content_hash: "0617c1444fe81750c09987a571a537709dd9e9d8020bbfc08326e7bfad042c83"
+  source_hash: "f4814838291309f8c5bc5ee12cf3ab38a6a769beec1dac39baa9ad9f5e268870"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.OpenPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "745acd6c380818233a77bfae43774ae54d1cea29f4f4b1c3950648600dcd348e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-get"
+  content_hash: "0617c1444fe81750c09987a571a537709dd9e9d8020bbfc08326e7bfad042c83"
+  source_hash: "f4814838291309f8c5bc5ee12cf3ab38a6a769beec1dac39baa9ad9f5e268870"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestVerifiedStreamBoundsOwnerCheckAndAdapters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "003beff4a50be1f998cfd6a0665e7797521f563f7ac422e581c45f54f0532a37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-get"
+  content_hash: "0617c1444fe81750c09987a571a537709dd9e9d8020bbfc08326e7bfad042c83"
+  source_hash: "f4814838291309f8c5bc5ee12cf3ab38a6a769beec1dac39baa9ad9f5e268870"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ede1d6aeadadb35374ec640b48cca5f7ba26b210f64021dd78fda198169f0b4a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-get"
+  content_hash: "0617c1444fe81750c09987a571a537709dd9e9d8020bbfc08326e7bfad042c83"
+  source_hash: "f4814838291309f8c5bc5ee12cf3ab38a6a769beec1dac39baa9ad9f5e268870"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreRapidLayoutRoundTripAndResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d74884bc9c701056c8c688d9858cf58e03d6c9a98a7c7885db2bfb73417320e4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-has"
+  content_hash: "8d5cd7e08f78f16b2aad119afbbf3fd5347f021ba34e736dca1df164b3c7f90d"
+  source_hash: "547391108e4a33a099ab7c7766cee9c71e91d9ffe0254420f97a310eb3e2349a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.HasPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "83f5f6e0aea9b0bd243d1eae23e9f822e8ce6de9ec77d47e9964a15b7b3d0383"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-has"
+  content_hash: "8d5cd7e08f78f16b2aad119afbbf3fd5347f021ba34e736dca1df164b3c7f90d"
+  source_hash: "547391108e4a33a099ab7c7766cee9c71e91d9ffe0254420f97a310eb3e2349a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.HasPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b9627fd0e83857f345d2b92311e3e1b23a364a5235f1c0901bdbff070b6fbe55"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-has"
+  content_hash: "8d5cd7e08f78f16b2aad119afbbf3fd5347f021ba34e736dca1df164b3c7f90d"
+  source_hash: "547391108e4a33a099ab7c7766cee9c71e91d9ffe0254420f97a310eb3e2349a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ede1d6aeadadb35374ec640b48cca5f7ba26b210f64021dd78fda198169f0b4a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-has"
+  content_hash: "8d5cd7e08f78f16b2aad119afbbf3fd5347f021ba34e736dca1df164b3c7f90d"
+  source_hash: "547391108e4a33a099ab7c7766cee9c71e91d9ffe0254420f97a310eb3e2349a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreRapidLayoutRoundTripAndResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d74884bc9c701056c8c688d9858cf58e03d6c9a98a7c7885db2bfb73417320e4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put-atomic"
+  content_hash: "3dd3768611429228acdcfcbb4dd8981550db2a969d03555f1203726fc446a39d"
+  source_hash: "9d11a579b67066573c3f962b86f81a7d6f3e4441da49d4ba87307b801a515eb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.PutPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a295b33ad2e2416649313d05c16730b62d62d077fc8f02cc7143e68b494df59e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put-atomic"
+  content_hash: "3dd3768611429228acdcfcbb4dd8981550db2a969d03555f1203726fc446a39d"
+  source_hash: "9d11a579b67066573c3f962b86f81a7d6f3e4441da49d4ba87307b801a515eb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.PutPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "809e9459b6eeae12abbe9d4b55e42059b93bca8b2ec7e81ce4b089134d0b2541"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put-atomic"
+  content_hash: "3dd3768611429228acdcfcbb4dd8981550db2a969d03555f1203726fc446a39d"
+  source_hash: "9d11a579b67066573c3f962b86f81a7d6f3e4441da49d4ba87307b801a515eb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-put-atomic"
+  content_hash: "3dd3768611429228acdcfcbb4dd8981550db2a969d03555f1203726fc446a39d"
+  source_hash: "9d11a579b67066573c3f962b86f81a7d6f3e4441da49d4ba87307b801a515eb2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-association"
+  content_hash: "03eea0dfd59b3228aeabd7ce90bc26d7168d53e8fda24db99f1dfa6a0424d58a"
+  source_hash: "6c19806bafcec6895543f88ca081ed4686b2ea50858e9efe48bda8dc78237280"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.AvailabilityStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d8165a80f1a27966aa7a80f65c683ed2b84192dc46877c1372e87d9290550ec"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-association"
+  content_hash: "03eea0dfd59b3228aeabd7ce90bc26d7168d53e8fda24db99f1dfa6a0424d58a"
+  source_hash: "6c19806bafcec6895543f88ca081ed4686b2ea50858e9efe48bda8dc78237280"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.UploadAvailablePayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c7cd6c993f23313655c34c621cc83d0ef5af19fe9c84f5151798411bb69bebe3"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-association"
+  content_hash: "03eea0dfd59b3228aeabd7ce90bc26d7168d53e8fda24db99f1dfa6a0424d58a"
+  source_hash: "6c19806bafcec6895543f88ca081ed4686b2ea50858e9efe48bda8dc78237280"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.UploadAvailablePayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7c767b75892f2b55c3d91dd008fa2ba8c2099b75dd6188f51eab676ac722c123"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-association"
+  content_hash: "03eea0dfd59b3228aeabd7ce90bc26d7168d53e8fda24db99f1dfa6a0424d58a"
+  source_hash: "6c19806bafcec6895543f88ca081ed4686b2ea50858e9efe48bda8dc78237280"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-association"
+  content_hash: "03eea0dfd59b3228aeabd7ce90bc26d7168d53e8fda24db99f1dfa6a0424d58a"
+  source_hash: "6c19806bafcec6895543f88ca081ed4686b2ea50858e9efe48bda8dc78237280"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-uploader"
+  content_hash: "87f5d98e505a32a3d48582c9d70d1840a2013a81e1299ea6280a5ef623815e8c"
+  source_hash: "a5b674f814fb3db1c3a511c00f110422575bb703916251ba35f0d15a2217bd8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.AvailabilityRecord"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a3ba4b258fd0a3204e0f82bf8d7aa7d11b2645feabadb2bf10b9e29ad9c69250"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-uploader"
+  content_hash: "87f5d98e505a32a3d48582c9d70d1840a2013a81e1299ea6280a5ef623815e8c"
+  source_hash: "a5b674f814fb3db1c3a511c00f110422575bb703916251ba35f0d15a2217bd8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.Availability"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "47cbbe55420c12fd161ff45e3777a2c2aeee908438aa83ad062bc36951327875"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-uploader"
+  content_hash: "87f5d98e505a32a3d48582c9d70d1840a2013a81e1299ea6280a5ef623815e8c"
+  source_hash: "a5b674f814fb3db1c3a511c00f110422575bb703916251ba35f0d15a2217bd8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.Availability"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "601f428310d5b6522c5322e003914f1ba169b342fafbbc3ced9df0a18b8049d4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-uploader"
+  content_hash: "87f5d98e505a32a3d48582c9d70d1840a2013a81e1299ea6280a5ef623815e8c"
+  source_hash: "a5b674f814fb3db1c3a511c00f110422575bb703916251ba35f0d15a2217bd8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-uploader"
+  content_hash: "87f5d98e505a32a3d48582c9d70d1840a2013a81e1299ea6280a5ef623815e8c"
+  source_hash: "a5b674f814fb3db1c3a511c00f110422575bb703916251ba35f0d15a2217bd8e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-identity-life"
+  content_hash: "7673b6e22813c4e898ce64f557c9f015b946c892fa1adfa5e6f68887bc4ed9cf"
+  source_hash: "34c7d5dd3cabd803ec867800a40c337e91e2df1ecb2b1add6dea806f0ed1abd2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.RepositoryID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1f3ae2fbd73f39c275783f9c6cf389f5a7a8f1d6af495f1f6120733b716025ae"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-identity-life"
+  content_hash: "7673b6e22813c4e898ce64f557c9f015b946c892fa1adfa5e6f68887bc4ed9cf"
+  source_hash: "34c7d5dd3cabd803ec867800a40c337e91e2df1ecb2b1add6dea806f0ed1abd2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.HasAvailability"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "08a6f43c2886a14181dcc8db1a4a2f65ff536952e4cb6dbf9f8c1e54727ceaaa"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-identity-life"
+  content_hash: "7673b6e22813c4e898ce64f557c9f015b946c892fa1adfa5e6f68887bc4ed9cf"
+  source_hash: "34c7d5dd3cabd803ec867800a40c337e91e2df1ecb2b1add6dea806f0ed1abd2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-single-repository"
+  content_hash: "80436adbe9634d14ff0a1739ae91f44a1ccf0c6ddfffead6327f43025812794b"
+  source_hash: "8c6e8f55397ea51a953766d28d43da10130655dafac1e4e87de68a0f085ab697"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dc4a2f22d95e589c9755130b39f851e006ef09800befcb5d6103524f950ccca6"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-single-repository"
+  content_hash: "80436adbe9634d14ff0a1739ae91f44a1ccf0c6ddfffead6327f43025812794b"
+  source_hash: "8c6e8f55397ea51a953766d28d43da10130655dafac1e4e87de68a0f085ab697"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Options"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9f424800e4e98d0fd6f5353f02b3ff5c9001aa5be423d94a14f3b25f87a7c9f2"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-single-repository"
+  content_hash: "80436adbe9634d14ff0a1739ae91f44a1ccf0c6ddfffead6327f43025812794b"
+  source_hash: "8c6e8f55397ea51a953766d28d43da10130655dafac1e4e87de68a0f085ab697"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.CheckStoreOwner"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0a90c186a6a8bf6c39e341c3d51921d8a18a3cdfd982985bc96ccc2e6f3d77b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-single-repository"
+  content_hash: "80436adbe9634d14ff0a1739ae91f44a1ccf0c6ddfffead6327f43025812794b"
+  source_hash: "8c6e8f55397ea51a953766d28d43da10130655dafac1e4e87de68a0f085ab697"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-single-repository"
+  content_hash: "80436adbe9634d14ff0a1739ae91f44a1ccf0c6ddfffead6327f43025812794b"
+  source_hash: "8c6e8f55397ea51a953766d28d43da10130655dafac1e4e87de68a0f085ab697"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-single-repository"
+  content_hash: "80436adbe9634d14ff0a1739ae91f44a1ccf0c6ddfffead6327f43025812794b"
+  source_hash: "8c6e8f55397ea51a953766d28d43da10130655dafac1e4e87de68a0f085ab697"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-owner"
+  content_hash: "c5ed211f352fc40f48ef7a24f974461773e77cc9eb7bf2f9cef1fb3e41e3ae3c"
+  source_hash: "34f99b8b44fd0c55bad1affad742930be2b068a0179107d168d808afcae938dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.CheckStoreOwner"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0a90c186a6a8bf6c39e341c3d51921d8a18a3cdfd982985bc96ccc2e6f3d77b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-owner"
+  content_hash: "c5ed211f352fc40f48ef7a24f974461773e77cc9eb7bf2f9cef1fb3e41e3ae3c"
+  source_hash: "34f99b8b44fd0c55bad1affad742930be2b068a0179107d168d808afcae938dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.OwningRepository"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0eb2e42d0d065319eee528fc5413e67450e82dc270d203725c49000952a96c7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-owner"
+  content_hash: "c5ed211f352fc40f48ef7a24f974461773e77cc9eb7bf2f9cef1fb3e41e3ae3c"
+  source_hash: "34f99b8b44fd0c55bad1affad742930be2b068a0179107d168d808afcae938dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.OwningRepository"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49f2391d595416def7d42e6ae6f70f8a51f431c24068db6cded658869b4095e0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-owner"
+  content_hash: "c5ed211f352fc40f48ef7a24f974461773e77cc9eb7bf2f9cef1fb3e41e3ae3c"
+  source_hash: "34f99b8b44fd0c55bad1affad742930be2b068a0179107d168d808afcae938dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestVerifiedStreamBoundsOwnerCheckAndAdapters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "003beff4a50be1f998cfd6a0665e7797521f563f7ac422e581c45f54f0532a37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-owner"
+  content_hash: "c5ed211f352fc40f48ef7a24f974461773e77cc9eb7bf2f9cef1fb3e41e3ae3c"
+  source_hash: "34f99b8b44fd0c55bad1affad742930be2b068a0179107d168d808afcae938dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-store-owner"
+  content_hash: "c5ed211f352fc40f48ef7a24f974461773e77cc9eb7bf2f9cef1fb3e41e3ae3c"
+  source_hash: "34f99b8b44fd0c55bad1affad742930be2b068a0179107d168d808afcae938dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-miss-private"
+  content_hash: "826f74ea5d2b34f53e932260d2337741284fe79ca100eb6640c840943a228356"
+  source_hash: "568ca3419e75ec55bcf15aed343e1ce33d9e0a767b5077c9b8bb8d9e210c1cc7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewUnavailableAsMissingError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "74ae9b7f8b8c42732c180570ca48553267d007ca9d5e6f99e5c236a8c981e8d4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-miss-private"
+  content_hash: "826f74ea5d2b34f53e932260d2337741284fe79ca100eb6640c840943a228356"
+  source_hash: "568ca3419e75ec55bcf15aed343e1ce33d9e0a767b5077c9b8bb8d9e210c1cc7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadMissingError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f913ee2a2422a0a838a049c165b4dd96c2b3008a37911de30c87c179b40f4f0f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-miss-private"
+  content_hash: "826f74ea5d2b34f53e932260d2337741284fe79ca100eb6640c840943a228356"
+  source_hash: "568ca3419e75ec55bcf15aed343e1ce33d9e0a767b5077c9b8bb8d9e210c1cc7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadUnavailableError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a50f2bb7c1488b2945eb458b8199cbf47dfc0c39f3d7f83a3c2d72973821d202"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-miss-private"
+  content_hash: "826f74ea5d2b34f53e932260d2337741284fe79ca100eb6640c840943a228356"
+  source_hash: "568ca3419e75ec55bcf15aed343e1ce33d9e0a767b5077c9b8bb8d9e210c1cc7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestErrorsNilSafetyDistinctnessHostPrivateUnavailableAndRedaction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "09df0e82f2c8a8cf7957fed8c777e6f84cb7894e7a51926bcd6c984838e3674f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-miss-private"
+  content_hash: "826f74ea5d2b34f53e932260d2337741284fe79ca100eb6640c840943a228356"
+  source_hash: "568ca3419e75ec55bcf15aed343e1ce33d9e0a767b5077c9b8bb8d9e210c1cc7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestResolvablePointerValidator"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "616f50683650c28d65168fb429a50931043c19f86df509b4304e48bdde1df304"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-delete"
+  content_hash: "36aca5cd2cd4b2b206cd36e45217edd190dc6869021950076d63e0668c977626"
+  source_hash: "61f86c4b704cf96a48e2ea9550e3a3275fa38699ebecc4c261dbcd65a487fc5b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.DeletePayloadOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80a5644236dd371435fa07cadbfcb2273b278500bfa6a30e8ce55e5fc1709c5a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-delete"
+  content_hash: "36aca5cd2cd4b2b206cd36e45217edd190dc6869021950076d63e0668c977626"
+  source_hash: "61f86c4b704cf96a48e2ea9550e3a3275fa38699ebecc4c261dbcd65a487fc5b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.DeletePayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dbfe0df531a17074d9ebc15f722a8ef2f1881ee6bd42bc8c9b36fec04cda2a5b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-delete"
+  content_hash: "36aca5cd2cd4b2b206cd36e45217edd190dc6869021950076d63e0668c977626"
+  source_hash: "61f86c4b704cf96a48e2ea9550e3a3275fa38699ebecc4c261dbcd65a487fc5b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.DeletePayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8c50153e596384f3f039b640f095c43b07f1852b2bfa258f86867f8c8531bd20"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-delete"
+  content_hash: "36aca5cd2cd4b2b206cd36e45217edd190dc6869021950076d63e0668c977626"
+  source_hash: "61f86c4b704cf96a48e2ea9550e3a3275fa38699ebecc4c261dbcd65a487fc5b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ede1d6aeadadb35374ec640b48cca5f7ba26b210f64021dd78fda198169f0b4a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-delete"
+  content_hash: "36aca5cd2cd4b2b206cd36e45217edd190dc6869021950076d63e0668c977626"
+  source_hash: "61f86c4b704cf96a48e2ea9550e3a3275fa38699ebecc4c261dbcd65a487fc5b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-driver"
+  content_hash: "c3a2e9e2661c921faefed91d2f0cc1ac19680dad82d107158111a633978b51a0"
+  source_hash: "a4ce12ea38f3705d22520980534a01e94e4c1443cc85056b5b1e72ba7043afba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-driver"
+  content_hash: "c3a2e9e2661c921faefed91d2f0cc1ac19680dad82d107158111a633978b51a0"
+  source_hash: "a4ce12ea38f3705d22520980534a01e94e4c1443cc85056b5b1e72ba7043afba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-driver"
+  content_hash: "c3a2e9e2661c921faefed91d2f0cc1ac19680dad82d107158111a633978b51a0"
+  source_hash: "a4ce12ea38f3705d22520980534a01e94e4c1443cc85056b5b1e72ba7043afba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewFilterDriver"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab6c0541fbfc8fdae18bbd98acaed3146701977a8bece2928e4414a621b5122b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-driver"
+  content_hash: "c3a2e9e2661c921faefed91d2f0cc1ac19680dad82d107158111a633978b51a0"
+  source_hash: "a4ce12ea38f3705d22520980534a01e94e4c1443cc85056b5b1e72ba7043afba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-driver"
+  content_hash: "c3a2e9e2661c921faefed91d2f0cc1ac19680dad82d107158111a633978b51a0"
+  source_hash: "a4ce12ea38f3705d22520980534a01e94e4c1443cc85056b5b1e72ba7043afba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean"
+  content_hash: "65576c5e91afa12fb90487ad8c1f34f5dcdc013afd8a10d78aded5ec6830fc3c"
+  source_hash: "d96416f0aff3df23c93af9e45f8792f344fd29a265d7542e5328d86e7b7a5506"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean"
+  content_hash: "65576c5e91afa12fb90487ad8c1f34f5dcdc013afd8a10d78aded5ec6830fc3c"
+  source_hash: "d96416f0aff3df23c93af9e45f8792f344fd29a265d7542e5328d86e7b7a5506"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.CleanResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "15d72e4289890f0157b13794bd21b76bbe86eb6bccb4889388d30368eccbdf32"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean"
+  content_hash: "65576c5e91afa12fb90487ad8c1f34f5dcdc013afd8a10d78aded5ec6830fc3c"
+  source_hash: "d96416f0aff3df23c93af9e45f8792f344fd29a265d7542e5328d86e7b7a5506"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean-pointer"
+  content_hash: "2354dff179f3c99fc4972efb4b62b6c7da85c61992c2ae435eaa76836fc3e3ee"
+  source_hash: "edad2b70c3d51100940569a61a5333f7ce854735121981d591082459c141d51d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean-pointer"
+  content_hash: "2354dff179f3c99fc4972efb4b62b6c7da85c61992c2ae435eaa76836fc3e3ee"
+  source_hash: "edad2b70c3d51100940569a61a5333f7ce854735121981d591082459c141d51d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-comparison"
+  content_hash: "811ec80ae88a560a2cf8d554c6401da267995602df783889f96afa4268247154"
+  source_hash: "867943c2308cd94866ea79e94a8136e36af82f0b62d8ed0fdb86095625bc7068"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-comparison"
+  content_hash: "811ec80ae88a560a2cf8d554c6401da267995602df783889f96afa4268247154"
+  source_hash: "867943c2308cd94866ea79e94a8136e36af82f0b62d8ed0fdb86095625bc7068"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.FilterOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d5c2e346dc4c9745e595c9ba0c0f34cccd7777c8ff576d2fce0ebaeaa4f84bbb"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-comparison"
+  content_hash: "811ec80ae88a560a2cf8d554c6401da267995602df783889f96afa4268247154"
+  source_hash: "867943c2308cd94866ea79e94a8136e36af82f0b62d8ed0fdb86095625bc7068"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean-guarantee"
+  content_hash: "ae0aa2b1c241cd24691f9a9f79b31b206fc820f47255248ae8f3abb06c2a104e"
+  source_hash: "54f516db7b0c5866f9099cd043442e8d9ae85ec3cafc95e230c251fe0832e6be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-clean-guarantee"
+  content_hash: "ae0aa2b1c241cd24691f9a9f79b31b206fc820f47255248ae8f3abb06c2a104e"
+  source_hash: "54f516db7b0c5866f9099cd043442e8d9ae85ec3cafc95e230c251fe0832e6be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-smudge-nonpointer"
+  content_hash: "9731584181d5864496b42004a4fa1745e2f24597f1e28b9afec25b331ebd8788"
+  source_hash: "813c116a3cf64ba604982af3e013c576d1a64ff9f68675bee3f82998a1bca404"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-smudge-nonpointer"
+  content_hash: "9731584181d5864496b42004a4fa1745e2f24597f1e28b9afec25b331ebd8788"
+  source_hash: "813c116a3cf64ba604982af3e013c576d1a64ff9f68675bee3f82998a1bca404"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.SmudgeResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af939db937dc1d0e7612f00309d42b19bc2c805d2666d2d33f0741369bd5137d"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-smudge-nonpointer"
+  content_hash: "9731584181d5864496b42004a4fa1745e2f24597f1e28b9afec25b331ebd8788"
+  source_hash: "813c116a3cf64ba604982af3e013c576d1a64ff9f68675bee3f82998a1bca404"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-smudge"
+  content_hash: "4820a9c4f17a9528475eb1b3b63eccbbdc5278d05c57f12afc7dafaaa265b29d"
+  source_hash: "76f20e7395870d41806e9515cbe44569247aa4e6a5ebb7c51f6d899b322cdb34"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-smudge"
+  content_hash: "4820a9c4f17a9528475eb1b3b63eccbbdc5278d05c57f12afc7dafaaa265b29d"
+  source_hash: "76f20e7395870d41806e9515cbe44569247aa4e6a5ebb7c51f6d899b322cdb34"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-zero-payload"
+  content_hash: "575befc29e9bf050a7ef3b0e4ba3f512e89f4dc66ee4f84979130acba7f52345"
+  source_hash: "369749acf9116be0bd30fd54c8d5531dc9214f4a02c1df8d36b64ff164156357"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.EmptyPayloadOID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce4479004ba49d0d5acd22f104533e2bde75b70b889d0c0ab8da1694cf38f215"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-zero-payload"
+  content_hash: "575befc29e9bf050a7ef3b0e4ba3f512e89f4dc66ee4f84979130acba7f52345"
+  source_hash: "369749acf9116be0bd30fd54c8d5531dc9214f4a02c1df8d36b64ff164156357"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-zero-payload"
+  content_hash: "575befc29e9bf050a7ef3b0e4ba3f512e89f4dc66ee4f84979130acba7f52345"
+  source_hash: "369749acf9116be0bd30fd54c8d5531dc9214f4a02c1df8d36b64ff164156357"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.HasPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "83f5f6e0aea9b0bd243d1eae23e9f822e8ce6de9ec77d47e9964a15b7b3d0383"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-zero-payload"
+  content_hash: "575befc29e9bf050a7ef3b0e4ba3f512e89f4dc66ee4f84979130acba7f52345"
+  source_hash: "369749acf9116be0bd30fd54c8d5531dc9214f4a02c1df8d36b64ff164156357"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.HasPayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b9627fd0e83857f345d2b92311e3e1b23a364a5235f1c0901bdbff070b6fbe55"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-zero-payload"
+  content_hash: "575befc29e9bf050a7ef3b0e4ba3f512e89f4dc66ee4f84979130acba7f52345"
+  source_hash: "369749acf9116be0bd30fd54c8d5531dc9214f4a02c1df8d36b64ff164156357"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-zero-payload"
+  content_hash: "575befc29e9bf050a7ef3b0e4ba3f512e89f4dc66ee4f84979130acba7f52345"
+  source_hash: "369749acf9116be0bd30fd54c8d5531dc9214f4a02c1df8d36b64ff164156357"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ede1d6aeadadb35374ec640b48cca5f7ba26b210f64021dd78fda198169f0b4a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-demand-fetch"
+  content_hash: "9414a7adae2a5a09cff4ab9629dc8254a6e1cc496394cbe469142414222c97bc"
+  source_hash: "a94ac4b61fa25dcda5e91c232bdbd1dfb6e63aa3d0dcc0c1a58f5a0d4dcf03bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.DemandFetcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a400e60f82979e71c0785fcf96ffc2796f9398865a1e6eba75d22e43e14ac607"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-demand-fetch"
+  content_hash: "9414a7adae2a5a09cff4ab9629dc8254a6e1cc496394cbe469142414222c97bc"
+  source_hash: "a94ac4b61fa25dcda5e91c232bdbd1dfb6e63aa3d0dcc0c1a58f5a0d4dcf03bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.DemandFetcherFunc"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "107f2ee9505a3dbde49ce5fc788aab7395ef0ac1b5158155e7644c03830088c9"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-demand-fetch"
+  content_hash: "9414a7adae2a5a09cff4ab9629dc8254a6e1cc496394cbe469142414222c97bc"
+  source_hash: "a94ac4b61fa25dcda5e91c232bdbd1dfb6e63aa3d0dcc0c1a58f5a0d4dcf03bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-demand-fetch"
+  content_hash: "9414a7adae2a5a09cff4ab9629dc8254a6e1cc496394cbe469142414222c97bc"
+  source_hash: "a94ac4b61fa25dcda5e91c232bdbd1dfb6e63aa3d0dcc0c1a58f5a0d4dcf03bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-errors"
+  content_hash: "2d1a7cea8ffed95f0f938d267c10a2c2660b9b505e48103783efa6f1807ac373"
+  source_hash: "bc276e0adfc8d49a045d964152dc771efd65e0d7975753889d4cfa94bd836764"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-errors"
+  content_hash: "2d1a7cea8ffed95f0f938d267c10a2c2660b9b505e48103783efa6f1807ac373"
+  source_hash: "bc276e0adfc8d49a045d964152dc771efd65e0d7975753889d4cfa94bd836764"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.FilterOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d5c2e346dc4c9745e595c9ba0c0f34cccd7777c8ff576d2fce0ebaeaa4f84bbb"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-errors"
+  content_hash: "2d1a7cea8ffed95f0f938d267c10a2c2660b9b505e48103783efa6f1807ac373"
+  source_hash: "bc276e0adfc8d49a045d964152dc771efd65e0d7975753889d4cfa94bd836764"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-boundary"
+  content_hash: "8680243373c3e0f004cdee7aae5daad2ec9256d76e54c1c780d440958141f707"
+  source_hash: "77289f47bd37ec70de9f8fd13c2b125f36f575bca88f1ffbeaaaa058cbd6c8e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-boundary"
+  content_hash: "8680243373c3e0f004cdee7aae5daad2ec9256d76e54c1c780d440958141f707"
+  source_hash: "77289f47bd37ec70de9f8fd13c2b125f36f575bca88f1ffbeaaaa058cbd6c8e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-report"
+  content_hash: "a33200a415beb948f6644be6ea198e41d5c45fc4bf92229f9218395731b8e52b"
+  source_hash: "934b5f2c8927ce00710a2eb22e18176ddb33075c0f00573ef6b90e87b9b885e0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.SmudgeFallbackFinding"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "00cf0528e113d1a86b9a5907a92d4fefb358618b870c2f53579b918bfc5ccfb3"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-report"
+  content_hash: "a33200a415beb948f6644be6ea198e41d5c45fc4bf92229f9218395731b8e52b"
+  source_hash: "934b5f2c8927ce00710a2eb22e18176ddb33075c0f00573ef6b90e87b9b885e0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.SmudgeFallbackCollector"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0835e73c3906457fdd89535f624aab810ebf076ac1d07e9488c8ae7b5c780f9c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-report"
+  content_hash: "a33200a415beb948f6644be6ea198e41d5c45fc4bf92229f9218395731b8e52b"
+  source_hash: "934b5f2c8927ce00710a2eb22e18176ddb33075c0f00573ef6b90e87b9b885e0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-selection"
+  content_hash: "ea1057098fd1c21e33b74f1840213e40c02a8da853648d05f5f47ec75198ea63"
+  source_hash: "efa420783c0cd542fa06c0e4e221a75aa2966eb609c408ee40df5f7941df1848"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PathSelection"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9ad16fcd958a76382d68898640864e5a249043a7c2edc6ca51447a04e3c86be5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-selection"
+  content_hash: "ea1057098fd1c21e33b74f1840213e40c02a8da853648d05f5f47ec75198ea63"
+  source_hash: "efa420783c0cd542fa06c0e4e221a75aa2966eb609c408ee40df5f7941df1848"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PathSelection.Selects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d2269ce882c9c2ab21fd48247e6cb5844f431b7f9f7afa2b723d6f3a6bb9facd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-selection"
+  content_hash: "ea1057098fd1c21e33b74f1840213e40c02a8da853648d05f5f47ec75198ea63"
+  source_hash: "efa420783c0cd542fa06c0e4e221a75aa2966eb609c408ee40df5f7941df1848"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extensions"
+  content_hash: "65c195034cb1013098bb17a5521061097d45a6b5aca9d5fb4d92b072c7009866"
+  source_hash: "84b550d0120d526e3dd23cab73f3a84183521cbea8701d3f655a92f350b40981"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ExtensionSpec"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "505f25d8132c3fe0494505c2b5396c4444a38c2f4016eba720fb9898c606f04c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extensions"
+  content_hash: "65c195034cb1013098bb17a5521061097d45a6b5aca9d5fb4d92b072c7009866"
+  source_hash: "84b550d0120d526e3dd23cab73f3a84183521cbea8701d3f655a92f350b40981"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ValidateExtensions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "63ef96d47a1c1a76f58034552b4c51ccc3c16ce90fa609bc8e445ac366342b53"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extensions"
+  content_hash: "65c195034cb1013098bb17a5521061097d45a6b5aca9d5fb4d92b072c7009866"
+  source_hash: "84b550d0120d526e3dd23cab73f3a84183521cbea8701d3f655a92f350b40981"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extensions"
+  content_hash: "65c195034cb1013098bb17a5521061097d45a6b5aca9d5fb4d92b072c7009866"
+  source_hash: "84b550d0120d526e3dd23cab73f3a84183521cbea8701d3f655a92f350b40981"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extensions"
+  content_hash: "65c195034cb1013098bb17a5521061097d45a6b5aca9d5fb4d92b072c7009866"
+  source_hash: "84b550d0120d526e3dd23cab73f3a84183521cbea8701d3f655a92f350b40981"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extensions"
+  content_hash: "65c195034cb1013098bb17a5521061097d45a6b5aca9d5fb4d92b072c7009866"
+  source_hash: "84b550d0120d526e3dd23cab73f3a84183521cbea8701d3f655a92f350b40981"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-permission"
+  content_hash: "642cc8f57a7304112ff6e876477b9cae18eb8ae464342ca557d06974dd5679fd"
+  source_hash: "fc02fb24ed1cf610e3b9b9c1795f18c2d4d3edfafe67390664f41b408ec911b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ExtensionSpec"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "505f25d8132c3fe0494505c2b5396c4444a38c2f4016eba720fb9898c606f04c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-permission"
+  content_hash: "642cc8f57a7304112ff6e876477b9cae18eb8ae464342ca557d06974dd5679fd"
+  source_hash: "fc02fb24ed1cf610e3b9b9c1795f18c2d4d3edfafe67390664f41b408ec911b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-permission"
+  content_hash: "642cc8f57a7304112ff6e876477b9cae18eb8ae464342ca557d06974dd5679fd"
+  source_hash: "fc02fb24ed1cf610e3b9b9c1795f18c2d4d3edfafe67390664f41b408ec911b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-permission"
+  content_hash: "642cc8f57a7304112ff6e876477b9cae18eb8ae464342ca557d06974dd5679fd"
+  source_hash: "fc02fb24ed1cf610e3b9b9c1795f18c2d4d3edfafe67390664f41b408ec911b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-command"
+  content_hash: "8098f42bb7a6d5b6a13fc0c6de97bf81d5aedba3b3f85264c660e5c98b4ed1e0"
+  source_hash: "8af0f23e853d581d457964723a2b1f3ac12b09380856a848669fece62e0c3042"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.FormatExtensionCommand"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "41b5cc005df356d5449917ed4a2f2f180316361a06fcfe125021dd4b838e92c8"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-command"
+  content_hash: "8098f42bb7a6d5b6a13fc0c6de97bf81d5aedba3b3f85264c660e5c98b4ed1e0"
+  source_hash: "8af0f23e853d581d457964723a2b1f3ac12b09380856a848669fece62e0c3042"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-program"
+  content_hash: "b665cb870a905da4383ae761362d9df4456c739aa15dc6750a6490a83904207f"
+  source_hash: "bf63386e653058610b752c5cfac85dbad84b8fc9ea0fd0e47445abb526d4ec17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-program"
+  content_hash: "b665cb870a905da4383ae761362d9df4456c739aa15dc6750a6490a83904207f"
+  source_hash: "bf63386e653058610b752c5cfac85dbad84b8fc9ea0fd0e47445abb526d4ec17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-program"
+  content_hash: "b665cb870a905da4383ae761362d9df4456c739aa15dc6750a6490a83904207f"
+  source_hash: "bf63386e653058610b752c5cfac85dbad84b8fc9ea0fd0e47445abb526d4ec17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ExtensionProgramFailedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "20b764667c73e4e9eb63543a9195f386c3af8404c55d94757c272c8ae4382164"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-program"
+  content_hash: "b665cb870a905da4383ae761362d9df4456c739aa15dc6750a6490a83904207f"
+  source_hash: "bf63386e653058610b752c5cfac85dbad84b8fc9ea0fd0e47445abb526d4ec17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-check"
+  content_hash: "7398dcc9955f3d68a1f6f4f3af176f46fb3c05ce2e46b9b54fb622868edeb5cb"
+  source_hash: "84c642db974c6c662d8c7c2ea8bfea3d1a09aa7d3fd5ed63e6e445d8d4800b71"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-check"
+  content_hash: "7398dcc9955f3d68a1f6f4f3af176f46fb3c05ce2e46b9b54fb622868edeb5cb"
+  source_hash: "84c642db974c6c662d8c7c2ea8bfea3d1a09aa7d3fd5ed63e6e445d8d4800b71"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-missing"
+  content_hash: "9f4b743df3b8c7f96f792b5306c0a3acc30015df02822070ca6d5719cad04aac"
+  source_hash: "c2fa218646f4a7b6cd075a7ff5dd907503be43df5ccef075f1d1b008b6e76684"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ExtensionUnavailableError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f99ed2d2c2184bd6ffc25081e007b835a19ef6c19a5dd0d00eec21b57447a587"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-missing"
+  content_hash: "9f4b743df3b8c7f96f792b5306c0a3acc30015df02822070ca6d5719cad04aac"
+  source_hash: "c2fa218646f4a7b6cd075a7ff5dd907503be43df5ccef075f1d1b008b6e76684"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrExtensionUnavailable"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "86a51051195a913a602a2a1926fae79ec957cf25cf493ec12a7b1a3a224d8269"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-missing"
+  content_hash: "9f4b743df3b8c7f96f792b5306c0a3acc30015df02822070ca6d5719cad04aac"
+  source_hash: "c2fa218646f4a7b6cd075a7ff5dd907503be43df5ccef075f1d1b008b6e76684"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-missing"
+  content_hash: "9f4b743df3b8c7f96f792b5306c0a3acc30015df02822070ca6d5719cad04aac"
+  source_hash: "c2fa218646f4a7b6cd075a7ff5dd907503be43df5ccef075f1d1b008b6e76684"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-process"
+  content_hash: "1f57617a01351aa35fe9c2b4ebd69aa56725d2574387bb93b8d1d6b17967acd6"
+  source_hash: "44929f2a7bda8449e8fa6e8b1d621d86beff2ff93643eb1de8350e4523401329"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.NewFilterProcessHandler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c5b4b1c948ac6ee43279437ba20f96adc49dca913516df05c6dfa84d1ab2a588"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-process"
+  content_hash: "1f57617a01351aa35fe9c2b4ebd69aa56725d2574387bb93b8d1d6b17967acd6"
+  source_hash: "44929f2a7bda8449e8fa6e8b1d621d86beff2ff93643eb1de8350e4523401329"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.NewDelayedFilterProcessHandler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0affccbd29fead634b61f602f8524b74fabab359615e1e0560b593105cc3b7d9"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-process"
+  content_hash: "1f57617a01351aa35fe9c2b4ebd69aa56725d2574387bb93b8d1d6b17967acd6"
+  source_hash: "44929f2a7bda8449e8fa6e8b1d621d86beff2ff93643eb1de8350e4523401329"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestFilterProcessAndDelayedHandler"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4f0da82365b742f39a565dc300ff430991cc417cb08957130b00908d0b1e154"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-error"
+  content_hash: "4818f1f1cd1907b335f75ba3a7d922242528491ab6eee5dd3b47cc7a218035bb"
+  source_hash: "7113bbba831c7ffb235c0faeba34995c7ad68a932a0bea249ff07e969f52848b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-error"
+  content_hash: "4818f1f1cd1907b335f75ba3a7d922242528491ab6eee5dd3b47cc7a218035bb"
+  source_hash: "7113bbba831c7ffb235c0faeba34995c7ad68a932a0bea249ff07e969f52848b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-error"
+  content_hash: "4818f1f1cd1907b335f75ba3a7d922242528491ab6eee5dd3b47cc7a218035bb"
+  source_hash: "7113bbba831c7ffb235c0faeba34995c7ad68a932a0bea249ff07e969f52848b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewFilterDriver"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab6c0541fbfc8fdae18bbd98acaed3146701977a8bece2928e4414a621b5122b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-error"
+  content_hash: "4818f1f1cd1907b335f75ba3a7d922242528491ab6eee5dd3b47cc7a218035bb"
+  source_hash: "7113bbba831c7ffb235c0faeba34995c7ad68a932a0bea249ff07e969f52848b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-collection"
+  content_hash: "710871e45c69f4ca692a9d0f9833b4e6774bc43b137630da37bcecdd962e2a65"
+  source_hash: "49640f81d36b301b33d789e537efac4b4a3897f5eea72804770c4c1865191d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ScanReachablePointers"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6f6adb6e73471278cd7bb060d0a60858d52dc26c3314bb679a4a4bb43bb9f7a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-collection"
+  content_hash: "710871e45c69f4ca692a9d0f9833b4e6774bc43b137630da37bcecdd962e2a65"
+  source_hash: "49640f81d36b301b33d789e537efac4b4a3897f5eea72804770c4c1865191d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-collection"
+  content_hash: "710871e45c69f4ca692a9d0f9833b4e6774bc43b137630da37bcecdd962e2a65"
+  source_hash: "49640f81d36b301b33d789e537efac4b4a3897f5eea72804770c4c1865191d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.PruneOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "387efd868786d1794abe38e444e7d67507632c4f6f47cb6afe61ae1eabfc9e6a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-collection"
+  content_hash: "710871e45c69f4ca692a9d0f9833b4e6774bc43b137630da37bcecdd962e2a65"
+  source_hash: "49640f81d36b301b33d789e537efac4b4a3897f5eea72804770c4c1865191d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-view-scope"
+  content_hash: "9caff4e3b1feac40512226463ef739c5cd907b01bad0132c4ae5a9a3c9b655a5"
+  source_hash: "72ee14f029591c8286ffb5e91330c51d95ec234ccb6bafb0d7b6fa21f2d92dc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.PruneRepositorySource"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8d6bbb3df7085f8a40ba2e3041a16bcd9cdff957fdbea8f5ee40be5cae4086d6"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-view-scope"
+  content_hash: "9caff4e3b1feac40512226463ef739c5cd907b01bad0132c4ae5a9a3c9b655a5"
+  source_hash: "72ee14f029591c8286ffb5e91330c51d95ec234ccb6bafb0d7b6fa21f2d92dc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ScanReachablePointers"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6f6adb6e73471278cd7bb060d0a60858d52dc26c3314bb679a4a4bb43bb9f7a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-view-scope"
+  content_hash: "9caff4e3b1feac40512226463ef739c5cd907b01bad0132c4ae5a9a3c9b655a5"
+  source_hash: "72ee14f029591c8286ffb5e91330c51d95ec234ccb6bafb0d7b6fa21f2d92dc2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-view-isolation"
+  content_hash: "3a70a8b364df86e986b471413bbcfadec8e1009c2a7c762caf1cc4066d768e65"
+  source_hash: "a48847940f01f82b6bbcfa7aa8640a6d221d3256fc2aa28c19e33f673fdf1605"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ScanReachablePointers"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6f6adb6e73471278cd7bb060d0a60858d52dc26c3314bb679a4a4bb43bb9f7a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-view-isolation"
+  content_hash: "3a70a8b364df86e986b471413bbcfadec8e1009c2a7c762caf1cc4066d768e65"
+  source_hash: "a48847940f01f82b6bbcfa7aa8640a6d221d3256fc2aa28c19e33f673fdf1605"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-view-isolation"
+  content_hash: "3a70a8b364df86e986b471413bbcfadec8e1009c2a7c762caf1cc4066d768e65"
+  source_hash: "a48847940f01f82b6bbcfa7aa8640a6d221d3256fc2aa28c19e33f673fdf1605"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-round-snapshot"
+  content_hash: "68a350e5653eca3c80e20b20ecc45d3d7145d88ab90ae50a0e89f4cc39db7995"
+  source_hash: "a4728ad0cc1020676788ab1268522fa495770f00c04a71261674e54685df3eea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ScanReachablePointers"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6f6adb6e73471278cd7bb060d0a60858d52dc26c3314bb679a4a4bb43bb9f7a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-round-snapshot"
+  content_hash: "68a350e5653eca3c80e20b20ecc45d3d7145d88ab90ae50a0e89f4cc39db7995"
+  source_hash: "a4728ad0cc1020676788ab1268522fa495770f00c04a71261674e54685df3eea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-round-snapshot"
+  content_hash: "68a350e5653eca3c80e20b20ecc45d3d7145d88ab90ae50a0e89f4cc39db7995"
+  source_hash: "a4728ad0cc1020676788ab1268522fa495770f00c04a71261674e54685df3eea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-live"
+  content_hash: "f0eab7a86182e751d2d06903c4e0794f87f4d3444d86c5446651df86c1f1d33b"
+  source_hash: "d3d21dd54e693108ab5962d92cb57d23c1c35732a2032913252cae17ba584917"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ScanReachablePointers"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6f6adb6e73471278cd7bb060d0a60858d52dc26c3314bb679a4a4bb43bb9f7a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-live"
+  content_hash: "f0eab7a86182e751d2d06903c4e0794f87f4d3444d86c5446651df86c1f1d33b"
+  source_hash: "d3d21dd54e693108ab5962d92cb57d23c1c35732a2032913252cae17ba584917"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-live"
+  content_hash: "f0eab7a86182e751d2d06903c4e0794f87f4d3444d86c5446651df86c1f1d33b"
+  source_hash: "d3d21dd54e693108ab5962d92cb57d23c1c35732a2032913252cae17ba584917"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-upload-root"
+  content_hash: "fb978461c3fd88e1c0923ca3e54c3fc019385981a2102c5e1acea1cd55f80916"
+  source_hash: "ef399fb0480b709b9c4c494079751a887b1b3b3ea8f7c1f0ee5f11b5ba8d5564"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PendingRootStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f22a70bc195ce4e7311a9a9a6eaac97120dc0fc603d9465196143a5a810b8ff1"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-upload-root"
+  content_hash: "fb978461c3fd88e1c0923ca3e54c3fc019385981a2102c5e1acea1cd55f80916"
+  source_hash: "ef399fb0480b709b9c4c494079751a887b1b3b3ea8f7c1f0ee5f11b5ba8d5564"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.UploadAvailablePayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c7cd6c993f23313655c34c621cc83d0ef5af19fe9c84f5151798411bb69bebe3"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-upload-root"
+  content_hash: "fb978461c3fd88e1c0923ca3e54c3fc019385981a2102c5e1acea1cd55f80916"
+  source_hash: "ef399fb0480b709b9c4c494079751a887b1b3b3ea8f7c1f0ee5f11b5ba8d5564"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.UploadAvailablePayload"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7c767b75892f2b55c3d91dd008fa2ba8c2099b75dd6188f51eab676ac722c123"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-upload-root"
+  content_hash: "fb978461c3fd88e1c0923ca3e54c3fc019385981a2102c5e1acea1cd55f80916"
+  source_hash: "ef399fb0480b709b9c4c494079751a887b1b3b3ea8f7c1f0ee5f11b5ba8d5564"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-upload-root"
+  content_hash: "fb978461c3fd88e1c0923ca3e54c3fc019385981a2102c5e1acea1cd55f80916"
+  source_hash: "ef399fb0480b709b9c4c494079751a887b1b3b3ea8f7c1f0ee5f11b5ba8d5564"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-verdict-retention"
+  content_hash: "9d70ac16e3faaf62872c61171ee11563078177efe778a26a0143e84f6f1cf71d"
+  source_hash: "e1d87d49c1efa8282392d3c5cf16de1d375ad85e8b68688c71842d326b81caba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.NewResolvablePointerVerdict"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "67d1d71c48c5ea223704bda489bc008173594f6b34341e94e9b9a78bb84fac3e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-verdict-retention"
+  content_hash: "9d70ac16e3faaf62872c61171ee11563078177efe778a26a0143e84f6f1cf71d"
+  source_hash: "e1d87d49c1efa8282392d3c5cf16de1d375ad85e8b68688c71842d326b81caba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ResolvablePointerVerdict.EvaluatePush"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ebaca86e365b3e574a685ed455ebadfb6c46ff8c6b20d16c6281169e99877bec"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-verdict-retention"
+  content_hash: "9d70ac16e3faaf62872c61171ee11563078177efe778a26a0143e84f6f1cf71d"
+  source_hash: "e1d87d49c1efa8282392d3c5cf16de1d375ad85e8b68688c71842d326b81caba"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestResolvablePointerAndLockPushVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0dfdc763d6975be5fd6e6b4cbf5b1982a941bdbe620b1096bd56441434003b4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-release"
+  content_hash: "0e53a19a3abf3cd5e1c937740ec2578150271494635da49292eeaa26643c813b"
+  source_hash: "5e1fc0749940ce9e70f5f31c448e5aca5c292e2fa75ffde0eea4f5351bc2b135"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ResolvablePointerVerdict.ReleaseLeases"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1ade8f28f7dad788eb5ac6838782f90093d526ad392293158ba8a7acb5a7111f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-release"
+  content_hash: "0e53a19a3abf3cd5e1c937740ec2578150271494635da49292eeaa26643c813b"
+  source_hash: "5e1fc0749940ce9e70f5f31c448e5aca5c292e2fa75ffde0eea4f5351bc2b135"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ResolvablePointerVerdict.HeldLeaseIDs"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bd2167025ff23396cb5bcfb6e738c8424a124b95c0b9d977d9f38919fe0875b4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-release"
+  content_hash: "0e53a19a3abf3cd5e1c937740ec2578150271494635da49292eeaa26643c813b"
+  source_hash: "5e1fc0749940ce9e70f5f31c448e5aca5c292e2fa75ffde0eea4f5351bc2b135"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestResolvablePointerAndLockPushVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0dfdc763d6975be5fd6e6b4cbf5b1982a941bdbe620b1096bd56441434003b4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.CollectionLocker"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2122f93ba37920bc63087bac54bb2f60618e1adcd9882f0c25ab41c6e1230a9c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.RunUnderCollectionLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b6bc2d153a7d8bedf8bb9a115c0e7a320ee0654b038e4dfb46c155c07ece81a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.RunUnderCollectionLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3497255e3f4f84fddcf91e91b40e94714420a1910dc076ba03da25af0db1eda1"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestResolvablePointerAndLockPushVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a0dfdc763d6975be5fd6e6b4cbf5b1982a941bdbe620b1096bd56441434003b4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemStorePutGetAvailabilityDeduplicationRetentionAndIncompleteResume"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07f63473a1d67f762345b5aefc6f868a06e4cfe14fd75018ad4e46483ef8cec4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-retention-fenced"
+  content_hash: "cd514bf7285e080f9134602abbd7cf29ebada501dc5e7981fe7937eb2673a661"
+  source_hash: "26a3eac6475b2e42eb06184885307c4ceb743792a6b4c986bbc15cba38de5302"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSStoreLayoutConfinementIncompleteBorrowAndRetention"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7bde44971edb2c2dad0152f1a9583416d4269c07d8e4dc512b787b10f900d12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-expiry"
+  content_hash: "3c122657f3ec194d48f87424308ef9fe9ebdf4e83a3b2bce7af784b13767db4c"
+  source_hash: "20a9b4f5eb27ac7c0947ad800973657b957daec34b6fe1343d1a6b2eb857b028"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.Store.ExpirePendingRoots"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fe0a403c05eded841fdf120779d90e0a24807bfb6dbd72f89c8d00a05937ab04"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-expiry"
+  content_hash: "3c122657f3ec194d48f87424308ef9fe9ebdf4e83a3b2bce7af784b13767db4c"
+  source_hash: "20a9b4f5eb27ac7c0947ad800973657b957daec34b6fe1343d1a6b2eb857b028"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.Store.ExpirePendingRoots"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "edf75426cdc94e4b31a6a13b5aa3795fb1c4e657ac48f66481e87f0c031660f8"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-expiry"
+  content_hash: "3c122657f3ec194d48f87424308ef9fe9ebdf4e83a3b2bce7af784b13767db4c"
+  source_hash: "20a9b4f5eb27ac7c0947ad800973657b957daec34b6fe1343d1a6b2eb857b028"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-expiry"
+  content_hash: "3c122657f3ec194d48f87424308ef9fe9ebdf4e83a3b2bce7af784b13767db4c"
+  source_hash: "20a9b4f5eb27ac7c0947ad800973657b957daec34b6fe1343d1a6b2eb857b028"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pending-roots"
+  content_hash: "685abc0bf6e7753b3f05ed8aaec9933a3eafcdc954a8ecd800d2e47084baa42b"
+  source_hash: "c654d14ea589352ca536d2f1531a8f376372566da31e31be5aeb4f61a9039cc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PendingUploadRoot"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7b737f865c0a975cdedb9a99617c28c49a9349eea7de918d07844174df077a19"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pending-roots"
+  content_hash: "685abc0bf6e7753b3f05ed8aaec9933a3eafcdc954a8ecd800d2e47084baa42b"
+  source_hash: "c654d14ea589352ca536d2f1531a8f376372566da31e31be5aeb4f61a9039cc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.RetentionLease"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "00be7a031ae7d4305f429c1dc50c8451becb58910975c1360d72b0b56a0bc55c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pending-roots"
+  content_hash: "685abc0bf6e7753b3f05ed8aaec9933a3eafcdc954a8ecd800d2e47084baa42b"
+  source_hash: "c654d14ea589352ca536d2f1531a8f376372566da31e31be5aeb4f61a9039cc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-pending-roots"
+  content_hash: "685abc0bf6e7753b3f05ed8aaec9933a3eafcdc954a8ecd800d2e47084baa42b"
+  source_hash: "c654d14ea589352ca536d2f1531a8f376372566da31e31be5aeb4f61a9039cc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-observer"
+  content_hash: "f49e2509c7344db09fe97063880ca067f9a29a7b7ec71a9c773fc0b377684201"
+  source_hash: "98830519df66912a174e084e8ae21b6f0defcc670c689892d01c4b10862bd434"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-observer"
+  content_hash: "f49e2509c7344db09fe97063880ca067f9a29a7b7ec71a9c773fc0b377684201"
+  source_hash: "98830519df66912a174e084e8ae21b6f0defcc670c689892d01c4b10862bd434"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.PruneResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "27088f671d198f09987de2daa70fa32e9de6fc0ca7c33d9c8397387821c55b77"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-observer"
+  content_hash: "f49e2509c7344db09fe97063880ca067f9a29a7b7ec71a9c773fc0b377684201"
+  source_hash: "98830519df66912a174e084e8ae21b6f0defcc670c689892d01c4b10862bd434"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-observer-complete"
+  content_hash: "f459ac01eae80265daeb16864e5b9e6890b29cee7957b44e958682b0bdb6e093"
+  source_hash: "7f07adfd3fbae22f5c4f5e89f16939046584a29b510f9ca3dab6a796a7157512"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.ScanReachablePointers"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d6f6adb6e73471278cd7bb060d0a60858d52dc26c3314bb679a4a4bb43bb9f7a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-observer-complete"
+  content_hash: "f459ac01eae80265daeb16864e5b9e6890b29cee7957b44e958682b0bdb6e093"
+  source_hash: "7f07adfd3fbae22f5c4f5e89f16939046584a29b510f9ca3dab6a796a7157512"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.Prune"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef685f57375a12b90aa5854893c92840db0104e6386280ba80f7543d22f905b5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-observer-complete"
+  content_hash: "f459ac01eae80265daeb16864e5b9e6890b29cee7957b44e958682b0bdb6e093"
+  source_hash: "7f07adfd3fbae22f5c4f5e89f16939046584a29b510f9ca3dab6a796a7157512"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.LockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3e826bfe1f0f4c8db4bf30e2bd02fa70e1aa8c20d158a92b1dcbf439701a7055"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.NewLockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dbb1e1bfefb5f5d7ec475513c15f5d815c1ef3fc524e51bbeb70b9335e3e5d34"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.OpenLockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "66aeb7fa91198b4455814d20d9c20871b7e91544a44948a31b5b4c5c543a9f72"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.OpenLockTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8d58bc5bf9c3cf790fbcd53d6cbbfabda34d5562803459524a8ceeaaff2b7c37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestLFSCoreStoresAndAgentStructuralProofs"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "91ba0bc0bbf137c5e21ed14654b53f50d54ac6a1cebee69333250f6bd100a2fe"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-seam"
+  content_hash: "17e63a68297d429b4012b8df73aa5b2138ce11dc3ca36d79b4ce4f15eccdbf35"
+  source_hash: "d8e7971b87470943f0afba6105be18cdd581fa91d2cd5ee7952b94fc0a5f0a8a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-path"
+  content_hash: "1a1bbdcc528025a1645007fbaa8d88622802dd0b0f128a8b842b056bdfcbe577"
+  source_hash: "53be775d8d3bcf7a74e866ca348748a7a5b413ec52cdfeef525a872c5639e868"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ValidateLockPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab1d2ad7559f7e672f53524d3f7dc069eb0bd626f97277bc44870db48002804a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-path"
+  content_hash: "1a1bbdcc528025a1645007fbaa8d88622802dd0b0f128a8b842b056bdfcbe577"
+  source_hash: "53be775d8d3bcf7a74e866ca348748a7a5b413ec52cdfeef525a872c5639e868"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-path"
+  content_hash: "1a1bbdcc528025a1645007fbaa8d88622802dd0b0f128a8b842b056bdfcbe577"
+  source_hash: "53be775d8d3bcf7a74e866ca348748a7a5b413ec52cdfeef525a872c5639e868"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-path"
+  content_hash: "1a1bbdcc528025a1645007fbaa8d88622802dd0b0f128a8b842b056bdfcbe577"
+  source_hash: "53be775d8d3bcf7a74e866ca348748a7a5b413ec52cdfeef525a872c5639e868"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-policy"
+  content_hash: "b17b0675a0bbc4a2fd684fbb3f1523cd49ee68f51666da6e4a27d87920e0f5a8"
+  source_hash: "ea7c60a2495ac19e6dd029b9d0a206b054ad5ea69d1ffd0ccf982e8fb2549058"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.LockAuthorizer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0d44c7def9d296b0c26aa6152248045a6224a4059bb7b56dca0c59da402821b4"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-policy"
+  content_hash: "b17b0675a0bbc4a2fd684fbb3f1523cd49ee68f51666da6e4a27d87920e0f5a8"
+  source_hash: "ea7c60a2495ac19e6dd029b9d0a206b054ad5ea69d1ffd0ccf982e8fb2549058"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.AuthorizeLockCall"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "503c6dd41e12816522a19be2c46d7970c64d022c03346c550b848d05f7298e40"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-policy"
+  content_hash: "b17b0675a0bbc4a2fd684fbb3f1523cd49ee68f51666da6e4a27d87920e0f5a8"
+  source_hash: "ea7c60a2495ac19e6dd029b9d0a206b054ad5ea69d1ffd0ccf982e8fb2549058"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-create"
+  content_hash: "ee370342885b01976318dc301b64241042d073d9bd3eb1676d29c2f841dce68e"
+  source_hash: "363798381cfa4b412db5ec9b263b4682e1071884a15418c5ce2ba13d93c8b583"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.LockStore.CreateLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea25453ff112341eba65d6ea3c7ff98d01b1683d5870099da82e3bbfad088490"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-create"
+  content_hash: "ee370342885b01976318dc301b64241042d073d9bd3eb1676d29c2f841dce68e"
+  source_hash: "363798381cfa4b412db5ec9b263b4682e1071884a15418c5ce2ba13d93c8b583"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.LockStore.CreateLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3924b7a6d2434d662fe919d5ecc1f8e0340ee415a68df264032879944e49c349"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-create"
+  content_hash: "ee370342885b01976318dc301b64241042d073d9bd3eb1676d29c2f841dce68e"
+  source_hash: "363798381cfa4b412db5ec9b263b4682e1071884a15418c5ce2ba13d93c8b583"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-create"
+  content_hash: "ee370342885b01976318dc301b64241042d073d9bd3eb1676d29c2f841dce68e"
+  source_hash: "363798381cfa4b412db5ec9b263b4682e1071884a15418c5ce2ba13d93c8b583"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "633b0fd5f7391b4f8275766f6e5caac5dbc998aa0ce211ad438e9b8c7170dad7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-create"
+  content_hash: "ee370342885b01976318dc301b64241042d073d9bd3eb1676d29c2f841dce68e"
+  source_hash: "363798381cfa4b412db5ec9b263b4682e1071884a15418c5ce2ba13d93c8b583"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-unlock"
+  content_hash: "deda42206df447f544a610af00599da7f6e1df70e6405728bf22d1a937c57f66"
+  source_hash: "d9050c6585ef70a5cf35ab95e8f446d72d5c771398ca0431549881cb60c08141"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.LockStore.Unlock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54be6b38dae3f06865dc6530d6d3ec1605da69c478f1f62d31aea090b455cb63"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-unlock"
+  content_hash: "deda42206df447f544a610af00599da7f6e1df70e6405728bf22d1a937c57f66"
+  source_hash: "d9050c6585ef70a5cf35ab95e8f446d72d5c771398ca0431549881cb60c08141"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.LockStore.Unlock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1c463316a30e82fb88342f4216bc4de2f67481816373c2a18dcd799a670e2e72"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-unlock"
+  content_hash: "deda42206df447f544a610af00599da7f6e1df70e6405728bf22d1a937c57f66"
+  source_hash: "d9050c6585ef70a5cf35ab95e8f446d72d5c771398ca0431549881cb60c08141"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-unlock"
+  content_hash: "deda42206df447f544a610af00599da7f6e1df70e6405728bf22d1a937c57f66"
+  source_hash: "d9050c6585ef70a5cf35ab95e8f446d72d5c771398ca0431549881cb60c08141"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "633b0fd5f7391b4f8275766f6e5caac5dbc998aa0ce211ad438e9b8c7170dad7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-unlock"
+  content_hash: "deda42206df447f544a610af00599da7f6e1df70e6405728bf22d1a937c57f66"
+  source_hash: "d9050c6585ef70a5cf35ab95e8f446d72d5c771398ca0431549881cb60c08141"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.LockID"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dc1750e4226931ef4641bcd8faade213d87475aa85af10b3190a3fc484a73a8f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.LockStore.CreateLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ea25453ff112341eba65d6ea3c7ff98d01b1683d5870099da82e3bbfad088490"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.LockStore.CreateLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3924b7a6d2434d662fe919d5ecc1f8e0340ee415a68df264032879944e49c349"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "633b0fd5f7391b4f8275766f6e5caac5dbc998aa0ce211ad438e9b8c7170dad7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-identity"
+  content_hash: "1a05cbb03efab5c7ab7fb3623e98a378f62a3213a397aa78c3368b0d58d69754"
+  source_hash: "e3fce9948f11f2a848231162b121f0b2b494ac779e05f1a7a0dd3dbbb2847cd5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-scope"
+  content_hash: "7640d9c56a039eb90e571572ae5737bfa2f9be68af7b4403d6e63999feb26367"
+  source_hash: "f09314f22342dacc43a689201b8f1bd1f7518e3259a3f8cc341965e9b8295e08"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.LockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "76166a0c49132895eebc72efad5c8ca0722563910c1a845525dc45f0750a2ba0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-scope"
+  content_hash: "7640d9c56a039eb90e571572ae5737bfa2f9be68af7b4403d6e63999feb26367"
+  source_hash: "f09314f22342dacc43a689201b8f1bd1f7518e3259a3f8cc341965e9b8295e08"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.LockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e003d4a43347477cfbea0bcbce78488d4c962c7e149cfea9061ba99e7b178579"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-scope"
+  content_hash: "7640d9c56a039eb90e571572ae5737bfa2f9be68af7b4403d6e63999feb26367"
+  source_hash: "f09314f22342dacc43a689201b8f1bd1f7518e3259a3f8cc341965e9b8295e08"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-scope"
+  content_hash: "7640d9c56a039eb90e571572ae5737bfa2f9be68af7b4403d6e63999feb26367"
+  source_hash: "f09314f22342dacc43a689201b8f1bd1f7518e3259a3f8cc341965e9b8295e08"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-scope"
+  content_hash: "7640d9c56a039eb90e571572ae5737bfa2f9be68af7b4403d6e63999feb26367"
+  source_hash: "f09314f22342dacc43a689201b8f1bd1f7518e3259a3f8cc341965e9b8295e08"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.LockSnapshot"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3c3896f0bd512f36af569461ad57edcf13fc67c8d3a767b163837d450deffeac"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PaginateLocks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c6a93e360f9f7f91c94796c0e77b0ad95270fff9946ad37ea9298d26dd1bbda3"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.LockStore.SnapshotLocks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "462dc89c138e99b5be30f85a472a9b3e605c2889d2faa1536677285e942e6f52"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.LockStore.SnapshotLocks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a32250b9bebf816154ef722e9f35de2692af65e7319eee2c4c11190d9141ed94"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreRapidDifferentialModel"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "633b0fd5f7391b4f8275766f6e5caac5dbc998aa0ce211ad438e9b8c7170dad7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-snapshot"
+  content_hash: "5d3113ac27df434e3a97ed02af8e1b1c2b824766181192e61f24312e98a94028"
+  source_hash: "d005e1092641d0ef2393dc11a75a14305bb9504069754c5845afe5a30d574d44"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-atomic"
+  content_hash: "e85ef459a593a75e787e5e414fc89303434d6b8bdf8223182d3b75e18b87643a"
+  source_hash: "7f6a78556355f9e6bff841b2f5025aaf0debcfb31c603f92c5a948c645e72ae3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.LockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "76166a0c49132895eebc72efad5c8ca0722563910c1a845525dc45f0750a2ba0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-atomic"
+  content_hash: "e85ef459a593a75e787e5e414fc89303434d6b8bdf8223182d3b75e18b87643a"
+  source_hash: "7f6a78556355f9e6bff841b2f5025aaf0debcfb31c603f92c5a948c645e72ae3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.LockStore"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e003d4a43347477cfbea0bcbce78488d4c962c7e149cfea9061ba99e7b178579"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-atomic"
+  content_hash: "e85ef459a593a75e787e5e414fc89303434d6b8bdf8223182d3b75e18b87643a"
+  source_hash: "7f6a78556355f9e6bff841b2f5025aaf0debcfb31c603f92c5a948c645e72ae3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.OutcomeUnknownError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0a8dcbad8d88fc611f8f40c3b722c185e22a42fa52ce95ca03b0121543a0caf7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-atomic"
+  content_hash: "e85ef459a593a75e787e5e414fc89303434d6b8bdf8223182d3b75e18b87643a"
+  source_hash: "7f6a78556355f9e6bff841b2f5025aaf0debcfb31c603f92c5a948c645e72ae3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lock-atomic"
+  content_hash: "e85ef459a593a75e787e5e414fc89303434d6b8bdf8223182d3b75e18b87643a"
+  source_hash: "7f6a78556355f9e6bff841b2f5025aaf0debcfb31c603f92c5a948c645e72ae3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/fs.TestFSLockStoreAtomicityPersistenceSnapshotGuardAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "eb234ec5595f97dde0c2a4404d53455911a874b5bd5dc2ce55d795b5d4477bed"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lockable"
+  content_hash: "f97ced1f1d39cd40f6b9ba53c74721c980b81be15ffd85e0ffe9d2710f70d7fa"
+  source_hash: "5cdaec54315c9c2cf80c2018c2def41455d31ae6774766d6749686c94d73423c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewLockableReadOnlyRule"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3f7dd7548667c0a8c98a3e4824470046c499b3a3e822c14b65ea1893c72ad81d"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-lockable"
+  content_hash: "f97ced1f1d39cd40f6b9ba53c74721c980b81be15ffd85e0ffe9d2710f70d7fa"
+  source_hash: "5cdaec54315c9c2cf80c2018c2def41455d31ae6774766d6749686c94d73423c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ParsePointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "81f4c2de7020c9322ef9d144947c11405ad6d20b702659cd83d3a215b2a7ccc7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ValidateLockPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab1d2ad7559f7e672f53524d3f7dc069eb0bd626f97277bc44870db48002804a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestPointerParseEncodeRecognitionAndBoundaries"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2bf7cd82efa3cd565c6d423c74a928d1b4bbee7c5b72596664cd152ec9e7297"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestLockPathAuthCursorsAndLockableRule"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ec58d189354e98ed48e83b061d8348c08a7468d0b8c5910f7e922ccb14f3e12c"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-precedence"
+  content_hash: "021ff8e6eb874339b90192633b189147142d90b96951093eb47ce3ece302adf2"
+  source_hash: "cf1433f6adcb96225feb05121350ccac73715674fe778ad879042cac86c0e15e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/lfs/mem.TestMemLockStoreAtomicitySnapshotsEvictionAndUnlock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9095a3c72987b4440613c7b2f5aacfd07abd351f19d1fff8cf96234bb72059b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrorKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "28e155d47a10818987424fa659ac1f9741ef72deb173993ed59ab9d11e35e6d0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrInvalidPointer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8c4e296ee274d1cb72873f6558aa8e2b4bbff6983249fcce6a74a15ea752f099"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrPayloadMissing"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2b1f6a9a64705a715425d5df114cd51d302789dfdd40f59508d948687c0e4089"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrPayloadCorrupt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "be1fea9d427f2072e8f70eae7e8525ee7abcbb02e984e4f40e582d0b93b42a2a"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrLockHeld"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "08283afee06a39b0273c415a39ed6f45d8789973084729304de03b1e263b2543"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.ErrLockNotFound"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b2dd049810c7cda129ea34925566787d00aebf5440d8d5bb078e12a1efb078ba"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-outcomes"
+  content_hash: "7d469b798f514077e5715c9150d7998324f9d3e3c106e86cc8965fb938fa6d40"
+  source_hash: "df161d8163f3085dad8e3c1fa92169b996d039d3d076d9d05dae61b26c338195"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestErrorsNilSafetyDistinctnessHostPrivateUnavailableAndRedaction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "09df0e82f2c8a8cf7957fed8c777e6f84cb7894e7a51926bcd6c984838e3674f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-error-data"
+  content_hash: "ed0e1863958eec1572a25aeea311a3616551af1f6de6bcf063b02107c168d918"
+  source_hash: "83d3dae6b129390b6a5f756d3e58e2de9e2f147db7de8e39048d598795ed0875"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.InvalidPointerError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e3a65a5ca625b7a6125a293be9af3ce280c7e4fb104c054ac7fa075a9e1caee5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-error-data"
+  content_hash: "ed0e1863958eec1572a25aeea311a3616551af1f6de6bcf063b02107c168d918"
+  source_hash: "83d3dae6b129390b6a5f756d3e58e2de9e2f147db7de8e39048d598795ed0875"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadMissingError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f913ee2a2422a0a838a049c165b4dd96c2b3008a37911de30c87c179b40f4f0f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-error-data"
+  content_hash: "ed0e1863958eec1572a25aeea311a3616551af1f6de6bcf063b02107c168d918"
+  source_hash: "83d3dae6b129390b6a5f756d3e58e2de9e2f147db7de8e39048d598795ed0875"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PayloadCorruptError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5041b297ecdfed4931488feecae46efeceb753327351617adec9e50414c2cd15"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-error-data"
+  content_hash: "ed0e1863958eec1572a25aeea311a3616551af1f6de6bcf063b02107c168d918"
+  source_hash: "83d3dae6b129390b6a5f756d3e58e2de9e2f147db7de8e39048d598795ed0875"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.LockHeldError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e7149ddc79f5308141135652d430647e585b4f74544063ba1385a8c68dc3407e"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-error-data"
+  content_hash: "ed0e1863958eec1572a25aeea311a3616551af1f6de6bcf063b02107c168d918"
+  source_hash: "83d3dae6b129390b6a5f756d3e58e2de9e2f147db7de8e39048d598795ed0875"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.RedactDiagnostic"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c6f8bc565fab9034d1d0f6f6da9aa01fa29abe4e4e25befbd362dfd39dd1ef2b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-error-data"
+  content_hash: "ed0e1863958eec1572a25aeea311a3616551af1f6de6bcf063b02107c168d918"
+  source_hash: "83d3dae6b129390b6a5f756d3e58e2de9e2f147db7de8e39048d598795ed0875"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestErrorsNilSafetyDistinctnessHostPrivateUnavailableAndRedaction"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "09df0e82f2c8a8cf7957fed8c777e6f84cb7894e7a51926bcd6c984838e3674f"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-release"
+  content_hash: "644b909766a026974f8b12beffe70819eb13992f0af2b348b96ea8d202b4cbbe"
+  source_hash: "b2a859691b435300502158c2c7ac9b4e2f4c03231123ee419436aa1d63da1d9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.NewVerifiedPayloadReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "01d6ef1eed7b93bf879571180cd7d38de4559916fdaaa4cda9bfd7f68cd21f41"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-release"
+  content_hash: "644b909766a026974f8b12beffe70819eb13992f0af2b348b96ea8d202b4cbbe"
+  source_hash: "b2a859691b435300502158c2c7ac9b4e2f4c03231123ee419436aa1d63da1d9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-release"
+  content_hash: "644b909766a026974f8b12beffe70819eb13992f0af2b348b96ea8d202b4cbbe"
+  source_hash: "b2a859691b435300502158c2c7ac9b4e2f4c03231123ee419436aa1d63da1d9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-release"
+  content_hash: "644b909766a026974f8b12beffe70819eb13992f0af2b348b96ea8d202b4cbbe"
+  source_hash: "b2a859691b435300502158c2c7ac9b4e2f4c03231123ee419436aa1d63da1d9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestVerifiedStreamBoundsOwnerCheckAndAdapters"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "003beff4a50be1f998cfd6a0665e7797521f563f7ac422e581c45f54f0532a37"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-release"
+  content_hash: "644b909766a026974f8b12beffe70819eb13992f0af2b348b96ea8d202b4cbbe"
+  source_hash: "b2a859691b435300502158c2c7ac9b4e2f4c03231123ee419436aa1d63da1d9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-success"
+  content_hash: "ebbdc43b777fd0fc31faba3acad8aaeb87c621aeaf25fb2c288025ac85777c16"
+  source_hash: "a4f1eb2bfaf56561217186f58d3f6be55ce4d3002cb1288ba25a54c83c9d2991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.CleanResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "15d72e4289890f0157b13794bd21b76bbe86eb6bccb4889388d30368eccbdf32"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-success"
+  content_hash: "ebbdc43b777fd0fc31faba3acad8aaeb87c621aeaf25fb2c288025ac85777c16"
+  source_hash: "a4f1eb2bfaf56561217186f58d3f6be55ce4d3002cb1288ba25a54c83c9d2991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.SmudgeResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af939db937dc1d0e7612f00309d42b19bc2c805d2666d2d33f0741369bd5137d"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-success"
+  content_hash: "ebbdc43b777fd0fc31faba3acad8aaeb87c621aeaf25fb2c288025ac85777c16"
+  source_hash: "a4f1eb2bfaf56561217186f58d3f6be55ce4d3002cb1288ba25a54c83c9d2991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.PruneResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "27088f671d198f09987de2daa70fa32e9de6fc0ca7c33d9c8397387821c55b77"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-success"
+  content_hash: "ebbdc43b777fd0fc31faba3acad8aaeb87c621aeaf25fb2c288025ac85777c16"
+  source_hash: "a4f1eb2bfaf56561217186f58d3f6be55ce4d3002cb1288ba25a54c83c9d2991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.PutPayloadResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a6694c61ab9f980b57889428db035e0d8bffc4d78e9a3e921d13e03cde91ade2"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-success"
+  content_hash: "ebbdc43b777fd0fc31faba3acad8aaeb87c621aeaf25fb2c288025ac85777c16"
+  source_hash: "a4f1eb2bfaf56561217186f58d3f6be55ce4d3002cb1288ba25a54c83c9d2991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.TestCleanSmudgeExtensionsSelectionSkipErrorsAndFilterDriver"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6ee02445bd2ff60916ae81c5e0147da913a7cd050794beb6febae3e0b9c6a2cd"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-success"
+  content_hash: "ebbdc43b777fd0fc31faba3acad8aaeb87c621aeaf25fb2c288025ac85777c16"
+  source_hash: "a4f1eb2bfaf56561217186f58d3f6be55ce4d3002cb1288ba25a54c83c9d2991"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestPruneReachableScanGraceRootsLeasesAndIncompleteWalkSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ba01267d02e99e559ef6777d4f2eea39044bf1c3a52d6e87b0fcf6193a03cdb7"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-setting"
+  content_hash: "87d14cfbf4931a74fa894110efcd8f8ec3d239486dd85cda5f6e1594e832181f"
+  source_hash: "29e71df838eddb7371796009e6f5d56c4a592eb9e25c62f9df9275409d1baf92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TranslateStorageRoot"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b1573717489c08901b191f1c629092443ade7052eb40e009966c746e0ee7bc33"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-setting"
+  content_hash: "87d14cfbf4931a74fa894110efcd8f8ec3d239486dd85cda5f6e1594e832181f"
+  source_hash: "29e71df838eddb7371796009e6f5d56c4a592eb9e25c62f9df9275409d1baf92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.NewStorageRootResolver"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "70df57ecd3f6624e84ad57c932536575774697956e8c2de4354f49ebd1dd65a9"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-setting"
+  content_hash: "87d14cfbf4931a74fa894110efcd8f8ec3d239486dd85cda5f6e1594e832181f"
+  source_hash: "29e71df838eddb7371796009e6f5d56c4a592eb9e25c62f9df9275409d1baf92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ResolveStorageDir"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "590849f06b6f756382b85c3aa74f8c1047adad14c065a549d717690f878e6e72"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-setting"
+  content_hash: "87d14cfbf4931a74fa894110efcd8f8ec3d239486dd85cda5f6e1594e832181f"
+  source_hash: "29e71df838eddb7371796009e6f5d56c4a592eb9e25c62f9df9275409d1baf92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestTranslateStorageSkipDownloadPathSelectionExtensionsAccessAndSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e024edfd1faed2c9b6375302de632742a28ac5dd328ec7a3711dd3b8f190dbf0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-setting"
+  content_hash: "87d14cfbf4931a74fa894110efcd8f8ec3d239486dd85cda5f6e1594e832181f"
+  source_hash: "29e71df838eddb7371796009e6f5d56c4a592eb9e25c62f9df9275409d1baf92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestOracleNativeGitFetchHeadAndConfigLFSInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5d8d28f2dddebaf98b8c69600e5a13b2b3fb9334c5fbbf5912259c7c76d45241"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-storage-setting"
+  content_hash: "87d14cfbf4931a74fa894110efcd8f8ec3d239486dd85cda5f6e1594e832181f"
+  source_hash: "29e71df838eddb7371796009e6f5d56c4a592eb9e25c62f9df9275409d1baf92"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestOracleNativeGitFetchHeadAndPorcelainLFSInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8810cf40e1889b932d2476940b5bc992dc947526250af76b654e43bbf8824da5"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-setting"
+  content_hash: "0aec6cb44c0e93540787237566f66df88847f7b795ec6834c4223be6b481a031"
+  source_hash: "171228ae14f5f3254b266eaa30aa0fe6e71d70460fd5ec06e48b63bc54f85ccf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TranslateSkipDownloadErrors"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f3b026e02149b688040e24a1da1eba438fc3a159a09775ce44ea40fbbdbed38d"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-skip-download-setting"
+  content_hash: "0aec6cb44c0e93540787237566f66df88847f7b795ec6834c4223be6b481a031"
+  source_hash: "171228ae14f5f3254b266eaa30aa0fe6e71d70460fd5ec06e48b63bc54f85ccf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestTranslateStorageSkipDownloadPathSelectionExtensionsAccessAndSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e024edfd1faed2c9b6375302de632742a28ac5dd328ec7a3711dd3b8f190dbf0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-config"
+  content_hash: "390b25956d6b4a6cd00e9f8b35746b7e9b6c7cb31a42d2c08d4f297276d710a9"
+  source_hash: "1d29d7ca54b209021f1b93efb3cb58b171233285fc3fb8753a61804507e1b171"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TranslatePathSelection"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6a185dfd147cabe189504173001d6a0d5aec48ea3d1b9293d585aeb03ce5e973"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-config"
+  content_hash: "390b25956d6b4a6cd00e9f8b35746b7e9b6c7cb31a42d2c08d4f297276d710a9"
+  source_hash: "1d29d7ca54b209021f1b93efb3cb58b171233285fc3fb8753a61804507e1b171"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestTranslateStorageSkipDownloadPathSelectionExtensionsAccessAndSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e024edfd1faed2c9b6375302de632742a28ac5dd328ec7a3711dd3b8f190dbf0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-filter-config"
+  content_hash: "390b25956d6b4a6cd00e9f8b35746b7e9b6c7cb31a42d2c08d4f297276d710a9"
+  source_hash: "1d29d7ca54b209021f1b93efb3cb58b171233285fc3fb8753a61804507e1b171"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestOracleNativeGitFetchHeadAndConfigLFSInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5d8d28f2dddebaf98b8c69600e5a13b2b3fb9334c5fbbf5912259c7c76d45241"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-config"
+  content_hash: "cfa729300d4c761a55c43f5b06aa82d31b3783f2e504bc5fbde43999aa7712a6"
+  source_hash: "a78c13502baa155c04944df22987deb9ff0a5c9b072e1a53e79df221a08d1d99"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TranslateExtensions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "76a9dca1788b74ad127ef95718d6e0cbfead567b7c850484def683d85c33b953"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-config"
+  content_hash: "cfa729300d4c761a55c43f5b06aa82d31b3783f2e504bc5fbde43999aa7712a6"
+  source_hash: "a78c13502baa155c04944df22987deb9ff0a5c9b072e1a53e79df221a08d1d99"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestTranslateStorageSkipDownloadPathSelectionExtensionsAccessAndSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e024edfd1faed2c9b6375302de632742a28ac5dd328ec7a3711dd3b8f190dbf0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-admission"
+  content_hash: "08304f4d5bf6252d96e74b5df9b0b05a92f78cfbb0f60c9b79aeee111dd7af73"
+  source_hash: "e095f1032d75458884aec1d3b260f272aa6ba720c121255020561e0282799e2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.IsAdmittedLFSConfigKey"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ecf5b4fe6a20ada051089494cd676a5f4efc00c8b30819da2eedbba9ca08967"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-admission"
+  content_hash: "08304f4d5bf6252d96e74b5df9b0b05a92f78cfbb0f60c9b79aeee111dd7af73"
+  source_hash: "e095f1032d75458884aec1d3b260f272aa6ba720c121255020561e0282799e2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.Load"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b5431a313f2640bb27d75b905320cf1001cd96d5ae1ece5a155ebc2d503a0c0b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-admission"
+  content_hash: "08304f4d5bf6252d96e74b5df9b0b05a92f78cfbb0f60c9b79aeee111dd7af73"
+  source_hash: "e095f1032d75458884aec1d3b260f272aa6ba720c121255020561e0282799e2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TranslateExtensions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "76a9dca1788b74ad127ef95718d6e0cbfead567b7c850484def683d85c33b953"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-admission"
+  content_hash: "08304f4d5bf6252d96e74b5df9b0b05a92f78cfbb0f60c9b79aeee111dd7af73"
+  source_hash: "e095f1032d75458884aec1d3b260f272aa6ba720c121255020561e0282799e2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestLFSConfigSourceSelectionNoSymlinkKeyFilterAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d5239570e265ef5bf003e1cdada811a1083503b3bb8d934afef0090fb4b90f11"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-extension-admission"
+  content_hash: "08304f4d5bf6252d96e74b5df9b0b05a92f78cfbb0f60c9b79aeee111dd7af73"
+  source_hash: "e095f1032d75458884aec1d3b260f272aa6ba720c121255020561e0282799e2f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestTranslateStorageSkipDownloadPathSelectionExtensionsAccessAndSettings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e024edfd1faed2c9b6375302de632742a28ac5dd328ec7a3711dd3b8f190dbf0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-native"
+  content_hash: "5156d9d8277df0a67eb4c0653cdeb9ed059782750d8d5803f6688cf8c78e4120"
+  source_hash: "1466abbe65182e7b90810ba9584654468536f2763e216802bb5be44544a4a1c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Clean"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "145deb8f4e49cd65f842db34cf223ed05042f2d4a057920eb4ca8cc97e7aa0f0"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-native"
+  content_hash: "5156d9d8277df0a67eb4c0653cdeb9ed059782750d8d5803f6688cf8c78e4120"
+  source_hash: "1466abbe65182e7b90810ba9584654468536f2763e216802bb5be44544a4a1c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lfs.Smudge"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab4bc68c4f255591bfd7ccce6332d3da0ad872bff456ad1a1997beb704b6836b"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-native"
+  content_hash: "5156d9d8277df0a67eb4c0653cdeb9ed059782750d8d5803f6688cf8c78e4120"
+  source_hash: "1466abbe65182e7b90810ba9584654468536f2763e216802bb5be44544a4a1c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.DiscoverEndpoint"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "871e08e293e999861c478fa69a59866c62a3f769e4efe409bfd829e64ee817de"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-native"
+  content_hash: "5156d9d8277df0a67eb4c0653cdeb9ed059782750d8d5803f6688cf8c78e4120"
+  source_hash: "1466abbe65182e7b90810ba9584654468536f2763e216802bb5be44544a4a1c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.FetchPayloads"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e4f83dc86ad47e197ddfa191d229796320d721830ce21c1ab9f1db6964d42651"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-native"
+  content_hash: "5156d9d8277df0a67eb4c0653cdeb9ed059782750d8d5803f6688cf8c78e4120"
+  source_hash: "1466abbe65182e7b90810ba9584654468536f2763e216802bb5be44544a4a1c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/lfs.TestOracleNativeGitFetchHeadAndConfigLFSInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5d8d28f2dddebaf98b8c69600e5a13b2b3fb9334c5fbbf5912259c7c76d45241"
+}
+
+bindings {
+  requirement_id: "REQ-lfs-native"
+  content_hash: "5156d9d8277df0a67eb4c0653cdeb9ed059782750d8d5803f6688cf8c78e4120"
+  source_hash: "1466abbe65182e7b90810ba9584654468536f2763e216802bb5be44544a4a1c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/lfs.TestOracleNativeGitFetchHeadAndPorcelainLFSInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8810cf40e1889b932d2476940b5bc992dc947526250af76b654e43bbf8824da5"
+}

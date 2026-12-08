@@ -1,0 +1,5 @@
+# Pinned upstream reference checkouts provisioned by `task ref`
+/.ref/
+
+# Ephemeral benchmark outputs and pprof profiles
+/.bench/

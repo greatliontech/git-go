@@ -1,0 +1,295 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-operations-nothing-outlives"
+  content_hash: "f97b8ab265481c5596ed20066c7cd73133295366e72c64a6fb366e689899617b"
+  source_hash: "337304eeea90fd3268a9091d0ea403fc0e51a83e94d168a63831fa00ca437281"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestProtocolIdleDeadlineCancellationZeroPacketAndEarlyPackClose"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801e9092f9998708ef99f3d77d9e46c655fb63f22563fa9ea40d14f90ec0dd0f"
+}
+
+bindings {
+  requirement_id: "REQ-operations-nothing-outlives"
+  content_hash: "f97b8ab265481c5596ed20066c7cd73133295366e72c64a6fb366e689899617b"
+  source_hash: "337304eeea90fd3268a9091d0ea403fc0e51a83e94d168a63831fa00ca437281"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestHTTPCarrierCredentialsSOCKSProxyAddressFamilyAndRaceTimeouts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f405328bcc5470dcbcc7f90c7edac6e7b7ef0bddaa6e27017e76fc51a34fcf48"
+}
+
+bindings {
+  requirement_id: "REQ-operations-nothing-outlives"
+  content_hash: "f97b8ab265481c5596ed20066c7cd73133295366e72c64a6fb366e689899617b"
+  source_hash: "337304eeea90fd3268a9091d0ea403fc0e51a83e94d168a63831fa00ca437281"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport.TestStreamProtocolIdleVsCarrierIdleAndSSHProbeDrain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3ca8be8ecad9d862fc089805be6c2ab2f4c26dd57ce4bc1a6ab62716de1ca41e"
+}
+
+bindings {
+  requirement_id: "REQ-operations-no-implicit"
+  content_hash: "07b35af4f370b5ecb2d71d459e7d2a2898bfcb5c92fb90355dfbc4f1c659baed"
+  source_hash: "8d0f42f40f4e3f038da0d920899e957bd23fcaf1df3035960a28445520ca8f68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPackageDependencyGraph"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "fd68ff94e5ec96a479c92c825d7db3c8d3703df11717e31db499ac91673e8b42"
+}
+
+bindings {
+  requirement_id: "REQ-operations-no-implicit"
+  content_hash: "07b35af4f370b5ecb2d71d459e7d2a2898bfcb5c92fb90355dfbc4f1c659baed"
+  source_hash: "8d0f42f40f4e3f038da0d920899e957bd23fcaf1df3035960a28445520ca8f68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPorcelainRefsWorktreeAndStashStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58f25301f81699a151336d19a4271efe2e2889ab214dd86b2ee7517762548f62"
+}
+
+bindings {
+  requirement_id: "REQ-operations-no-implicit"
+  content_hash: "07b35af4f370b5ecb2d71d459e7d2a2898bfcb5c92fb90355dfbc4f1c659baed"
+  source_hash: "8d0f42f40f4e3f038da0d920899e957bd23fcaf1df3035960a28445520ca8f68"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go.TestInitDiscoverAndOpenHermeticFacade"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "09601976dd2f848c7ca54b6211e713618623d0db54dc00e69e204b2e41d3a0b8"
+}
+
+bindings {
+  requirement_id: "REQ-operations-program-output"
+  content_hash: "11234b00d2b7e1cbef31f1e3c8bf4cff16801154223299b7ce870ec95a668e91"
+  source_hash: "d159e5cfbe216bbce4f64fff05c40079051978fb54e14665f69af48a8f93c423"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/index/dirc.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7902b5c537f572fa38d2cb4c331cf9b4da85ef4df00e924e03947d7378942628"
+}
+
+bindings {
+  requirement_id: "REQ-operations-program-output"
+  content_hash: "11234b00d2b7e1cbef31f1e3c8bf4cff16801154223299b7ce870ec95a668e91"
+  source_hash: "d159e5cfbe216bbce4f64fff05c40079051978fb54e14665f69af48a8f93c423"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/pack.TestPackGitOracleInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "000703b7550b56c8cf7e3a5daa741f43a1b5ce7f54992c542e7add362f1e2d3e"
+}
+
+bindings {
+  requirement_id: "REQ-operations-program-output"
+  content_hash: "11234b00d2b7e1cbef31f1e3c8bf4cff16801154223299b7ce870ec95a668e91"
+  source_hash: "d159e5cfbe216bbce4f64fff05c40079051978fb54e14665f69af48a8f93c423"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-operations-guarantee-named"
+  content_hash: "3dd9467e2fb84c3d61a790dd9b3fd503ae52832bfcdbe5cec23a1fee548102f5"
+  source_hash: "f99faaf8b5ea2509a12911bd8aa6a599846a47dcfb5d34d1bd3392cc1577520d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-operations-guarantee-named"
+  content_hash: "3dd9467e2fb84c3d61a790dd9b3fd503ae52832bfcdbe5cec23a1fee548102f5"
+  source_hash: "f99faaf8b5ea2509a12911bd8aa6a599846a47dcfb5d34d1bd3392cc1577520d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.PushResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c86847564ac5191766241639872e4c508024ee7a4367aa6c3180364a5a71f0e9"
+}
+
+bindings {
+  requirement_id: "REQ-operations-guarantee-named"
+  content_hash: "3dd9467e2fb84c3d61a790dd9b3fd503ae52832bfcdbe5cec23a1fee548102f5"
+  source_hash: "f99faaf8b5ea2509a12911bd8aa6a599846a47dcfb5d34d1bd3392cc1577520d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/worktree.CleanResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b32acb238739ed890c67fbdfdd1d33077be13f32c850986fa39a96acd6319202"
+}
+
+bindings {
+  requirement_id: "REQ-operations-ends"
+  content_hash: "bec04445d29aa4fa64a005fc2adedd56f57f0cb2cd4b7fa26273d4374a46e83e"
+  source_hash: "eff8a894f3e7af75a942fc803a9c510071bfb60fc71a2c8b0dff693c4d75a182"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestCrossPackageErrorSentinelDistinctness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a3bfe88421b48b44d2d7a0db085550b93d9f6bfb54e6b030ec8e742777f7cbd1"
+}
+
+bindings {
+  requirement_id: "REQ-operations-ends"
+  content_hash: "bec04445d29aa4fa64a005fc2adedd56f57f0cb2cd4b7fa26273d4374a46e83e"
+  source_hash: "eff8a894f3e7af75a942fc803a9c510071bfb60fc71a2c8b0dff693c4d75a182"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashErrorsAndEventSinkContracts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "13831b8e085879a5c85e68ee218c6d414103973db448e6fb9ba5a944029fb5bd"
+}
+
+bindings {
+  requirement_id: "REQ-operations-ends"
+  content_hash: "bec04445d29aa4fa64a005fc2adedd56f57f0cb2cd4b7fa26273d4374a46e83e"
+  source_hash: "eff8a894f3e7af75a942fc803a9c510071bfb60fc71a2c8b0dff693c4d75a182"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/worktree.TestErrorsAndEventSinkContracts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "11d4feed92b3d7e8e4245975b3a9e6711b8f03c1339197e4413eca602a2b968c"
+}
+
+bindings {
+  requirement_id: "REQ-operations-record"
+  content_hash: "1513e7d984a5e1a6e6eb84dadf77733bf0b364ea6f3e82ced78ba3b3315d9ba0"
+  source_hash: "e90a747f2724d23ee429a7b3004c6e062043e3a39e249b6c42268512b455a776"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.PhaseFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d9d49d2b59b0bbd670546964ebac3c86869f0f7684d9342624519b37af908fdc"
+}
+
+bindings {
+  requirement_id: "REQ-operations-record"
+  content_hash: "1513e7d984a5e1a6e6eb84dadf77733bf0b364ea6f3e82ced78ba3b3315d9ba0"
+  source_hash: "e90a747f2724d23ee429a7b3004c6e062043e3a39e249b6c42268512b455a776"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/worktree.PhaseFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "adc7473cb5c0c3f621f67f456bee2e2aa6ef644ddbe1c36940915ac25109255f"
+}
+
+bindings {
+  requirement_id: "REQ-operations-record"
+  content_hash: "1513e7d984a5e1a6e6eb84dadf77733bf0b364ea6f3e82ced78ba3b3315d9ba0"
+  source_hash: "e90a747f2724d23ee429a7b3004c6e062043e3a39e249b6c42268512b455a776"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cancel-before"
+  content_hash: "b857a007a88abf9fd09ea551985647091d246ad42c5f61249c16f9919271d7cc"
+  source_hash: "ce03786d22ed58cb9a892c636f1ea3d86e2e71cf7f17ba4f1ea4e15bd15f03d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Acquire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e2beb24c4937d50f0c4190c2197b27507da1c4cf391fd70dad2d794fbb5b5a2"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cancel-before"
+  content_hash: "b857a007a88abf9fd09ea551985647091d246ad42c5f61249c16f9919271d7cc"
+  source_hash: "ce03786d22ed58cb9a892c636f1ea3d86e2e71cf7f17ba4f1ea4e15bd15f03d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCancelBeforeCommitCleansUpLock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ce6635a6a330525cd1bc20851cab05882b8eafdf4cc2e4d262e6356364e7498c"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cancel-after"
+  content_hash: "d41b7b999e44b6519c721bd8ea8a95a33fd6ebfac3c1460afb2641df5ded3769"
+  source_hash: "5688c49bc9dcc18c427b8287144d9d4ea3a9289d50f12e6b403b24076f4b9d9c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cancel-after"
+  content_hash: "d41b7b999e44b6519c721bd8ea8a95a33fd6ebfac3c1460afb2641df5ded3769"
+  source_hash: "5688c49bc9dcc18c427b8287144d9d4ea3a9289d50f12e6b403b24076f4b9d9c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/loose.TestFinalizeExistingLooseFileOutcomeUnknownRenameCompleted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cd9a407ed04e4e184a52379ed90d7222b0ab74932e8e16ccb5e528626c40731a"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cross-process"
+  content_hash: "7bbf658cd662bc04d7f4b4adc7e58fa79cbf4afb3cb2e27c05b47d074d5c6ee4"
+  source_hash: "d7fa49a657bb4f0f6036e97b5196d0355b9e1ab65e4ae96dd63bc17b709f271e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Acquire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e2beb24c4937d50f0c4190c2197b27507da1c4cf391fd70dad2d794fbb5b5a2"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cross-process"
+  content_hash: "7bbf658cd662bc04d7f4b4adc7e58fa79cbf4afb3cb2e27c05b47d074d5c6ee4"
+  source_hash: "d7fa49a657bb4f0f6036e97b5196d0355b9e1ab65e4ae96dd63bc17b709f271e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59f149335d2d5f829d1250fa378a28d7e045b4b83a07a85c1485a90ce313b522"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cross-process"
+  content_hash: "7bbf658cd662bc04d7f4b4adc7e58fa79cbf4afb3cb2e27c05b47d074d5c6ee4"
+  source_hash: "d7fa49a657bb4f0f6036e97b5196d0355b9e1ab65e4ae96dd63bc17b709f271e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCompanionPIDConcurrentAcquireCommit"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c05f3ece599c3d916a2d2cd7d36f58dc1fe0fc6261272799dd158d3a748a42ef"
+}
+
+bindings {
+  requirement_id: "REQ-operations-cross-process"
+  content_hash: "7bbf658cd662bc04d7f4b4adc7e58fa79cbf4afb3cb2e27c05b47d074d5c6ee4"
+  source_hash: "d7fa49a657bb4f0f6036e97b5196d0355b9e1ab65e4ae96dd63bc17b709f271e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPublishIfAbsentConcurrentRacers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b614cbcce61cde83cf8b6603e298e8723eb9cec8b68a4b809323390262fd61df"
+}
+
+bindings {
+  requirement_id: "REQ-operations-guarantee-named"
+  content_hash: "3dd9467e2fb84c3d61a790dd9b3fd503ae52832bfcdbe5cec23a1fee548102f5"
+  source_hash: "f99faaf8b5ea2509a12911bd8aa6a599846a47dcfb5d34d1bd3392cc1577520d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-operations-guarantee-named"
+  content_hash: "3dd9467e2fb84c3d61a790dd9b3fd503ae52832bfcdbe5cec23a1fee548102f5"
+  source_hash: "f99faaf8b5ea2509a12911bd8aa6a599846a47dcfb5d34d1bd3392cc1577520d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-operations-guarantee-named"
+  content_hash: "3dd9467e2fb84c3d61a790dd9b3fd503ae52832bfcdbe5cec23a1fee548102f5"
+  source_hash: "f99faaf8b5ea2509a12911bd8aa6a599846a47dcfb5d34d1bd3392cc1577520d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/worktree.TestCleanIgnoreModesDirectoriesNestedRepoAndCallback"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a80bf6b137341806e241bcc625c02ee19b3d404e19dcf36491430e6edf426dd0"
+  clause_ordinal: 3
+}

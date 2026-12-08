@@ -1,0 +1,4152 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e601903d8e1a37e25729a0bd9d73737343ec9a860dca223356d442ed0b6efa8f"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WrapReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b5acc89caadc6215d4de435cb1ce55f59ab10cb9e787baa8c8aab92df3963648"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ebdb9bf5ac898c1c47f8b03539accef6ffe1b1c3e301149bf7c0f61f00cc6a3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.VerifyPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80a1c5bb3a3d63b4626861511a9978716e0f00e5b0a3186c8901a0577482bdd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.OpenPackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "935c2a3e998fe42fdd90d6fbb2737222f8b3efdcc8ef16bd2128685b836b127c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.VerifyPackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d65dc99c4e0025e345391764c270310414238f4e63294805ebae83516e79191b"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.VerifyMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0e58198ceb5e3db58fce518781c0c878c26be15b32dc10253f69e383d4d71dc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.OpenActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "52d266459e592e7acb3abc2ef415aea2c108404ad3a3dabc530c5b46823a0d6b"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.VerifyActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2f8c39aa567952d63b0d217611aef960445231d5a028e316d8e31a0bd352f794"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2e11c033e1192ed82fd4abb4df97a3eb545fc848a0bff2c590fdcbeafc4c7e46"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-inputs"
+  content_hash: "b4419826bebcd123d4d84ff9c663c99f18661c1fea6115b4fd9019e18b0c1001"
+  source_hash: "9c36d0fcfce2d7ebd67956dacd15484cad936d08ed7be3d5bbafbe13598b5659"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a3030d47acb587bdd01968c7634a4e200136cc64ed5c7b0bbb2c7b72d8daf06"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.PackBitmapFilename"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "91ffca7cd328d25751c944b10083a691341ae4cf1c23dfc114ff7359f0314ae3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.PackBitmapTreePath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ccbb7a42f41c529344a03d752604d58f90bde018701cd23bcce1b77f062f0ce0"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.RetirePackfile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f71efda35bcc9443e369798121a4869d4261f37332073f88cf6bc3fac01156fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.MIDXBitmapFilename"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b4a66372fa385f24a4c8ad5212e5660d411bdafa7ac81413b6937c71a751c47a"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.MIDXBitmapTreePath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2b097489a3775abb1623fdbd0da375ebd49fa20ffbf03a94f2f72535bbae739e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackRetireRemovesBitmapImmediateAndPinned"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "06b703fb94d009e2ddc592d1f3207f9f0d523362341cd42ec2367a039b66fd3e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name"
+  content_hash: "1ea76915ad44978327b0f0e58841499c09386445005ba758cb84170ecb1286a9"
+  source_hash: "03be346a31cc516970cdf63e58ae5d18b4d752a04d072e83fb77279caa0921d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pack-order"
+  content_hash: "b2681ac912c3c9c7a5c37a0c76da61b9ef54a9800ad390887907ecc7f0740044"
+  source_hash: "501ee21a4cd796c26d7caa1c61b7c4b2fb8db4146f4bbe90583083aa42e95663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.NewPackPositionSpace"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ee660774c8a2fa3238657f466ade788c86079866c2df097f0c4704b566f7c76"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pack-order"
+  content_hash: "b2681ac912c3c9c7a5c37a0c76da61b9ef54a9800ad390887907ecc7f0740044"
+  source_hash: "501ee21a4cd796c26d7caa1c61b7c4b2fb8db4146f4bbe90583083aa42e95663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.NewPackPositionSpaceWithReverse"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3b1990d229870630a041d4ebd09540d9a76630e108cdd50cc75c21be797fc4b3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pack-order"
+  content_hash: "b2681ac912c3c9c7a5c37a0c76da61b9ef54a9800ad390887907ecc7f0740044"
+  source_hash: "501ee21a4cd796c26d7caa1c61b7c4b2fb8db4146f4bbe90583083aa42e95663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPackAndMIDXPositionSpace"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7f9ac392b9bf1749396162bffe078631041797b5cdd34b8f3ecf5de1711e554"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pack-order"
+  content_hash: "b2681ac912c3c9c7a5c37a0c76da61b9ef54a9800ad390887907ecc7f0740044"
+  source_hash: "501ee21a4cd796c26d7caa1c61b7c4b2fb8db4146f4bbe90583083aa42e95663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pack-order"
+  content_hash: "b2681ac912c3c9c7a5c37a0c76da61b9ef54a9800ad390887907ecc7f0740044"
+  source_hash: "501ee21a4cd796c26d7caa1c61b7c4b2fb8db4146f4bbe90583083aa42e95663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPositionSpaceBijectionProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f840d430ea765e2728bbe4fdd295ab60116522b00957185bfb34d507e53285e3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pack-order"
+  content_hash: "b2681ac912c3c9c7a5c37a0c76da61b9ef54a9800ad390887907ecc7f0740044"
+  source_hash: "501ee21a4cd796c26d7caa1c61b7c4b2fb8db4146f4bbe90583083aa42e95663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3fc9afba773cbbac24882ca3dbb3e259d4b2409d037f2bef8ca756ed5bf54f07"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.NewMIDXPositionSpace"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3c6c3736286f1583f89b58623a777b1b24e9a1e08f2a2c81678e108688aa040"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.Decoded.EmbeddedReverseOrder"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "15a7bce3cae24c61a3076bfea12eec9c295df6d5107332cb860e6176678d522a"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.ValidateReverseOrder"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ae0d1fe2d1df714db3c53f357e88a431971c5ff82c8eb813a8151504616fd989"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.TestBTMPAndEmbeddedRIDXDecodingAndValidation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d2aeaca67530cdb3b3a2084b6250bfc2a28584d228fb605e38f416e77609a335"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.TestBTMPRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a4585b205212b21a1834bcb2532341363a93a77beed3878e9384d518cd50da33"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOracleMIDXSingleAndIncrementalBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6c1f68dec013c9747bf05f34531b11b7f40a5af7ee766a6110e37ea1c85cc901"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPackAndMIDXPositionSpace"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7f9ac392b9bf1749396162bffe078631041797b5cdd34b8f3ecf5de1711e554"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPositionSpaceBijectionProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f840d430ea765e2728bbe4fdd295ab60116522b00957185bfb34d507e53285e3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-order"
+  content_hash: "e446142f5a0ecda41034e99822398ac2471c1b583a7d655f4da4f304b2a502f3"
+  source_hash: "775039db9a05a6052672d8c1d2d405e21459c53403e580b1376cb5f0846bd2dd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "542f571e576f28e1ff22a88593b10e17cd47951ecaf776b6efe79bb951ce56c6"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.NewMIDXChainPositionSpace"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d8bb8e674d56eb5a9ed6e184e058e95be192b77374a3a6ebc00c7d656e480fbe"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenChain"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "22862840f77a2efb66713ec9beacc7a80105588306c266ee9ca49e5b0922e74b"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Family.TypeWordIterator"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "48ee0732f2df54c25074c2129bd03fe4d8b04135c8139e5b1ab379a8dfec0d5c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOracleMIDXSingleAndIncrementalBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6c1f68dec013c9747bf05f34531b11b7f40a5af7ee766a6110e37ea1c85cc901"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPackAndMIDXPositionSpace"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7f9ac392b9bf1749396162bffe078631041797b5cdd34b8f3ecf5de1711e554"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWordSetAndORWordIteratorProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "507d351915c7e517683254904adce156ccee00b5b5e63421561e37bd11454b9d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-midx-layer-order"
+  content_hash: "0b7ac1255faae4aebc5c0e98373b725305ef6fa6045955bd8efe3c11e08b00db"
+  source_hash: "e3bbcaad987b7bf43f4a3e4c5ab0b7a285aca1b09a53f524afb261cb689dd292"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.Decoded.BitmappedPacks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "075cdfdd3e5550e95f426dbdf72ef7cfe09fc72870b7a6d35b468adaa1d82ce7"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.ValidateBitmappedPacks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dd06a2fedaefc2f0f838fbd8a2a8ee5d4fe3257f0fdb9a41edfcf6f6d46fd53f"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.ComputeBitmappedPacks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "72a275dead30ab3363bae35fcd9b2d7ef0ba6d19af14ff3009ab7595a8490458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.EncodeBitmappedPacks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8a8c85b0b1617975f642278837853a3a47fb1d239a113a8e383762e9a53940f7"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.TestBTMPAndEmbeddedRIDXDecodingAndValidation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d2aeaca67530cdb3b3a2084b6250bfc2a28584d228fb605e38f416e77609a335"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/midx.TestBTMPRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a4585b205212b21a1834bcb2532341363a93a77beed3878e9384d518cd50da33"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOracleMIDXSingleAndIncrementalBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6c1f68dec013c9747bf05f34531b11b7f40a5af7ee766a6110e37ea1c85cc901"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPackAndMIDXPositionSpace"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7f9ac392b9bf1749396162bffe078631041797b5cdd34b8f3ecf5de1711e554"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-btmp"
+  content_hash: "20091e382d1274bf375c5af12196305b4567e2f892dcd19435f16db3c67440a6"
+  source_hash: "4358ac2215e2c11820ca7bee0b8ec98621d918209ced0a0937acc4d753ed1616"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-authority"
+  content_hash: "936f26232185d49f1df6d7cb7ff4dc741033b80197b16479155fdc743264501f"
+  source_hash: "92c80b79e4a4fb7906bbb26da1db46850c03949fbfa90c9cc98228ac931565d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-authority"
+  content_hash: "936f26232185d49f1df6d7cb7ff4dc741033b80197b16479155fdc743264501f"
+  source_hash: "92c80b79e4a4fb7906bbb26da1db46850c03949fbfa90c9cc98228ac931565d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WrapReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b5acc89caadc6215d4de435cb1ce55f59ab10cb9e787baa8c8aab92df3963648"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-authority"
+  content_hash: "936f26232185d49f1df6d7cb7ff4dc741033b80197b16479155fdc743264501f"
+  source_hash: "92c80b79e4a4fb7906bbb26da1db46850c03949fbfa90c9cc98228ac931565d4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkTrustModesDamagePolicyAndStoreAuthority"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "919031f81653fca4e4fbcc19a831851a1b33b28acf59c6f1d962ec736d1d055e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-correspondence"
+  content_hash: "80da938d45dd7cd1decd9c09196825d9d83d0a281d11d779463f36d908fa8bd1"
+  source_hash: "642995a5243b76b289e8192b7b4db4369fa6cb2494b9ccd2408507383ef665b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-correspondence"
+  content_hash: "80da938d45dd7cd1decd9c09196825d9d83d0a281d11d779463f36d908fa8bd1"
+  source_hash: "642995a5243b76b289e8192b7b4db4369fa6cb2494b9ccd2408507383ef665b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifySets"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6d2840833efce36ab9ffba445bb3c0666519f96bd2ba5fc4cf92fb12d16b2285"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-correspondence"
+  content_hash: "80da938d45dd7cd1decd9c09196825d9d83d0a281d11d779463f36d908fa8bd1"
+  source_hash: "642995a5243b76b289e8192b7b4db4369fa6cb2494b9ccd2408507383ef665b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-correspondence"
+  content_hash: "80da938d45dd7cd1decd9c09196825d9d83d0a281d11d779463f36d908fa8bd1"
+  source_hash: "642995a5243b76b289e8192b7b4db4369fa6cb2494b9ccd2408507383ef665b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkTrustModesDamagePolicyAndStoreAuthority"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "919031f81653fca4e4fbcc19a831851a1b33b28acf59c6f1d962ec736d1d055e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-native-records"
+  content_hash: "1288801971d783df9bd02174a66d9570b46d7f073f27079c204c88643766c3af"
+  source_hash: "f70a9e862ab2051463a0ec1e473d9caabf0dc889acb497a2e57f106fa3a82451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.InspectBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c47e065d4b04247ddc4b9df8d425c33c9458f42d4bd904ab4d8637047a45988d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-native-records"
+  content_hash: "1288801971d783df9bd02174a66d9570b46d7f073f27079c204c88643766c3af"
+  source_hash: "f70a9e862ab2051463a0ec1e473d9caabf0dc889acb497a2e57f106fa3a82451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OrdinaryEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d9b87d2230992eb7e2036968be968cc9fb6fd998d333c16343625f9e90c167af"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-native-records"
+  content_hash: "1288801971d783df9bd02174a66d9570b46d7f073f27079c204c88643766c3af"
+  source_hash: "f70a9e862ab2051463a0ec1e473d9caabf0dc889acb497a2e57f106fa3a82451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.LookupRow"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "14ba4835bd21493eef64e83d16c80f26918f1924f5a4c51e8e7942aa2ba69486"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-native-records"
+  content_hash: "1288801971d783df9bd02174a66d9570b46d7f073f27079c204c88643766c3af"
+  source_hash: "f70a9e862ab2051463a0ec1e473d9caabf0dc889acb497a2e57f106fa3a82451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.PseudoMergePair"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3ee034fbb12fe220d5e1d5d8fa9231100f7e787d089989a08420f28e6d74a6af"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-native-records"
+  content_hash: "1288801971d783df9bd02174a66d9570b46d7f073f27079c204c88643766c3af"
+  source_hash: "f70a9e862ab2051463a0ec1e473d9caabf0dc889acb497a2e57f106fa3a82451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-native-records"
+  content_hash: "1288801971d783df9bd02174a66d9570b46d7f073f27079c204c88643766c3af"
+  source_hash: "f70a9e862ab2051463a0ec1e473d9caabf0dc889acb497a2e57f106fa3a82451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-record-inspection"
+  content_hash: "618ce31a9469ff7d093980f3a64447d59a67f6ea914fba8b2fd7a58396ef5547"
+  source_hash: "a2f4e11b28845af702193ae5e0742115f11f6ff0bdb521694eb9b9696244293a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.InspectBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c47e065d4b04247ddc4b9df8d425c33c9458f42d4bd904ab4d8637047a45988d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-record-inspection"
+  content_hash: "618ce31a9469ff7d093980f3a64447d59a67f6ea914fba8b2fd7a58396ef5547"
+  source_hash: "a2f4e11b28845af702193ae5e0742115f11f6ff0bdb521694eb9b9696244293a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.InspectLayerBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d53843ada5069760c98e95bae29ad6f861f00e7bef8fd642fa838ea682b3376d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-record-inspection"
+  content_hash: "618ce31a9469ff7d093980f3a64447d59a67f6ea914fba8b2fd7a58396ef5547"
+  source_hash: "a2f4e11b28845af702193ae5e0742115f11f6ff0bdb521694eb9b9696244293a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-record-inspection"
+  content_hash: "618ce31a9469ff7d093980f3a64447d59a67f6ea914fba8b2fd7a58396ef5547"
+  source_hash: "a2f4e11b28845af702193ae5e0742115f11f6ff0bdb521694eb9b9696244293a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-header"
+  content_hash: "93bd58cade98a82debb57a39d606f97840c1b0f8f29f9c42d77cf23d8686efb7"
+  source_hash: "da012e66cf182013d205de506b5f573f637df5c35231ba74a1dd0387a3be467d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-header"
+  content_hash: "93bd58cade98a82debb57a39d606f97840c1b0f8f29f9c42d77cf23d8686efb7"
+  source_hash: "da012e66cf182013d205de506b5f573f637df5c35231ba74a1dd0387a3be467d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-header"
+  content_hash: "93bd58cade98a82debb57a39d606f97840c1b0f8f29f9c42d77cf23d8686efb7"
+  source_hash: "da012e66cf182013d205de506b5f573f637df5c35231ba74a1dd0387a3be467d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-header"
+  content_hash: "93bd58cade98a82debb57a39d606f97840c1b0f8f29f9c42d77cf23d8686efb7"
+  source_hash: "da012e66cf182013d205de506b5f573f637df5c35231ba74a1dd0387a3be467d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-flags"
+  content_hash: "a9864eee7968a00590a3aed2fa95223f426b610f37ab857884250b858c0a4f8d"
+  source_hash: "00bec112cd6c8c71e7897601db27e18072e65e9f697d74294c1d86402ccacad2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-flags"
+  content_hash: "a9864eee7968a00590a3aed2fa95223f426b610f37ab857884250b858c0a4f8d"
+  source_hash: "00bec112cd6c8c71e7897601db27e18072e65e9f697d74294c1d86402ccacad2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-flags"
+  content_hash: "a9864eee7968a00590a3aed2fa95223f426b610f37ab857884250b858c0a4f8d"
+  source_hash: "00bec112cd6c8c71e7897601db27e18072e65e9f697d74294c1d86402ccacad2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-flags"
+  content_hash: "a9864eee7968a00590a3aed2fa95223f426b610f37ab857884250b858c0a4f8d"
+  source_hash: "00bec112cd6c8c71e7897601db27e18072e65e9f697d74294c1d86402ccacad2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-full-dag"
+  content_hash: "30804882c64df32d724cb528527342f5e9b57ee142f9f32685da7e9e253a7054"
+  source_hash: "9ccecb690631145adf9ae4c5686358437a5b9630bf95f12f4692d94888fb9b3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-full-dag"
+  content_hash: "30804882c64df32d724cb528527342f5e9b57ee142f9f32685da7e9e253a7054"
+  source_hash: "9ccecb690631145adf9ae4c5686358437a5b9630bf95f12f4692d94888fb9b3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-full-dag"
+  content_hash: "30804882c64df32d724cb528527342f5e9b57ee142f9f32685da7e9e253a7054"
+  source_hash: "9ccecb690631145adf9ae4c5686358437a5b9630bf95f12f4692d94888fb9b3c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections"
+  content_hash: "9b006049b6806deab47d269351bae31970efd9b716b13885494e029b4c7d6216"
+  source_hash: "52d1139044486df4ab7bac4bb58fe510cd73342348dfe943a935b35e465d43eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections"
+  content_hash: "9b006049b6806deab47d269351bae31970efd9b716b13885494e029b4c7d6216"
+  source_hash: "52d1139044486df4ab7bac4bb58fe510cd73342348dfe943a935b35e465d43eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections"
+  content_hash: "9b006049b6806deab47d269351bae31970efd9b716b13885494e029b4c7d6216"
+  source_hash: "52d1139044486df4ab7bac4bb58fe510cd73342348dfe943a935b35e465d43eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections"
+  content_hash: "9b006049b6806deab47d269351bae31970efd9b716b13885494e029b4c7d6216"
+  source_hash: "52d1139044486df4ab7bac4bb58fe510cd73342348dfe943a935b35e465d43eb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-type-order"
+  content_hash: "b70167c34b549e10d0d2c3acb57ddf62cff4d2ce7acb7635cffab5952d453cc0"
+  source_hash: "f1c996c4375a743c52096ca45d6db45a183b7f3762594279f217528edb89de49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-type-order"
+  content_hash: "b70167c34b549e10d0d2c3acb57ddf62cff4d2ce7acb7635cffab5952d453cc0"
+  source_hash: "f1c996c4375a743c52096ca45d6db45a183b7f3762594279f217528edb89de49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-type-order"
+  content_hash: "b70167c34b549e10d0d2c3acb57ddf62cff4d2ce7acb7635cffab5952d453cc0"
+  source_hash: "f1c996c4375a743c52096ca45d6db45a183b7f3762594279f217528edb89de49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ebdb9bf5ac898c1c47f8b03539accef6ffe1b1c3e301149bf7c0f61f00cc6a3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-type-order"
+  content_hash: "b70167c34b549e10d0d2c3acb57ddf62cff4d2ce7acb7635cffab5952d453cc0"
+  source_hash: "f1c996c4375a743c52096ca45d6db45a183b7f3762594279f217528edb89de49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-type-order"
+  content_hash: "b70167c34b549e10d0d2c3acb57ddf62cff4d2ce7acb7635cffab5952d453cc0"
+  source_hash: "f1c996c4375a743c52096ca45d6db45a183b7f3762594279f217528edb89de49"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry"
+  content_hash: "249afea582ec575e8685ca4ade2e09ea7d16ef84ab630572ebcf7f6fa2b33374"
+  source_hash: "27df519d6285dab41347d066f6b7ba47a699dc201c080349e0df23ef2a87f923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry"
+  content_hash: "249afea582ec575e8685ca4ade2e09ea7d16ef84ab630572ebcf7f6fa2b33374"
+  source_hash: "27df519d6285dab41347d066f6b7ba47a699dc201c080349e0df23ef2a87f923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry"
+  content_hash: "249afea582ec575e8685ca4ade2e09ea7d16ef84ab630572ebcf7f6fa2b33374"
+  source_hash: "27df519d6285dab41347d066f6b7ba47a699dc201c080349e0df23ef2a87f923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry"
+  content_hash: "249afea582ec575e8685ca4ade2e09ea7d16ef84ab630572ebcf7f6fa2b33374"
+  source_hash: "27df519d6285dab41347d066f6b7ba47a699dc201c080349e0df23ef2a87f923"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-xor"
+  content_hash: "4d9a0e1f81c686d44be40f92c1245fdfae1634b7a3c59b82193c03feae5aca42"
+  source_hash: "aa9eb49474b2f3e24e71ca5d1fb6a244bd0c88a2bca5099099d75a2952520a2d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.XOREWAH"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "321f4a5faa04bb6fb6b61ef6eb530b2d09a8fa06db982c86c8a9a3e3e36d57d1"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-xor"
+  content_hash: "4d9a0e1f81c686d44be40f92c1245fdfae1634b7a3c59b82193c03feae5aca42"
+  source_hash: "aa9eb49474b2f3e24e71ca5d1fb6a244bd0c88a2bca5099099d75a2952520a2d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-xor"
+  content_hash: "4d9a0e1f81c686d44be40f92c1245fdfae1634b7a3c59b82193c03feae5aca42"
+  source_hash: "aa9eb49474b2f3e24e71ca5d1fb6a244bd0c88a2bca5099099d75a2952520a2d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-xor"
+  content_hash: "4d9a0e1f81c686d44be40f92c1245fdfae1634b7a3c59b82193c03feae5aca42"
+  source_hash: "aa9eb49474b2f3e24e71ca5d1fb6a244bd0c88a2bca5099099d75a2952520a2d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-flags"
+  content_hash: "7c5cce4885676620d9b52435b152972a95b86f842a9e7f1e75c3eaa1ed644b91"
+  source_hash: "03f63787ce839b90ee927802d2c9992fafd77e47474b811272ce81a9ca6e7c29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-flags"
+  content_hash: "7c5cce4885676620d9b52435b152972a95b86f842a9e7f1e75c3eaa1ed644b91"
+  source_hash: "03f63787ce839b90ee927802d2c9992fafd77e47474b811272ce81a9ca6e7c29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-flags"
+  content_hash: "7c5cce4885676620d9b52435b152972a95b86f842a9e7f1e75c3eaa1ed644b91"
+  source_hash: "03f63787ce839b90ee927802d2c9992fafd77e47474b811272ce81a9ca6e7c29"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-unknown-flags"
+  content_hash: "2e7d3c9f287ec3537a73430ddda4ff4c3ab7b125a0aeb1bde7a85f25d4d24634"
+  source_hash: "0416c12a9d7e9f61492bc4bb8491e82dc85fa4d14d00251222f4fc4198964740"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-unknown-flags"
+  content_hash: "2e7d3c9f287ec3537a73430ddda4ff4c3ab7b125a0aeb1bde7a85f25d4d24634"
+  source_hash: "0416c12a9d7e9f61492bc4bb8491e82dc85fa4d14d00251222f4fc4198964740"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.InspectBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c47e065d4b04247ddc4b9df8d425c33c9458f42d4bd904ab4d8637047a45988d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-unknown-flags"
+  content_hash: "2e7d3c9f287ec3537a73430ddda4ff4c3ab7b125a0aeb1bde7a85f25d4d24634"
+  source_hash: "0416c12a9d7e9f61492bc4bb8491e82dc85fa4d14d00251222f4fc4198964740"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-set"
+  content_hash: "043b1d82c602d592c12fadcda1a980b04fcd3e2084adeccef63b652b99483d85"
+  source_hash: "60a0c024ef3ec544c5f5226bf9bba4da6a6b0b356ccfc6c73a29a6ff0e23b945"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.File.EntryBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80d0c0ed8b35e4fb1e698697cf1465a459180d137134c2736e7c2c7e7051a2ad"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-set"
+  content_hash: "043b1d82c602d592c12fadcda1a980b04fcd3e2084adeccef63b652b99483d85"
+  source_hash: "60a0c024ef3ec544c5f5226bf9bba4da6a6b0b356ccfc6c73a29a6ff0e23b945"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Family.CommitBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "711e59ed71e02bdd7bb9ffa1ce33065e1926a416370a17a5ddc1c486cc2f52c2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-set"
+  content_hash: "043b1d82c602d592c12fadcda1a980b04fcd3e2084adeccef63b652b99483d85"
+  source_hash: "60a0c024ef3ec544c5f5226bf9bba4da6a6b0b356ccfc6c73a29a6ff0e23b945"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-entry-set"
+  content_hash: "043b1d82c602d592c12fadcda1a980b04fcd3e2084adeccef63b652b99483d85"
+  source_hash: "60a0c024ef3ec544c5f5226bf9bba4da6a6b0b356ccfc6c73a29a6ff0e23b945"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-trailer"
+  content_hash: "11399be3d71d237ec3a2594e7cdcd594a573e07a522e7f0d5c55fff1cf9436dc"
+  source_hash: "05d0b861cd5845164ca69dcd0faec5b2c231584ebe37e5808ed42ea8f2529dd1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-trailer"
+  content_hash: "11399be3d71d237ec3a2594e7cdcd594a573e07a522e7f0d5c55fff1cf9436dc"
+  source_hash: "05d0b861cd5845164ca69dcd0faec5b2c231584ebe37e5808ed42ea8f2529dd1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-trailer"
+  content_hash: "11399be3d71d237ec3a2594e7cdcd594a573e07a522e7f0d5c55fff1cf9436dc"
+  source_hash: "05d0b861cd5845164ca69dcd0faec5b2c231584ebe37e5808ed42ea8f2529dd1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-checks"
+  content_hash: "8e67cba2e1bd6c9224d2b5c69e7ef084350bd46b8360affa035010fb521cb9df"
+  source_hash: "a3e521388a8d25033c69e912c08e6c94c48c0664cd92bbc0237ef919e7efe6e1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-hash-cache"
+  content_hash: "95810dd8b472daa20ee1e57e6d153bf38af829a862c0e81b94a699c48c3a57ce"
+  source_hash: "19659f179bf26e8928a8f539ddf60501fb393db153caf025938df5164b84bc74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-hash-cache"
+  content_hash: "95810dd8b472daa20ee1e57e6d153bf38af829a862c0e81b94a699c48c3a57ce"
+  source_hash: "19659f179bf26e8928a8f539ddf60501fb393db153caf025938df5164b84bc74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.File.NameHashAtLocalIndex"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "600418b11e487b7356482fd696c401c47b070d1068fca165e55b055c672db23c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-hash-cache"
+  content_hash: "95810dd8b472daa20ee1e57e6d153bf38af829a862c0e81b94a699c48c3a57ce"
+  source_hash: "19659f179bf26e8928a8f539ddf60501fb393db153caf025938df5164b84bc74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Family.NameHash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5a9ba4d58e39a4c3386e18b837aaca80bc1cd5b1fa88e256465cbf11fad534d4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-hash-cache"
+  content_hash: "95810dd8b472daa20ee1e57e6d153bf38af829a862c0e81b94a699c48c3a57ce"
+  source_hash: "19659f179bf26e8928a8f539ddf60501fb393db153caf025938df5164b84bc74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-hash-cache"
+  content_hash: "95810dd8b472daa20ee1e57e6d153bf38af829a862c0e81b94a699c48c3a57ce"
+  source_hash: "19659f179bf26e8928a8f539ddf60501fb393db153caf025938df5164b84bc74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-hash-cache"
+  content_hash: "95810dd8b472daa20ee1e57e6d153bf38af829a862c0e81b94a699c48c3a57ce"
+  source_hash: "19659f179bf26e8928a8f539ddf60501fb393db153caf025938df5164b84bc74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name-hash"
+  content_hash: "60d71323d0122a673e188fde33cb3b6c6c5be75bed0b222932fc4b00aae0f3cb"
+  source_hash: "628e9a29114fac0e12fa6a6d1539fb1477e69403f22b3cfe0a8a199900cdad52"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.NameHash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cca35270d31be15b4c3befaa4e19b509bea0700a9b5c5d36805e0d339542ea48"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-name-hash"
+  content_hash: "60d71323d0122a673e188fde33cb3b6c6c5be75bed0b222932fc4b00aae0f3cb"
+  source_hash: "628e9a29114fac0e12fa6a6d1539fb1477e69403f22b3cfe0a8a199900cdad52"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup"
+  content_hash: "0afd958679df6e85de3d2f484bf62befd3db28044cf54d9974387c61fb3cd320"
+  source_hash: "c726b52ccf3910b89fe2c41a39564cd629170d0ada423bf8ed8995887e931c09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup"
+  content_hash: "0afd958679df6e85de3d2f484bf62befd3db28044cf54d9974387c61fb3cd320"
+  source_hash: "c726b52ccf3910b89fe2c41a39564cd629170d0ada423bf8ed8995887e931c09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.File.LookupRows"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "06b5443d2e5314be3d2c986da4defcd4d28f42a29962583190fcc9ec22b7b1e1"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup"
+  content_hash: "0afd958679df6e85de3d2f484bf62befd3db28044cf54d9974387c61fb3cd320"
+  source_hash: "c726b52ccf3910b89fe2c41a39564cd629170d0ada423bf8ed8995887e931c09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup"
+  content_hash: "0afd958679df6e85de3d2f484bf62befd3db28044cf54d9974387c61fb3cd320"
+  source_hash: "c726b52ccf3910b89fe2c41a39564cd629170d0ada423bf8ed8995887e931c09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup"
+  content_hash: "0afd958679df6e85de3d2f484bf62befd3db28044cf54d9974387c61fb3cd320"
+  source_hash: "c726b52ccf3910b89fe2c41a39564cd629170d0ada423bf8ed8995887e931c09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup-consistency"
+  content_hash: "7477092685f2c69d793257145f80ff110e5e90019f5bba4f2c9798c016622c00"
+  source_hash: "01843d8bcc7058960e5430b4d1032be2bbd9be9d9e649a1fe5cf31f92128edd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup-consistency"
+  content_hash: "7477092685f2c69d793257145f80ff110e5e90019f5bba4f2c9798c016622c00"
+  source_hash: "01843d8bcc7058960e5430b4d1032be2bbd9be9d9e649a1fe5cf31f92128edd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ebdb9bf5ac898c1c47f8b03539accef6ffe1b1c3e301149bf7c0f61f00cc6a3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-lookup-consistency"
+  content_hash: "7477092685f2c69d793257145f80ff110e5e90019f5bba4f2c9798c016622c00"
+  source_hash: "01843d8bcc7058960e5430b4d1032be2bbd9be9d9e649a1fe5cf31f92128edd6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-pairs"
+  content_hash: "a3f7af8175d455556ce6bce2f4cac4d150bf2f5f40828cc5e37bc4a99f90cb78"
+  source_hash: "58c8a8e901f3f8baff835c7b49f52e4d201e5cbd0e9702014d1f46254bf0b7e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-pairs"
+  content_hash: "a3f7af8175d455556ce6bce2f4cac4d150bf2f5f40828cc5e37bc4a99f90cb78"
+  source_hash: "58c8a8e901f3f8baff835c7b49f52e4d201e5cbd0e9702014d1f46254bf0b7e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-pairs"
+  content_hash: "a3f7af8175d455556ce6bce2f4cac4d150bf2f5f40828cc5e37bc4a99f90cb78"
+  source_hash: "58c8a8e901f3f8baff835c7b49f52e4d201e5cbd0e9702014d1f46254bf0b7e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-pairs"
+  content_hash: "a3f7af8175d455556ce6bce2f4cac4d150bf2f5f40828cc5e37bc4a99f90cb78"
+  source_hash: "58c8a8e901f3f8baff835c7b49f52e4d201e5cbd0e9702014d1f46254bf0b7e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-lookup"
+  content_hash: "46a717dad7fc3db5df146a8ea4a28505bb8fa9e3375f077644cdf10f4178fc6a"
+  source_hash: "2d30c235b80f5f0b205319d460b1454b9bc097a19849ab912e0430a25cccdbdd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-lookup"
+  content_hash: "46a717dad7fc3db5df146a8ea4a28505bb8fa9e3375f077644cdf10f4178fc6a"
+  source_hash: "2d30c235b80f5f0b205319d460b1454b9bc097a19849ab912e0430a25cccdbdd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-lookup"
+  content_hash: "46a717dad7fc3db5df146a8ea4a28505bb8fa9e3375f077644cdf10f4178fc6a"
+  source_hash: "2d30c235b80f5f0b205319d460b1454b9bc097a19849ab912e0430a25cccdbdd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-lookup"
+  content_hash: "46a717dad7fc3db5df146a8ea4a28505bb8fa9e3375f077644cdf10f4178fc6a"
+  source_hash: "2d30c235b80f5f0b205319d460b1454b9bc097a19849ab912e0430a25cccdbdd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-extended"
+  content_hash: "7aa9521eaf5449f57a6ce9f0aa710ca7fd24324b2109d6702922374476661a9e"
+  source_hash: "85b6e71a9c787d7d2c866057fa801674b56fc96bf7fcdab0fbc63fb8d72c9b1f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-extended"
+  content_hash: "7aa9521eaf5449f57a6ce9f0aa710ca7fd24324b2109d6702922374476661a9e"
+  source_hash: "85b6e71a9c787d7d2c866057fa801674b56fc96bf7fcdab0fbc63fb8d72c9b1f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-extended"
+  content_hash: "7aa9521eaf5449f57a6ce9f0aa710ca7fd24324b2109d6702922374476661a9e"
+  source_hash: "85b6e71a9c787d7d2c866057fa801674b56fc96bf7fcdab0fbc63fb8d72c9b1f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-footer"
+  content_hash: "e1c99d86513108d8dc200c0006e9cf1d5c1b1ce63659b054188b4b4606f2a140"
+  source_hash: "7a78f17285e141d54f4e4703f8df924b2a31d8a8711b11eb0245341cf605f7af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-footer"
+  content_hash: "e1c99d86513108d8dc200c0006e9cf1d5c1b1ce63659b054188b4b4606f2a140"
+  source_hash: "7a78f17285e141d54f4e4703f8df924b2a31d8a8711b11eb0245341cf605f7af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-footer"
+  content_hash: "e1c99d86513108d8dc200c0006e9cf1d5c1b1ce63659b054188b4b4606f2a140"
+  source_hash: "7a78f17285e141d54f4e4703f8df924b2a31d8a8711b11eb0245341cf605f7af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-footer"
+  content_hash: "e1c99d86513108d8dc200c0006e9cf1d5c1b1ce63659b054188b4b4606f2a140"
+  source_hash: "7a78f17285e141d54f4e4703f8df924b2a31d8a8711b11eb0245341cf605f7af"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-use"
+  content_hash: "3c5241daad217393506496fad17267cb1ac73ddae4a22b422317d50c563c64d3"
+  source_hash: "04acf68e9780ea316fb19d03f44c650fc02aa8ed167317a56ac4ad0bf27dd7c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-use"
+  content_hash: "3c5241daad217393506496fad17267cb1ac73ddae4a22b422317d50c563c64d3"
+  source_hash: "04acf68e9780ea316fb19d03f44c650fc02aa8ed167317a56ac4ad0bf27dd7c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-read"
+  content_hash: "57c52244d2442dfb2ef7b194490aa130a1d6b558d79a9981e12ffe184622560f"
+  source_hash: "9c68a7e72cf8028f96752b77b2aaf4159833f292d4bd92da546982403cb42330"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-read"
+  content_hash: "57c52244d2442dfb2ef7b194490aa130a1d6b558d79a9981e12ffe184622560f"
+  source_hash: "9c68a7e72cf8028f96752b77b2aaf4159833f292d4bd92da546982403cb42330"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ebdb9bf5ac898c1c47f8b03539accef6ffe1b1c3e301149bf7c0f61f00cc6a3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-read"
+  content_hash: "57c52244d2442dfb2ef7b194490aa130a1d6b558d79a9981e12ffe184622560f"
+  source_hash: "9c68a7e72cf8028f96752b77b2aaf4159833f292d4bd92da546982403cb42330"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWireOpenInspectLookupAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a46e43649e7ab5312949fd760347d930832b2af354536a1f23afa7f4ddcc3e89"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-difference"
+  content_hash: "a4d8a103c5c726592f5e720730d02e76b525bee63f454435c301141267fdc574"
+  source_hash: "b8a2e262d4fa05d5d3f8b4c61611c2e5f9a1b2ddd9f3ab95f3060a494f004236"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-difference"
+  content_hash: "a4d8a103c5c726592f5e720730d02e76b525bee63f454435c301141267fdc574"
+  source_hash: "b8a2e262d4fa05d5d3f8b4c61611c2e5f9a1b2ddd9f3ab95f3060a494f004236"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-difference"
+  content_hash: "a4d8a103c5c726592f5e720730d02e76b525bee63f454435c301141267fdc574"
+  source_hash: "b8a2e262d4fa05d5d3f8b4c61611c2e5f9a1b2ddd9f3ab95f3060a494f004236"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-difference"
+  content_hash: "a4d8a103c5c726592f5e720730d02e76b525bee63f454435c301141267fdc574"
+  source_hash: "b8a2e262d4fa05d5d3f8b4c61611c2e5f9a1b2ddd9f3ab95f3060a494f004236"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkDifferentialProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9c9c88277a657d5aa5558484c001473bcafab0b0d2aa799b20fb88ee70e381a"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-fallback"
+  content_hash: "f518f56ef5bb5a70676e9ee3d8b7ea3b2f521d7601d133511ef9269725e4c8b8"
+  source_hash: "f07b09004d2a554d6971bd2a8ab61bd8118130ac9b8973e7adf9fc982b09afe3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-fallback"
+  content_hash: "f518f56ef5bb5a70676e9ee3d8b7ea3b2f521d7601d133511ef9269725e4c8b8"
+  source_hash: "f07b09004d2a554d6971bd2a8ab61bd8118130ac9b8973e7adf9fc982b09afe3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/promisor.HasActivePromisor"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8479214a8e73010d1d64f17eb1d36c849e359e6eb1f70fd3a498452cd0e38ed3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/object/promisor.TestHasActivePromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "61ac5070aeb4631140ef2b8592161ae450ac6e6dce323bd8994bfbda4b7b89c2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkBitmapEligibilityWithInactiveVsActivePromisorStores"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "24584d1a2b115dae4dc74580598625a8b60529239d030dd3937a9b850539a7b8"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-eligibility"
+  content_hash: "d00fabefb93c824da3d9df030e01c9f3d1eb27e5111485b8f664a70489d38254"
+  source_hash: "9a912adf1907ff7a071f5137bc5719c5444efbafa92d9986332bd3054c97d088"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestBitmapDiscoveryPrecedenceDisableMIDXAlternatesAndPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9de2dda5676729f4d3dce83960a3591d1b1f88ab2843ce447107ba6d3c3781ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-commit-order"
+  content_hash: "c0c28d84d894859d00edff6d4357919a8100cd70c9fb961aea5d911088b34ce4"
+  source_hash: "0a94d20b4f803cddbab0a3375fc171d4a65db6b5cd17fac5c3e33978b9c4bc14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-commit-order"
+  content_hash: "c0c28d84d894859d00edff6d4357919a8100cd70c9fb961aea5d911088b34ce4"
+  source_hash: "0a94d20b4f803cddbab0a3375fc171d4a65db6b5cd17fac5c3e33978b9c4bc14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-paths"
+  content_hash: "97c78ef174c4e08aeedfc3ebfad9cee86e546ca63c820964fe3b6e15615f4815"
+  source_hash: "a41b61cdbb13b3a380edc0976d75e8c7d2cd321f5fc299e23c4343eb4ded1416"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-paths"
+  content_hash: "97c78ef174c4e08aeedfc3ebfad9cee86e546ca63c820964fe3b6e15615f4815"
+  source_hash: "a41b61cdbb13b3a380edc0976d75e8c7d2cd321f5fc299e23c4343eb4ded1416"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter"
+  content_hash: "e693cb5ec9973de27af4dd2aba970a2dcc818eb3a0995c1715966660790a41c7"
+  source_hash: "97ce50ab56d4ae8af1648cdeb742b2fcc8b3b7887c92e439a1a93f473295bdfd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter"
+  content_hash: "e693cb5ec9973de27af4dd2aba970a2dcc818eb3a0995c1715966660790a41c7"
+  source_hash: "97ce50ab56d4ae8af1648cdeb742b2fcc8b3b7887c92e439a1a93f473295bdfd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter"
+  content_hash: "e693cb5ec9973de27af4dd2aba970a2dcc818eb3a0995c1715966660790a41c7"
+  source_hash: "97ce50ab56d4ae8af1648cdeb742b2fcc8b3b7887c92e439a1a93f473295bdfd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter-combine"
+  content_hash: "b388925d608b7ce76f24ce8cdfb15454c196079e11345cf578c5e418f49f48d4"
+  source_hash: "62a577ad4e311171db149311fc825b78fbc437fb421f6a6fd4275bd6e64e6ec3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter-combine"
+  content_hash: "b388925d608b7ce76f24ce8cdfb15454c196079e11345cf578c5e418f49f48d4"
+  source_hash: "62a577ad4e311171db149311fc825b78fbc437fb421f6a6fd4275bd6e64e6ec3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter-fallback"
+  content_hash: "ff1ee2346dda3e56a3b7623d366b325dd78fac084a84a810017e7f6714000dad"
+  source_hash: "27c67db77452577efc35cea371455bdb12be34edddb483cb36fab80f393abada"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-filter-fallback"
+  content_hash: "ff1ee2346dda3e56a3b7623d366b325dd78fac084a84a810017e7f6714000dad"
+  source_hash: "27c67db77452577efc35cea371455bdb12be34edddb483cb36fab80f393abada"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-damage"
+  content_hash: "eea587d98af02815afce537dfba122a588e1bf4359771bb0a66280fa358f75d7"
+  source_hash: "c80eb864644a290cd7402522d23fcbb0684ad1c82a5dd126de7600955c432e3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-damage"
+  content_hash: "eea587d98af02815afce537dfba122a588e1bf4359771bb0a66280fa358f75d7"
+  source_hash: "c80eb864644a290cd7402522d23fcbb0684ad1c82a5dd126de7600955c432e3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-damage"
+  content_hash: "eea587d98af02815afce537dfba122a588e1bf4359771bb0a66280fa358f75d7"
+  source_hash: "c80eb864644a290cd7402522d23fcbb0684ad1c82a5dd126de7600955c432e3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-damage"
+  content_hash: "eea587d98af02815afce537dfba122a588e1bf4359771bb0a66280fa358f75d7"
+  source_hash: "c80eb864644a290cd7402522d23fcbb0684ad1c82a5dd126de7600955c432e3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkTrustModesDamagePolicyAndStoreAuthority"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "919031f81653fca4e4fbcc19a831851a1b33b28acf59c6f1d962ec736d1d055e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-damage"
+  content_hash: "eea587d98af02815afce537dfba122a588e1bf4359771bb0a66280fa358f75d7"
+  source_hash: "c80eb864644a290cd7402522d23fcbb0684ad1c82a5dd126de7600955c432e3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-damage"
+  content_hash: "eea587d98af02815afce537dfba122a588e1bf4359771bb0a66280fa358f75d7"
+  source_hash: "c80eb864644a290cd7402522d23fcbb0684ad1c82a5dd126de7600955c432e3f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-readonly"
+  content_hash: "6a0ca4f534e6ef85c012dcab4ac408e82afe99bf3b1dee68e13bcf7226b01f14"
+  source_hash: "a503e4965531e7d37aaf55b71534221f95e8c60c9e620aadcfb518bad6684b2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-readonly"
+  content_hash: "6a0ca4f534e6ef85c012dcab4ac408e82afe99bf3b1dee68e13bcf7226b01f14"
+  source_hash: "a503e4965531e7d37aaf55b71534221f95e8c60c9e620aadcfb518bad6684b2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.VerifyPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80a1c5bb3a3d63b4626861511a9978716e0f00e5b0a3186c8901a0577482bdd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-readonly"
+  content_hash: "6a0ca4f534e6ef85c012dcab4ac408e82afe99bf3b1dee68e13bcf7226b01f14"
+  source_hash: "a503e4965531e7d37aaf55b71534221f95e8c60c9e620aadcfb518bad6684b2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-readonly"
+  content_hash: "6a0ca4f534e6ef85c012dcab4ac408e82afe99bf3b1dee68e13bcf7226b01f14"
+  source_hash: "a503e4965531e7d37aaf55b71534221f95e8c60c9e620aadcfb518bad6684b2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.VerifyMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0e58198ceb5e3db58fce518781c0c878c26be15b32dc10253f69e383d4d71dc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-readonly"
+  content_hash: "6a0ca4f534e6ef85c012dcab4ac408e82afe99bf3b1dee68e13bcf7226b01f14"
+  source_hash: "a503e4965531e7d37aaf55b71534221f95e8c60c9e620aadcfb518bad6684b2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-readonly"
+  content_hash: "6a0ca4f534e6ef85c012dcab4ac408e82afe99bf3b1dee68e13bcf7226b01f14"
+  source_hash: "a503e4965531e7d37aaf55b71534221f95e8c60c9e620aadcfb518bad6684b2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-explicit"
+  content_hash: "3295ff9c1c1905a6e75030ff58af91de41045276dbc15d4315b01421ad6ac2e2"
+  source_hash: "a87f396d0d6b5eeb2e72d2b2ed291b2d0ff7a67f01605979e944868091a1b8a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-explicit"
+  content_hash: "3295ff9c1c1905a6e75030ff58af91de41045276dbc15d4315b01421ad6ac2e2"
+  source_hash: "a87f396d0d6b5eeb2e72d2b2ed291b2d0ff7a67f01605979e944868091a1b8a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-closure"
+  content_hash: "2f1d1eaaf110b8a087e60a86bff4eb996a9e80d71e862428b71e80496889b2b2"
+  source_hash: "b41366f544b68e1b27dd5bb36c87fd96025d0afb4858cac187a5c0de514321c6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-closure"
+  content_hash: "2f1d1eaaf110b8a087e60a86bff4eb996a9e80d71e862428b71e80496889b2b2"
+  source_hash: "b41366f544b68e1b27dd5bb36c87fd96025d0afb4858cac187a5c0de514321c6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-order"
+  content_hash: "2b179819eac94ef4ab57518952c24e4b78c2a9cab910af57173230969739d5c4"
+  source_hash: "4782145822243c419940083cafbe13a89c4abf3de4990b328650966d1b454771"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OrderCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b93a1348683e9b82a7b671ab0bc6a8d240993a244b8e04cae558a34759f90d2f"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-order"
+  content_hash: "2b179819eac94ef4ab57518952c24e4b78c2a9cab910af57173230969739d5c4"
+  source_hash: "4782145822243c419940083cafbe13a89c4abf3de4990b328650966d1b454771"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectCommits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af54474d587ce5745ffe8a6a39ce0b9d3cb8e4742a2b20113d83ba5936cbd3fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-order"
+  content_hash: "2b179819eac94ef4ab57518952c24e4b78c2a9cab910af57173230969739d5c4"
+  source_hash: "4782145822243c419940083cafbe13a89c4abf3de4990b328650966d1b454771"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.CollectTargetCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "464baa3abc6361161ac1baa627956481eb8c413910e7f9315f4c9397fd43d133"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-order"
+  content_hash: "2b179819eac94ef4ab57518952c24e4b78c2a9cab910af57173230969739d5c4"
+  source_hash: "4782145822243c419940083cafbe13a89c4abf3de4990b328650966d1b454771"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestCommitSelectionWindowsAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bbe81de25eea4ec2ad37262ac9e117fc315080b638ac851dc6f19b49621ff256"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-small"
+  content_hash: "1debed54b3d5eed618400a9a4c2a6f67242bed4c3560682a17e3e8a3b88fd580"
+  source_hash: "f767fe71fedfbac701d12078c387367377b533435fbafebf97c8386a7d96c05e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectCommits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af54474d587ce5745ffe8a6a39ce0b9d3cb8e4742a2b20113d83ba5936cbd3fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-small"
+  content_hash: "1debed54b3d5eed618400a9a4c2a6f67242bed4c3560682a17e3e8a3b88fd580"
+  source_hash: "f767fe71fedfbac701d12078c387367377b533435fbafebf97c8386a7d96c05e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestCommitSelectionWindowsAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bbe81de25eea4ec2ad37262ac9e117fc315080b638ac851dc6f19b49621ff256"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-windows"
+  content_hash: "359777a0f2e9e4e1fab8d6d52acb1c25aa314ff071f7885f7bf2bd25545a4dbb"
+  source_hash: "dd4d4819c925a2620f14b53dfa034e145b18942a45a62ce13f5c955008f5fc96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectCommits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af54474d587ce5745ffe8a6a39ce0b9d3cb8e4742a2b20113d83ba5936cbd3fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-windows"
+  content_hash: "359777a0f2e9e4e1fab8d6d52acb1c25aa314ff071f7885f7bf2bd25545a4dbb"
+  source_hash: "dd4d4819c925a2620f14b53dfa034e145b18942a45a62ce13f5c955008f5fc96"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestCommitSelectionWindowsAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bbe81de25eea4ec2ad37262ac9e117fc315080b638ac851dc6f19b49621ff256"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-choice"
+  content_hash: "06af2adf5e2d1259c2ed8ed1cb5309ed2ddf590c43ab1b0a0873d6711c42be71"
+  source_hash: "9d23d29d0b9b8e0393774f7fddb8e01f20319bf1df849a7316fa2e084c5ca008"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectCommits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af54474d587ce5745ffe8a6a39ce0b9d3cb8e4742a2b20113d83ba5936cbd3fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-selection-choice"
+  content_hash: "06af2adf5e2d1259c2ed8ed1cb5309ed2ddf590c43ab1b0a0873d6711c42be71"
+  source_hash: "9d23d29d0b9b8e0393774f7fddb8e01f20319bf1df849a7316fa2e084c5ca008"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestCommitSelectionWindowsAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bbe81de25eea4ec2ad37262ac9e117fc315080b638ac851dc6f19b49621ff256"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-entry-order"
+  content_hash: "30fe110eef1efc241155867f6ea9e6a883deec7bdf4cac5ebcdf7aa780e64c66"
+  source_hash: "364f7a4e814f94eedf36b9469c2e0d874790598302647ed5d067881172659273"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-entry-order"
+  content_hash: "30fe110eef1efc241155867f6ea9e6a883deec7bdf4cac5ebcdf7aa780e64c66"
+  source_hash: "364f7a4e814f94eedf36b9469c2e0d874790598302647ed5d067881172659273"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-xor"
+  content_hash: "5829c4588e71b2671b4aa3321a493df7ed3f46107677afb21e237a0a704a0f04"
+  source_hash: "096ba48f49fc30013fd8a1525c7d9b126e518c79a7d0280a7b8cdeab6c142115"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-xor"
+  content_hash: "5829c4588e71b2671b4aa3321a493df7ed3f46107677afb21e237a0a704a0f04"
+  source_hash: "096ba48f49fc30013fd8a1525c7d9b126e518c79a7d0280a7b8cdeab6c142115"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah"
+  content_hash: "eaf112557d48a268a8e4f12980f4828c37410bd67adba035b1b4466236db590b"
+  source_hash: "8d1b9dd9f5a97023f5d2b6ce762118dcfc7624b635dad6f45d258034c24b7373"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WordSet.ToEWAH"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9d911e1b35902756cafe1113f95c2f44be6cd1d502c85e427f00d4bc055defd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah"
+  content_hash: "eaf112557d48a268a8e4f12980f4828c37410bd67adba035b1b4466236db590b"
+  source_hash: "8d1b9dd9f5a97023f5d2b6ce762118dcfc7624b635dad6f45d258034c24b7373"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah"
+  content_hash: "eaf112557d48a268a8e4f12980f4828c37410bd67adba035b1b4466236db590b"
+  source_hash: "8d1b9dd9f5a97023f5d2b6ce762118dcfc7624b635dad6f45d258034c24b7373"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWordSetCanonicalEWAHAndOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5579ff47159cdae684459eff04cd5422da2bf0e35103f3e970256cc0b9f6d526"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah"
+  content_hash: "eaf112557d48a268a8e4f12980f4828c37410bd67adba035b1b4466236db590b"
+  source_hash: "8d1b9dd9f5a97023f5d2b6ce762118dcfc7624b635dad6f45d258034c24b7373"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWordSetAndORWordIteratorProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "507d351915c7e517683254904adce156ccee00b5b5e63421561e37bd11454b9d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah-runs"
+  content_hash: "f069e6e4c64062e9566540055eb5ac4cd8ac421e1904537b822240ab0a92517f"
+  source_hash: "e82fa22e6ef2e92a6afef12f38b074a7b517af47d4954a13e03d9ad0ba419a3e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WordSet.ToEWAH"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9d911e1b35902756cafe1113f95c2f44be6cd1d502c85e427f00d4bc055defd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah-runs"
+  content_hash: "f069e6e4c64062e9566540055eb5ac4cd8ac421e1904537b822240ab0a92517f"
+  source_hash: "e82fa22e6ef2e92a6afef12f38b074a7b517af47d4954a13e03d9ad0ba419a3e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWordSetCanonicalEWAHAndOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5579ff47159cdae684459eff04cd5422da2bf0e35103f3e970256cc0b9f6d526"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah-literals"
+  content_hash: "218e08387871e453b2bd4480d02c2fc474f11e9e8c47df399d726ab6e9ebeb20"
+  source_hash: "71914f3dce8be0460bb68189e37ded8228dd8732bddb5ac20756a6d0d082ff25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WordSet.ToEWAH"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9d911e1b35902756cafe1113f95c2f44be6cd1d502c85e427f00d4bc055defd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-ewah-literals"
+  content_hash: "218e08387871e453b2bd4480d02c2fc474f11e9e8c47df399d726ab6e9ebeb20"
+  source_hash: "71914f3dce8be0460bb68189e37ded8228dd8732bddb5ac20756a6d0d082ff25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWordSetCanonicalEWAHAndOperations"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5579ff47159cdae684459eff04cd5422da2bf0e35103f3e970256cc0b9f6d526"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-options"
+  content_hash: "1d1d1f3fc143419384ebcfdc5e076e134c85c3ec477717e58cc8384447b71de9"
+  source_hash: "d1e755b9d0b54134dab3a4817cbbe54142ab196d47831f85f92761a20d2e6cb7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-options"
+  content_hash: "1d1d1f3fc143419384ebcfdc5e076e134c85c3ec477717e58cc8384447b71de9"
+  source_hash: "d1e755b9d0b54134dab3a4817cbbe54142ab196d47831f85f92761a20d2e6cb7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.DefaultWriteOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "aa75abc5c54db30aed0cf14f0cff992a431b9292a9110c318b64b1e821095bcb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-options"
+  content_hash: "1d1d1f3fc143419384ebcfdc5e076e134c85c3ec477717e58cc8384447b71de9"
+  source_hash: "d1e755b9d0b54134dab3a4817cbbe54142ab196d47831f85f92761a20d2e6cb7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.ValidateWriteOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "41a4947f4af7edb0f660a19ddb8c82a0cf2ec70a163b0e326e4a1c80638a899e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-options"
+  content_hash: "1d1d1f3fc143419384ebcfdc5e076e134c85c3ec477717e58cc8384447b71de9"
+  source_hash: "d1e755b9d0b54134dab3a4817cbbe54142ab196d47831f85f92761a20d2e6cb7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-inputs"
+  content_hash: "96b04d5b7db7397d354b3f56131a602d056c4bb27daa9a78ca2423f90dbbe195"
+  source_hash: "f5874d8df297776f61a2dbcf3a00a64a1c07dc3543b633a9c743e255552960fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.PseudoMergeGroup"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "58fe8a03c1b047c456871977297e0345cebda10f4b9fea0a28417dd48ae403b9"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-inputs"
+  content_hash: "96b04d5b7db7397d354b3f56131a602d056c4bb27daa9a78ca2423f90dbbe195"
+  source_hash: "f5874d8df297776f61a2dbcf3a00a64a1c07dc3543b633a9c743e255552960fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.DefaultPseudoMergeGroup"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7e186e30152549578309572c42774dde39cb0f9e252e7d9b897f6e576061b869"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-inputs"
+  content_hash: "96b04d5b7db7397d354b3f56131a602d056c4bb27daa9a78ca2423f90dbbe195"
+  source_hash: "f5874d8df297776f61a2dbcf3a00a64a1c07dc3543b633a9c743e255552960fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.ValidatePseudoMergeGroup"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c18b197c860fd829ddf74c6aef6977bf7fd1072fe1219778eefc3b1fa4cdbe6b"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-inputs"
+  content_hash: "96b04d5b7db7397d354b3f56131a602d056c4bb27daa9a78ca2423f90dbbe195"
+  source_hash: "f5874d8df297776f61a2dbcf3a00a64a1c07dc3543b633a9c743e255552960fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectPseudoMerges"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17a7eba3eed3c6981ca5162fb0cf00b70f6106332928e5440605cc5220176689"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-inputs"
+  content_hash: "96b04d5b7db7397d354b3f56131a602d056c4bb27daa9a78ca2423f90dbbe195"
+  source_hash: "f5874d8df297776f61a2dbcf3a00a64a1c07dc3543b633a9c743e255552960fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-inputs"
+  content_hash: "96b04d5b7db7397d354b3f56131a602d056c4bb27daa9a78ca2423f90dbbe195"
+  source_hash: "f5874d8df297776f61a2dbcf3a00a64a1c07dc3543b633a9c743e255552960fd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPseudoMergeGroupSelectionAndPowerLaw"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01f8ee1e0a0478052d601a216d612932b3c455e9fee7922c5b18ee89393990cd"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-candidates"
+  content_hash: "53cf761d5bc67e3103b49c64a5f2e2dcab6fd826b9addd395f7ec14225a3cc73"
+  source_hash: "8c80313ea258d9abddf1e78bd35a21f5f9379263ad3175215e344628c7c0677e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectPseudoMerges"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17a7eba3eed3c6981ca5162fb0cf00b70f6106332928e5440605cc5220176689"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-candidates"
+  content_hash: "53cf761d5bc67e3103b49c64a5f2e2dcab6fd826b9addd395f7ec14225a3cc73"
+  source_hash: "8c80313ea258d9abddf1e78bd35a21f5f9379263ad3175215e344628c7c0677e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-candidates"
+  content_hash: "53cf761d5bc67e3103b49c64a5f2e2dcab6fd826b9addd395f7ec14225a3cc73"
+  source_hash: "8c80313ea258d9abddf1e78bd35a21f5f9379263ad3175215e344628c7c0677e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPseudoMergeGroupSelectionAndPowerLaw"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01f8ee1e0a0478052d601a216d612932b3c455e9fee7922c5b18ee89393990cd"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-stable"
+  content_hash: "27aa3e30cb3bc72a85380a479154bdeb53d32f97dc983290d268bd3ef38664fb"
+  source_hash: "df48f3150788fefce4d69fbc7b51607556e04fda2f5a578a84cb914772ace953"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectPseudoMerges"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17a7eba3eed3c6981ca5162fb0cf00b70f6106332928e5440605cc5220176689"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-stable"
+  content_hash: "27aa3e30cb3bc72a85380a479154bdeb53d32f97dc983290d268bd3ef38664fb"
+  source_hash: "df48f3150788fefce4d69fbc7b51607556e04fda2f5a578a84cb914772ace953"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPseudoMergeGroupSelectionAndPowerLaw"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01f8ee1e0a0478052d601a216d612932b3c455e9fee7922c5b18ee89393990cd"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-unstable"
+  content_hash: "2afa43bf0193a94c7e7b26a7191da3ef29d4b8862f84935c25dd643ad9852451"
+  source_hash: "20758e019b0f1bb4fe458e995e68ab825e4329d4225310531f5612df6105de5e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectPseudoMerges"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17a7eba3eed3c6981ca5162fb0cf00b70f6106332928e5440605cc5220176689"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-unstable"
+  content_hash: "2afa43bf0193a94c7e7b26a7191da3ef29d4b8862f84935c25dd643ad9852451"
+  source_hash: "20758e019b0f1bb4fe458e995e68ab825e4329d4225310531f5612df6105de5e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestPseudoMergeGroupSelectionAndPowerLaw"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01f8ee1e0a0478052d601a216d612932b3c455e9fee7922c5b18ee89393990cd"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-write"
+  content_hash: "23ae2e7e99c1e5d4a17594334e8e15e5a3ca5f9e375a31803ce11fbd5c0eeaab"
+  source_hash: "1c9a644ca8cedf0b0299ca6d39229cecbe8e6203263545acaed94918653c5132"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-write"
+  content_hash: "23ae2e7e99c1e5d4a17594334e8e15e5a3ca5f9e375a31803ce11fbd5c0eeaab"
+  source_hash: "1c9a644ca8cedf0b0299ca6d39229cecbe8e6203263545acaed94918653c5132"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.BitmapReadConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31cc3f8567d2dd99f2c452a261b95fab710f6b58eb79042367b93be66b0a71c1"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateBitmapReadConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8b087995c8df65a94ffbc7df9781ca8223a2e7ac60680c93d952e601daf967db"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateBitmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "47353183acf50c606f43fb3ac5027675cf6f0a2237dec93844673744958a930d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TranslateObjectStoreOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "edb53e0c31828dac5c3d94f0358d585ece9d5afe3507dfe75c7bfc1a7dbdfe7b"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateBitmapReadConfig"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1a63427db69239cbaa1038bdd8b68bcfdf5f7bed26c70f0621b022e122938028"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateBitmapConfigPseudoMergesSectionsAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5f86ee0b8451f18f6c5e5fca93c6c30d39dfb187882f2f7a044fd18846678ab8"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestRapidTranslateBitmapConfigAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "908adf56a1fbe3471201be04faf1d2d7a95d839d5a02853f0f44ea9d6c6a82c9"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestTranslateConfigObjectAndReferenceStoreOptions"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9623f9281baf9178edf8815df0890f49477b609d786ae1d17c4656e89cbfc131"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-boundary-traversal"
+  content_hash: "e67381a51f88c5ff8ac03f7566ccc4f5bf241714c2fd3ee16c412790a778e934"
+  source_hash: "7342134c726a72d2beea94c0fcde305dbb8ac813fa13bc57a265a4985bf54705"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/stores.TestOracleReplacementsAndAcceleratorStoreOptionsConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7adeeff0328ae38ddbcc61d25e15c803b1b6d8228f684beea97e066e8dbf0d17"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.SelectCommits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af54474d587ce5745ffe8a6a39ce0b9d3cb8e4742a2b20113d83ba5936cbd3fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOraclePackBitmapBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c9b18e0d8fb178a0cd0f01c7930786fa2f6dc252ba1c9a10dbbe32314f362c26"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestOracleMIDXSingleAndIncrementalBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6c1f68dec013c9747bf05f34531b11b7f40a5af7ee766a6110e37ea1c85cc901"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-native"
+  content_hash: "a1eff6ea4305fb02a09b2e698766ded6d4de1f59c279fcd30c0fe37f115e3ece"
+  source_hash: "f447e850d0183f01885d4f080fdcf93ddaad84f017893da0d84a184646cd0d0a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPublishCancellationAndOutcomeUnknown"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "92d7fbe8cb146934c47dfe0ea78c2fd9b9a2e20c5ff792c85c2f467e55f8e636"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-guarantee"
+  content_hash: "df969660c135d22a9b88ea2706e900496b0231296d7d10ae53e4e03f5a045b68"
+  source_hash: "f216fbafa110d671d1cd1ad36f4a5685fa9e3fecfd63e7a74fe361dbf1d13207"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPublishCancellationAndOutcomeUnknown"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "db9ce339f240e95ffdfa22389608c4b65dfd2346c7b35286de048a95a080f687"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPublishCancellationAndOutcomeUnknown"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "92d7fbe8cb146934c47dfe0ea78c2fd9b9a2e20c5ff792c85c2f467e55f8e636"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPublishCancellationAndOutcomeUnknown"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "db9ce339f240e95ffdfa22389608c4b65dfd2346c7b35286de048a95a080f687"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish"
+  content_hash: "1f45867274bc6a086856b218aac38ae4ada5439e518271e70e26e8a3219e7ac5"
+  source_hash: "0c406a0145c730bb3de97649d6d4cf7a991333156e1d129257710cd40769edcb"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-cancel"
+  content_hash: "3079f9f031f2945931895678ac6d41dd98ca63ba6599bbd4ec4313aded6e82f3"
+  source_hash: "3784f938e683ddb65cd19175198945451df8cc48b3b114841f5e12de6ad13733"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-cancel"
+  content_hash: "3079f9f031f2945931895678ac6d41dd98ca63ba6599bbd4ec4313aded6e82f3"
+  source_hash: "3784f938e683ddb65cd19175198945451df8cc48b3b114841f5e12de6ad13733"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-cancel"
+  content_hash: "3079f9f031f2945931895678ac6d41dd98ca63ba6599bbd4ec4313aded6e82f3"
+  source_hash: "3784f938e683ddb65cd19175198945451df8cc48b3b114841f5e12de6ad13733"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-cancel"
+  content_hash: "3079f9f031f2945931895678ac6d41dd98ca63ba6599bbd4ec4313aded6e82f3"
+  source_hash: "3784f938e683ddb65cd19175198945451df8cc48b3b114841f5e12de6ad13733"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-cancel"
+  content_hash: "3079f9f031f2945931895678ac6d41dd98ca63ba6599bbd4ec4313aded6e82f3"
+  source_hash: "3784f938e683ddb65cd19175198945451df8cc48b3b114841f5e12de6ad13733"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPublishCancellationAndOutcomeUnknown"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "92d7fbe8cb146934c47dfe0ea78c2fd9b9a2e20c5ff792c85c2f467e55f8e636"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-cancel"
+  content_hash: "3079f9f031f2945931895678ac6d41dd98ca63ba6599bbd4ec4313aded6e82f3"
+  source_hash: "3784f938e683ddb65cd19175198945451df8cc48b3b114841f5e12de6ad13733"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPublishCancellationAndOutcomeUnknown"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "db9ce339f240e95ffdfa22389608c4b65dfd2346c7b35286de048a95a080f687"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-record"
+  content_hash: "638661614d8e5408c7fce2080310c2b3fab92aa81104fd50360fb40c8b737e8c"
+  source_hash: "52cffc9eeced3512841dcfd13fec0876ae04a086dbf697a00b226f4dd1a16492"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-record"
+  content_hash: "638661614d8e5408c7fce2080310c2b3fab92aa81104fd50360fb40c8b737e8c"
+  source_hash: "52cffc9eeced3512841dcfd13fec0876ae04a086dbf697a00b226f4dd1a16492"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.RetirePackfile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f71efda35bcc9443e369798121a4869d4261f37332073f88cf6bc3fac01156fc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-record"
+  content_hash: "638661614d8e5408c7fce2080310c2b3fab92aa81104fd50360fb40c8b737e8c"
+  source_hash: "52cffc9eeced3512841dcfd13fec0876ae04a086dbf697a00b226f4dd1a16492"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-record"
+  content_hash: "638661614d8e5408c7fce2080310c2b3fab92aa81104fd50360fb40c8b737e8c"
+  source_hash: "52cffc9eeced3512841dcfd13fec0876ae04a086dbf697a00b226f4dd1a16492"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackRetireRemovesBitmapImmediateAndPinned"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "06b703fb94d009e2ddc592d1f3207f9f0d523362341cd42ec2367a039b66fd3e"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-record"
+  content_hash: "638661614d8e5408c7fce2080310c2b3fab92aa81104fd50360fb40c8b737e8c"
+  source_hash: "52cffc9eeced3512841dcfd13fec0876ae04a086dbf697a00b226f4dd1a16492"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-record"
+  content_hash: "638661614d8e5408c7fce2080310c2b3fab92aa81104fd50360fb40c8b737e8c"
+  source_hash: "52cffc9eeced3512841dcfd13fec0876ae04a086dbf697a00b226f4dd1a16492"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-retire-midx"
+  content_hash: "578fadfb88ae89266d23fd99b17d0fbfd3302e3c4c1641757a5f3ab72bef426d"
+  source_hash: "28285842302fe9178a0b65da15c1a51069f1f19a6d2c905d677a3577e884226e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.CleanupInactiveChecksums"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d9cafb817b0da5289d8717c8521425794459a0107fbadb12ca2b1d901b9614f"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-retire-midx"
+  content_hash: "578fadfb88ae89266d23fd99b17d0fbfd3302e3c4c1641757a5f3ab72bef426d"
+  source_hash: "28285842302fe9178a0b65da15c1a51069f1f19a6d2c905d677a3577e884226e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-retire-midx"
+  content_hash: "578fadfb88ae89266d23fd99b17d0fbfd3302e3c4c1641757a5f3ab72bef426d"
+  source_hash: "28285842302fe9178a0b65da15c1a51069f1f19a6d2c905d677a3577e884226e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-association"
+  content_hash: "4da5771157092d842650bc3e0f076b6042726fa39a9ba10e595fd0c271eb2a3a"
+  source_hash: "e7f9010316b484c6260e9b055cb84ebe7529b4e773fe0116eb2d65be65b722c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-association"
+  content_hash: "4da5771157092d842650bc3e0f076b6042726fa39a9ba10e595fd0c271eb2a3a"
+  source_hash: "e7f9010316b484c6260e9b055cb84ebe7529b4e773fe0116eb2d65be65b722c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-association"
+  content_hash: "4da5771157092d842650bc3e0f076b6042726fa39a9ba10e595fd0c271eb2a3a"
+  source_hash: "e7f9010316b484c6260e9b055cb84ebe7529b4e773fe0116eb2d65be65b722c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-association"
+  content_hash: "4da5771157092d842650bc3e0f076b6042726fa39a9ba10e595fd0c271eb2a3a"
+  source_hash: "e7f9010316b484c6260e9b055cb84ebe7529b4e773fe0116eb2d65be65b722c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-association"
+  content_hash: "4da5771157092d842650bc3e0f076b6042726fa39a9ba10e595fd0c271eb2a3a"
+  source_hash: "e7f9010316b484c6260e9b055cb84ebe7529b4e773fe0116eb2d65be65b722c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-association"
+  content_hash: "4da5771157092d842650bc3e0f076b6042726fa39a9ba10e595fd0c271eb2a3a"
+  source_hash: "e7f9010316b484c6260e9b055cb84ebe7529b4e773fe0116eb2d65be65b722c3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-midx"
+  content_hash: "eda83ed3f8266aa3f3329db9981080bdbfdfe56a11299a0bdf82e00723806c4a"
+  source_hash: "260d94c2a1f56e4b94af513c374730cd076b6c43a94869fc5e75b65a6cdad11f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-midx"
+  content_hash: "eda83ed3f8266aa3f3329db9981080bdbfdfe56a11299a0bdf82e00723806c4a"
+  source_hash: "260d94c2a1f56e4b94af513c374730cd076b6c43a94869fc5e75b65a6cdad11f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-midx"
+  content_hash: "eda83ed3f8266aa3f3329db9981080bdbfdfe56a11299a0bdf82e00723806c4a"
+  source_hash: "260d94c2a1f56e4b94af513c374730cd076b6c43a94869fc5e75b65a6cdad11f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-publish-midx"
+  content_hash: "eda83ed3f8266aa3f3329db9981080bdbfdfe56a11299a0bdf82e00723806c4a"
+  source_hash: "260d94c2a1f56e4b94af513c374730cd076b6c43a94869fc5e75b65a6cdad11f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ebdb9bf5ac898c1c47f8b03539accef6ffe1b1c3e301149bf7c0f61f00cc6a3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyLayerBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "acaa3c1d9f23bf54453716fe83c0e03a4217aef93c9cbecb961fa903d0825ba8"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyChainBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "982705647b5e9f4ebe92ae6ebd6b1d9871add1ffebcfd0bc05cdda6211b0ccf7"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyChainBytesAgainstObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "11646059823ce5ae358819549a37207ce5721056e874ca0e0341ec5d3200e22d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.VerifyPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80a1c5bb3a3d63b4626861511a9978716e0f00e5b0a3186c8901a0577482bdd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.VerifyMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0e58198ceb5e3db58fce518781c0c878c26be15b32dc10253f69e383d4d71dc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestVerifyBytesAndVerifySets"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f654e614c861ff6805df18b49af634746f8dfa48573e2dadff5442b6fc3ed55"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify"
+  content_hash: "2894873ed5af384bb499f846b87637df2b88ca5bc341e423318326fb3312a3de"
+  source_hash: "a03fc2ceb5f3e95643c475b6ab3aea573d629639d84fa8d92f3056f1c55d4f9e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytesAgainstObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1fb9ca5a897cb288341f79f327189b7b35e2a720257493fac7e49d784bbd93f7"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyChainBytesAgainstObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "11646059823ce5ae358819549a37207ce5721056e874ca0e0341ec5d3200e22d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifySets"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6d2840833efce36ab9ffba445bb3c0666519f96bd2ba5fc4cf92fb12d16b2285"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.VerifyPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80a1c5bb3a3d63b4626861511a9978716e0f00e5b0a3186c8901a0577482bdd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.VerifyMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0e58198ceb5e3db58fce518781c0c878c26be15b32dc10253f69e383d4d71dc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestVerifyBytesAndVerifySets"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f654e614c861ff6805df18b49af634746f8dfa48573e2dadff5442b6fc3ed55"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestOraclePackStoreBitmapInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d37cabfb172a415470d83c0b26e8fee12b9e3e9da3da2bd3d0230109280397bb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-sets"
+  content_hash: "de19d8afbeae5cb8b6e1627260616e63465b25719ac1d933b1e02441ab4843ef"
+  source_hash: "290f37a27e23054dbb5ed4eb4a78be7af24c48b311ea2375de64489095fd2a85"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestOracleMIDXStoreBitmapSingleAndIncrementalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c56be37aecc7b283c2108600689e67371149ab6873efa20f9c26082e29f879d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-open-success"
+  content_hash: "58a790586a0552fa78a1584b674cca416fa4bab09dfec36d3c93cbb360770f47"
+  source_hash: "d6158bc0ac5a5776db255c6203d242f7df39d689e7283e8ecdf4d3c9c50749a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-open-success"
+  content_hash: "58a790586a0552fa78a1584b674cca416fa4bab09dfec36d3c93cbb360770f47"
+  source_hash: "d6158bc0ac5a5776db255c6203d242f7df39d689e7283e8ecdf4d3c9c50749a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-open-success"
+  content_hash: "58a790586a0552fa78a1584b674cca416fa4bab09dfec36d3c93cbb360770f47"
+  source_hash: "d6158bc0ac5a5776db255c6203d242f7df39d689e7283e8ecdf4d3c9c50749a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-open-success"
+  content_hash: "58a790586a0552fa78a1584b674cca416fa4bab09dfec36d3c93cbb360770f47"
+  source_hash: "d6158bc0ac5a5776db255c6203d242f7df39d689e7283e8ecdf4d3c9c50749a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-open-success"
+  content_hash: "58a790586a0552fa78a1584b674cca416fa4bab09dfec36d3c93cbb360770f47"
+  source_hash: "d6158bc0ac5a5776db255c6203d242f7df39d689e7283e8ecdf4d3c9c50749a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-success"
+  content_hash: "6f3554b2c57ae1c26bde434f7eb59103372f05b15e72633873a37993af29ed6a"
+  source_hash: "1637274321fe9c20849db1a92120e0ca42074fd4a3a8f88852715d41a1c25a2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-success"
+  content_hash: "6f3554b2c57ae1c26bde434f7eb59103372f05b15e72633873a37993af29ed6a"
+  source_hash: "1637274321fe9c20849db1a92120e0ca42074fd4a3a8f88852715d41a1c25a2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-success"
+  content_hash: "6f3554b2c57ae1c26bde434f7eb59103372f05b15e72633873a37993af29ed6a"
+  source_hash: "1637274321fe9c20849db1a92120e0ca42074fd4a3a8f88852715d41a1c25a2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-success"
+  content_hash: "6f3554b2c57ae1c26bde434f7eb59103372f05b15e72633873a37993af29ed6a"
+  source_hash: "1637274321fe9c20849db1a92120e0ca42074fd4a3a8f88852715d41a1c25a2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-write-success"
+  content_hash: "6f3554b2c57ae1c26bde434f7eb59103372f05b15e72633873a37993af29ed6a"
+  source_hash: "1637274321fe9c20849db1a92120e0ca42074fd4a3a8f88852715d41a1c25a2e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifyBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6ebdb9bf5ac898c1c47f8b03539accef6ffe1b1c3e301149bf7c0f61f00cc6a3"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifySets"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6d2840833efce36ab9ffba445bb3c0666519f96bd2ba5fc4cf92fb12d16b2285"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.VerifyPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "80a1c5bb3a3d63b4626861511a9978716e0f00e5b0a3186c8901a0577482bdd4"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.VerifyMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0e58198ceb5e3db58fce518781c0c878c26be15b32dc10253f69e383d4d71dc"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestVerifyBytesAndVerifySets"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f654e614c861ff6805df18b49af634746f8dfa48573e2dadff5442b6fc3ed55"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-verify-success"
+  content_hash: "b1a11e36c9bbb4526249b5221a2c970ca00be687e3df73fdf621c7937be96050"
+  source_hash: "fba5c5af415bfc4fa5dc44cbd96775dd61ab99b8d77e440cf8c9a8075391c874"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.InvalidOptionsError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6770b47b4f17e1e792ae5f06a46c03134dd36137f80b5d9f8bb21c083983995a"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WritingRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23892380db34ac50e8dda6b7057604d953221adcd34e2ae7b4ed1d0a805033bf"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestErrorsSentinelsAndNilSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c5a6f2a7bb7baee5d518a57a55b06fe4cf92179783512b936b66be16a594fddd"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2e11c033e1192ed82fd4abb4df97a3eb545fc848a0bff2c590fdcbeafc4c7e46"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-outcomes"
+  content_hash: "73b803eb22d6793fcc3c9544c7a8f6bf1b72e97047d06a04e09570c526790a72"
+  source_hash: "e07d247b06e660d140ade3a50c67179e83257202d8636a21fcbe434891bfa731"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a3030d47acb587bdd01968c7634a4e200136cc64ed5c7b0bbb2c7b72d8daf06"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-truthful"
+  content_hash: "38cb8d10f25f9667f3e92288ae3eae8cfc9e715898f92df1f954d23fbacab49d"
+  source_hash: "aacdff776d8f845a5e98d8dc681c323564c6b5a510e3c9e3b38ec07da6134183"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.VerifySets"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6d2840833efce36ab9ffba445bb3c0666519f96bd2ba5fc4cf92fb12d16b2285"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-truthful"
+  content_hash: "38cb8d10f25f9667f3e92288ae3eae8cfc9e715898f92df1f954d23fbacab49d"
+  source_hash: "aacdff776d8f845a5e98d8dc681c323564c6b5a510e3c9e3b38ec07da6134183"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-truthful"
+  content_hash: "38cb8d10f25f9667f3e92288ae3eae8cfc9e715898f92df1f954d23fbacab49d"
+  source_hash: "aacdff776d8f845a5e98d8dc681c323564c6b5a510e3c9e3b38ec07da6134183"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-truthful"
+  content_hash: "38cb8d10f25f9667f3e92288ae3eae8cfc9e715898f92df1f954d23fbacab49d"
+  source_hash: "aacdff776d8f845a5e98d8dc681c323564c6b5a510e3c9e3b38ec07da6134183"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestVerifyBytesAndVerifySets"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f654e614c861ff6805df18b49af634746f8dfa48573e2dadff5442b6fc3ed55"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-truthful"
+  content_hash: "38cb8d10f25f9667f3e92288ae3eae8cfc9e715898f92df1f954d23fbacab49d"
+  source_hash: "aacdff776d8f845a5e98d8dc681c323564c6b5a510e3c9e3b38ec07da6134183"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2e11c033e1192ed82fd4abb4df97a3eb545fc848a0bff2c590fdcbeafc4c7e46"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-truthful"
+  content_hash: "38cb8d10f25f9667f3e92288ae3eae8cfc9e715898f92df1f954d23fbacab49d"
+  source_hash: "aacdff776d8f845a5e98d8dc681c323564c6b5a510e3c9e3b38ec07da6134183"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a3030d47acb587bdd01968c7634a4e200136cc64ed5c7b0bbb2c7b72d8daf06"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-error-data"
+  content_hash: "84339c6ec6b0be0a2f774a333fa457bfcba2e7db2d97710d6d1c4b8ef7dc39b6"
+  source_hash: "1b9a9fd24a3883a12210d1b74179559a2aeaba5e2ae7318d7d85c2dbc2e90244"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.InvalidOptionsError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6770b47b4f17e1e792ae5f06a46c03134dd36137f80b5d9f8bb21c083983995a"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-error-data"
+  content_hash: "84339c6ec6b0be0a2f774a333fa457bfcba2e7db2d97710d6d1c4b8ef7dc39b6"
+  source_hash: "1b9a9fd24a3883a12210d1b74179559a2aeaba5e2ae7318d7d85c2dbc2e90244"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.WritingRefusedError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "23892380db34ac50e8dda6b7057604d953221adcd34e2ae7b4ed1d0a805033bf"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-error-data"
+  content_hash: "84339c6ec6b0be0a2f774a333fa457bfcba2e7db2d97710d6d1c4b8ef7dc39b6"
+  source_hash: "1b9a9fd24a3883a12210d1b74179559a2aeaba5e2ae7318d7d85c2dbc2e90244"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestErrorsSentinelsAndNilSafety"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c5a6f2a7bb7baee5d518a57a55b06fe4cf92179783512b936b66be16a594fddd"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.PreflightWriteOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b7a23b2e3ac0d81e77928e453eaf865ce73b94da2320a4e8ea0a1621940a8745"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.WritePackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0f75c089db1cda2971cb8e4378c60f152287412ed6caabe473910261291d8a52"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.WriteMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0cc5b6b0f6447421dd89c9cb4bf212ba96b7125cd9344f53b84d995642d997ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestBuildPreflightClosureXORAndIncrementalChain"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9a87eb59c822c4d6fdfbb03aaff3bfbf4dd1524789ee26a4dbd75bffbca6052c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2e11c033e1192ed82fd4abb4df97a3eb545fc848a0bff2c590fdcbeafc4c7e46"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preflight"
+  content_hash: "b45ba97a1dc3c5823607c36acbc2c54321c6fb01c2027b0ded56dd50f3042b14"
+  source_hash: "d1e4290367bf6a6967685f8d3c2ebf99292a7fc00765ce8acb8bd5e750c7bfcd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapPreflightPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3a3030d47acb587bdd01968c7634a4e200136cc64ed5c7b0bbb2c7b72d8daf06"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-live"
+  content_hash: "b4cdfea7aa6b82b109348bf69e986af723bd7bcdbdaba4df4788d5e7c3711906"
+  source_hash: "58d2952a3212591ffd46d902f6fd87a5c7c3d6121696659abe6310b22566f9ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.Store.WritePackBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "82d99141a025dd943167e5e0ff2dca6eee4f1e1c51ce8cab519002d830aa162d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-live"
+  content_hash: "b4cdfea7aa6b82b109348bf69e986af723bd7bcdbdaba4df4788d5e7c3711906"
+  source_hash: "58d2952a3212591ffd46d902f6fd87a5c7c3d6121696659abe6310b22566f9ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.Store.WriteActiveBitmap"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f179138a1ca1a25ba6156af2baa4fc43394a8d0f14c4530af72ceba4096dfec2"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-live"
+  content_hash: "b4cdfea7aa6b82b109348bf69e986af723bd7bcdbdaba4df4788d5e7c3711906"
+  source_hash: "58d2952a3212591ffd46d902f6fd87a5c7c3d6121696659abe6310b22566f9ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-live"
+  content_hash: "b4cdfea7aa6b82b109348bf69e986af723bd7bcdbdaba4df4788d5e7c3711906"
+  source_hash: "58d2952a3212591ffd46d902f6fd87a5c7c3d6121696659abe6310b22566f9ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-finite"
+  content_hash: "8ec3580779900e805b98c893f09e3420f6e03f560de7810197c5484fafcd38d7"
+  source_hash: "e497ca082f782dc8a802f607393adacf8246f2b9f77239ef65aee8bbc7083bc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.OpenFileAt"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6df9095843e586c98546c9780b0c2e8587b866deb3498ddac483e71778701844"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-finite"
+  content_hash: "8ec3580779900e805b98c893f09e3420f6e03f560de7810197c5484fafcd38d7"
+  source_hash: "e497ca082f782dc8a802f607393adacf8246f2b9f77239ef65aee8bbc7083bc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Build"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ef3034f36b4cb3a249bcfe7de541565bd6af6b8af0d43e3a35048b5cca473380"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-finite"
+  content_hash: "8ec3580779900e805b98c893f09e3420f6e03f560de7810197c5484fafcd38d7"
+  source_hash: "e497ca082f782dc8a802f607393adacf8246f2b9f77239ef65aee8bbc7083bc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-finite"
+  content_hash: "8ec3580779900e805b98c893f09e3420f6e03f560de7810197c5484fafcd38d7"
+  source_hash: "e497ca082f782dc8a802f607393adacf8246f2b9f77239ef65aee8bbc7083bc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-finite"
+  content_hash: "8ec3580779900e805b98c893f09e3420f6e03f560de7810197c5484fafcd38d7"
+  source_hash: "e497ca082f782dc8a802f607393adacf8246f2b9f77239ef65aee8bbc7083bc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.TestPackBitmapOpenWriteVerifyAndDamagePolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7e3199f4084059ca5d9dde7e8a68da04856da7d3d96de400b5e618d25a6b458"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-finite"
+  content_hash: "8ec3580779900e805b98c893f09e3420f6e03f560de7810197c5484fafcd38d7"
+  source_hash: "e497ca082f782dc8a802f607393adacf8246f2b9f77239ef65aee8bbc7083bc9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.TestMIDXBitmapSingleAndIncrementalOpenWriteVerifyAndBytesPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "344d1441c22186ab37484d7a5088d469148c0b7b2c99534de6c622eca54f8299"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-endings"
+  content_hash: "9e6621ef99b254afe25e57fe1f68291c0ad78d6d75088fda2d2415757124e2fe"
+  source_hash: "04074ed9a429279128a04d4a74672879dc5116ee6b6f276ff52732d8c7f88016"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.Accelerator.AccelerateObjectWalk"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf3eacc061bdf12e2ac78e1df3d6b5db9b9b9f935b840198f29aaa0e99ce0b3d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-walk-endings"
+  content_hash: "9e6621ef99b254afe25e57fe1f68291c0ad78d6d75088fda2d2415757124e2fe"
+  source_hash: "04074ed9a429279128a04d4a74672879dc5116ee6b6f276ff52732d8c7f88016"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bitmap.TestWalkReaderDiscoveryRestoreHistoryFiltersAndPseudoMerges"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4935eb2df9df834a41eca25d4868aa30da4e46e5bb6e454a58cc959e53e8c245"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-one"
+  content_hash: "65da23cc9db580a26460ee5b6e0e00ae2471563df85b1be2f5d882c788d4889f"
+  source_hash: "4c60f1e0a342f41671d8a825dd5cec910999edcdb93c45b8ed452ea8b944f344"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.OpenObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b763d70add25ec17e0ac866d57ef255deda5bd24f97f28b3c419ae8fd7c98ad"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-one"
+  content_hash: "65da23cc9db580a26460ee5b6e0e00ae2471563df85b1be2f5d882c788d4889f"
+  source_hash: "4c60f1e0a342f41671d8a825dd5cec910999edcdb93c45b8ed452ea8b944f344"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.InterceptedCapabilities"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8fbd45911935edfdfc61e9cda3409b377a725d8c01a1f012d76ae81e59c057eb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-one"
+  content_hash: "65da23cc9db580a26460ee5b6e0e00ae2471563df85b1be2f5d882c788d4889f"
+  source_hash: "4c60f1e0a342f41671d8a825dd5cec910999edcdb93c45b8ed452ea8b944f344"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestBitmapDiscoveryPrecedenceDisableMIDXAlternatesAndPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9de2dda5676729f4d3dce83960a3591d1b1f88ab2843ce447107ba6d3c3781ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-one"
+  content_hash: "65da23cc9db580a26460ee5b6e0e00ae2471563df85b1be2f5d882c788d4889f"
+  source_hash: "4c60f1e0a342f41671d8a825dd5cec910999edcdb93c45b8ed452ea8b944f344"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestAcceleratedObjectStoreEquivalenceProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3a652f3963accb7b57b7cd945c83925355f0862d64143b5a541d2b2f62e42c6"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-one"
+  content_hash: "65da23cc9db580a26460ee5b6e0e00ae2471563df85b1be2f5d882c788d4889f"
+  source_hash: "4c60f1e0a342f41671d8a825dd5cec910999edcdb93c45b8ed452ea8b944f344"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestOracleCommitGraphAndBitmapInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f4465898bca9e068f3e881430d8f2be52cba5bbeeca9bc9cb790f5aae2ba1c2d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.OpenObjects"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4b763d70add25ec17e0ac866d57ef255deda5bd24f97f28b3c419ae8fd7c98ad"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.ObjectStore.InterceptedCapabilities"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8fbd45911935edfdfc61e9cda3409b377a725d8c01a1f012d76ae81e59c057eb"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/pack.OpenPackBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7086bd6907dab2fb459c9605ae36eea549b059ecde2809d4349bf90162307db5"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/stores/object/midx.OpenMIDXBitmapTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b3070c921c0693c30040e7f30f169a8cb16cdc21efc0d730e0cfe192c7294725"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestBitmapDiscoveryPrecedenceDisableMIDXAlternatesAndPromisor"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9de2dda5676729f4d3dce83960a3591d1b1f88ab2843ce447107ba6d3c3781ee"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestAcceleratedObjectStoreEquivalenceProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3a652f3963accb7b57b7cd945c83925355f0862d64143b5a541d2b2f62e42c6"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-alternates"
+  content_hash: "7340986ca897846bf074423de2d7f0138c00a5671ecf16b105a65815bb7129ad"
+  source_hash: "8d3067b1303e5599011cef666e10681539b2d68f1fe6d43bfbfe16b95a54e3e4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/gitdir.TestOracleCommitGraphAndBitmapInteroperation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f4465898bca9e068f3e881430d8f2be52cba5bbeeca9bc9cb790f5aae2ba1c2d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-config"
+  content_hash: "84118f344cc1ac79b85e47343c1e98c9516fa316f907254c200983d763d4973c"
+  source_hash: "412970da6c473552fe37ae50701177ec4bb0a61acb4b4d85e3f60ee71e1e4439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-config"
+  content_hash: "84118f344cc1ac79b85e47343c1e98c9516fa316f907254c200983d763d4973c"
+  source_hash: "412970da6c473552fe37ae50701177ec4bb0a61acb4b4d85e3f60ee71e1e4439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.BitmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05ca9850dade1bc935ee252e70597af9afa5e58a5870ba5f8ab5950725c55239"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-config"
+  content_hash: "84118f344cc1ac79b85e47343c1e98c9516fa316f907254c200983d763d4973c"
+  source_hash: "412970da6c473552fe37ae50701177ec4bb0a61acb4b4d85e3f60ee71e1e4439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.BitmapConfigNotice"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4685c8764694fe86d8092301c3bb939af1221d0a789d1ba5dd12c951613d3819"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-config"
+  content_hash: "84118f344cc1ac79b85e47343c1e98c9516fa316f907254c200983d763d4973c"
+  source_hash: "412970da6c473552fe37ae50701177ec4bb0a61acb4b4d85e3f60ee71e1e4439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateBitmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "47353183acf50c606f43fb3ac5027675cf6f0a2237dec93844673744958a930d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-config"
+  content_hash: "84118f344cc1ac79b85e47343c1e98c9516fa316f907254c200983d763d4973c"
+  source_hash: "412970da6c473552fe37ae50701177ec4bb0a61acb4b4d85e3f60ee71e1e4439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateBitmapConfigPseudoMergesSectionsAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5f86ee0b8451f18f6c5e5fca93c6c30d39dfb187882f2f7a044fd18846678ab8"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-pseudo-config"
+  content_hash: "84118f344cc1ac79b85e47343c1e98c9516fa316f907254c200983d763d4973c"
+  source_hash: "412970da6c473552fe37ae50701177ec4bb0a61acb4b4d85e3f60ee71e1e4439"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestRapidTranslateBitmapConfigAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "908adf56a1fbe3471201be04faf1d2d7a95d839d5a02853f0f44ea9d6c6a82c9"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preferred-tips"
+  content_hash: "1d4ec3a18e6797a25cd76089dc9ad850b0a0c18ecb3615774a4e49c8c26f1e96"
+  source_hash: "cd7057561e4a081af9e3785bb7f77ce7c163f8b77a6a84e29cdf67bcb059465d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preferred-tips"
+  content_hash: "1d4ec3a18e6797a25cd76089dc9ad850b0a0c18ecb3615774a4e49c8c26f1e96"
+  source_hash: "cd7057561e4a081af9e3785bb7f77ce7c163f8b77a6a84e29cdf67bcb059465d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.ResolvePreferredBitmapCommits"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "77b9545145740f4bb6f19a238068b8b6190182ae439716aa6d9a735a5264566d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preferred-tips"
+  content_hash: "1d4ec3a18e6797a25cd76089dc9ad850b0a0c18ecb3615774a4e49c8c26f1e96"
+  source_hash: "cd7057561e4a081af9e3785bb7f77ce7c163f8b77a6a84e29cdf67bcb059465d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.MarkPreferredBitmapCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1cdf79dede355543d5555c103b9e74940ea9b854ce82f561c9b78ac21ecaf470"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preferred-tips"
+  content_hash: "1d4ec3a18e6797a25cd76089dc9ad850b0a0c18ecb3615774a4e49c8c26f1e96"
+  source_hash: "cd7057561e4a081af9e3785bb7f77ce7c163f8b77a6a84e29cdf67bcb059465d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateBitmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "47353183acf50c606f43fb3ac5027675cf6f0a2237dec93844673744958a930d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preferred-tips"
+  content_hash: "1d4ec3a18e6797a25cd76089dc9ad850b0a0c18ecb3615774a4e49c8c26f1e96"
+  source_hash: "cd7057561e4a081af9e3785bb7f77ce7c163f8b77a6a84e29cdf67bcb059465d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateBitmapConfigPseudoMergesSectionsAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5f86ee0b8451f18f6c5e5fca93c6c30d39dfb187882f2f7a044fd18846678ab8"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-preferred-tips"
+  content_hash: "1d4ec3a18e6797a25cd76089dc9ad850b0a0c18ecb3615774a4e49c8c26f1e96"
+  source_hash: "cd7057561e4a081af9e3785bb7f77ce7c163f8b77a6a84e29cdf67bcb059465d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestRapidTranslateBitmapConfigAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "908adf56a1fbe3471201be04faf1d2d7a95d839d5a02853f0f44ea9d6c6a82c9"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections-config"
+  content_hash: "5a30a11faa371f94de4cfc8333cbf72bcb47325677ed9afa79489662d9f25469"
+  source_hash: "d281495e2119329e94393a491caaaadc25eaeddf9595ecda97e7df2d42204629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBitmapStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "d23165c67335f93a3b07b52b0511079c7c4151ee9b6a2e6cad44577b9e73e59c"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections-config"
+  content_hash: "5a30a11faa371f94de4cfc8333cbf72bcb47325677ed9afa79489662d9f25469"
+  source_hash: "d281495e2119329e94393a491caaaadc25eaeddf9595ecda97e7df2d42204629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.BitmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05ca9850dade1bc935ee252e70597af9afa5e58a5870ba5f8ab5950725c55239"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections-config"
+  content_hash: "5a30a11faa371f94de4cfc8333cbf72bcb47325677ed9afa79489662d9f25469"
+  source_hash: "d281495e2119329e94393a491caaaadc25eaeddf9595ecda97e7df2d42204629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateBitmapConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "47353183acf50c606f43fb3ac5027675cf6f0a2237dec93844673744958a930d"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections-config"
+  content_hash: "5a30a11faa371f94de4cfc8333cbf72bcb47325677ed9afa79489662d9f25469"
+  source_hash: "d281495e2119329e94393a491caaaadc25eaeddf9595ecda97e7df2d42204629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateBitmapConfigPseudoMergesSectionsAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5f86ee0b8451f18f6c5e5fca93c6c30d39dfb187882f2f7a044fd18846678ab8"
+}
+
+bindings {
+  requirement_id: "REQ-bitmap-sections-config"
+  content_hash: "5a30a11faa371f94de4cfc8333cbf72bcb47325677ed9afa79489662d9f25469"
+  source_hash: "d281495e2119329e94393a491caaaadc25eaeddf9595ecda97e7df2d42204629"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestRapidTranslateBitmapConfigAndPreferredTips"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "908adf56a1fbe3471201be04faf1d2d7a95d839d5a02853f0f44ea9d6c6a82c9"
+}

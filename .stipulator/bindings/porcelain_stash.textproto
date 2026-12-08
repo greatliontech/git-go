@@ -1,0 +1,2252 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-stash-inputs"
+  content_hash: "61c317e757d8ceea7d3cc92a353352681cf04051393889a45380db166402beff"
+  source_hash: "a24aaadd32d0b8b484a5254837fb0d06aa7e7fd01f963ed1e33a5ce10903f924"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-inputs"
+  content_hash: "61c317e757d8ceea7d3cc92a353352681cf04051393889a45380db166402beff"
+  source_hash: "a24aaadd32d0b8b484a5254837fb0d06aa7e7fd01f963ed1e33a5ce10903f924"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-inputs"
+  content_hash: "61c317e757d8ceea7d3cc92a353352681cf04051393889a45380db166402beff"
+  source_hash: "a24aaadd32d0b8b484a5254837fb0d06aa7e7fd01f963ed1e33a5ce10903f924"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-inputs"
+  content_hash: "61c317e757d8ceea7d3cc92a353352681cf04051393889a45380db166402beff"
+  source_hash: "a24aaadd32d0b8b484a5254837fb0d06aa7e7fd01f963ed1e33a5ce10903f924"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-inputs"
+  content_hash: "61c317e757d8ceea7d3cc92a353352681cf04051393889a45380db166402beff"
+  source_hash: "a24aaadd32d0b8b484a5254837fb0d06aa7e7fd01f963ed1e33a5ce10903f924"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestWorktreeOperationsStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e3367db92124c7bc89521f39915e00edef58866d96422fd1cdf886e5f8bedd0c"
+}
+
+bindings {
+  requirement_id: "REQ-stash-topology"
+  content_hash: "a822043a47d3a81fe5b6f9fa838061ce43659d470acd9beb943574df82397a2b"
+  source_hash: "4b3bc1ee6ff29af33c647514600e8037cf7b0e1237b730f4dcd45afa4cae2048"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-topology"
+  content_hash: "a822043a47d3a81fe5b6f9fa838061ce43659d470acd9beb943574df82397a2b"
+  source_hash: "4b3bc1ee6ff29af33c647514600e8037cf7b0e1237b730f4dcd45afa4cae2048"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-topology"
+  content_hash: "a822043a47d3a81fe5b6f9fa838061ce43659d470acd9beb943574df82397a2b"
+  source_hash: "4b3bc1ee6ff29af33c647514600e8037cf7b0e1237b730f4dcd45afa4cae2048"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-topology"
+  content_hash: "a822043a47d3a81fe5b6f9fa838061ce43659d470acd9beb943574df82397a2b"
+  source_hash: "4b3bc1ee6ff29af33c647514600e8037cf7b0e1237b730f4dcd45afa4cae2048"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-build"
+  content_hash: "1fc3287c98b6ec266c0bf3fb70bbbde64396eed18cea7be05458425df9001fd5"
+  source_hash: "25bcb9c76bcef494b19352c8c7245d53adc6be3a71dc0df1934be50bbee614a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-build"
+  content_hash: "1fc3287c98b6ec266c0bf3fb70bbbde64396eed18cea7be05458425df9001fd5"
+  source_hash: "25bcb9c76bcef494b19352c8c7245d53adc6be3a71dc0df1934be50bbee614a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-build"
+  content_hash: "1fc3287c98b6ec266c0bf3fb70bbbde64396eed18cea7be05458425df9001fd5"
+  source_hash: "25bcb9c76bcef494b19352c8c7245d53adc6be3a71dc0df1934be50bbee614a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-build"
+  content_hash: "1fc3287c98b6ec266c0bf3fb70bbbde64396eed18cea7be05458425df9001fd5"
+  source_hash: "25bcb9c76bcef494b19352c8c7245d53adc6be3a71dc0df1934be50bbee614a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-message"
+  content_hash: "ab05a357378b5bc4dc0227fc2dff8214637e1fc39a3b02c3ac22cf9a04011f8d"
+  source_hash: "be1f2b697e59bb31364102e90f50c9e0a618966a56180ccca6c1b3d6594ba97f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-message"
+  content_hash: "ab05a357378b5bc4dc0227fc2dff8214637e1fc39a3b02c3ac22cf9a04011f8d"
+  source_hash: "be1f2b697e59bb31364102e90f50c9e0a618966a56180ccca6c1b3d6594ba97f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-message"
+  content_hash: "ab05a357378b5bc4dc0227fc2dff8214637e1fc39a3b02c3ac22cf9a04011f8d"
+  source_hash: "be1f2b697e59bb31364102e90f50c9e0a618966a56180ccca6c1b3d6594ba97f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-message"
+  content_hash: "ab05a357378b5bc4dc0227fc2dff8214637e1fc39a3b02c3ac22cf9a04011f8d"
+  source_hash: "be1f2b697e59bb31364102e90f50c9e0a618966a56180ccca6c1b3d6594ba97f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-parent-messages"
+  content_hash: "3296f9403ffceef6cba5565e97e7b4d7284804ee963576d34f184a451e3cb244"
+  source_hash: "f8bc7d32b2f1ea7300ff33bdc78b023476e111c2b9faecd10f3e48e0f4429ea6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-parent-messages"
+  content_hash: "3296f9403ffceef6cba5565e97e7b4d7284804ee963576d34f184a451e3cb244"
+  source_hash: "f8bc7d32b2f1ea7300ff33bdc78b023476e111c2b9faecd10f3e48e0f4429ea6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-parent-messages"
+  content_hash: "3296f9403ffceef6cba5565e97e7b4d7284804ee963576d34f184a451e3cb244"
+  source_hash: "f8bc7d32b2f1ea7300ff33bdc78b023476e111c2b9faecd10f3e48e0f4429ea6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-parent-messages"
+  content_hash: "3296f9403ffceef6cba5565e97e7b4d7284804ee963576d34f184a451e3cb244"
+  source_hash: "f8bc7d32b2f1ea7300ff33bdc78b023476e111c2b9faecd10f3e48e0f4429ea6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-identity"
+  content_hash: "2667122c3d6697ff21e05a8c0e713bcc5c8fd5af686adaf747091ded3d75e9ae"
+  source_hash: "7289b24e9676f197b8995a6aa3605213de18f2bd386859089d38b5c8094e20a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-identity"
+  content_hash: "2667122c3d6697ff21e05a8c0e713bcc5c8fd5af686adaf747091ded3d75e9ae"
+  source_hash: "7289b24e9676f197b8995a6aa3605213de18f2bd386859089d38b5c8094e20a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-identity"
+  content_hash: "2667122c3d6697ff21e05a8c0e713bcc5c8fd5af686adaf747091ded3d75e9ae"
+  source_hash: "7289b24e9676f197b8995a6aa3605213de18f2bd386859089d38b5c8094e20a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-identity"
+  content_hash: "2667122c3d6697ff21e05a8c0e713bcc5c8fd5af686adaf747091ded3d75e9ae"
+  source_hash: "7289b24e9676f197b8995a6aa3605213de18f2bd386859089d38b5c8094e20a2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-base"
+  content_hash: "d017f4b3087d1d72521817982991c251f128c6773927334bb12faa9cf48f8507"
+  source_hash: "9bcb2a829b5e261f9e8668596979b7314047259b41eb0c8226e739c99f47bbad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-base"
+  content_hash: "d017f4b3087d1d72521817982991c251f128c6773927334bb12faa9cf48f8507"
+  source_hash: "9bcb2a829b5e261f9e8668596979b7314047259b41eb0c8226e739c99f47bbad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-base"
+  content_hash: "d017f4b3087d1d72521817982991c251f128c6773927334bb12faa9cf48f8507"
+  source_hash: "9bcb2a829b5e261f9e8668596979b7314047259b41eb0c8226e739c99f47bbad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-base"
+  content_hash: "d017f4b3087d1d72521817982991c251f128c6773927334bb12faa9cf48f8507"
+  source_hash: "9bcb2a829b5e261f9e8668596979b7314047259b41eb0c8226e739c99f47bbad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-capture-check"
+  content_hash: "2743dfa7d11c6dd6dca0f46ce0ed2c8570875d265b2aa54a409235cdabae003a"
+  source_hash: "da8316b0e8d919aa304b56dc575be20a65d0b279449aacad85a9338bab1957aa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-capture-check"
+  content_hash: "2743dfa7d11c6dd6dca0f46ce0ed2c8570875d265b2aa54a409235cdabae003a"
+  source_hash: "da8316b0e8d919aa304b56dc575be20a65d0b279449aacad85a9338bab1957aa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-capture-check"
+  content_hash: "2743dfa7d11c6dd6dca0f46ce0ed2c8570875d265b2aa54a409235cdabae003a"
+  source_hash: "da8316b0e8d919aa304b56dc575be20a65d0b279449aacad85a9338bab1957aa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-capture-check"
+  content_hash: "2743dfa7d11c6dd6dca0f46ce0ed2c8570875d265b2aa54a409235cdabae003a"
+  source_hash: "da8316b0e8d919aa304b56dc575be20a65d0b279449aacad85a9338bab1957aa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-selection"
+  content_hash: "ede881624a8002192c0d45d1b4d789894f547b4e4a02fd21a0845082b33e7535"
+  source_hash: "1ac6b9aa4d66e8bf88943106a01d2fedab3ff69df9dbaa3893533be6d31ca95d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-selection"
+  content_hash: "ede881624a8002192c0d45d1b4d789894f547b4e4a02fd21a0845082b33e7535"
+  source_hash: "1ac6b9aa4d66e8bf88943106a01d2fedab3ff69df9dbaa3893533be6d31ca95d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-selection"
+  content_hash: "ede881624a8002192c0d45d1b4d789894f547b4e4a02fd21a0845082b33e7535"
+  source_hash: "1ac6b9aa4d66e8bf88943106a01d2fedab3ff69df9dbaa3893533be6d31ca95d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-selection"
+  content_hash: "ede881624a8002192c0d45d1b4d789894f547b4e4a02fd21a0845082b33e7535"
+  source_hash: "1ac6b9aa4d66e8bf88943106a01d2fedab3ff69df9dbaa3893533be6d31ca95d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-untracked"
+  content_hash: "5e333a6c6c12ad96e2c36d3bb6b9da82236078528cb7449d79bd0f9f98c433d7"
+  source_hash: "3d98fddf65996bf34b9766c4c2b8989d616ea8347232072a68716421eadad612"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-untracked"
+  content_hash: "5e333a6c6c12ad96e2c36d3bb6b9da82236078528cb7449d79bd0f9f98c433d7"
+  source_hash: "3d98fddf65996bf34b9766c4c2b8989d616ea8347232072a68716421eadad612"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-untracked"
+  content_hash: "5e333a6c6c12ad96e2c36d3bb6b9da82236078528cb7449d79bd0f9f98c433d7"
+  source_hash: "3d98fddf65996bf34b9766c4c2b8989d616ea8347232072a68716421eadad612"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-untracked"
+  content_hash: "5e333a6c6c12ad96e2c36d3bb6b9da82236078528cb7449d79bd0f9f98c433d7"
+  source_hash: "3d98fddf65996bf34b9766c4c2b8989d616ea8347232072a68716421eadad612"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-staged"
+  content_hash: "d29485336233686cfb6542da868af111763277195ef18e00daf00d022c212384"
+  source_hash: "585924661f3a1298922a72174a3ea9e90120b0d58900c6a465b5b72c96bec582"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-staged"
+  content_hash: "d29485336233686cfb6542da868af111763277195ef18e00daf00d022c212384"
+  source_hash: "585924661f3a1298922a72174a3ea9e90120b0d58900c6a465b5b72c96bec582"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-staged"
+  content_hash: "d29485336233686cfb6542da868af111763277195ef18e00daf00d022c212384"
+  source_hash: "585924661f3a1298922a72174a3ea9e90120b0d58900c6a465b5b72c96bec582"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-staged"
+  content_hash: "d29485336233686cfb6542da868af111763277195ef18e00daf00d022c212384"
+  source_hash: "585924661f3a1298922a72174a3ea9e90120b0d58900c6a465b5b72c96bec582"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-change"
+  content_hash: "b7912645a5ae008db378959d9fd4ede31d8ea27a11db1c939ba3d5b887696b2d"
+  source_hash: "bf739ac516b8ccddd2cce6383ee834841e569ba3762927d692ce3206fcde8e6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-change"
+  content_hash: "b7912645a5ae008db378959d9fd4ede31d8ea27a11db1c939ba3d5b887696b2d"
+  source_hash: "bf739ac516b8ccddd2cce6383ee834841e569ba3762927d692ce3206fcde8e6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-change"
+  content_hash: "b7912645a5ae008db378959d9fd4ede31d8ea27a11db1c939ba3d5b887696b2d"
+  source_hash: "bf739ac516b8ccddd2cce6383ee834841e569ba3762927d692ce3206fcde8e6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-change"
+  content_hash: "b7912645a5ae008db378959d9fd4ede31d8ea27a11db1c939ba3d5b887696b2d"
+  source_hash: "bf739ac516b8ccddd2cce6383ee834841e569ba3762927d692ce3206fcde8e6d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-check"
+  content_hash: "870e2804cbdc834000c2a63d4b3bd058bbed13766e43bb6b695d0edfaab8cf5e"
+  source_hash: "c4d7b0a78f5599a25aa25938463cbe9c578acf980663cda2cd9b823905b366b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-check"
+  content_hash: "870e2804cbdc834000c2a63d4b3bd058bbed13766e43bb6b695d0edfaab8cf5e"
+  source_hash: "c4d7b0a78f5599a25aa25938463cbe9c578acf980663cda2cd9b823905b366b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-check"
+  content_hash: "870e2804cbdc834000c2a63d4b3bd058bbed13766e43bb6b695d0edfaab8cf5e"
+  source_hash: "c4d7b0a78f5599a25aa25938463cbe9c578acf980663cda2cd9b823905b366b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-check"
+  content_hash: "870e2804cbdc834000c2a63d4b3bd058bbed13766e43bb6b695d0edfaab8cf5e"
+  source_hash: "c4d7b0a78f5599a25aa25938463cbe9c578acf980663cda2cd9b823905b366b6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-overlap"
+  content_hash: "dd31548a7e3565505bb0c6cb2b19d3f3260827604833cdcb2d7becc1b54d86cd"
+  source_hash: "bd97a064d6a9fc4218d6324e887186810c274222abfddddfeaf31d09274dc2b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-overlap"
+  content_hash: "dd31548a7e3565505bb0c6cb2b19d3f3260827604833cdcb2d7becc1b54d86cd"
+  source_hash: "bd97a064d6a9fc4218d6324e887186810c274222abfddddfeaf31d09274dc2b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-overlap"
+  content_hash: "dd31548a7e3565505bb0c6cb2b19d3f3260827604833cdcb2d7becc1b54d86cd"
+  source_hash: "bd97a064d6a9fc4218d6324e887186810c274222abfddddfeaf31d09274dc2b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-overlap"
+  content_hash: "dd31548a7e3565505bb0c6cb2b19d3f3260827604833cdcb2d7becc1b54d86cd"
+  source_hash: "bd97a064d6a9fc4218d6324e887186810c274222abfddddfeaf31d09274dc2b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-merge"
+  content_hash: "a0738150a3f2ad0954147559bc2a9e59508966f0a4b9a44202067c86089fd787"
+  source_hash: "5d13ac35d0b586fa7a0c8350d4e5b285dac8e8d4af859885c28dc7a4856ef0bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-merge"
+  content_hash: "a0738150a3f2ad0954147559bc2a9e59508966f0a4b9a44202067c86089fd787"
+  source_hash: "5d13ac35d0b586fa7a0c8350d4e5b285dac8e8d4af859885c28dc7a4856ef0bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-merge"
+  content_hash: "a0738150a3f2ad0954147559bc2a9e59508966f0a4b9a44202067c86089fd787"
+  source_hash: "5d13ac35d0b586fa7a0c8350d4e5b285dac8e8d4af859885c28dc7a4856ef0bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-merge"
+  content_hash: "a0738150a3f2ad0954147559bc2a9e59508966f0a4b9a44202067c86089fd787"
+  source_hash: "5d13ac35d0b586fa7a0c8350d4e5b285dac8e8d4af859885c28dc7a4856ef0bc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-labels"
+  content_hash: "3e116209463093421fdf6f0d03016ddf13dfe456168d992a6df17ba4d183f668"
+  source_hash: "4df9522228fd3c21a1416a1c47453c74e9e6b4a9bcec9e6f11f94691139af27d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-labels"
+  content_hash: "3e116209463093421fdf6f0d03016ddf13dfe456168d992a6df17ba4d183f668"
+  source_hash: "4df9522228fd3c21a1416a1c47453c74e9e6b4a9bcec9e6f11f94691139af27d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-labels"
+  content_hash: "3e116209463093421fdf6f0d03016ddf13dfe456168d992a6df17ba4d183f668"
+  source_hash: "4df9522228fd3c21a1416a1c47453c74e9e6b4a9bcec9e6f11f94691139af27d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-labels"
+  content_hash: "3e116209463093421fdf6f0d03016ddf13dfe456168d992a6df17ba4d183f668"
+  source_hash: "4df9522228fd3c21a1416a1c47453c74e9e6b4a9bcec9e6f11f94691139af27d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-index"
+  content_hash: "0a1f43bcae789eb7f579c8b58505cd3dcd945f0c2750f0034a0043b4d5b44c47"
+  source_hash: "aee7e2ae842b1142fbe7b8f9a1afc05313f35a8eaa8ca45a112116aea328edc4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-index"
+  content_hash: "0a1f43bcae789eb7f579c8b58505cd3dcd945f0c2750f0034a0043b4d5b44c47"
+  source_hash: "aee7e2ae842b1142fbe7b8f9a1afc05313f35a8eaa8ca45a112116aea328edc4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-index"
+  content_hash: "0a1f43bcae789eb7f579c8b58505cd3dcd945f0c2750f0034a0043b4d5b44c47"
+  source_hash: "aee7e2ae842b1142fbe7b8f9a1afc05313f35a8eaa8ca45a112116aea328edc4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-index"
+  content_hash: "0a1f43bcae789eb7f579c8b58505cd3dcd945f0c2750f0034a0043b4d5b44c47"
+  source_hash: "aee7e2ae842b1142fbe7b8f9a1afc05313f35a8eaa8ca45a112116aea328edc4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-index-preflight"
+  content_hash: "62b429164574f6e083670f2a3b557373022eace96e110212e5d58075f1f42cb4"
+  source_hash: "7bfed12a213d0256ce4448d9407ff28675bf2b39cf66adcf53c2d1f8acbc3522"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-index-preflight"
+  content_hash: "62b429164574f6e083670f2a3b557373022eace96e110212e5d58075f1f42cb4"
+  source_hash: "7bfed12a213d0256ce4448d9407ff28675bf2b39cf66adcf53c2d1f8acbc3522"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-index-preflight"
+  content_hash: "62b429164574f6e083670f2a3b557373022eace96e110212e5d58075f1f42cb4"
+  source_hash: "7bfed12a213d0256ce4448d9407ff28675bf2b39cf66adcf53c2d1f8acbc3522"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-index-preflight"
+  content_hash: "62b429164574f6e083670f2a3b557373022eace96e110212e5d58075f1f42cb4"
+  source_hash: "7bfed12a213d0256ce4448d9407ff28675bf2b39cf66adcf53c2d1f8acbc3522"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-clean"
+  content_hash: "8bd4fff974bbeec4aebe29d963c491dc97f53d36365991ceb56c2a605cb695dd"
+  source_hash: "48d23ca0a988f52d8c33f9589493f3f88c72b4b52ff356e32b92288ed555c43f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-clean"
+  content_hash: "8bd4fff974bbeec4aebe29d963c491dc97f53d36365991ceb56c2a605cb695dd"
+  source_hash: "48d23ca0a988f52d8c33f9589493f3f88c72b4b52ff356e32b92288ed555c43f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-clean"
+  content_hash: "8bd4fff974bbeec4aebe29d963c491dc97f53d36365991ceb56c2a605cb695dd"
+  source_hash: "48d23ca0a988f52d8c33f9589493f3f88c72b4b52ff356e32b92288ed555c43f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-clean"
+  content_hash: "8bd4fff974bbeec4aebe29d963c491dc97f53d36365991ceb56c2a605cb695dd"
+  source_hash: "48d23ca0a988f52d8c33f9589493f3f88c72b4b52ff356e32b92288ed555c43f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-untracked"
+  content_hash: "fd3701443efd34acd4f1824388c70c7277bee2cec5a2ef06091c2342b814eef6"
+  source_hash: "f7b74ed3524cf325c7299034c70f58c55a42dd500cac3d98efec656869a5322b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-untracked"
+  content_hash: "fd3701443efd34acd4f1824388c70c7277bee2cec5a2ef06091c2342b814eef6"
+  source_hash: "f7b74ed3524cf325c7299034c70f58c55a42dd500cac3d98efec656869a5322b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-untracked"
+  content_hash: "fd3701443efd34acd4f1824388c70c7277bee2cec5a2ef06091c2342b814eef6"
+  source_hash: "f7b74ed3524cf325c7299034c70f58c55a42dd500cac3d98efec656869a5322b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-untracked"
+  content_hash: "fd3701443efd34acd4f1824388c70c7277bee2cec5a2ef06091c2342b814eef6"
+  source_hash: "f7b74ed3524cf325c7299034c70f58c55a42dd500cac3d98efec656869a5322b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-conflicts"
+  content_hash: "4c87b2638020d26b0388eb4992e84bf94142b2568eb78bf95e7fe4ae6b9be3a0"
+  source_hash: "88409866d24c7db168c2b432a57eb5e81cf41bcbbd4becd8b5019e18e58af6e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-conflicts"
+  content_hash: "4c87b2638020d26b0388eb4992e84bf94142b2568eb78bf95e7fe4ae6b9be3a0"
+  source_hash: "88409866d24c7db168c2b432a57eb5e81cf41bcbbd4becd8b5019e18e58af6e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-conflicts"
+  content_hash: "4c87b2638020d26b0388eb4992e84bf94142b2568eb78bf95e7fe4ae6b9be3a0"
+  source_hash: "88409866d24c7db168c2b432a57eb5e81cf41bcbbd4becd8b5019e18e58af6e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-conflicts"
+  content_hash: "4c87b2638020d26b0388eb4992e84bf94142b2568eb78bf95e7fe4ae6b9be3a0"
+  source_hash: "88409866d24c7db168c2b432a57eb5e81cf41bcbbd4becd8b5019e18e58af6e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-rerere"
+  content_hash: "27781759a71a206c34af47aba45fa3dc787eea2c31ebb90b445093241b323e4b"
+  source_hash: "d2c80f4b5b9f716b2286fe08d0eed647021e4f6a06896110f638744adf088ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-rerere"
+  content_hash: "27781759a71a206c34af47aba45fa3dc787eea2c31ebb90b445093241b323e4b"
+  source_hash: "d2c80f4b5b9f716b2286fe08d0eed647021e4f6a06896110f638744adf088ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-rerere"
+  content_hash: "27781759a71a206c34af47aba45fa3dc787eea2c31ebb90b445093241b323e4b"
+  source_hash: "d2c80f4b5b9f716b2286fe08d0eed647021e4f6a06896110f638744adf088ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-rerere"
+  content_hash: "27781759a71a206c34af47aba45fa3dc787eea2c31ebb90b445093241b323e4b"
+  source_hash: "d2c80f4b5b9f716b2286fe08d0eed647021e4f6a06896110f638744adf088ee4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-retire"
+  content_hash: "acc8478c425f3071245abaaee5b6352c8a7f2e8f806608e250a96b130b89d112"
+  source_hash: "54cc801154b09b548acfd321116090e453f82aca3020cc43b5ab40cb7b7d40e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-retire"
+  content_hash: "acc8478c425f3071245abaaee5b6352c8a7f2e8f806608e250a96b130b89d112"
+  source_hash: "54cc801154b09b548acfd321116090e453f82aca3020cc43b5ab40cb7b7d40e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-retire"
+  content_hash: "acc8478c425f3071245abaaee5b6352c8a7f2e8f806608e250a96b130b89d112"
+  source_hash: "54cc801154b09b548acfd321116090e453f82aca3020cc43b5ab40cb7b7d40e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-retire"
+  content_hash: "acc8478c425f3071245abaaee5b6352c8a7f2e8f806608e250a96b130b89d112"
+  source_hash: "54cc801154b09b548acfd321116090e453f82aca3020cc43b5ab40cb7b7d40e7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-guarantee"
+  content_hash: "470498f1450a6853c5548a547bf523c6fba2c5ef554af4e8072c9941ca54e38f"
+  source_hash: "a8d578efc4cc0e145a3a8d646dc679ccefa7b3e67df08b321db9ba4f41f5f375"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "522675ab0efa19175d20a4a5fba5dbd368bb7c28650fbe67767f06cd0fd7375b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-guarantee"
+  content_hash: "470498f1450a6853c5548a547bf523c6fba2c5ef554af4e8072c9941ca54e38f"
+  source_hash: "a8d578efc4cc0e145a3a8d646dc679ccefa7b3e67df08b321db9ba4f41f5f375"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultApplyStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d06b9792eba578dbfa453eafcca48b2e347c7e18615dd4badb312a749c979324"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-guarantee"
+  content_hash: "470498f1450a6853c5548a547bf523c6fba2c5ef554af4e8072c9941ca54e38f"
+  source_hash: "a8d578efc4cc0e145a3a8d646dc679ccefa7b3e67df08b321db9ba4f41f5f375"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "493d5fa707b52770fd45b56e3819c96e28df7250f39b5f60ad35e16406760aba"
+}
+
+bindings {
+  requirement_id: "REQ-stash-apply-guarantee"
+  content_hash: "470498f1450a6853c5548a547bf523c6fba2c5ef554af4e8072c9941ca54e38f"
+  source_hash: "a8d578efc4cc0e145a3a8d646dc679ccefa7b3e67df08b321db9ba4f41f5f375"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestApplyStashAbandonLivenessRetirementAutoMergeAndSwitchAutostash"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "388ac1c5e445cfb0a99f089d0e8c54950c387185fa160074553dd3b81322bf90"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch"
+  content_hash: "056b299a8bc9ca0def5fb2840f72288113573b12e4959940bb42f4d3d42c3682"
+  source_hash: "ca49b2023de3e91e2d47299a00b79256aa5664d055dc3b71297d563f62b71eda"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch"
+  content_hash: "056b299a8bc9ca0def5fb2840f72288113573b12e4959940bb42f4d3d42c3682"
+  source_hash: "ca49b2023de3e91e2d47299a00b79256aa5664d055dc3b71297d563f62b71eda"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch"
+  content_hash: "056b299a8bc9ca0def5fb2840f72288113573b12e4959940bb42f4d3d42c3682"
+  source_hash: "ca49b2023de3e91e2d47299a00b79256aa5664d055dc3b71297d563f62b71eda"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch"
+  content_hash: "056b299a8bc9ca0def5fb2840f72288113573b12e4959940bb42f4d3d42c3682"
+  source_hash: "ca49b2023de3e91e2d47299a00b79256aa5664d055dc3b71297d563f62b71eda"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCaptureStashTopologiesMessagesStagedUntrackedAndHunkSelection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a96245e516a3f75be25700ff96fb3647e30ef2060dcf47f7806aa1f2e36f3c96"
+}
+
+bindings {
+  requirement_id: "REQ-stash-errors"
+  content_hash: "524cc92768273229f18025576feed4ff49eb7ccca0ef6a934cef95e45249810f"
+  source_hash: "0d9ad9d2a01376555db14ba4698819b0e31e6ae3c87f34703bbd4e9b00031c56"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.InvalidStashError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9fac9a5ab05d1453c558ce7082e8fce251e4a3bd76226daa6446e7911f112cc7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-errors"
+  content_hash: "524cc92768273229f18025576feed4ff49eb7ccca0ef6a934cef95e45249810f"
+  source_hash: "0d9ad9d2a01376555db14ba4698819b0e31e6ae3c87f34703bbd4e9b00031c56"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.StashPreconditionError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "74422656a02fe9bd21a30497817f99f003c108dce417a33425ccc834d5ebde6b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-errors"
+  content_hash: "524cc92768273229f18025576feed4ff49eb7ccca0ef6a934cef95e45249810f"
+  source_hash: "0d9ad9d2a01376555db14ba4698819b0e31e6ae3c87f34703bbd4e9b00031c56"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.StashSelectionEmptyError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5f0ef588ffad9f09b9cf180475f870fe195d45faec24f887ee31ce4b843c46b8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-errors"
+  content_hash: "524cc92768273229f18025576feed4ff49eb7ccca0ef6a934cef95e45249810f"
+  source_hash: "0d9ad9d2a01376555db14ba4698819b0e31e6ae3c87f34703bbd4e9b00031c56"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestErrorKindsAndStructuredErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "38aec6ca8f9c58bf58a24f23888c6842ef69fd3f3555eabeeb52f513ec98aac5"
+}
+
+bindings {
+  requirement_id: "REQ-stash-native"
+  content_hash: "2cf6fa37232ca1e1b28a47550e8a515a11f03ce41652eda8ef0128a8dea76371"
+  source_hash: "6e42a69b32a29c1f980b02d7d767e9d14f39f222d26ba729d2a2d0f199b06cad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54fdd3ee284ef93b566ed2585bf61766f71afb593c8505bca29911911f34e040"
+}
+
+bindings {
+  requirement_id: "REQ-stash-native"
+  content_hash: "2cf6fa37232ca1e1b28a47550e8a515a11f03ce41652eda8ef0128a8dea76371"
+  source_hash: "6e42a69b32a29c1f980b02d7d767e9d14f39f222d26ba729d2a2d0f199b06cad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCaptureStashOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e059f9beef5dc11485b91fd3e7d3fee5028ad55553b8531a1c7bdf43c3650c10"
+}
+
+bindings {
+  requirement_id: "REQ-stash-native"
+  content_hash: "2cf6fa37232ca1e1b28a47550e8a515a11f03ce41652eda8ef0128a8dea76371"
+  source_hash: "6e42a69b32a29c1f980b02d7d767e9d14f39f222d26ba729d2a2d0f199b06cad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-native"
+  content_hash: "2cf6fa37232ca1e1b28a47550e8a515a11f03ce41652eda8ef0128a8dea76371"
+  source_hash: "6e42a69b32a29c1f980b02d7d767e9d14f39f222d26ba729d2a2d0f199b06cad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestOracleMergeStashAndRebaseConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "20a727998afc6e6a8d3726cf80e57720a72b2c273af77fe0c488523579588e56"
+}
+
+bindings {
+  requirement_id: "REQ-stash-composition"
+  content_hash: "df6c0bc73225edb2fb6260923cd92db920aa44ca4b2184060967c3b4a13e5c97"
+  source_hash: "c91a0b4d233746abedbc9563ee2edcd12d00d12217a607bf66ca248f28e10e17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-composition"
+  content_hash: "df6c0bc73225edb2fb6260923cd92db920aa44ca4b2184060967c3b4a13e5c97"
+  source_hash: "c91a0b4d233746abedbc9563ee2edcd12d00d12217a607bf66ca248f28e10e17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Apply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d3ca75ee4d83b7e872781954a68b7bcf36036b01b3f06e4ebc6ec84033e65f2"
+}
+
+bindings {
+  requirement_id: "REQ-stash-composition"
+  content_hash: "df6c0bc73225edb2fb6260923cd92db920aa44ca4b2184060967c3b4a13e5c97"
+  source_hash: "c91a0b4d233746abedbc9563ee2edcd12d00d12217a607bf66ca248f28e10e17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPorcelainRefsWorktreeAndStashStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58f25301f81699a151336d19a4271efe2e2889ab214dd86b2ee7517762548f62"
+}
+
+bindings {
+  requirement_id: "REQ-stash-composition"
+  content_hash: "df6c0bc73225edb2fb6260923cd92db920aa44ca4b2184060967c3b4a13e5c97"
+  source_hash: "c91a0b4d233746abedbc9563ee2edcd12d00d12217a607bf66ca248f28e10e17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashTargetSingleSourceOfTruthAndFormatAgreement"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f7c380dee37e5c286919804bef11907210a368a3644055a85044fcdec8d81d88"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-order"
+  content_hash: "bd5657a23847ac3de3e4b8669b873765b41f896963ab1823aa09162c363c9083"
+  source_hash: "21f7d72d6a203cff5644e56a81498136ca4140bd8e88c70cb73a1af7da22f121"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-order"
+  content_hash: "bd5657a23847ac3de3e4b8669b873765b41f896963ab1823aa09162c363c9083"
+  source_hash: "21f7d72d6a203cff5644e56a81498136ca4140bd8e88c70cb73a1af7da22f121"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-cleanup"
+  content_hash: "150da2d09213b42573f3874d6aba84c5387d2b72aaf56a2982f0594593d49f9b"
+  source_hash: "8a9ef7065ead60843a8330f9a6514748a3e5d7c782ebefdf1d9e44ca641e95c8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-cleanup"
+  content_hash: "150da2d09213b42573f3874d6aba84c5387d2b72aaf56a2982f0594593d49f9b"
+  source_hash: "8a9ef7065ead60843a8330f9a6514748a3e5d7c782ebefdf1d9e44ca641e95c8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-cleanup"
+  content_hash: "150da2d09213b42573f3874d6aba84c5387d2b72aaf56a2982f0594593d49f9b"
+  source_hash: "8a9ef7065ead60843a8330f9a6514748a3e5d7c782ebefdf1d9e44ca641e95c8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-path-cleanup"
+  content_hash: "e724beb5aeba66ff409bf0c17ebcf070623be454d25524fde24bfb65ce39a5b9"
+  source_hash: "98d1b4dbcb9aa7badda6a902185426e74cce33077322c2f5bdab173c315b1997"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-path-cleanup"
+  content_hash: "e724beb5aeba66ff409bf0c17ebcf070623be454d25524fde24bfb65ce39a5b9"
+  source_hash: "98d1b4dbcb9aa7badda6a902185426e74cce33077322c2f5bdab173c315b1997"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-staged-cleanup"
+  content_hash: "7751fa822f77c003755f84ac310cce7d5ab6cd3b2892d0f1de3788efa7e67b84"
+  source_hash: "77ef989a889d0a2526c2775c4c4c6e3802610f5c5ef54497ce918eb76b8df9df"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-staged-cleanup"
+  content_hash: "7751fa822f77c003755f84ac310cce7d5ab6cd3b2892d0f1de3788efa7e67b84"
+  source_hash: "77ef989a889d0a2526c2775c4c4c6e3802610f5c5ef54497ce918eb76b8df9df"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-guarantee"
+  content_hash: "62475f41eabe77500e921426a8f764133ae682aadf40b8171467425bf66c9e51"
+  source_hash: "8ffe6c2bcfd6f1ff909af1ee537c3f0b252a6abd0a1606d4aa16f9b9e3705e47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-guarantee"
+  content_hash: "62475f41eabe77500e921426a8f764133ae682aadf40b8171467425bf66c9e51"
+  source_hash: "8ffe6c2bcfd6f1ff909af1ee537c3f0b252a6abd0a1606d4aa16f9b9e3705e47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.PushResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c86847564ac5191766241639872e4c508024ee7a4367aa6c3180364a5a71f0e9"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-guarantee"
+  content_hash: "62475f41eabe77500e921426a8f764133ae682aadf40b8171467425bf66c9e51"
+  source_hash: "8ffe6c2bcfd6f1ff909af1ee537c3f0b252a6abd0a1606d4aa16f9b9e3705e47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-historyless"
+  content_hash: "99127523db07fc781c5b29552176dcc58daea1fac2c3975ab17efa5ee3fb0174"
+  source_hash: "8f7f6b54a4d0121d29cac8df6e6a2ae506bada23cc9e84670f9de8b5f4238dd2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-push-historyless"
+  content_hash: "99127523db07fc781c5b29552176dcc58daea1fac2c3975ab17efa5ee3fb0174"
+  source_hash: "8f7f6b54a4d0121d29cac8df6e6a2ae506bada23cc9e84670f9de8b5f4238dd2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-store"
+  content_hash: "644bbb2006d5935fb2d3270d45ba3bfcb007153e55f661f167cc88824dacbb9c"
+  source_hash: "2e6257462d889f0adc960240fe928e744111e9027d8f7a617c8f5cc98d771345"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7166d4de89836101560fe62ea96e96f67d2d21d3bf82c11127efe7604d65c4e2"
+}
+
+bindings {
+  requirement_id: "REQ-stash-store"
+  content_hash: "644bbb2006d5935fb2d3270d45ba3bfcb007153e55f661f167cc88824dacbb9c"
+  source_hash: "2e6257462d889f0adc960240fe928e744111e9027d8f7a617c8f5cc98d771345"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-history"
+  content_hash: "fd7ac06931c333799c3e99df2aa7702ec9b2420f90cab4b1bf50fbdc08cbd136"
+  source_hash: "952225782433afe4876e2aa2749eeb8b6223798d30f4a5714e81ba42d21eb55f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-history"
+  content_hash: "fd7ac06931c333799c3e99df2aa7702ec9b2420f90cab4b1bf50fbdc08cbd136"
+  source_hash: "952225782433afe4876e2aa2749eeb8b6223798d30f4a5714e81ba42d21eb55f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7166d4de89836101560fe62ea96e96f67d2d21d3bf82c11127efe7604d65c4e2"
+}
+
+bindings {
+  requirement_id: "REQ-stash-history"
+  content_hash: "fd7ac06931c333799c3e99df2aa7702ec9b2420f90cab4b1bf50fbdc08cbd136"
+  source_hash: "952225782433afe4876e2aa2749eeb8b6223798d30f4a5714e81ba42d21eb55f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-history"
+  content_hash: "fd7ac06931c333799c3e99df2aa7702ec9b2420f90cab4b1bf50fbdc08cbd136"
+  source_hash: "952225782433afe4876e2aa2749eeb8b6223798d30f4a5714e81ba42d21eb55f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-store-guarantee"
+  content_hash: "d4f6016a7b198e86f807f721d258bd348597418243de8ae8422ab091c699a94c"
+  source_hash: "3c93b1069ba8e7f24a7a0befa123561e12bdb43cc5714e987dd92c4bf283070f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Store"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7166d4de89836101560fe62ea96e96f67d2d21d3bf82c11127efe7604d65c4e2"
+}
+
+bindings {
+  requirement_id: "REQ-stash-store-guarantee"
+  content_hash: "d4f6016a7b198e86f807f721d258bd348597418243de8ae8422ab091c699a94c"
+  source_hash: "3c93b1069ba8e7f24a7a0befa123561e12bdb43cc5714e987dd92c4bf283070f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.StoreResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "08e6b3d3984b8dcc04c643516495881aa6a231b4863ae91a58a0ca655f42af8a"
+}
+
+bindings {
+  requirement_id: "REQ-stash-store-guarantee"
+  content_hash: "d4f6016a7b198e86f807f721d258bd348597418243de8ae8422ab091c699a94c"
+  source_hash: "3c93b1069ba8e7f24a7a0befa123561e12bdb43cc5714e987dd92c4bf283070f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-create"
+  content_hash: "8752523af107f89dc6a323bd634bcf32ea489d8a54a59678da978f3cefde8b0b"
+  source_hash: "6e720d31e40f2dd9831aef1036328c4de5ced403f86d8e3342cb9014de19c663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Create"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3e4a59d3e57b92f0016387261ac72caf91841b944e5a4c86583ef6906561bbaa"
+}
+
+bindings {
+  requirement_id: "REQ-stash-create"
+  content_hash: "8752523af107f89dc6a323bd634bcf32ea489d8a54a59678da978f3cefde8b0b"
+  source_hash: "6e720d31e40f2dd9831aef1036328c4de5ced403f86d8e3342cb9014de19c663"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-create-guarantee"
+  content_hash: "39e124d6eb1c8a9ff53bd13f010490dc521a59096a6e006cf5d1971e24185a4a"
+  source_hash: "b337241263dcc44d8b61d35fa9d03f3fa3fddc154469e396d69fb48465e0eb38"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Create"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3e4a59d3e57b92f0016387261ac72caf91841b944e5a4c86583ef6906561bbaa"
+}
+
+bindings {
+  requirement_id: "REQ-stash-create-guarantee"
+  content_hash: "39e124d6eb1c8a9ff53bd13f010490dc521a59096a6e006cf5d1971e24185a4a"
+  source_hash: "b337241263dcc44d8b61d35fa9d03f3fa3fddc154469e396d69fb48465e0eb38"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.CreateResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59b0e8171a738fccc80391ceaaba152830ad84b6e83c32af780902b34baa6202"
+}
+
+bindings {
+  requirement_id: "REQ-stash-create-guarantee"
+  content_hash: "39e124d6eb1c8a9ff53bd13f010490dc521a59096a6e006cf5d1971e24185a4a"
+  source_hash: "b337241263dcc44d8b61d35fa9d03f3fa3fddc154469e396d69fb48465e0eb38"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-select"
+  content_hash: "1350758e738adac5c67ee8741383739856d271201471d87f36dcf1ad103260c3"
+  source_hash: "2e28c93b7365a726f6f9edcc46e5238fb1e4578e48f41d831ab385d192a41cdf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Selector"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "18229672e4460d9c55ccd13dd644f57d0eba610b4804f34a159f31427896090d"
+}
+
+bindings {
+  requirement_id: "REQ-stash-select"
+  content_hash: "1350758e738adac5c67ee8741383739856d271201471d87f36dcf1ad103260c3"
+  source_hash: "2e28c93b7365a726f6f9edcc46e5238fb1e4578e48f41d831ab385d192a41cdf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ResolvedSelection"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dacb1904f753bf92009023306faf9e324ed3c68db850d51604867db84b18988c"
+}
+
+bindings {
+  requirement_id: "REQ-stash-select"
+  content_hash: "1350758e738adac5c67ee8741383739856d271201471d87f36dcf1ad103260c3"
+  source_hash: "2e28c93b7365a726f6f9edcc46e5238fb1e4578e48f41d831ab385d192a41cdf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashListSelectionAndShowModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "77541fb4c9d68cf2c8edef9ccf419ae2d4a8bff31c242b08ff4939730c64d8db"
+}
+
+bindings {
+  requirement_id: "REQ-stash-list"
+  content_hash: "4945d0ea6a923f552e1912e5ccb7001463356fce353e8b31e773a12997cc5216"
+  source_hash: "7dbaaa9af5f022131a31115a94e61321bfe8298f6cc125c79f01d1b9b8aca1b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.List"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "36be64e9460eaf6c111e8a89e73289b1084baeca3c6ed2a1140ec1bd7ed20825"
+}
+
+bindings {
+  requirement_id: "REQ-stash-list"
+  content_hash: "4945d0ea6a923f552e1912e5ccb7001463356fce353e8b31e773a12997cc5216"
+  source_hash: "7dbaaa9af5f022131a31115a94e61321bfe8298f6cc125c79f01d1b9b8aca1b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.StackEntry"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8e880231aac5136e7c941373d687e0d3a26f9b1230f60eeabae22867ca4cee1e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-list"
+  content_hash: "4945d0ea6a923f552e1912e5ccb7001463356fce353e8b31e773a12997cc5216"
+  source_hash: "7dbaaa9af5f022131a31115a94e61321bfe8298f6cc125c79f01d1b9b8aca1b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashListSelectionAndShowModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "77541fb4c9d68cf2c8edef9ccf419ae2d4a8bff31c242b08ff4939730c64d8db"
+}
+
+bindings {
+  requirement_id: "REQ-stash-show"
+  content_hash: "2e967c0d378a4ff3ec630fbec91016d5a8361119dd8b23a363cab1d8557b388c"
+  source_hash: "c22f65ed98a1bd621cfdad8963933f8cc87deeb1658c5e5d0545ea2d7f01ba66"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Show"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a5150ca2b34581bfd37401045ed08d9d6acc5a307c72b9ab8cf7f38ea30c6cbb"
+}
+
+bindings {
+  requirement_id: "REQ-stash-show"
+  content_hash: "2e967c0d378a4ff3ec630fbec91016d5a8361119dd8b23a363cab1d8557b388c"
+  source_hash: "c22f65ed98a1bd621cfdad8963933f8cc87deeb1658c5e5d0545ea2d7f01ba66"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ShowOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b384e01c4a28dd078504cf9a96e557dbb564d919175acf2b25f56701e95dedbf"
+}
+
+bindings {
+  requirement_id: "REQ-stash-show"
+  content_hash: "2e967c0d378a4ff3ec630fbec91016d5a8361119dd8b23a363cab1d8557b388c"
+  source_hash: "c22f65ed98a1bd621cfdad8963933f8cc87deeb1658c5e5d0545ea2d7f01ba66"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashListSelectionAndShowModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "77541fb4c9d68cf2c8edef9ccf419ae2d4a8bff31c242b08ff4939730c64d8db"
+}
+
+bindings {
+  requirement_id: "REQ-stash-pop"
+  content_hash: "5ea6243a4d36dde86f6da2684db590f31806d0cb4d4c20ee294429878ae903e3"
+  source_hash: "52a19ca97f2503f3820df3422c6e0505e677577aa395fde198323c0feb4cdcae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Pop"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4c24bbd67208e8c62d91344ce54ace6dc5b13a58ff61281576650777151325ff"
+}
+
+bindings {
+  requirement_id: "REQ-stash-pop"
+  content_hash: "5ea6243a4d36dde86f6da2684db590f31806d0cb4d4c20ee294429878ae903e3"
+  source_hash: "52a19ca97f2503f3820df3422c6e0505e677577aa395fde198323c0feb4cdcae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-pop"
+  content_hash: "5ea6243a4d36dde86f6da2684db590f31806d0cb4d4c20ee294429878ae903e3"
+  source_hash: "52a19ca97f2503f3820df3422c6e0505e677577aa395fde198323c0feb4cdcae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-pop-guarantee"
+  content_hash: "4ddf25c4ad4e0324281ff6b5ffc1b2d61f72e63ad1955f8b971d07815bf1110b"
+  source_hash: "b292d6c216b1d600a3eccddb3d65297e0f8ed3ce64fbb59468686d0ff3a08711"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Pop"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4c24bbd67208e8c62d91344ce54ace6dc5b13a58ff61281576650777151325ff"
+}
+
+bindings {
+  requirement_id: "REQ-stash-pop-guarantee"
+  content_hash: "4ddf25c4ad4e0324281ff6b5ffc1b2d61f72e63ad1955f8b971d07815bf1110b"
+  source_hash: "b292d6c216b1d600a3eccddb3d65297e0f8ed3ce64fbb59468686d0ff3a08711"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.PhaseFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d9d49d2b59b0bbd670546964ebac3c86869f0f7684d9342624519b37af908fdc"
+}
+
+bindings {
+  requirement_id: "REQ-stash-pop-guarantee"
+  content_hash: "4ddf25c4ad4e0324281ff6b5ffc1b2d61f72e63ad1955f8b971d07815bf1110b"
+  source_hash: "b292d6c216b1d600a3eccddb3d65297e0f8ed3ce64fbb59468686d0ff3a08711"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-selection"
+  content_hash: "8908a4ce5e1e775ba9ca60fedad12dceaf7d7ec667d49b419aceb4e35582a7a0"
+  source_hash: "95afc46643f82d541d8773e57929f4126b306e15a0d3f548c2c208301dcb9e25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Drop"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bc3f1a715d5fd63e0e71dd19f5a48323c9580697a2a774fe9a95aac1f7663fde"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-selection"
+  content_hash: "8908a4ce5e1e775ba9ca60fedad12dceaf7d7ec667d49b419aceb4e35582a7a0"
+  source_hash: "95afc46643f82d541d8773e57929f4126b306e15a0d3f548c2c208301dcb9e25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Pop"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4c24bbd67208e8c62d91344ce54ace6dc5b13a58ff61281576650777151325ff"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-selection"
+  content_hash: "8908a4ce5e1e775ba9ca60fedad12dceaf7d7ec667d49b419aceb4e35582a7a0"
+  source_hash: "95afc46643f82d541d8773e57929f4126b306e15a0d3f548c2c208301dcb9e25"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-result"
+  content_hash: "a4ffe727d6acc2b75aed615bf6a9e6983e1f2677a6063e4f296f30fa9a2b9950"
+  source_hash: "6def800b80f562f5a68baad72c88807f70d83ee620b6291f8c9478c201568b40"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Drop"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bc3f1a715d5fd63e0e71dd19f5a48323c9580697a2a774fe9a95aac1f7663fde"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-result"
+  content_hash: "a4ffe727d6acc2b75aed615bf6a9e6983e1f2677a6063e4f296f30fa9a2b9950"
+  source_hash: "6def800b80f562f5a68baad72c88807f70d83ee620b6291f8c9478c201568b40"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.DropResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05321e32700fd5f4e790bf5086b3ea09656964250a546b8e6d0273d943b82148"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-result"
+  content_hash: "a4ffe727d6acc2b75aed615bf6a9e6983e1f2677a6063e4f296f30fa9a2b9950"
+  source_hash: "6def800b80f562f5a68baad72c88807f70d83ee620b6291f8c9478c201568b40"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-clear-result"
+  content_hash: "584e8f8950c24c248b2230c9ff7c062fe0809f53d88ed6c864f53f9c2d8ccda7"
+  source_hash: "9eeea2d995a34ac0a5690ea4cfea150717572c293b9e2f6fe94d90a00a27b16b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Clear"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d061289848bb18de43d83ba2447e86e5fff02fb57ab0a05e4d5900397b807af5"
+}
+
+bindings {
+  requirement_id: "REQ-stash-clear-result"
+  content_hash: "584e8f8950c24c248b2230c9ff7c062fe0809f53d88ed6c864f53f9c2d8ccda7"
+  source_hash: "9eeea2d995a34ac0a5690ea4cfea150717572c293b9e2f6fe94d90a00a27b16b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ClearResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "109522a8b9ab4e1d2c1fbf07da0ca9f68ae9e8cb87c8f1b1b7bd2ac62c2aeb2e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-clear-result"
+  content_hash: "584e8f8950c24c248b2230c9ff7c062fe0809f53d88ed6c864f53f9c2d8ccda7"
+  source_hash: "9eeea2d995a34ac0a5690ea4cfea150717572c293b9e2f6fe94d90a00a27b16b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-clear-guarantee"
+  content_hash: "3e8ffbcf58d17afdbc62d97aa24f6837d7c0014318b0dab77d363d1d117d24f9"
+  source_hash: "871549660ca057b92e68ede799fc77e965b43ce840d4d8090035b8a850403c11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Drop"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bc3f1a715d5fd63e0e71dd19f5a48323c9580697a2a774fe9a95aac1f7663fde"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-clear-guarantee"
+  content_hash: "3e8ffbcf58d17afdbc62d97aa24f6837d7c0014318b0dab77d363d1d117d24f9"
+  source_hash: "871549660ca057b92e68ede799fc77e965b43ce840d4d8090035b8a850403c11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Clear"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d061289848bb18de43d83ba2447e86e5fff02fb57ab0a05e4d5900397b807af5"
+}
+
+bindings {
+  requirement_id: "REQ-stash-drop-clear-guarantee"
+  content_hash: "3e8ffbcf58d17afdbc62d97aa24f6837d7c0014318b0dab77d363d1d117d24f9"
+  source_hash: "871549660ca057b92e68ede799fc77e965b43ce840d4d8090035b8a850403c11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-branch"
+  content_hash: "aba327c3893aaa56339005c57575bf9b9edf1235cb115dcb4632c261cbb2542e"
+  source_hash: "15fa07d1d23b23163cb797607503f4740fbba06defaf36de07c3d23638aab847"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Branch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9c9ee4f0ed1eb591c890c6e6f1f966453fd565125bbd63af98ecbdb4d80e29ef"
+}
+
+bindings {
+  requirement_id: "REQ-stash-branch"
+  content_hash: "aba327c3893aaa56339005c57575bf9b9edf1235cb115dcb4632c261cbb2542e"
+  source_hash: "15fa07d1d23b23163cb797607503f4740fbba06defaf36de07c3d23638aab847"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-branch-guarantee"
+  content_hash: "b39eca515f57feafc883d45600c23e273c614e4fda475d84ae4e5db87d4fe514"
+  source_hash: "9203e9dae2c759efcd8a6ac2923ac775d456a239754a41dee4fb2c434469c139"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Branch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9c9ee4f0ed1eb591c890c6e6f1f966453fd565125bbd63af98ecbdb4d80e29ef"
+}
+
+bindings {
+  requirement_id: "REQ-stash-branch-guarantee"
+  content_hash: "b39eca515f57feafc883d45600c23e273c614e4fda475d84ae4e5db87d4fe514"
+  source_hash: "9203e9dae2c759efcd8a6ac2923ac775d456a239754a41dee4fb2c434469c139"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.BranchResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "daa8a27d9a3180941feda43ffd0b10deebf8f55d3ab4652858097edb6ee2c64d"
+}
+
+bindings {
+  requirement_id: "REQ-stash-branch-guarantee"
+  content_hash: "b39eca515f57feafc883d45600c23e273c614e4fda475d84ae4e5db87d4fe514"
+  source_hash: "9203e9dae2c759efcd8a6ac2923ac775d456a239754a41dee4fb2c434469c139"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-root"
+  content_hash: "b6957c5164fbfbd66b5e6e37d4e088d8cc872624df4c1aa74c20e84a9d89a17a"
+  source_hash: "4e78c2df1a2363baa428d8bd2ab7613282b6a4d5263b5b42ed07edb255a27679"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "692f51fbcde19db268f744092a73bb2b1c007156a85ae3e6f34b603d0fda33f7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-root"
+  content_hash: "b6957c5164fbfbd66b5e6e37d4e088d8cc872624df4c1aa74c20e84a9d89a17a"
+  source_hash: "4e78c2df1a2363baa428d8bd2ab7613282b6a4d5263b5b42ed07edb255a27679"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-root"
+  content_hash: "b6957c5164fbfbd66b5e6e37d4e088d8cc872624df4c1aa74c20e84a9d89a17a"
+  source_hash: "4e78c2df1a2363baa428d8bd2ab7613282b6a4d5263b5b42ed07edb255a27679"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-entry"
+  content_hash: "c5f0e3df9d6024923e6bab70ca611d7ac6bfc7630d9bb10dd648149af249a9ba"
+  source_hash: "ce624012245f9fc9bdf6ee75379be38caee268d66746a5248d993347b72bd167"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "692f51fbcde19db268f744092a73bb2b1c007156a85ae3e6f34b603d0fda33f7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-entry"
+  content_hash: "c5f0e3df9d6024923e6bab70ca611d7ac6bfc7630d9bb10dd648149af249a9ba"
+  source_hash: "ce624012245f9fc9bdf6ee75379be38caee268d66746a5248d993347b72bd167"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-entry"
+  content_hash: "c5f0e3df9d6024923e6bab70ca611d7ac6bfc7630d9bb10dd648149af249a9ba"
+  source_hash: "ce624012245f9fc9bdf6ee75379be38caee268d66746a5248d993347b72bd167"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestOracleStashCommitBytesStackExportAndImportParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d3dba00669f010e3f96f8675b16915653fcf603990ed6788ffac5b1103f759a7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-order"
+  content_hash: "be0f63d58dacd90875a4168708d4895c4813dcf98f5e05253a29cd3b04a21082"
+  source_hash: "6527bcb75f7fc8e8cddac8ea0bbdb692667b0e66e94a3e11a906800d8e7d4476"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "692f51fbcde19db268f744092a73bb2b1c007156a85ae3e6f34b603d0fda33f7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-order"
+  content_hash: "be0f63d58dacd90875a4168708d4895c4813dcf98f5e05253a29cd3b04a21082"
+  source_hash: "6527bcb75f7fc8e8cddac8ea0bbdb692667b0e66e94a3e11a906800d8e7d4476"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-order"
+  content_hash: "be0f63d58dacd90875a4168708d4895c4813dcf98f5e05253a29cd3b04a21082"
+  source_hash: "6527bcb75f7fc8e8cddac8ea0bbdb692667b0e66e94a3e11a906800d8e7d4476"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportImportRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "83c49fb0b4d3e0bca451b48285a9f73b6c3d7df263bd12cf850f2645ebfb6769"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-topology"
+  content_hash: "98dbd4ffd0c9df1abaf48d121dc8178bc2d85cef5256bc801befd5fc2a9a58da"
+  source_hash: "c9dba72c605a0a7a4b611943c0ad1b07c192cec9c45b8e627b66e1e32bc027f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "692f51fbcde19db268f744092a73bb2b1c007156a85ae3e6f34b603d0fda33f7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-topology"
+  content_hash: "98dbd4ffd0c9df1abaf48d121dc8178bc2d85cef5256bc801befd5fc2a9a58da"
+  source_hash: "c9dba72c605a0a7a4b611943c0ad1b07c192cec9c45b8e627b66e1e32bc027f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-topology"
+  content_hash: "98dbd4ffd0c9df1abaf48d121dc8178bc2d85cef5256bc801befd5fc2a9a58da"
+  source_hash: "c9dba72c605a0a7a4b611943c0ad1b07c192cec9c45b8e627b66e1e32bc027f5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-compose"
+  content_hash: "136dc7290b8dbf6099bca8195077df527d169441e39ed5a636ca9714a0cf215d"
+  source_hash: "baeb32a9385bbb0513d2a9276405a10a612304075b135dfd3d260efd2d0aa136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "692f51fbcde19db268f744092a73bb2b1c007156a85ae3e6f34b603d0fda33f7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-compose"
+  content_hash: "136dc7290b8dbf6099bca8195077df527d169441e39ed5a636ca9714a0cf215d"
+  source_hash: "baeb32a9385bbb0513d2a9276405a10a612304075b135dfd3d260efd2d0aa136"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-guarantee"
+  content_hash: "53f11ed75bd817b8159c7202d13bfe225a37ab31bd4a5b3fc1864a870b6480d6"
+  source_hash: "65be02b3a9d2499272f97a87888d37d60a09c7a0427d150aa39e254669b87274"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "692f51fbcde19db268f744092a73bb2b1c007156a85ae3e6f34b603d0fda33f7"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-guarantee"
+  content_hash: "53f11ed75bd817b8159c7202d13bfe225a37ab31bd4a5b3fc1864a870b6480d6"
+  source_hash: "65be02b3a9d2499272f97a87888d37d60a09c7a0427d150aa39e254669b87274"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ExportResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "896e849c32a9a6bd1175b5175b7f805d1dd8bacd983865a2dc1181db171fd92e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-export-guarantee"
+  content_hash: "53f11ed75bd817b8159c7202d13bfe225a37ab31bd4a5b3fc1864a870b6480d6"
+  source_hash: "65be02b3a9d2499272f97a87888d37d60a09c7a0427d150aa39e254669b87274"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-validate"
+  content_hash: "f3b2314ccd94432e2db96b054958e555bce7228fdc62c4ec39125d95709ccc6b"
+  source_hash: "9c0f22d280553968cb51085f75194902ba9e8521751d6e922b325539be1b59d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-validate"
+  content_hash: "f3b2314ccd94432e2db96b054958e555bce7228fdc62c4ec39125d95709ccc6b"
+  source_hash: "9c0f22d280553968cb51085f75194902ba9e8521751d6e922b325539be1b59d2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-root"
+  content_hash: "6d2b10b3803590e73444946b17669477c3f56eedffa73049840bbd951af5f496"
+  source_hash: "b38af041e77c55448af23bdf9e584559f6833e056d363f5de929cd61ea282b17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-root"
+  content_hash: "6d2b10b3803590e73444946b17669477c3f56eedffa73049840bbd951af5f496"
+  source_hash: "b38af041e77c55448af23bdf9e584559f6833e056d363f5de929cd61ea282b17"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-compose"
+  content_hash: "f89ea4319a845b43794c6d516aad43c58f9860e9681491b1c4a033ea40a2c5b2"
+  source_hash: "1f65f565a0771ab40188e3b535acfbc12b000f844e3e3272a191e38fe23448a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-compose"
+  content_hash: "f89ea4319a845b43794c6d516aad43c58f9860e9681491b1c4a033ea40a2c5b2"
+  source_hash: "1f65f565a0771ab40188e3b535acfbc12b000f844e3e3272a191e38fe23448a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-compose"
+  content_hash: "f89ea4319a845b43794c6d516aad43c58f9860e9681491b1c4a033ea40a2c5b2"
+  source_hash: "1f65f565a0771ab40188e3b535acfbc12b000f844e3e3272a191e38fe23448a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportImportRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "83c49fb0b4d3e0bca451b48285a9f73b6c3d7df263bd12cf850f2645ebfb6769"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-guarantee"
+  content_hash: "3c4e07fdd6846a17d8f1a2a33f08f7054ef97cf2b84f98472873150c702d3728"
+  source_hash: "cebc2c883883da66e8dd5b1129bc783a122bee81a593b4bd8046e5be8f3b1374"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-guarantee"
+  content_hash: "3c4e07fdd6846a17d8f1a2a33f08f7054ef97cf2b84f98472873150c702d3728"
+  source_hash: "cebc2c883883da66e8dd5b1129bc783a122bee81a593b4bd8046e5be8f3b1374"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ImportResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bb76583ee9ec46b5b2ecf3f8027b6a669d59c77116960f09a36277168f913392"
+}
+
+bindings {
+  requirement_id: "REQ-stash-import-guarantee"
+  content_hash: "3c4e07fdd6846a17d8f1a2a33f08f7054ef97cf2b84f98472873150c702d3728"
+  source_hash: "cebc2c883883da66e8dd5b1129bc783a122bee81a593b4bd8046e5be8f3b1374"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestExportAndImportValidationAndOrdering"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0289b56808d64de5cb8bd56b575df0e9d60dab9f4658ab98416c9ae1cfab80f"
+}
+
+bindings {
+  requirement_id: "REQ-stash-config"
+  content_hash: "30ea718a99a5f21f9e12dd03f2bcfbc62afeb56f86170cdba5294c3f6f656e20"
+  source_hash: "90dceee0f13a0fe52dbfb01506b407d1dc26ddf3afc8980a92260c3078f7f111"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TranslateStashConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "680d10286e5287ff51f3e7e5dd5c3a247a638ecf67dd0a0e521cb3b3d7984321"
+}
+
+bindings {
+  requirement_id: "REQ-stash-config"
+  content_hash: "30ea718a99a5f21f9e12dd03f2bcfbc62afeb56f86170cdba5294c3f6f656e20"
+  source_hash: "90dceee0f13a0fe52dbfb01506b407d1dc26ddf3afc8980a92260c3078f7f111"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.StashConfig"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104c16c9f36874f723ef421c3aacb2e09462ffd0f54bbd71c6cce7c864095b64"
+}
+
+bindings {
+  requirement_id: "REQ-stash-config"
+  content_hash: "30ea718a99a5f21f9e12dd03f2bcfbc62afeb56f86170cdba5294c3f6f656e20"
+  source_hash: "90dceee0f13a0fe52dbfb01506b407d1dc26ddf3afc8980a92260c3078f7f111"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/repo.TestTranslateSwitchCleanAndStashConfig"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2cd762ca3e6b980fe3bb8a67cdb4d2179a70e4eb162754e28daacd187dbad3d"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch-options"
+  content_hash: "9c21c715cd0e11fc18ac82efc9ff13785d34b810cdd46f7a3672805354082c5b"
+  source_hash: "db5f0b40473ae37ddf73ac345bc24cc651e28b90d3e6eda2e05ca7da0de7b2f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch-options"
+  content_hash: "9c21c715cd0e11fc18ac82efc9ff13785d34b810cdd46f7a3672805354082c5b"
+  source_hash: "db5f0b40473ae37ddf73ac345bc24cc651e28b90d3e6eda2e05ca7da0de7b2f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.CaptureStash"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "98031b8d996a09a2a02f8da82d04ebdd4f95762a3fd6bcecb03f83c413f19ca1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch-options"
+  content_hash: "9c21c715cd0e11fc18ac82efc9ff13785d34b810cdd46f7a3672805354082c5b"
+  source_hash: "db5f0b40473ae37ddf73ac345bc24cc651e28b90d3e6eda2e05ca7da0de7b2f4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch-cleanup"
+  content_hash: "7b5b3e02156d6c54c64c273ebb382304e292ad804c95aed5c339f76b972ca005"
+  source_hash: "e49ba73a4d15948e133e81ecfc74d67ac5f1e4bb39e09beba0356332d5d927c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-patch-cleanup"
+  content_hash: "7b5b3e02156d6c54c64c273ebb382304e292ad804c95aed5c339f76b972ca005"
+  source_hash: "e49ba73a4d15948e133e81ecfc74d67ac5f1e4bb39e09beba0356332d5d927c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestCreateStoreAndPushCleanupModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "801d5db31a56b935b73b03a7bd38ec58ce0616cda4cbcfebdece4ac01b992302"
+}
+
+bindings {
+  requirement_id: "REQ-stash-outcomes"
+  content_hash: "fad8db8f4a41ab1c309bfa9fc581f4df40a5a5a29f8343ff39ece8abec91ef22"
+  source_hash: "cf7f882bb08b9f7b9b86bfc4ae2f02aae2bd851d542da871454f0debd593a451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ErrorKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "640528d7077e2ff312fb688b0dd3dac2be7d98d94cf2306c604101110af27c1d"
+}
+
+bindings {
+  requirement_id: "REQ-stash-outcomes"
+  content_hash: "fad8db8f4a41ab1c309bfa9fc581f4df40a5a5a29f8343ff39ece8abec91ef22"
+  source_hash: "cf7f882bb08b9f7b9b86bfc4ae2f02aae2bd851d542da871454f0debd593a451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ApplyOutcome"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "04b76b186d97bdd48dd148a61d22169a4af34760085fc68c7bb90d78cd6459c9"
+}
+
+bindings {
+  requirement_id: "REQ-stash-outcomes"
+  content_hash: "fad8db8f4a41ab1c309bfa9fc581f4df40a5a5a29f8343ff39ece8abec91ef22"
+  source_hash: "cf7f882bb08b9f7b9b86bfc4ae2f02aae2bd851d542da871454f0debd593a451"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashErrorsAndEventSinkContracts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "13831b8e085879a5c85e68ee218c6d414103973db448e6fb9ba5a944029fb5bd"
+}
+
+bindings {
+  requirement_id: "REQ-stash-precedence"
+  content_hash: "4302e895b10a44c3ba250d5cd39d0e88553903d9b5d457b88f8307ba097ba272"
+  source_hash: "1484d69aa5f0d8bcfc75c147cbc4223f20c181ad82661ccb49d9809f1761b9be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-precedence"
+  content_hash: "4302e895b10a44c3ba250d5cd39d0e88553903d9b5d457b88f8307ba097ba272"
+  source_hash: "1484d69aa5f0d8bcfc75c147cbc4223f20c181ad82661ccb49d9809f1761b9be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "308bce7f057996111e6765dc5ee1023ac997623b4f88b587dd6f52f32b1090d1"
+}
+
+bindings {
+  requirement_id: "REQ-stash-precedence"
+  content_hash: "4302e895b10a44c3ba250d5cd39d0e88553903d9b5d457b88f8307ba097ba272"
+  source_hash: "1484d69aa5f0d8bcfc75c147cbc4223f20c181ad82661ccb49d9809f1761b9be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashTargetSingleSourceOfTruthAndFormatAgreement"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f7c380dee37e5c286919804bef11907210a368a3644055a85044fcdec8d81d88"
+}
+
+bindings {
+  requirement_id: "REQ-stash-live"
+  content_hash: "0c9aabaad565f13d49c31836aa9c6cec5c0069a0442acab78629fe87a5eb7d88"
+  source_hash: "db7555123dd9fd2fd6b0a4031563c3b8c30ddb1e81a10d2ffbfb0bf34079aef0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Push"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2bca3f10f6777b3d7014b8d1ecd4fa6c94e2ea18e67dcb387ff921b02b7f8bf8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-live"
+  content_hash: "0c9aabaad565f13d49c31836aa9c6cec5c0069a0442acab78629fe87a5eb7d88"
+  source_hash: "db7555123dd9fd2fd6b0a4031563c3b8c30ddb1e81a10d2ffbfb0bf34079aef0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.Apply"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d3ca75ee4d83b7e872781954a68b7bcf36036b01b3f06e4ebc6ec84033e65f2"
+}
+
+bindings {
+  requirement_id: "REQ-stash-live"
+  content_hash: "0c9aabaad565f13d49c31836aa9c6cec5c0069a0442acab78629fe87a5eb7d88"
+  source_hash: "db7555123dd9fd2fd6b0a4031563c3b8c30ddb1e81a10d2ffbfb0bf34079aef0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestApplyPopDropClearAndBranch"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "910d3d738aada6da14b30e375a714e10746860a0c10899441b145ce55055455e"
+}
+
+bindings {
+  requirement_id: "REQ-stash-cancel"
+  content_hash: "91a4cfe9ade90c08af1e61cf7a7616a684d3cc14a475a7d8ee5653cad36f964d"
+  source_hash: "7dbe1494128b469024be4008cf73f7e9797874e949f1242ed127629d5acb0654"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.PhaseFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d9d49d2b59b0bbd670546964ebac3c86869f0f7684d9342624519b37af908fdc"
+}
+
+bindings {
+  requirement_id: "REQ-stash-cancel"
+  content_hash: "91a4cfe9ade90c08af1e61cf7a7616a684d3cc14a475a7d8ee5653cad36f964d"
+  source_hash: "7dbe1494128b469024be4008cf73f7e9797874e949f1242ed127629d5acb0654"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashTargetSingleSourceOfTruthAndFormatAgreement"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f7c380dee37e5c286919804bef11907210a368a3644055a85044fcdec8d81d88"
+}
+
+bindings {
+  requirement_id: "REQ-stash-record"
+  content_hash: "6425e1093c9599f668d3aecca89d2fe78b1c478fc1d73738f827deb5c1572710"
+  source_hash: "98833bf234f65038c6da3accf9da71ba096dae4d769948cccd207ddd65cd46ce"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.PushResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c86847564ac5191766241639872e4c508024ee7a4367aa6c3180364a5a71f0e9"
+}
+
+bindings {
+  requirement_id: "REQ-stash-record"
+  content_hash: "6425e1093c9599f668d3aecca89d2fe78b1c478fc1d73738f827deb5c1572710"
+  source_hash: "98833bf234f65038c6da3accf9da71ba096dae4d769948cccd207ddd65cd46ce"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ApplyResult"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0fb8a49f55141eba2c5e69d834712e9cc3e135b764b39f7c3efb8024bc5c3fb8"
+}
+
+bindings {
+  requirement_id: "REQ-stash-record"
+  content_hash: "6425e1093c9599f668d3aecca89d2fe78b1c478fc1d73738f827deb5c1572710"
+  source_hash: "98833bf234f65038c6da3accf9da71ba096dae4d769948cccd207ddd65cd46ce"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashErrorsAndEventSinkContracts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "13831b8e085879a5c85e68ee218c6d414103973db448e6fb9ba5a944029fb5bd"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-implicit"
+  content_hash: "bf57f293c31625d061e393fdd76dfa1a66a0b84ceb5d08640a7388c9e852f28e"
+  source_hash: "ddc332a57249dc1cd92e2dcdffe1c5de3e3e0e432121be633d804eaf9b5f4378"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.ForStores"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ebc1c4da409efba44c59af545a75915733a69091cce0bcb09da1fbc0a179f46b"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-implicit"
+  content_hash: "bf57f293c31625d061e393fdd76dfa1a66a0b84ceb5d08640a7388c9e852f28e"
+  source_hash: "ddc332a57249dc1cd92e2dcdffe1c5de3e3e0e432121be633d804eaf9b5f4378"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestPorcelainRefsWorktreeAndStashStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58f25301f81699a151336d19a4271efe2e2889ab214dd86b2ee7517762548f62"
+}
+
+bindings {
+  requirement_id: "REQ-stash-no-implicit"
+  content_hash: "bf57f293c31625d061e393fdd76dfa1a66a0b84ceb5d08640a7388c9e852f28e"
+  source_hash: "ddc332a57249dc1cd92e2dcdffe1c5de3e3e0e432121be633d804eaf9b5f4378"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/stash.TestStashTargetSingleSourceOfTruthAndFormatAgreement"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f7c380dee37e5c286919804bef11907210a368a3644055a85044fcdec8d81d88"
+}

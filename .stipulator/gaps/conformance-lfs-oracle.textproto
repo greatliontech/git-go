@@ -1,0 +1,8 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.Gap
+
+requirement_id: "REQ-conformance-lfs-oracle"
+reason: "external git-lfs client oracle binary is not provisioned by default in .ref/"
+content_hash: "3b6e04194b0b4afe20dcd581dd7113d8d3d61bf928aba85c30382ad9f8ba4252"
+source_hash: "1db919edee288de416d5edb38a34bbb23fd267bebe8805e0012b0f189a2e34da"
+lands { manual { condition: "external git-lfs client oracle binary is provisioned for optional LFS interop suites" } }

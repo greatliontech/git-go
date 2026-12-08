@@ -1,0 +1,1542 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-fast-import-inputs"
+  content_hash: "1161c070bc238fd3f282eff4e1bb6f4c62303277e6f75a85a20987088bfaf080"
+  source_hash: "66711d8de6c3a57ddf18dc81b166c3213ccddfb0092f71c158358903d1529a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ImportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5a1f88390be626770d6df811a7096fa0619f0db8d8da76b783e4c1c615cbf49b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-inputs"
+  content_hash: "1161c070bc238fd3f282eff4e1bb6f4c62303277e6f75a85a20987088bfaf080"
+  source_hash: "66711d8de6c3a57ddf18dc81b166c3213ccddfb0092f71c158358903d1529a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-inputs"
+  content_hash: "1161c070bc238fd3f282eff4e1bb6f4c62303277e6f75a85a20987088bfaf080"
+  source_hash: "66711d8de6c3a57ddf18dc81b166c3213ccddfb0092f71c158358903d1529a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportFastImportArchiveRemoteHelperAndConfigStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58946443af4834849cbac0809f349dd69880edb262d6b75eb5f22bdc43fb199c"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-inputs"
+  content_hash: "1161c070bc238fd3f282eff4e1bb6f4c62303277e6f75a85a20987088bfaf080"
+  source_hash: "66711d8de6c3a57ddf18dc81b166c3213ccddfb0092f71c158358903d1529a20"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-codec-seam"
+  content_hash: "56e369ac3b3277b7bf27b072613c0e387da155455041088eaea7f356ecc13f3f"
+  source_hash: "1c32ff2b1465393f94d7577c18beb5524f29a2e26628d75fa4d6449a296374b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.NewStreamReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "57c9a97ad401e262f6d0672e73f6cd107f8eec4f06b962a371922e349deddcbd"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-codec-seam"
+  content_hash: "56e369ac3b3277b7bf27b072613c0e387da155455041088eaea7f356ecc13f3f"
+  source_hash: "1c32ff2b1465393f94d7577c18beb5524f29a2e26628d75fa4d6449a296374b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.NewStreamWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7b528bec6d7f1bec5601e58788efdb94503c703f90c1a11483108373707ad377"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-codec-seam"
+  content_hash: "56e369ac3b3277b7bf27b072613c0e387da155455041088eaea7f356ecc13f3f"
+  source_hash: "1c32ff2b1465393f94d7577c18beb5524f29a2e26628d75fa4d6449a296374b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportFastImportArchiveRemoteHelperAndConfigStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58946443af4834849cbac0809f349dd69880edb262d6b75eb5f22bdc43fb199c"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-codec-seam"
+  content_hash: "56e369ac3b3277b7bf27b072613c0e387da155455041088eaea7f356ecc13f3f"
+  source_hash: "1c32ff2b1465393f94d7577c18beb5524f29a2e26628d75fa4d6449a296374b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestStreamReaderAndWriterCodecSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51af40ef2918a17812884d94c6072c745be057949add12f97b1bd7a73e086f91"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-inputs"
+  content_hash: "3fe055f17640249329f67e0d297fb68ebc45fc62b88e83a5b7f4c4c59247173e"
+  source_hash: "acfea827d2fb5490430045f17b6b8b6585c72ce2a1f9f1186ad8e153dc9b8bec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "76444441a5f8c1ded4cd07aeee54d1bf3f4a6939d15c2605cb7dde79a888d755"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-inputs"
+  content_hash: "3fe055f17640249329f67e0d297fb68ebc45fc62b88e83a5b7f4c4c59247173e"
+  source_hash: "acfea827d2fb5490430045f17b6b8b6585c72ce2a1f9f1186ad8e153dc9b8bec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-inputs"
+  content_hash: "3fe055f17640249329f67e0d297fb68ebc45fc62b88e83a5b7f4c4c59247173e"
+  source_hash: "acfea827d2fb5490430045f17b6b8b6585c72ce2a1f9f1186ad8e153dc9b8bec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestTransportFastImportArchiveRemoteHelperAndConfigStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "58946443af4834849cbac0809f349dd69880edb262d6b75eb5f22bdc43fb199c"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-inputs"
+  content_hash: "3fe055f17640249329f67e0d297fb68ebc45fc62b88e83a5b7f4c4c59247173e"
+  source_hash: "acfea827d2fb5490430045f17b6b8b6585c72ce2a1f9f1186ad8e153dc9b8bec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-framing"
+  content_hash: "a043475d296cd2b24e9f11cad83dd846c87af59e72bd311edda1e346d807dd60"
+  source_hash: "cce8502722a7914cecbf935544f469c18030136daca1598f99433f6e7311f1d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.NewStreamReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "57c9a97ad401e262f6d0672e73f6cd107f8eec4f06b962a371922e349deddcbd"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-framing"
+  content_hash: "a043475d296cd2b24e9f11cad83dd846c87af59e72bd311edda1e346d807dd60"
+  source_hash: "cce8502722a7914cecbf935544f469c18030136daca1598f99433f6e7311f1d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.StreamBounds"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "384a3fb92345e12df91a88577400e450ebbd78f8483b8fef40689ed455875494"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-framing"
+  content_hash: "a043475d296cd2b24e9f11cad83dd846c87af59e72bd311edda1e346d807dd60"
+  source_hash: "cce8502722a7914cecbf935544f469c18030136daca1598f99433f6e7311f1d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-framing"
+  content_hash: "a043475d296cd2b24e9f11cad83dd846c87af59e72bd311edda1e346d807dd60"
+  source_hash: "cce8502722a7914cecbf935544f469c18030136daca1598f99433f6e7311f1d0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestStreamReaderAndWriterCodecSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51af40ef2918a17812884d94c6072c745be057949add12f97b1bd7a73e086f91"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-data"
+  content_hash: "78edd17898237ba7decf8afdbfdef417ab5fb2fdf2a25053edde619cffda2023"
+  source_hash: "addfb8f62831d1327602beab337a750d92e33f0ea30186e059b769fb45edc489"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.StreamReader.ReadDataFromHeader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c8fa74ca138644462599f6b99b4e7673ae3f7327f8f94d06c4f2591f8b15fcab"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-data"
+  content_hash: "78edd17898237ba7decf8afdbfdef417ab5fb2fdf2a25053edde619cffda2023"
+  source_hash: "addfb8f62831d1327602beab337a750d92e33f0ea30186e059b769fb45edc489"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.StreamWriter.WriteBlob"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7cc998a67c85848a560814462f4978f85977bb94c06475cdf21f2e291ace1bd9"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-data"
+  content_hash: "78edd17898237ba7decf8afdbfdef417ab5fb2fdf2a25053edde619cffda2023"
+  source_hash: "addfb8f62831d1327602beab337a750d92e33f0ea30186e059b769fb45edc489"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-data"
+  content_hash: "78edd17898237ba7decf8afdbfdef417ab5fb2fdf2a25053edde619cffda2023"
+  source_hash: "addfb8f62831d1327602beab337a750d92e33f0ea30186e059b769fb45edc489"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestStreamReaderAndWriterCodecSeam"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51af40ef2918a17812884d94c6072c745be057949add12f97b1bd7a73e086f91"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks"
+  content_hash: "644de592074213a8066ca634c51539f9b5552ce1b5c16588f0ee9f2fa766b7a0"
+  source_hash: "7116ea485b43dce3b2bb051a03cae60cfe6be5be2f44f13b5628a7a20b19b811"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseMarkNumber"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b2f13b9e4a4bc0d3b6a19579dcc93da86dbe66c90c3ccad0344eb6e8947be9c"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks"
+  content_hash: "644de592074213a8066ca634c51539f9b5552ce1b5c16588f0ee9f2fa766b7a0"
+  source_hash: "7116ea485b43dce3b2bb051a03cae60cfe6be5be2f44f13b5628a7a20b19b811"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks"
+  content_hash: "644de592074213a8066ca634c51539f9b5552ce1b5c16588f0ee9f2fa766b7a0"
+  source_hash: "7116ea485b43dce3b2bb051a03cae60cfe6be5be2f44f13b5628a7a20b19b811"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks"
+  content_hash: "644de592074213a8066ca634c51539f9b5552ce1b5c16588f0ee9f2fa766b7a0"
+  source_hash: "7116ea485b43dce3b2bb051a03cae60cfe6be5be2f44f13b5628a7a20b19b811"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestMarksAndPathsProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ac6b159dd39fb66c5d644cd0ab34938801cb1fcc029b958112f0da445f52e3f"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-original"
+  content_hash: "fc7eebec56fff3ab49453f78193574486cd043604086ce32e49800dc86ea595f"
+  source_hash: "8984397f3f29da5f26bcf66261c5c0cda833b5b25af9dbe428e74d1b6cc597b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-original"
+  content_hash: "fc7eebec56fff3ab49453f78193574486cd043604086ce32e49800dc86ea595f"
+  source_hash: "8984397f3f29da5f26bcf66261c5c0cda833b5b25af9dbe428e74d1b6cc597b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-blob"
+  content_hash: "04756b9e1424508d9f2db673a8b1bd83b4417fff692388f2c9943052227865c9"
+  source_hash: "b62135d02f8283228fc73b185bbc9b4389d0fd81217be755250bffb7f50d7448"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-blob"
+  content_hash: "04756b9e1424508d9f2db673a8b1bd83b4417fff692388f2c9943052227865c9"
+  source_hash: "b62135d02f8283228fc73b185bbc9b4389d0fd81217be755250bffb7f50d7448"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-blob"
+  content_hash: "04756b9e1424508d9f2db673a8b1bd83b4417fff692388f2c9943052227865c9"
+  source_hash: "b62135d02f8283228fc73b185bbc9b4389d0fd81217be755250bffb7f50d7448"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-commit"
+  content_hash: "f7316c21e8381ab5b486b5890b7055750c8b4de556317f4413f0907769a1892f"
+  source_hash: "3602acc2c8f797c3e76a8d9432a0baa4bfb7a2eadd68e8c6953c525b12c8e35d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-commit"
+  content_hash: "f7316c21e8381ab5b486b5890b7055750c8b4de556317f4413f0907769a1892f"
+  source_hash: "3602acc2c8f797c3e76a8d9432a0baa4bfb7a2eadd68e8c6953c525b12c8e35d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-commit"
+  content_hash: "f7316c21e8381ab5b486b5890b7055750c8b4de556317f4413f0907769a1892f"
+  source_hash: "3602acc2c8f797c3e76a8d9432a0baa4bfb7a2eadd68e8c6953c525b12c8e35d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-identity"
+  content_hash: "b04bb06112fa2ef981184fb83537fa30cd15f9c24e9f600f625e6ccc2096fbef"
+  source_hash: "65ff0591afe9e071da3037f589314adee5da74ae910a86215c6419ebbe403d3d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseIdentity"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "012f5b31f5b5820c07796d3f4c63ca7bf6f4a34a88fbdf3c3f9382efedb65db1"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-identity"
+  content_hash: "b04bb06112fa2ef981184fb83537fa30cd15f9c24e9f600f625e6ccc2096fbef"
+  source_hash: "65ff0591afe9e071da3037f589314adee5da74ae910a86215c6419ebbe403d3d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseDateMode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "560488d83ba3492b7d2f530fb9e5ae5876ab57f5392dcd58f886d6e0025d4821"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-identity"
+  content_hash: "b04bb06112fa2ef981184fb83537fa30cd15f9c24e9f600f625e6ccc2096fbef"
+  source_hash: "65ff0591afe9e071da3037f589314adee5da74ae910a86215c6419ebbe403d3d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-identity"
+  content_hash: "b04bb06112fa2ef981184fb83537fa30cd15f9c24e9f600f625e6ccc2096fbef"
+  source_hash: "65ff0591afe9e071da3037f589314adee5da74ae910a86215c6419ebbe403d3d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestParseIdentityAndDateModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4f32e78555af53f53887fe854cd588b3b9e85fc987bd0fb66303f99a0437e38"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-signature"
+  content_hash: "01a42a1a6e62b7282de504eb6b99ba86ee69f584252ce22bdca8c374d9c32629"
+  source_hash: "288de8579e3fa32578bf251ad4d4784eaa2ce098d29c5c49c8d682f90a7a6193"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-signature"
+  content_hash: "01a42a1a6e62b7282de504eb6b99ba86ee69f584252ce22bdca8c374d9c32629"
+  source_hash: "288de8579e3fa32578bf251ad4d4784eaa2ce098d29c5c49c8d682f90a7a6193"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportSigningModesSubmoduleRewriteAndNonFastForward"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c82bea7b393c32bf4a67cd10b7f5e5926966bb2c480a732aff57800576daf854"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-parents"
+  content_hash: "ccecc52091400cc801585d7d961a93461244e3df579f9825f1c8fd25f6af7be1"
+  source_hash: "62dca24297d501fbb063cc3525469f87866931bae5a3352bc0665472a2ae554b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-parents"
+  content_hash: "ccecc52091400cc801585d7d961a93461244e3df579f9825f1c8fd25f6af7be1"
+  source_hash: "62dca24297d501fbb063cc3525469f87866931bae5a3352bc0665472a2ae554b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-parents"
+  content_hash: "ccecc52091400cc801585d7d961a93461244e3df579f9825f1c8fd25f6af7be1"
+  source_hash: "62dca24297d501fbb063cc3525469f87866931bae5a3352bc0665472a2ae554b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-modify"
+  content_hash: "0c3636e60263d2941626b87aa49f7d07ab525736fd8078e3652ac1c57d30f70b"
+  source_hash: "4d39ae876d892ec09f92f30ef6b9ac209340a242e36a8d59f33a0879f41d533a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-modify"
+  content_hash: "0c3636e60263d2941626b87aa49f7d07ab525736fd8078e3652ac1c57d30f70b"
+  source_hash: "4d39ae876d892ec09f92f30ef6b9ac209340a242e36a8d59f33a0879f41d533a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-modify"
+  content_hash: "0c3636e60263d2941626b87aa49f7d07ab525736fd8078e3652ac1c57d30f70b"
+  source_hash: "4d39ae876d892ec09f92f30ef6b9ac209340a242e36a8d59f33a0879f41d533a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-paths"
+  content_hash: "06337aa5b8911dec3b618dd44d2f73cb1dfa4d29cd9ebfeba71244ecf3bff5b3"
+  source_hash: "fe9256952850db5bfce83147bd5177e08cfd686461755fb4aa38d7fb67dc0e73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseEOLPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2e22952766d9ec82cc0eb535a5fd9a25f1e1e001c03fb81c33fe033954e22083"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-paths"
+  content_hash: "06337aa5b8911dec3b618dd44d2f73cb1dfa4d29cd9ebfeba71244ecf3bff5b3"
+  source_hash: "fe9256952850db5bfce83147bd5177e08cfd686461755fb4aa38d7fb67dc0e73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseSpacePath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e73b69abcfd95b097b529fc9101e6068a297b3149ec0568eeb462eea2bd42f28"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-paths"
+  content_hash: "06337aa5b8911dec3b618dd44d2f73cb1dfa4d29cd9ebfeba71244ecf3bff5b3"
+  source_hash: "fe9256952850db5bfce83147bd5177e08cfd686461755fb4aa38d7fb67dc0e73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ValidateCanonicalPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f221c03327d77e9ea4096aa3dd12006ede9dd88858774125b8baf6d7c1a2c0fe"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-paths"
+  content_hash: "06337aa5b8911dec3b618dd44d2f73cb1dfa4d29cd9ebfeba71244ecf3bff5b3"
+  source_hash: "fe9256952850db5bfce83147bd5177e08cfd686461755fb4aa38d7fb67dc0e73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-paths"
+  content_hash: "06337aa5b8911dec3b618dd44d2f73cb1dfa4d29cd9ebfeba71244ecf3bff5b3"
+  source_hash: "fe9256952850db5bfce83147bd5177e08cfd686461755fb4aa38d7fb67dc0e73"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestMarksAndPathsProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ac6b159dd39fb66c5d644cd0ab34938801cb1fcc029b958112f0da445f52e3f"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-file-commands"
+  content_hash: "813c3a26e1175783cafb5f5508d0d92a94400c17072cb2689161d45b6ef64f3f"
+  source_hash: "a4f68a808280fc6bd0723141983732a7b1e405bff6f44674c92c7a15772f6847"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-file-commands"
+  content_hash: "813c3a26e1175783cafb5f5508d0d92a94400c17072cb2689161d45b6ef64f3f"
+  source_hash: "a4f68a808280fc6bd0723141983732a7b1e405bff6f44674c92c7a15772f6847"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-file-commands"
+  content_hash: "813c3a26e1175783cafb5f5508d0d92a94400c17072cb2689161d45b6ef64f3f"
+  source_hash: "a4f68a808280fc6bd0723141983732a7b1e405bff6f44674c92c7a15772f6847"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-notes"
+  content_hash: "7d5b01faaf23b3d77dae37d08dc629fa1f16e79cc0c9f3065754e0f77a3d967b"
+  source_hash: "87eec79b702b8a896f385686ca8ab8e4d8c729653897fd08d6073c836886d84c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-notes"
+  content_hash: "7d5b01faaf23b3d77dae37d08dc629fa1f16e79cc0c9f3065754e0f77a3d967b"
+  source_hash: "87eec79b702b8a896f385686ca8ab8e4d8c729653897fd08d6073c836886d84c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-tag"
+  content_hash: "31cd341293ef03f3278d12019decac478b6a19b0bfe4f5bf290454a8ec139014"
+  source_hash: "83749a3bd44d7f5b3ea3c195212b319b6440409a7820fb877e5750a727354f2b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-tag"
+  content_hash: "31cd341293ef03f3278d12019decac478b6a19b0bfe4f5bf290454a8ec139014"
+  source_hash: "83749a3bd44d7f5b3ea3c195212b319b6440409a7820fb877e5750a727354f2b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-tag"
+  content_hash: "31cd341293ef03f3278d12019decac478b6a19b0bfe4f5bf290454a8ec139014"
+  source_hash: "83749a3bd44d7f5b3ea3c195212b319b6440409a7820fb877e5750a727354f2b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-reset"
+  content_hash: "89b59bdeaf7e1d212049fe5742819a90f7f67f0f3f0db07885c8b0044b755dc8"
+  source_hash: "6492d0804ef23c7c01261f76283eb06b3c7727d54578dffeaff70f67985ac2a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-reset"
+  content_hash: "89b59bdeaf7e1d212049fe5742819a90f7f67f0f3f0db07885c8b0044b755dc8"
+  source_hash: "6492d0804ef23c7c01261f76283eb06b3c7727d54578dffeaff70f67985ac2a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-reset"
+  content_hash: "89b59bdeaf7e1d212049fe5742819a90f7f67f0f3f0db07885c8b0044b755dc8"
+  source_hash: "6492d0804ef23c7c01261f76283eb06b3c7727d54578dffeaff70f67985ac2a6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-alias"
+  content_hash: "7bb3a65b27c6093e27aac8df940406b833a00e38dabd12da510d442d1a31da85"
+  source_hash: "65389e962630813da6e20fc5b5fe7ff28ec8c11bead400725bf6386d0be53f0c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-alias"
+  content_hash: "7bb3a65b27c6093e27aac8df940406b833a00e38dabd12da510d442d1a31da85"
+  source_hash: "65389e962630813da6e20fc5b5fe7ff28ec8c11bead400725bf6386d0be53f0c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-mark"
+  content_hash: "3e53604c3d9dbe27ab5e7153bdad55b635649a18e34fbca3fc794b1e61e21dd7"
+  source_hash: "df4dc8905910db831b32e0723c053b49d2081c5b542f6ac715206d187c6fc4b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-mark"
+  content_hash: "3e53604c3d9dbe27ab5e7153bdad55b635649a18e34fbca3fc794b1e61e21dd7"
+  source_hash: "df4dc8905910db831b32e0723c053b49d2081c5b542f6ac715206d187c6fc4b2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-blob"
+  content_hash: "25f1c06dcea1b38100f7030445d05392bb36464c708b3dbf0b1cea779c0ad9e3"
+  source_hash: "31e43197ceb8971b21d61914cd343ed3203921c8ca9cccd620986cb4f9e7d54a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-blob"
+  content_hash: "25f1c06dcea1b38100f7030445d05392bb36464c708b3dbf0b1cea779c0ad9e3"
+  source_hash: "31e43197ceb8971b21d61914cd343ed3203921c8ca9cccd620986cb4f9e7d54a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-tree"
+  content_hash: "b3fcab82f865492db464991a583c70ce09f53a1f7f2174ebcc5c302d32b50bb9"
+  source_hash: "86b5d5fee6d5b8964e52da8169489d2129d5edfca3cbd982b7c0d3ee6702ca04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-tree"
+  content_hash: "b3fcab82f865492db464991a583c70ce09f53a1f7f2174ebcc5c302d32b50bb9"
+  source_hash: "86b5d5fee6d5b8964e52da8169489d2129d5edfca3cbd982b7c0d3ee6702ca04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-order"
+  content_hash: "6ad76e2d904e8ec7f37e3cdfe76c23c13c5350f0b2a0515fe485f4c14665ac14"
+  source_hash: "ae3a7b4cbe7bf09dec45a3c8ec34a061d0ffd9a6e72e8a72bc0bfc66395d3b36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-query-order"
+  content_hash: "6ad76e2d904e8ec7f37e3cdfe76c23c13c5350f0b2a0515fe485f4c14665ac14"
+  source_hash: "ae3a7b4cbe7bf09dec45a3c8ec34a061d0ffd9a6e72e8a72bc0bfc66395d3b36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-features"
+  content_hash: "3096442b3d9980047e0e3040b88efb3a7bc1946d9760ac14473221ac441f8d1f"
+  source_hash: "297441644d9597b86094b8a2ccafd8ba009d2e248fcf5e49ac8e3cbf14b9c7c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-features"
+  content_hash: "3096442b3d9980047e0e3040b88efb3a7bc1946d9760ac14473221ac441f8d1f"
+  source_hash: "297441644d9597b86094b8a2ccafd8ba009d2e248fcf5e49ac8e3cbf14b9c7c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-features"
+  content_hash: "3096442b3d9980047e0e3040b88efb3a7bc1946d9760ac14473221ac441f8d1f"
+  source_hash: "297441644d9597b86094b8a2ccafd8ba009d2e248fcf5e49ac8e3cbf14b9c7c2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-submodule-rewrite"
+  content_hash: "9100fcc8572b3536d0423f3adc2ef3b6125fd8f8580ab156bef9398eeee4ee46"
+  source_hash: "60291fc65699e1cac3acae30d087dffc4d913366fbf8ac28833ea4ef9af65dec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-submodule-rewrite"
+  content_hash: "9100fcc8572b3536d0423f3adc2ef3b6125fd8f8580ab156bef9398eeee4ee46"
+  source_hash: "60291fc65699e1cac3acae30d087dffc4d913366fbf8ac28833ea4ef9af65dec"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportSigningModesSubmoduleRewriteAndNonFastForward"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c82bea7b393c32bf4a67cd10b7f5e5926966bb2c480a732aff57800576daf854"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-options"
+  content_hash: "92ee24a295cfebec4dd68b36e7035b12031adf2a1eb9f10345b070842446c4ed"
+  source_hash: "3b575664015dacf3946c2e7cd4b27d9173cc4dd08d794f0ac2f675283519a5dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-options"
+  content_hash: "92ee24a295cfebec4dd68b36e7035b12031adf2a1eb9f10345b070842446c4ed"
+  source_hash: "3b575664015dacf3946c2e7cd4b27d9173cc4dd08d794f0ac2f675283519a5dc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-signing"
+  content_hash: "c085c306ac5b79f61adb05a6dec7a8b19e86b6b6ce04e2c4cd70de51c097adf0"
+  source_hash: "df84ead90d5abc4e751794d33e02c8acb34a440269e9e1af6f5166af3ec5e4f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseSigningMode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9424b8fc4b8d94961f2f6daf04ba9789008a322858d12626c775885a1675a0f4"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-signing"
+  content_hash: "c085c306ac5b79f61adb05a6dec7a8b19e86b6b6ce04e2c4cd70de51c097adf0"
+  source_hash: "df84ead90d5abc4e751794d33e02c8acb34a440269e9e1af6f5166af3ec5e4f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-signing"
+  content_hash: "c085c306ac5b79f61adb05a6dec7a8b19e86b6b6ce04e2c4cd70de51c097adf0"
+  source_hash: "df84ead90d5abc4e751794d33e02c8acb34a440269e9e1af6f5166af3ec5e4f8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportSigningModesSubmoduleRewriteAndNonFastForward"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c82bea7b393c32bf4a67cd10b7f5e5926966bb2c480a732aff57800576daf854"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-files"
+  content_hash: "62852c074abacab4e9e5df9f6bb4ba9377fe0575b7b566c75e2f762506cfbc7d"
+  source_hash: "e85207863a74d0849f9fd97b9383109f6c5dfc511d3817f25920e7372271909f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.ParseMarks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7857ddb2b3410b96490bcb76b3d3d3f06ae8d7a4d8f92ca11cd2922287d2108b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-files"
+  content_hash: "62852c074abacab4e9e5df9f6bb4ba9377fe0575b7b566c75e2f762506cfbc7d"
+  source_hash: "e85207863a74d0849f9fd97b9383109f6c5dfc511d3817f25920e7372271909f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.FormatMarks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a2b03e0593843936c7656e565f026156dfd236a966552e8be634468bd11177af"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-files"
+  content_hash: "62852c074abacab4e9e5df9f6bb4ba9377fe0575b7b566c75e2f762506cfbc7d"
+  source_hash: "e85207863a74d0849f9fd97b9383109f6c5dfc511d3817f25920e7372271909f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-files"
+  content_hash: "62852c074abacab4e9e5df9f6bb4ba9377fe0575b7b566c75e2f762506cfbc7d"
+  source_hash: "e85207863a74d0849f9fd97b9383109f6c5dfc511d3817f25920e7372271909f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestMarksAndPathsProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4ac6b159dd39fb66c5d644cd0ab34938801cb1fcc029b958112f0da445f52e3f"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-unpack-limit"
+  content_hash: "3cbf5e6b6aa279859702a7eba7c321fc38f1c15e822c5f802025277b21ac4582"
+  source_hash: "04becd08b9fe66d21925f77abe6b8f19c37acff3b1dfbce2272abaeaa77447be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TranslateFastImportUnpackLimit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "13372f4c7139b5adcee395d7fc9bda6fa3b90a326e5f30174e285bed5c4f8e58"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-unpack-limit"
+  content_hash: "3cbf5e6b6aa279859702a7eba7c321fc38f1c15e822c5f802025277b21ac4582"
+  source_hash: "04becd08b9fe66d21925f77abe6b8f19c37acff3b1dfbce2272abaeaa77447be"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/config/remote.TestNamespaceHideRefsUploadPackAndReceivePackTranslation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a009f21be39cee3947d17066097d9285a526988d2ef3812b2e11bd27ab4b94f5"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-feature"
+  content_hash: "aba717635b8ee1c00ad4cf4430a328eea75cc90bcd5000a6f5a7f54a96ee145a"
+  source_hash: "7a1cd9116ad057a10ffc0ad6fe57b0c1119faee377f6e99a6e4ef1972b402e87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.MarksReader"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1a913f4d4d924f75ba53eb22d760d53b6c0952af57b87e411a6ee7165a1b0cd5"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-feature"
+  content_hash: "aba717635b8ee1c00ad4cf4430a328eea75cc90bcd5000a6f5a7f54a96ee145a"
+  source_hash: "7a1cd9116ad057a10ffc0ad6fe57b0c1119faee377f6e99a6e4ef1972b402e87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.MarksWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6dc4c8288a0e1e84938a248802bf63ce1baf55d324396d1eb826427700c419fd"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-feature"
+  content_hash: "aba717635b8ee1c00ad4cf4430a328eea75cc90bcd5000a6f5a7f54a96ee145a"
+  source_hash: "7a1cd9116ad057a10ffc0ad6fe57b0c1119faee377f6e99a6e4ef1972b402e87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-marks-feature"
+  content_hash: "aba717635b8ee1c00ad4cf4430a328eea75cc90bcd5000a6f5a7f54a96ee145a"
+  source_hash: "7a1cd9116ad057a10ffc0ad6fe57b0c1119faee377f6e99a6e4ef1972b402e87"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-consume"
+  content_hash: "84d12135287e03f1be79e254cac1489971dfb6beba4c84630f291c2df3527d68"
+  source_hash: "ffa21b8ffbc55ca5065ca190f0dc1cbacb8cea03fd586a41e937b8c2fb304d7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-consume"
+  content_hash: "84d12135287e03f1be79e254cac1489971dfb6beba4c84630f291c2df3527d68"
+  source_hash: "ffa21b8ffbc55ca5065ca190f0dc1cbacb8cea03fd586a41e937b8c2fb304d7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportImportRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0e8b9c13073cf234f7a8a0ecdce7d475e78952100d04f1a3eeeffd4ef6a8030b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-consume"
+  content_hash: "84d12135287e03f1be79e254cac1489971dfb6beba4c84630f291c2df3527d68"
+  source_hash: "ffa21b8ffbc55ca5065ca190f0dc1cbacb8cea03fd586a41e937b8c2fb304d7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-consume"
+  content_hash: "84d12135287e03f1be79e254cac1489971dfb6beba4c84630f291c2df3527d68"
+  source_hash: "ffa21b8ffbc55ca5065ca190f0dc1cbacb8cea03fd586a41e937b8c2fb304d7f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-checkpoint"
+  content_hash: "3c3b23d9834369535b0b45d12aaea881bbc60569b8b6354a52dc9afe865ed99f"
+  source_hash: "20a11d427730d1119cc996c950d1f2f6cf4f3524b0d833d97f5a566717ca9dfd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-checkpoint"
+  content_hash: "3c3b23d9834369535b0b45d12aaea881bbc60569b8b6354a52dc9afe865ed99f"
+  source_hash: "20a11d427730d1119cc996c950d1f2f6cf4f3524b0d833d97f5a566717ca9dfd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-unpublished"
+  content_hash: "5c99b8c576732c849a00faad9a59b2c8893fe99c62075dbb0ab5c53d2d636547"
+  source_hash: "00ec789ee1f0dec3c27c56abd5439764da3b6780355c7899f8c4a7aa6e7007b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-unpublished"
+  content_hash: "5c99b8c576732c849a00faad9a59b2c8893fe99c62075dbb0ab5c53d2d636547"
+  source_hash: "00ec789ee1f0dec3c27c56abd5439764da3b6780355c7899f8c4a7aa6e7007b3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-done"
+  content_hash: "dd105adfb7ffe41185132c2398a654e007f97ecc657e58d47933a9b318b675a6"
+  source_hash: "29b853b04cd4160ea180c843996226055b0b29f793d9375808e58431642cd688"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-done"
+  content_hash: "dd105adfb7ffe41185132c2398a654e007f97ecc657e58d47933a9b318b675a6"
+  source_hash: "29b853b04cd4160ea180c843996226055b0b29f793d9375808e58431642cd688"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-done"
+  content_hash: "dd105adfb7ffe41185132c2398a654e007f97ecc657e58d47933a9b318b675a6"
+  source_hash: "29b853b04cd4160ea180c843996226055b0b29f793d9375808e58431642cd688"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-progress"
+  content_hash: "24f9a4c4f0d729b3f80e115b19f8435ca123206a6e7e2966cb5a6bbad8afe18f"
+  source_hash: "1fbae31ef8f425b0eff287df5f0e5272fbd3818bb193e417e4a9c7e96261b262"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-progress"
+  content_hash: "24f9a4c4f0d729b3f80e115b19f8435ca123206a6e7e2966cb5a6bbad8afe18f"
+  source_hash: "1fbae31ef8f425b0eff287df5f0e5272fbd3818bb193e417e4a9c7e96261b262"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-reference-checks"
+  content_hash: "270cadf7c0065dee0635790a142f77e7397ee48a603b42288e638c1b868e27b9"
+  source_hash: "5528f0b5a51c00a0ce2656001ff26c853bc55e2f6bd196c9b2fe34209e42b99e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-reference-checks"
+  content_hash: "270cadf7c0065dee0635790a142f77e7397ee48a603b42288e638c1b868e27b9"
+  source_hash: "5528f0b5a51c00a0ce2656001ff26c853bc55e2f6bd196c9b2fe34209e42b99e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportSigningModesSubmoduleRewriteAndNonFastForward"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c82bea7b393c32bf4a67cd10b7f5e5926966bb2c480a732aff57800576daf854"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce"
+  content_hash: "325cd2ad3d25c4c8b7013b7a57bc9424894e359bc61b92fdd4d9cecff9b7bc18"
+  source_hash: "c78133aee698598723b29ee5adbe929d72381af2954ca50064332178d0632b5c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce"
+  content_hash: "325cd2ad3d25c4c8b7013b7a57bc9424894e359bc61b92fdd4d9cecff9b7bc18"
+  source_hash: "c78133aee698598723b29ee5adbe929d72381af2954ca50064332178d0632b5c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce"
+  content_hash: "325cd2ad3d25c4c8b7013b7a57bc9424894e359bc61b92fdd4d9cecff9b7bc18"
+  source_hash: "c78133aee698598723b29ee5adbe929d72381af2954ca50064332178d0632b5c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportImportRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0e8b9c13073cf234f7a8a0ecdce7d475e78952100d04f1a3eeeffd4ef6a8030b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce"
+  content_hash: "325cd2ad3d25c4c8b7013b7a57bc9424894e359bc61b92fdd4d9cecff9b7bc18"
+  source_hash: "c78133aee698598723b29ee5adbe929d72381af2954ca50064332178d0632b5c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce-framing"
+  content_hash: "0e80d62419629e9c2d67a48dd4e0ecc24bfb6d03f673c7df51072c28ea3bdb64"
+  source_hash: "673c7e59c37ac247b755be05e4de3151a8566c04416b808a8fe21dd188a65c42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.NewStreamWriter"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7b528bec6d7f1bec5601e58788efdb94503c703f90c1a11483108373707ad377"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce-framing"
+  content_hash: "0e80d62419629e9c2d67a48dd4e0ecc24bfb6d03f673c7df51072c28ea3bdb64"
+  source_hash: "673c7e59c37ac247b755be05e4de3151a8566c04416b808a8fe21dd188a65c42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce-framing"
+  content_hash: "0e80d62419629e9c2d67a48dd4e0ecc24bfb6d03f673c7df51072c28ea3bdb64"
+  source_hash: "673c7e59c37ac247b755be05e4de3151a8566c04416b808a8fe21dd188a65c42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-produce-framing"
+  content_hash: "0e80d62419629e9c2d67a48dd4e0ecc24bfb6d03f673c7df51072c28ea3bdb64"
+  source_hash: "673c7e59c37ac247b755be05e4de3151a8566c04416b808a8fe21dd188a65c42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-policy"
+  content_hash: "809291a1b24e3e2c3e9bcfea8f9ff71c5001c4f9745b5f74da9ef0b0f48dcde4"
+  source_hash: "70a1b274665810e697dfc66b5d29b015c8c1d7fe6a85e146aaa54cc52b4e6701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-policy"
+  content_hash: "809291a1b24e3e2c3e9bcfea8f9ff71c5001c4f9745b5f74da9ef0b0f48dcde4"
+  source_hash: "70a1b274665810e697dfc66b5d29b015c8c1d7fe6a85e146aaa54cc52b4e6701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-selection"
+  content_hash: "aa9c9b82d9d93d9ab97eb304cdc2e69af42bbde46a4003e7af91422b05524048"
+  source_hash: "18993507ac7d6881bb967e0618ed149c63fcdfcfa12f0cdb00b6a8dcf9bc0e9c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-selection"
+  content_hash: "aa9c9b82d9d93d9ab97eb304cdc2e69af42bbde46a4003e7af91422b05524048"
+  source_hash: "18993507ac7d6881bb967e0618ed149c63fcdfcfa12f0cdb00b6a8dcf9bc0e9c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-detection"
+  content_hash: "ca60450e5f1ff56485ece1f3ccfc747f6dab33ddd95547083a7e79132e2208e7"
+  source_hash: "0e94b5cc4a02c74668670933c3081c29a4b33156f0caf67f711115a4d9aef4ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-detection"
+  content_hash: "ca60450e5f1ff56485ece1f3ccfc747f6dab33ddd95547083a7e79132e2208e7"
+  source_hash: "0e94b5cc4a02c74668670933c3081c29a4b33156f0caf67f711115a4d9aef4ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-detection"
+  content_hash: "ca60450e5f1ff56485ece1f3ccfc747f6dab33ddd95547083a7e79132e2208e7"
+  source_hash: "0e94b5cc4a02c74668670933c3081c29a4b33156f0caf67f711115a4d9aef4ff"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize"
+  content_hash: "de3405345df2595cce2ab0a6941b061c3ea0958073b0405f1d0e29fc36ff915b"
+  source_hash: "c4595644a18ce94845087d9759b5560eaad582b99944cffb651482c2622d4ea5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize"
+  content_hash: "de3405345df2595cce2ab0a6941b061c3ea0958073b0405f1d0e29fc36ff915b"
+  source_hash: "c4595644a18ce94845087d9759b5560eaad582b99944cffb651482c2622d4ea5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.NewAnonymizer"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0032f126bb994f5d013bf3937e589d6961fcc9a0639df5f086b4f04511b1d8c9"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize"
+  content_hash: "de3405345df2595cce2ab0a6941b061c3ea0958073b0405f1d0e29fc36ff915b"
+  source_hash: "c4595644a18ce94845087d9759b5560eaad582b99944cffb651482c2622d4ea5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestAnonymizerSeedsDefaultsAndValidation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a160456012df26a8be1b5f0afa83e49c62a9a29a1b81d0dd1cdb5b136bb7a63b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize"
+  content_hash: "de3405345df2595cce2ab0a6941b061c3ea0958073b0405f1d0e29fc36ff915b"
+  source_hash: "c4595644a18ce94845087d9759b5560eaad582b99944cffb651482c2622d4ea5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportRejectsSyntaxBreakingCustomAnonymizer"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d2eb45280fb9c50223c09bf3d077102baea01457e2c31003d21288b7a97148f8"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize"
+  content_hash: "de3405345df2595cce2ab0a6941b061c3ea0958073b0405f1d0e29fc36ff915b"
+  source_hash: "c4595644a18ce94845087d9759b5560eaad582b99944cffb651482c2622d4ea5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize"
+  content_hash: "de3405345df2595cce2ab0a6941b061c3ea0958073b0405f1d0e29fc36ff915b"
+  source_hash: "c4595644a18ce94845087d9759b5560eaad582b99944cffb651482c2622d4ea5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize-content"
+  content_hash: "4b41954e9b11973a43ee8809c9221e712592be8bffe2978e67498b1da8739330"
+  source_hash: "fff6f3bd69939e604e8bef110aadee09d192c4dd1381c164e43a51fb5a800f04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize-content"
+  content_hash: "4b41954e9b11973a43ee8809c9221e712592be8bffe2978e67498b1da8739330"
+  source_hash: "fff6f3bd69939e604e8bef110aadee09d192c4dd1381c164e43a51fb5a800f04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize-content"
+  content_hash: "4b41954e9b11973a43ee8809c9221e712592be8bffe2978e67498b1da8739330"
+  source_hash: "fff6f3bd69939e604e8bef110aadee09d192c4dd1381c164e43a51fb5a800f04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize-seeds"
+  content_hash: "40046ad215e2d8e08d9aedadb009839f4fd04731b6935fe94f93174d1275feb8"
+  source_hash: "5a1b9ab3472ec3da065f4f631572a56e06e4ba5bd6d12779048eba67eca5d9ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize-seeds"
+  content_hash: "40046ad215e2d8e08d9aedadb009839f4fd04731b6935fe94f93174d1275feb8"
+  source_hash: "5a1b9ab3472ec3da065f4f631572a56e06e4ba5bd6d12779048eba67eca5d9ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-anonymize-seeds"
+  content_hash: "40046ad215e2d8e08d9aedadb009839f4fd04731b6935fe94f93174d1275feb8"
+  source_hash: "5a1b9ab3472ec3da065f4f631572a56e06e4ba5bd6d12779048eba67eca5d9ca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-marks-input"
+  content_hash: "8b35baff216d9479e920ca0730175295157541fc22952ce81314873ad09f3790"
+  source_hash: "b46729a304585925837b09fe34cadf21505748c28ac146c43540aac8d6748be7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-marks-input"
+  content_hash: "8b35baff216d9479e920ca0730175295157541fc22952ce81314873ad09f3790"
+  source_hash: "b46729a304585925837b09fe34cadf21505748c28ac146c43540aac8d6748be7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-marks"
+  content_hash: "02f6281f9d01a2aa17c27ef48952908549f96dded5437c42df68400cd4462eb2"
+  source_hash: "2683f71be894ad5537f0915bec2ed35d39d5e8e4fc6cf6eff3abdba324d0cdcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-marks"
+  content_hash: "02f6281f9d01a2aa17c27ef48952908549f96dded5437c42df68400cd4462eb2"
+  source_hash: "2683f71be894ad5537f0915bec2ed35d39d5e8e4fc6cf6eff3abdba324d0cdcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-marks"
+  content_hash: "02f6281f9d01a2aa17c27ef48952908549f96dded5437c42df68400cd4462eb2"
+  source_hash: "2683f71be894ad5537f0915bec2ed35d39d5e8e4fc6cf6eff3abdba324d0cdcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-metadata"
+  content_hash: "f401d48de3c100bd8c85e6f49f5efed7fe38cc5c1841210272a65a5ef6495803"
+  source_hash: "c47c28319b65986dbdc1252d9a23544ff10826e86432b3f0cc3c9624c06afeaf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Export"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "73ae15abfb2939ebc93cf81dbfd141c4c4b394ba7d067c0fcd29c4286e18a12b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-metadata"
+  content_hash: "f401d48de3c100bd8c85e6f49f5efed7fe38cc5c1841210272a65a5ef6495803"
+  source_hash: "c47c28319b65986dbdc1252d9a23544ff10826e86432b3f0cc3c9624c06afeaf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-export-metadata"
+  content_hash: "f401d48de3c100bd8c85e6f49f5efed7fe38cc5c1841210272a65a5ef6495803"
+  source_hash: "c47c28319b65986dbdc1252d9a23544ff10826e86432b3f0cc3c9624c06afeaf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-guarantee"
+  content_hash: "fa51d907d040372311610528872ebf05748872af7938c6b3f9b4d15f058f70dc"
+  source_hash: "b798263e4a95ab04582c16a6939576d0dff75cf6adf367c3d4342443b929ef7b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-guarantee"
+  content_hash: "fa51d907d040372311610528872ebf05748872af7938c6b3f9b4d15f058f70dc"
+  source_hash: "b798263e4a95ab04582c16a6939576d0dff75cf6adf367c3d4342443b929ef7b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-success"
+  content_hash: "4928e080738f4791f6085b1c78801142f0a837963066e1571f0e59341e956fce"
+  source_hash: "649eccfd0e2c2fbf9e84018585cee6398df024d350c67864d5c80535d1fb72c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-success"
+  content_hash: "4928e080738f4791f6085b1c78801142f0a837963066e1571f0e59341e956fce"
+  source_hash: "649eccfd0e2c2fbf9e84018585cee6398df024d350c67864d5c80535d1fb72c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-outcomes"
+  content_hash: "410309ed5522b8df1d9869d0c143693c7ba3aeee4f5ca3da0f745236798342ec"
+  source_hash: "89eb9439cd42f4f4db8a6c414c1deab184b2d4636e23a456ecfb06767011a9ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-outcomes"
+  content_hash: "410309ed5522b8df1d9869d0c143693c7ba3aeee4f5ca3da0f745236798342ec"
+  source_hash: "89eb9439cd42f4f4db8a6c414c1deab184b2d4636e23a456ecfb06767011a9ad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestErrorKindsAndNilGuards"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4ef7084ab65fac93a2bc0230a35a8429bf4f6a761e6684556a39196c210537f"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-precedence"
+  content_hash: "ac608dd66bff885bb499ac334049e15111f758fa3523dd4697ccae4f5f0fcc49"
+  source_hash: "cda9a6f0c33d1e427514b0f2910eca2b74cfd91fae3e87d7f663f1dc73a1005e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-precedence"
+  content_hash: "ac608dd66bff885bb499ac334049e15111f758fa3523dd4697ccae4f5f0fcc49"
+  source_hash: "cda9a6f0c33d1e427514b0f2910eca2b74cfd91fae3e87d7f663f1dc73a1005e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportFramingRenamesAnonymizeAndPolicies"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "85c4cf800039209b07a47357f5c37fd81ce79a62caf1072756d37d5d43d3e695"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-precedence"
+  content_hash: "ac608dd66bff885bb499ac334049e15111f758fa3523dd4697ccae4f5f0fcc49"
+  source_hash: "cda9a6f0c33d1e427514b0f2910eca2b74cfd91fae3e87d7f663f1dc73a1005e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestParseIdentityAndDateModes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b4f32e78555af53f53887fe854cd588b3b9e85fc987bd0fb66303f99a0437e38"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-live"
+  content_hash: "d912d1edf88710de7a6e1b14d6353424307b1f24dd45d04c26674ef34445b3f0"
+  source_hash: "ea425dead9d3a915004a3a75a57f73cb23bb1704f80bbb4998bd82e51dff145b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-live"
+  content_hash: "d912d1edf88710de7a6e1b14d6353424307b1f24dd45d04c26674ef34445b3f0"
+  source_hash: "ea425dead9d3a915004a3a75a57f73cb23bb1704f80bbb4998bd82e51dff145b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestExportImportRoundTripProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0e8b9c13073cf234f7a8a0ecdce7d475e78952100d04f1a3eeeffd4ef6a8030b"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-live"
+  content_hash: "d912d1edf88710de7a6e1b14d6353424307b1f24dd45d04c26674ef34445b3f0"
+  source_hash: "ea425dead9d3a915004a3a75a57f73cb23bb1704f80bbb4998bd82e51dff145b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestImportCommandsQueriesCheckpointsAndUnpromoted"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2042550b0f428050f7c1d039fe4e83aaaa8ec5276b9943751c73f52fb8ae06d2"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-native"
+  content_hash: "81aab43c6e36ef21a83f130fd4c5167793163a1f4ac87e35b59d16c04468f5da"
+  source_hash: "b6e973e6b6ab6e211e5b163df42ff04b119ad91d0b562d51244b9cd139d4eaf0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.Import"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ab8a802416220bc50181240eade3ec83b5ef0ef08a47e2c7548c68e4bf686282"
+}
+
+bindings {
+  requirement_id: "REQ-fast-import-native"
+  content_hash: "81aab43c6e36ef21a83f130fd4c5167793163a1f4ac87e35b59d16c04468f5da"
+  source_hash: "b6e973e6b6ab6e211e5b163df42ff04b119ad91d0b562d51244b9cd139d4eaf0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/transport/fastimport.TestOracleFastImportAndFastExportBidirectionalInterop"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "066b68bc007e95af6da7ed005a49654456bf743f97cabeed7eacc4f25d325b32"
+}

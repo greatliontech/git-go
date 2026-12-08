@@ -1,0 +1,1682 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.DefaultOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "064087ab8162ed8b1e907f846dd5b57dc1dad761acdabad39b80e804208987e0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.DefaultTerms"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49338038639da1e43e9317acdf6c5a334f9959f186c26881c6115e1ac1c291d3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ChoiceLogRecords"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e31e016d2c3b6d554559e8df6f20e41019fbcaa2ae815bd754be219bbab1562e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Classify"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d2a0bc1d4426e30569ef4210c1aa42edb949a47fdec4fa60d2427b8a30040c67"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db970faa18a0877579cd5d61a3250f48ec9d28c50552d1b8c572d0292a78bbe2"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestBisectStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "a148aeddfd3b1799b6f4afcb373c00a0086001549d913fa2222f61f4ce4b1aa6"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseValidationPrecedenceAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "16aa7154de705f476b1e8adae8012b80f7cdfb2d21fef35888077e5496b3baa4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-inputs"
+  content_hash: "4596496d8a9c0378eeb12181db8412e5e3c72032166517d4a31e8c68f0cb64f4"
+  source_hash: "7efa53b75ad4c9276349720098f1a41058605c9b33f3b58fd44328baf6a3cd88"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChoiceLogRecordsValidationAndFormatting"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7478768c4abada43f4793e1093fdc30ce0b70b5734c86edf7b0e70e9df8ae155"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-pure"
+  content_hash: "4f3d8921e7ac1d75c32586721cbd37c897ba6a08f6b45c1296df82af7d4055c7"
+  source_hash: "3f070e444c9ce8a341be96e34b174c6094023fd69c1c8427d95fb17fb8f4f189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.State.Clone"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "118a0cf284efa0f3ef2fb17fd314e9ca2f5d8d1951df3e1b1a4cf2d613d4e714"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-pure"
+  content_hash: "4f3d8921e7ac1d75c32586721cbd37c897ba6a08f6b45c1296df82af7d4055c7"
+  source_hash: "3f070e444c9ce8a341be96e34b174c6094023fd69c1c8427d95fb17fb8f4f189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-pure"
+  content_hash: "4f3d8921e7ac1d75c32586721cbd37c897ba6a08f6b45c1296df82af7d4055c7"
+  source_hash: "3f070e444c9ce8a341be96e34b174c6094023fd69c1c8427d95fb17fb8f4f189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-pure"
+  content_hash: "4f3d8921e7ac1d75c32586721cbd37c897ba6a08f6b45c1296df82af7d4055c7"
+  source_hash: "3f070e444c9ce8a341be96e34b174c6094023fd69c1c8427d95fb17fb8f4f189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseValidationPrecedenceAndImmutability"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "16aa7154de705f476b1e8adae8012b80f7cdfb2d21fef35888077e5496b3baa4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-pure"
+  content_hash: "4f3d8921e7ac1d75c32586721cbd37c897ba6a08f6b45c1296df82af7d4055c7"
+  source_hash: "3f070e444c9ce8a341be96e34b174c6094023fd69c1c8427d95fb17fb8f4f189"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseAndFindCandidatesAgreementRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e2b009a99ab72299c3afa69643507c26e7139663163050db4b70733b8a74ad4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-waiting"
+  content_hash: "159bc4524101b31873550fad7188985cfe5376d552869ebb0efaeaa2a3379b76"
+  source_hash: "0bf123662934a8280fa791929681c6e655edc7ddc85b52974a4baaed368942d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-waiting"
+  content_hash: "159bc4524101b31873550fad7188985cfe5376d552869ebb0efaeaa2a3379b76"
+  source_hash: "0bf123662934a8280fa791929681c6e655edc7ddc85b52974a4baaed368942d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-waiting"
+  content_hash: "159bc4524101b31873550fad7188985cfe5376d552869ebb0efaeaa2a3379b76"
+  source_hash: "0bf123662934a8280fa791929681c6e655edc7ddc85b52974a4baaed368942d1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseWaitingAndAllowEmptyGood"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "20910499b239f43d2c11b67fbee783c3aed460f27968b7150d28606eb6740909"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bases"
+  content_hash: "3c7ae62091ff3e36ddd9fa7016e2b213ff11187249c5be42f5d79331826fb2f2"
+  source_hash: "f70afb7c98737aead7fcc78d182117b0edc0365685a9863fa709ff738c0f7126"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bases"
+  content_hash: "3c7ae62091ff3e36ddd9fa7016e2b213ff11187249c5be42f5d79331826fb2f2"
+  source_hash: "f70afb7c98737aead7fcc78d182117b0edc0365685a9863fa709ff738c0f7126"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bases"
+  content_hash: "3c7ae62091ff3e36ddd9fa7016e2b213ff11187249c5be42f5d79331826fb2f2"
+  source_hash: "f70afb7c98737aead7fcc78d182117b0edc0365685a9863fa709ff738c0f7126"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseMergeBaseExaminationAndUnrelatedHistories"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fa9b54824668821f9611fbeb68358f094f5057f8f4ab92cbbbc9cad561334519"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bases"
+  content_hash: "3c7ae62091ff3e36ddd9fa7016e2b213ff11187249c5be42f5d79331826fb2f2"
+  source_hash: "f70afb7c98737aead7fcc78d182117b0edc0365685a9863fa709ff738c0f7126"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseFirstParentNonFirstParentGood"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a6356dc5fd9c6eac49d36c49619519bf8f9c2adc735784986adb51c18074db1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bases"
+  content_hash: "3c7ae62091ff3e36ddd9fa7016e2b213ff11187249c5be42f5d79331826fb2f2"
+  source_hash: "f70afb7c98737aead7fcc78d182117b0edc0365685a9863fa709ff738c0f7126"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergeBaseCheckSkippedMergeBaseAndAmbiguousSkippedLog"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f3cd134d475ffccf5e8c3cb2e47074c2b273658a0dc5fb6dc968668537e6ee3f"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-choice"
+  content_hash: "dc515b32fe6b3086ee4d0986c26bac7ff88020298c20819b9b817a87dfd02dcf"
+  source_hash: "b97d1935b02e45ffe2e51c39daaebe2b519993921fbd31515c59ff9fde2b35d9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-choice"
+  content_hash: "dc515b32fe6b3086ee4d0986c26bac7ff88020298c20819b9b817a87dfd02dcf"
+  source_hash: "b97d1935b02e45ffe2e51c39daaebe2b519993921fbd31515c59ff9fde2b35d9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-choice"
+  content_hash: "dc515b32fe6b3086ee4d0986c26bac7ff88020298c20819b9b817a87dfd02dcf"
+  source_hash: "b97d1935b02e45ffe2e51c39daaebe2b519993921fbd31515c59ff9fde2b35d9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseMergeBaseExaminationAndUnrelatedHistories"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fa9b54824668821f9611fbeb68358f094f5057f8f4ab92cbbbc9cad561334519"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-choice"
+  content_hash: "dc515b32fe6b3086ee4d0986c26bac7ff88020298c20819b9b817a87dfd02dcf"
+  source_hash: "b97d1935b02e45ffe2e51c39daaebe2b519993921fbd31515c59ff9fde2b35d9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseFirstParentNonFirstParentGood"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a6356dc5fd9c6eac49d36c49619519bf8f9c2adc735784986adb51c18074db1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-choice"
+  content_hash: "dc515b32fe6b3086ee4d0986c26bac7ff88020298c20819b9b817a87dfd02dcf"
+  source_hash: "b97d1935b02e45ffe2e51c39daaebe2b519993921fbd31515c59ff9fde2b35d9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergeBaseCheckSkippedMergeBaseAndAmbiguousSkippedLog"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f3cd134d475ffccf5e8c3cb2e47074c2b273658a0dc5fb6dc968668537e6ee3f"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-validation"
+  content_hash: "07d24bbeca3d7e796e4ff7366aa1c52bd7b4a342084986c500a3e14fa94cfa7b"
+  source_hash: "1709360ecc6cc76fa8a2e801c9049f97e1a1fa373f739a288329fa13cb081c74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-validation"
+  content_hash: "07d24bbeca3d7e796e4ff7366aa1c52bd7b4a342084986c500a3e14fa94cfa7b"
+  source_hash: "1709360ecc6cc76fa8a2e801c9049f97e1a1fa373f739a288329fa13cb081c74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-validation"
+  content_hash: "07d24bbeca3d7e796e4ff7366aa1c52bd7b4a342084986c500a3e14fa94cfa7b"
+  source_hash: "1709360ecc6cc76fa8a2e801c9049f97e1a1fa373f739a288329fa13cb081c74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseMergeBaseExaminationAndUnrelatedHistories"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fa9b54824668821f9611fbeb68358f094f5057f8f4ab92cbbbc9cad561334519"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-base-validation"
+  content_hash: "07d24bbeca3d7e796e4ff7366aa1c52bd7b4a342084986c500a3e14fa94cfa7b"
+  source_hash: "1709360ecc6cc76fa8a2e801c9049f97e1a1fa373f739a288329fa13cb081c74"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergeBaseCheckSkippedMergeBaseAndAmbiguousSkippedLog"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f3cd134d475ffccf5e8c3cb2e47074c2b273658a0dc5fb6dc968668537e6ee3f"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-selection"
+  content_hash: "82ffd4b92325fd05881019ed1e8a4ef9b534bf47de97fefeac7d57889925792f"
+  source_hash: "626d58336eff332c5afcd458eae9c1d3394f20e51be1e1327f66806b62206f78"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-selection"
+  content_hash: "82ffd4b92325fd05881019ed1e8a4ef9b534bf47de97fefeac7d57889925792f"
+  source_hash: "626d58336eff332c5afcd458eae9c1d3394f20e51be1e1327f66806b62206f78"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-selection"
+  content_hash: "82ffd4b92325fd05881019ed1e8a4ef9b534bf47de97fefeac7d57889925792f"
+  source_hash: "626d58336eff332c5afcd458eae9c1d3394f20e51be1e1327f66806b62206f78"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseSkipsTerminalKindsAndAllFiveParentVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3186ef8689662f11c7b3013d539e6e46cb40dfbaacbb630fff90a25db078fd90"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-selection"
+  content_hash: "82ffd4b92325fd05881019ed1e8a4ef9b534bf47de97fefeac7d57889925792f"
+  source_hash: "626d58336eff332c5afcd458eae9c1d3394f20e51be1e1327f66806b62206f78"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseAndFindCandidatesAgreementRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e2b009a99ab72299c3afa69643507c26e7139663163050db4b70733b8a74ad4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-selection"
+  content_hash: "82ffd4b92325fd05881019ed1e8a4ef9b534bf47de97fefeac7d57889925792f"
+  source_hash: "626d58336eff332c5afcd458eae9c1d3394f20e51be1e1327f66806b62206f78"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseFirstParentNonFirstParentGood"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a6356dc5fd9c6eac49d36c49619519bf8f9c2adc735784986adb51c18074db1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-selection"
+  content_hash: "82ffd4b92325fd05881019ed1e8a4ef9b534bf47de97fefeac7d57889925792f"
+  source_hash: "626d58336eff332c5afcd458eae9c1d3394f20e51be1e1327f66806b62206f78"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergedFirstParentAndPathSelectorParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8d14f4668c0848116112c8f1f29e94f6d9cebd79bfbd272d34e8ec133797deb"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-weight"
+  content_hash: "8fafa5f1e4a2f6e6e03cff572eef3caf3fe72db471cd7773a7d3f47197560c5a"
+  source_hash: "34d7dcb9e5ec9bfe6101bdbd6a0b4eea5dfdef34e1a8bcd9639ef8bdd72450b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ComputeCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f6c33eaf7cafaf231a175ea79dd5f98abb38a569ba0544cc0dd5bf4a7588c60"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-weight"
+  content_hash: "8fafa5f1e4a2f6e6e03cff572eef3caf3fe72db471cd7773a7d3f47197560c5a"
+  source_hash: "34d7dcb9e5ec9bfe6101bdbd6a0b4eea5dfdef34e1a8bcd9639ef8bdd72450b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesOrderingExactMidpointAndTreeSame"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c87f045b20532a0f1363a8a228d8cb82c0be0470d2531556f68e4ad220702f1a"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-weight"
+  content_hash: "8fafa5f1e4a2f6e6e03cff572eef3caf3fe72db471cd7773a7d3f47197560c5a"
+  source_hash: "34d7dcb9e5ec9bfe6101bdbd6a0b4eea5dfdef34e1a8bcd9639ef8bdd72450b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesExactReferenceOracleRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07c5a0433c0e7261e8981ddc8e25a5753032f96c184ec79c14bb29e5061213b7"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-weight"
+  content_hash: "8fafa5f1e4a2f6e6e03cff572eef3caf3fe72db471cd7773a7d3f47197560c5a"
+  source_hash: "34d7dcb9e5ec9bfe6101bdbd6a0b4eea5dfdef34e1a8bcd9639ef8bdd72450b1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergedFirstParentAndPathSelectorParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8d14f4668c0848116112c8f1f29e94f6d9cebd79bfbd272d34e8ec133797deb"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ComputeCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f6c33eaf7cafaf231a175ea79dd5f98abb38a569ba0544cc0dd5bf4a7588c60"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesOrderingExactMidpointAndTreeSame"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c87f045b20532a0f1363a8a228d8cb82c0be0470d2531556f68e4ad220702f1a"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesExactReferenceOracleRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07c5a0433c0e7261e8981ddc8e25a5753032f96c184ec79c14bb29e5061213b7"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseFirstParentNonFirstParentGood"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6a6356dc5fd9c6eac49d36c49619519bf8f9c2adc735784986adb51c18074db1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-first-parent"
+  content_hash: "eca168b54c43975637e66f2d1ee4858f256187db6c2fde711c8b874e03c80fc2"
+  source_hash: "9c604cc2e1df1dfc49bd90f85dab43e8930ebbc622cd00110a91e36bb4955d14"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergedFirstParentAndPathSelectorParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8d14f4668c0848116112c8f1f29e94f6d9cebd79bfbd272d34e8ec133797deb"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-all-order"
+  content_hash: "18f64fbe640f76232da0c2ad7253b60d9698ddf4d0950bfb6969d5510d3f2099"
+  source_hash: "1f721f4614eca93db74bdfb0326b2140b7cda7a08deca6ba3a993ab33ffe6a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ComputeCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f6c33eaf7cafaf231a175ea79dd5f98abb38a569ba0544cc0dd5bf4a7588c60"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-all-order"
+  content_hash: "18f64fbe640f76232da0c2ad7253b60d9698ddf4d0950bfb6969d5510d3f2099"
+  source_hash: "1f721f4614eca93db74bdfb0326b2140b7cda7a08deca6ba3a993ab33ffe6a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-all-order"
+  content_hash: "18f64fbe640f76232da0c2ad7253b60d9698ddf4d0950bfb6969d5510d3f2099"
+  source_hash: "1f721f4614eca93db74bdfb0326b2140b7cda7a08deca6ba3a993ab33ffe6a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseAndFindCandidatesAgreementRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e2b009a99ab72299c3afa69643507c26e7139663163050db4b70733b8a74ad4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-all-order"
+  content_hash: "18f64fbe640f76232da0c2ad7253b60d9698ddf4d0950bfb6969d5510d3f2099"
+  source_hash: "1f721f4614eca93db74bdfb0326b2140b7cda7a08deca6ba3a993ab33ffe6a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesOrderingExactMidpointAndTreeSame"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c87f045b20532a0f1363a8a228d8cb82c0be0470d2531556f68e4ad220702f1a"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-all-order"
+  content_hash: "18f64fbe640f76232da0c2ad7253b60d9698ddf4d0950bfb6969d5510d3f2099"
+  source_hash: "1f721f4614eca93db74bdfb0326b2140b7cda7a08deca6ba3a993ab33ffe6a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesExactReferenceOracleRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07c5a0433c0e7261e8981ddc8e25a5753032f96c184ec79c14bb29e5061213b7"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-all-order"
+  content_hash: "18f64fbe640f76232da0c2ad7253b60d9698ddf4d0950bfb6969d5510d3f2099"
+  source_hash: "1f721f4614eca93db74bdfb0326b2140b7cda7a08deca6ba3a993ab33ffe6a2c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ComputeCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6f6c33eaf7cafaf231a175ea79dd5f98abb38a569ba0544cc0dd5bf4a7588c60"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseAndFindCandidatesAgreementRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e2b009a99ab72299c3afa69643507c26e7139663163050db4b70733b8a74ad4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesOrderingExactMidpointAndTreeSame"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c87f045b20532a0f1363a8a228d8cb82c0be0470d2531556f68e4ad220702f1a"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestLargeHistoryExactMidpointAndMultiChunkBitset"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d6fd09ad52bb57f8609e83c54db1aaf12ce3d035cad8178fa2d186c8be77606b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestComputeCandidatesExactReferenceOracleRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07c5a0433c0e7261e8981ddc8e25a5753032f96c184ec79c14bb29e5061213b7"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-single-order"
+  content_hash: "1d77afd9a4d4ee7d4ba9d8b3fe113d1aa0d8c650cc00b92adb73bdcbfb88d995"
+  source_hash: "9286807f8df8709d7ef06cee23a7b52a275ac39e2e0a1eac34bda714f6de9e11"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skips"
+  content_hash: "f58055478ed6a536d20d10b193f029d845901fb8ad208987a6ae7d3cec8ab18c"
+  source_hash: "907ec6db3c21722f43becbfd7df7944a9dcea8a3527be3aba1ce72a7e13d2850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skips"
+  content_hash: "f58055478ed6a536d20d10b193f029d845901fb8ad208987a6ae7d3cec8ab18c"
+  source_hash: "907ec6db3c21722f43becbfd7df7944a9dcea8a3527be3aba1ce72a7e13d2850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skips"
+  content_hash: "f58055478ed6a536d20d10b193f029d845901fb8ad208987a6ae7d3cec8ab18c"
+  source_hash: "907ec6db3c21722f43becbfd7df7944a9dcea8a3527be3aba1ce72a7e13d2850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseSkipsTerminalKindsAndAllFiveParentVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3186ef8689662f11c7b3013d539e6e46cb40dfbaacbb630fff90a25db078fd90"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skips"
+  content_hash: "f58055478ed6a536d20d10b193f029d845901fb8ad208987a6ae7d3cec8ab18c"
+  source_hash: "907ec6db3c21722f43becbfd7df7944a9dcea8a3527be3aba1ce72a7e13d2850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseAndFindCandidatesAgreementRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9e2b009a99ab72299c3afa69643507c26e7139663163050db4b70733b8a74ad4"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skips"
+  content_hash: "f58055478ed6a536d20d10b193f029d845901fb8ad208987a6ae7d3cec8ab18c"
+  source_hash: "907ec6db3c21722f43becbfd7df7944a9dcea8a3527be3aba1ce72a7e13d2850"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skip-away"
+  content_hash: "f0251ca977519fd6ca357ce1ca8132a3be50a0644391aae49137751280417515"
+  source_hash: "6ee3007d15f5a9fe64672ef07a054c684269f27a33c258de26f2810834a8119e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.SkipAwayIndex"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "520f4f8523a9a9339744c1054c32f7d10b0bef97603cc096bf1fe5941af0da9b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skip-away"
+  content_hash: "f0251ca977519fd6ca357ce1ca8132a3be50a0644391aae49137751280417515"
+  source_hash: "6ee3007d15f5a9fe64672ef07a054c684269f27a33c258de26f2810834a8119e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skip-away"
+  content_hash: "f0251ca977519fd6ca357ce1ca8132a3be50a0644391aae49137751280417515"
+  source_hash: "6ee3007d15f5a9fe64672ef07a054c684269f27a33c258de26f2810834a8119e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestSkipAwayIndexDeterministicAndBounded"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "6e990cef75e43bb926c755a034deb36f17f2bafaea75af68b877f320dc96d7f1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skip-away"
+  content_hash: "f0251ca977519fd6ca357ce1ca8132a3be50a0644391aae49137751280417515"
+  source_hash: "6ee3007d15f5a9fe64672ef07a054c684269f27a33c258de26f2810834a8119e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestSkipAwayAndCountsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "146f8539e692bef08aa70502cec961c12299d6342114c89a8a1e839abd911fa3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skip-away"
+  content_hash: "f0251ca977519fd6ca357ce1ca8132a3be50a0644391aae49137751280417515"
+  source_hash: "6ee3007d15f5a9fe64672ef07a054c684269f27a33c258de26f2810834a8119e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseSkipsTerminalKindsAndAllFiveParentVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3186ef8689662f11c7b3013d539e6e46cb40dfbaacbb630fff90a25db078fd90"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-skip-away"
+  content_hash: "f0251ca977519fd6ca357ce1ca8132a3be50a0644391aae49137751280417515"
+  source_hash: "6ee3007d15f5a9fe64672ef07a054c684269f27a33c258de26f2810834a8119e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terminal-choice"
+  content_hash: "8c435bd1c9152fcf2ab67efb098155e896cd300e774b45546d26a4dfff2df3ba"
+  source_hash: "c8d4fb455c9283e4aa630a5b08bb2f29fea00df860da65e9767465b22eea64ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terminal-choice"
+  content_hash: "8c435bd1c9152fcf2ab67efb098155e896cd300e774b45546d26a4dfff2df3ba"
+  source_hash: "c8d4fb455c9283e4aa630a5b08bb2f29fea00df860da65e9767465b22eea64ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terminal-choice"
+  content_hash: "8c435bd1c9152fcf2ab67efb098155e896cd300e774b45546d26a4dfff2df3ba"
+  source_hash: "c8d4fb455c9283e4aa630a5b08bb2f29fea00df860da65e9767465b22eea64ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseSkipsTerminalKindsAndAllFiveParentVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3186ef8689662f11c7b3013d539e6e46cb40dfbaacbb630fff90a25db078fd90"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terminal-choice"
+  content_hash: "8c435bd1c9152fcf2ab67efb098155e896cd300e774b45546d26a4dfff2df3ba"
+  source_hash: "c8d4fb455c9283e4aa630a5b08bb2f29fea00df860da65e9767465b22eea64ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergedFirstParentAndPathSelectorParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8d14f4668c0848116112c8f1f29e94f6d9cebd79bfbd272d34e8ec133797deb"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terminal-choice"
+  content_hash: "8c435bd1c9152fcf2ab67efb098155e896cd300e774b45546d26a4dfff2df3ba"
+  source_hash: "c8d4fb455c9283e4aa630a5b08bb2f29fea00df860da65e9767465b22eea64ee"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergeBaseCheckSkippedMergeBaseAndAmbiguousSkippedLog"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f3cd134d475ffccf5e8c3cb2e47074c2b273658a0dc5fb6dc968668537e6ee3f"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-parent-verdicts"
+  content_hash: "aa57ed052f50d367b7fcc94d6338aeff7ee2c0a530f8e4bdeee6d6a494d7cf69"
+  source_hash: "3b73c657fd54976503b52cec51e5815baad7275b5b43cff85dc7b65044d3e219"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision.StoredParents"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b2d10a4a1703ef5f81b6c26dcdc03be5b4751406daf9743dcf8e0aa602394ae"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-parent-verdicts"
+  content_hash: "aa57ed052f50d367b7fcc94d6338aeff7ee2c0a530f8e4bdeee6d6a494d7cf69"
+  source_hash: "3b73c657fd54976503b52cec51e5815baad7275b5b43cff85dc7b65044d3e219"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-parent-verdicts"
+  content_hash: "aa57ed052f50d367b7fcc94d6338aeff7ee2c0a530f8e4bdeee6d6a494d7cf69"
+  source_hash: "3b73c657fd54976503b52cec51e5815baad7275b5b43cff85dc7b65044d3e219"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseSkipsTerminalKindsAndAllFiveParentVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3186ef8689662f11c7b3013d539e6e46cb40dfbaacbb630fff90a25db078fd90"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-counts"
+  content_hash: "c1e9f140b50a4fdfba85f202b515d4cd0eba03f999bd9538598ec31c42d4bb7b"
+  source_hash: "20427a27bc35418706be1e3b0b742a93cafccac0069fd7343952233e16878b63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.EstimateSteps"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "42102de721aeb724425a04acafc3be2b3720d07a4cfc16d9d89f9c3bbba5e967"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-counts"
+  content_hash: "c1e9f140b50a4fdfba85f202b515d4cd0eba03f999bd9538598ec31c42d4bb7b"
+  source_hash: "20427a27bc35418706be1e3b0b742a93cafccac0069fd7343952233e16878b63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ComputeCounts"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "22602e0241f7a358d0934b4ddce5eff79dd45316f7222144bf18b86d7901a16e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-counts"
+  content_hash: "c1e9f140b50a4fdfba85f202b515d4cd0eba03f999bd9538598ec31c42d4bb7b"
+  source_hash: "20427a27bc35418706be1e3b0b742a93cafccac0069fd7343952233e16878b63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-counts"
+  content_hash: "c1e9f140b50a4fdfba85f202b515d4cd0eba03f999bd9538598ec31c42d4bb7b"
+  source_hash: "20427a27bc35418706be1e3b0b742a93cafccac0069fd7343952233e16878b63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestEstimateStepsAndComputeCounts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "457edcbf9d13c2afa9d498366360032f5f2a06314ccda7d674ebc6357feab8cf"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-counts"
+  content_hash: "c1e9f140b50a4fdfba85f202b515d4cd0eba03f999bd9538598ec31c42d4bb7b"
+  source_hash: "20427a27bc35418706be1e3b0b742a93cafccac0069fd7343952233e16878b63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestSkipAwayAndCountsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "146f8539e692bef08aa70502cec961c12299d6342114c89a8a1e839abd911fa3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-counts"
+  content_hash: "c1e9f140b50a4fdfba85f202b515d4cd0eba03f999bd9538598ec31c42d4bb7b"
+  source_hash: "20427a27bc35418706be1e3b0b742a93cafccac0069fd7343952233e16878b63"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-boundaries"
+  content_hash: "5d540bb5d6797b14b76b0c6464c7c30830368fdb396f87b3f1d1a8bdbb9c6c08"
+  source_hash: "a43290bd1886cbababead9bb8e4ebbfc199a7ef7fbd28468094fd9d8b5dde4ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-boundaries"
+  content_hash: "5d540bb5d6797b14b76b0c6464c7c30830368fdb396f87b3f1d1a8bdbb9c6c08"
+  source_hash: "a43290bd1886cbababead9bb8e4ebbfc199a7ef7fbd28468094fd9d8b5dde4ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-boundaries"
+  content_hash: "5d540bb5d6797b14b76b0c6464c7c30830368fdb396f87b3f1d1a8bdbb9c6c08"
+  source_hash: "a43290bd1886cbababead9bb8e4ebbfc199a7ef7fbd28468094fd9d8b5dde4ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db970faa18a0877579cd5d61a3250f48ec9d28c50552d1b8c572d0292a78bbe2"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-boundaries"
+  content_hash: "5d540bb5d6797b14b76b0c6464c7c30830368fdb396f87b3f1d1a8bdbb9c6c08"
+  source_hash: "a43290bd1886cbababead9bb8e4ebbfc199a7ef7fbd28468094fd9d8b5dde4ac"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChooseSkipsTerminalKindsAndAllFiveParentVerdicts"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3186ef8689662f11c7b3013d539e6e46cb40dfbaacbb630fff90a25db078fd90"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-invalidate"
+  content_hash: "2b087a764257aa07563cc8e3cf37ed6d2f242103c41931fb2b73d6d5a4fd033d"
+  source_hash: "95c2893783c53d5ec3fb2dd63b252a6666708876487d020087084b33534c359b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Classify"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d2a0bc1d4426e30569ef4210c1aa42edb949a47fdec4fa60d2427b8a30040c67"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-invalidate"
+  content_hash: "2b087a764257aa07563cc8e3cf37ed6d2f242103c41931fb2b73d6d5a4fd033d"
+  source_hash: "95c2893783c53d5ec3fb2dd63b252a6666708876487d020087084b33534c359b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestClassifyValidationInvalidationAndMergeBaseTransition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37a33841df0b2c843ee68c78ad4e3be05e7e5d3fc75644c435807abfbfa8ce5d"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-run"
+  content_hash: "c0fc373a9a24df2c08a7874fad5f5a68923805410a745bebc2dedc5d8fbee09a"
+  source_hash: "aa36a69baefda0763be99435f5cfc85e2b63cec04950eecfe48ea3ec11040b23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db970faa18a0877579cd5d61a3250f48ec9d28c50552d1b8c572d0292a78bbe2"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-run"
+  content_hash: "c0fc373a9a24df2c08a7874fad5f5a68923805410a745bebc2dedc5d8fbee09a"
+  source_hash: "aa36a69baefda0763be99435f5cfc85e2b63cec04950eecfe48ea3ec11040b23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestRunAutomatedLoopAbortErrorsAndCancellation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d378a75ef7c9120df001e490b8156f2f683324ff164aa3a0dfff1af4274e22e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-run"
+  content_hash: "c0fc373a9a24df2c08a7874fad5f5a68923805410a745bebc2dedc5d8fbee09a"
+  source_hash: "aa36a69baefda0763be99435f5cfc85e2b63cec04950eecfe48ea3ec11040b23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestRunFiniteAndMonotonicCorrectnessRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b013cb5f7b795bda17e7a39fd448f29157ccb907428e21ae2e311de4621b141c"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-run"
+  content_hash: "c0fc373a9a24df2c08a7874fad5f5a68923805410a745bebc2dedc5d8fbee09a"
+  source_hash: "aa36a69baefda0763be99435f5cfc85e2b63cec04950eecfe48ea3ec11040b23"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.ChoiceLogRecords"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e31e016d2c3b6d554559e8df6f20e41019fbcaa2ae815bd754be219bbab1562e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Classify"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d2a0bc1d4426e30569ef4210c1aa42edb949a47fdec4fa60d2427b8a30040c67"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db970faa18a0877579cd5d61a3250f48ec9d28c50552d1b8c572d0292a78bbe2"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestChoiceLogRecordsValidationAndFormatting"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "7478768c4abada43f4793e1093fdc30ce0b70b5734c86edf7b0e70e9df8ae155"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestClassifyValidationInvalidationAndMergeBaseTransition"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "37a33841df0b2c843ee68c78ad4e3be05e7e5d3fc75644c435807abfbfa8ce5d"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestRunAutomatedLoopAbortErrorsAndCancellation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d378a75ef7c9120df001e490b8156f2f683324ff164aa3a0dfff1af4274e22e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-virtual"
+  content_hash: "392ac2f254a0d998b3b5530e4c60320904b6ec0389daae55ba14af1de0bbb5d0"
+  source_hash: "f4452acadb6c3b3e8e7f6a4c9cb0a11cd0b71ea279a1722924301310754d80f3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestRunFiniteAndMonotonicCorrectnessRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b013cb5f7b795bda17e7a39fd448f29157ccb907428e21ae2e311de4621b141c"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-finite"
+  content_hash: "f9d6070c7572dc6e367b2314b2c660f0ff20e7e44d76846d58c2aa52f71561b7"
+  source_hash: "ab47adaf3d008c92ddc43b6f7343ce5f2eaff4bff24c1c517460509af3506f26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-finite"
+  content_hash: "f9d6070c7572dc6e367b2314b2c660f0ff20e7e44d76846d58c2aa52f71561b7"
+  source_hash: "ab47adaf3d008c92ddc43b6f7343ce5f2eaff4bff24c1c517460509af3506f26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db970faa18a0877579cd5d61a3250f48ec9d28c50552d1b8c572d0292a78bbe2"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-finite"
+  content_hash: "f9d6070c7572dc6e367b2314b2c660f0ff20e7e44d76846d58c2aa52f71561b7"
+  source_hash: "ab47adaf3d008c92ddc43b6f7343ce5f2eaff4bff24c1c517460509af3506f26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestRunAutomatedLoopAbortErrorsAndCancellation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0d378a75ef7c9120df001e490b8156f2f683324ff164aa3a0dfff1af4274e22e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-finite"
+  content_hash: "f9d6070c7572dc6e367b2314b2c660f0ff20e7e44d76846d58c2aa52f71561b7"
+  source_hash: "ab47adaf3d008c92ddc43b6f7343ce5f2eaff4bff24c1c517460509af3506f26"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestRunFiniteAndMonotonicCorrectnessRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b013cb5f7b795bda17e7a39fd448f29157ccb907428e21ae2e311de4621b141c"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-oracle"
+  content_hash: "775e3c497fd96b79616bdbabbb23fe1dde3268845b27351d82e717a3e427cceb"
+  source_hash: "aed1a786aaef48e4ae40c20dd2223c6a1d304027d86ac77b74c839c0772a1051"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Choose"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2d43a33ad82d35ea179da9589773c813de05b4aeee949d542ffcf4d8560b27a9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-oracle"
+  content_hash: "775e3c497fd96b79616bdbabbb23fe1dde3268845b27351d82e717a3e427cceb"
+  source_hash: "aed1a786aaef48e4ae40c20dd2223c6a1d304027d86ac77b74c839c0772a1051"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.FindCandidates"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e8cdb1b57a9480d0e45b410c0fcaacda932ebfe1c267dd29c3fa76263f184cfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-oracle"
+  content_hash: "775e3c497fd96b79616bdbabbb23fe1dde3268845b27351d82e717a3e427cceb"
+  source_hash: "aed1a786aaef48e4ae40c20dd2223c6a1d304027d86ac77b74c839c0772a1051"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "db970faa18a0877579cd5d61a3250f48ec9d28c50552d1b8c572d0292a78bbe2"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-oracle"
+  content_hash: "775e3c497fd96b79616bdbabbb23fe1dde3268845b27351d82e717a3e427cceb"
+  source_hash: "aed1a786aaef48e4ae40c20dd2223c6a1d304027d86ac77b74c839c0772a1051"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleLinearProbeCountsSkipsAndLogParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e02613009e39e34c8467febcf6eb817887bffbfa17ed8945efc20a4016f39cf3"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-oracle"
+  content_hash: "775e3c497fd96b79616bdbabbb23fe1dde3268845b27351d82e717a3e427cceb"
+  source_hash: "aed1a786aaef48e4ae40c20dd2223c6a1d304027d86ac77b74c839c0772a1051"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergedFirstParentAndPathSelectorParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f8d14f4668c0848116112c8f1f29e94f6d9cebd79bfbd272d34e8ec133797deb"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-oracle"
+  content_hash: "775e3c497fd96b79616bdbabbb23fe1dde3268845b27351d82e717a3e427cceb"
+  source_hash: "aed1a786aaef48e4ae40c20dd2223c6a1d304027d86ac77b74c839c0772a1051"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/revision/bisect.TestOracleMergeBaseCheckSkippedMergeBaseAndAmbiguousSkippedLog"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f3cd134d475ffccf5e8c3cb2e47074c2b273658a0dc5fb6dc968668537e6ee3f"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terms"
+  content_hash: "ef18960e130a6876b237a60b6e6921f076e0aff1f799f52bfb9e78a36e8abe0f"
+  source_hash: "034ea815844972c18338ebbc51bf9031ada7c0184a161a91a3c66f0eedd261d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.ValidateTerms"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f96c2e61e16d807aeab25d196165fa5528f6fd1102b1953f1b939a90c32c0daa"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terms"
+  content_hash: "ef18960e130a6876b237a60b6e6921f076e0aff1f799f52bfb9e78a36e8abe0f"
+  source_hash: "034ea815844972c18338ebbc51bf9031ada7c0184a161a91a3c66f0eedd261d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.ResolveCommandTerm"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "116a6c99b6a5ec2cab769cfacc27875556bc226bbb80a9a20f3b3d4653576e42"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terms"
+  content_hash: "ef18960e130a6876b237a60b6e6921f076e0aff1f799f52bfb9e78a36e8abe0f"
+  source_hash: "034ea815844972c18338ebbc51bf9031ada7c0184a161a91a3c66f0eedd261d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Terms"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bf60564f7079ac7c5abf89294864d13e6a4ff9763fdefe99880594d44b6e5d2a"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terms"
+  content_hash: "ef18960e130a6876b237a60b6e6921f076e0aff1f799f52bfb9e78a36e8abe0f"
+  source_hash: "034ea815844972c18338ebbc51bf9031ada7c0184a161a91a3c66f0eedd261d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestTermsValidationVocabularyAndInspection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "aa59398013afc4db81bf551698ebd19793ee54e7e728836f99449d23ceb74e43"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terms"
+  content_hash: "ef18960e130a6876b237a60b6e6921f076e0aff1f799f52bfb9e78a36e8abe0f"
+  source_hash: "034ea815844972c18338ebbc51bf9031ada7c0184a161a91a3c66f0eedd261d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestValidateTermsRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "15fa4c9c640aa5142c53d2cffc8251082844d0e1253b6f82e3d77b0dad93f290"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-terms"
+  content_hash: "ef18960e130a6876b237a60b6e6921f076e0aff1f799f52bfb9e78a36e8abe0f"
+  source_hash: "034ea815844972c18338ebbc51bf9031ada7c0184a161a91a3c66f0eedd261d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-start"
+  content_hash: "9dee086f4589081e6d64721fc50826da71fd448735c7740ab91e95edef88a371"
+  source_hash: "0a1c13d8c09d3bb0e1a59845018652e1e98a50acb16812c50a06bd7be8ee7701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Start"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a28184fbf7731b0b48ab65c29a0031e8284bfb401ee8f8ae2bbd97c8ffc772b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-start"
+  content_hash: "9dee086f4589081e6d64721fc50826da71fd448735c7740ab91e95edef88a371"
+  source_hash: "0a1c13d8c09d3bb0e1a59845018652e1e98a50acb16812c50a06bd7be8ee7701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.BisectStart"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "994edcd8d7621272b9813b582d627d3f1e31ea0e81766e368e070fd5061dde72"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-start"
+  content_hash: "9dee086f4589081e6d64721fc50826da71fd448735c7740ab91e95edef88a371"
+  source_hash: "0a1c13d8c09d3bb0e1a59845018652e1e98a50acb16812c50a06bd7be8ee7701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-start"
+  content_hash: "9dee086f4589081e6d64721fc50826da71fd448735c7740ab91e95edef88a371"
+  source_hash: "0a1c13d8c09d3bb0e1a59845018652e1e98a50acb16812c50a06bd7be8ee7701"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bare"
+  content_hash: "d25a58a8dd4b666c5d00f62e2cce4aea83342c176dd724203d4e137a1ded00de"
+  source_hash: "fd835cad074ce6179334665eb7b44598e66b94e39d7dec3a164694be78d94d41"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Start"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a28184fbf7731b0b48ab65c29a0031e8284bfb401ee8f8ae2bbd97c8ffc772b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-bare"
+  content_hash: "d25a58a8dd4b666c5d00f62e2cce4aea83342c176dd724203d4e137a1ded00de"
+  source_hash: "fd835cad074ce6179334665eb7b44598e66b94e39d7dec3a164694be78d94d41"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-native-state"
+  content_hash: "6bcbad85a211882edba3a220ef1a78df54e259043b8ca25526bd63304c8828c6"
+  source_hash: "e56145f75697f4afa0fbdc9695b48c804aed02bdf2a0ece197fdc09f15bfa83d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Start"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a28184fbf7731b0b48ab65c29a0031e8284bfb401ee8f8ae2bbd97c8ffc772b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-native-state"
+  content_hash: "6bcbad85a211882edba3a220ef1a78df54e259043b8ca25526bd63304c8828c6"
+  source_hash: "e56145f75697f4afa0fbdc9695b48c804aed02bdf2a0ece197fdc09f15bfa83d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Reset"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d4c71f42e23fe1304353689ac21f7b32cd0ac09cd9ad3c11b7fd059b2de2b1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-native-state"
+  content_hash: "6bcbad85a211882edba3a220ef1a78df54e259043b8ca25526bd63304c8828c6"
+  source_hash: "e56145f75697f4afa0fbdc9695b48c804aed02bdf2a0ece197fdc09f15bfa83d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-classify"
+  content_hash: "2b7e0ba03d36fdaf224ccabb1084546ec72e2e6469be3b003a91f724c99a1de1"
+  source_hash: "3bf77d3266054e2b010f368be805be671d97f9013fca98e296e07709605b2d47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Classify"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f93071788bd116148b82e078a1cbc5c7d7a8b1285aa429352a0d6db12d2ad0d5"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-classify"
+  content_hash: "2b7e0ba03d36fdaf224ccabb1084546ec72e2e6469be3b003a91f724c99a1de1"
+  source_hash: "3bf77d3266054e2b010f368be805be671d97f9013fca98e296e07709605b2d47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Skip"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bece6b4ff04884fb2e9d155ef1c35ffa0275bea516505d27d9d4f4978337c74b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-classify"
+  content_hash: "2b7e0ba03d36fdaf224ccabb1084546ec72e2e6469be3b003a91f724c99a1de1"
+  source_hash: "3bf77d3266054e2b010f368be805be671d97f9013fca98e296e07709605b2d47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-classify"
+  content_hash: "2b7e0ba03d36fdaf224ccabb1084546ec72e2e6469be3b003a91f724c99a1de1"
+  source_hash: "3bf77d3266054e2b010f368be805be671d97f9013fca98e296e07709605b2d47"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-next"
+  content_hash: "b1b209154e1b8c1a1f209bc4612f729b8494318be1e403c712b289f06049affe"
+  source_hash: "1f644754ecb47fa4c471299a7a8384bce0de3ea3d676847e24252d405bd1bbc8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Next"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c25d8ea2a7a637f58971e4d56c44a4c72fd27dedda1294f9ca43e52a5bc44b87"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-next"
+  content_hash: "b1b209154e1b8c1a1f209bc4612f729b8494318be1e403c712b289f06049affe"
+  source_hash: "1f644754ecb47fa4c471299a7a8384bce0de3ea3d676847e24252d405bd1bbc8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.BisectNext"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cfcec560732dc6ed6ab2e88289cf5a1a5589ccfb90bb6c0bde669a94a2f43dfd"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-next"
+  content_hash: "b1b209154e1b8c1a1f209bc4612f729b8494318be1e403c712b289f06049affe"
+  source_hash: "1f644754ecb47fa4c471299a7a8384bce0de3ea3d676847e24252d405bd1bbc8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-next"
+  content_hash: "b1b209154e1b8c1a1f209bc4612f729b8494318be1e403c712b289f06049affe"
+  source_hash: "1f644754ecb47fa4c471299a7a8384bce0de3ea3d676847e24252d405bd1bbc8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset"
+  content_hash: "00d9699204adcf9b2a52bec572aaece48a911da50053fc506e8a28911f1ef6e7"
+  source_hash: "67b8d0302b14e4aa3c5b759107ea6bc5c0bae36c1b06dac693b618afca99f6a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Reset"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d4c71f42e23fe1304353689ac21f7b32cd0ac09cd9ad3c11b7fd059b2de2b1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset"
+  content_hash: "00d9699204adcf9b2a52bec572aaece48a911da50053fc506e8a28911f1ef6e7"
+  source_hash: "67b8d0302b14e4aa3c5b759107ea6bc5c0bae36c1b06dac693b618afca99f6a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.BisectResetDetailed"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "58fb5ee78ee1da82190ae3f24894d8c9f33aff9040ea8a61d66bfb0cb9eabf84"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset"
+  content_hash: "00d9699204adcf9b2a52bec572aaece48a911da50053fc506e8a28911f1ef6e7"
+  source_hash: "67b8d0302b14e4aa3c5b759107ea6bc5c0bae36c1b06dac693b618afca99f6a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset"
+  content_hash: "00d9699204adcf9b2a52bec572aaece48a911da50053fc506e8a28911f1ef6e7"
+  source_hash: "67b8d0302b14e4aa3c5b759107ea6bc5c0bae36c1b06dac693b618afca99f6a8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset-sharing"
+  content_hash: "abe399415e074f549ccc137d7adce139339b1f9cea936d9c684c03e8a334d030"
+  source_hash: "daf7f05206c94cb03c3b91b9ae990631465465db2aa412b7c6062956ca64cce7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Reset"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e6d4c71f42e23fe1304353689ac21f7b32cd0ac09cd9ad3c11b7fd059b2de2b1"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset-sharing"
+  content_hash: "abe399415e074f549ccc137d7adce139339b1f9cea936d9c684c03e8a334d030"
+  source_hash: "daf7f05206c94cb03c3b91b9ae990631465465db2aa412b7c6062956ca64cce7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/reference.AllowCheckedOutRef"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "abc437816e85842b79179ca336bbea19099446bd053172ac7b2e602f33b99c82"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset-sharing"
+  content_hash: "abe399415e074f549ccc137d7adce139339b1f9cea936d9c684c03e8a334d030"
+  source_hash: "daf7f05206c94cb03c3b91b9ae990631465465db2aa412b7c6062956ca64cce7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestResetSharingAcrossLinkedWorktrees"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2972896c3f98a6704f797f6c0b9340a976e0fd8059b390884dbda420f931131d"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset-found"
+  content_hash: "2b99344fb89b551ec6f51291f9f95ba5b17072fc1b10fb355ba1f37e40e21289"
+  source_hash: "6c347b7a086e28aea8bc47ac827107e37a0f9af0dbca37a0d6fa25c0f52dadf5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.ResetWhenFoundMode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a1b2e097dccaf11f7889c42fa3f4eae71124a758fd95adabe0bb7c7cdd8eee3d"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset-found"
+  content_hash: "2b99344fb89b551ec6f51291f9f95ba5b17072fc1b10fb355ba1f37e40e21289"
+  source_hash: "6c347b7a086e28aea8bc47ac827107e37a0f9af0dbca37a0d6fa25c0f52dadf5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Next"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c25d8ea2a7a637f58971e4d56c44a4c72fd27dedda1294f9ca43e52a5bc44b87"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-reset-found"
+  content_hash: "2b99344fb89b551ec6f51291f9f95ba5b17072fc1b10fb355ba1f37e40e21289"
+  source_hash: "6c347b7a086e28aea8bc47ac827107e37a0f9af0dbca37a0d6fa25c0f52dadf5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-log"
+  content_hash: "3ad9bffbb68be361df759331e7bf9dfa1ee280e4eb13a48a0ebae20f187d1396"
+  source_hash: "a58413191be9eb3d88d3e91e89042a32643cd7942ed053e7c409ba6fae3e2c6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Log"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9d289163be86f0f914fdc8f9f996dfaf1f97fbdce1136b0cfff2bd838f446515"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-log"
+  content_hash: "3ad9bffbb68be361df759331e7bf9dfa1ee280e4eb13a48a0ebae20f187d1396"
+  source_hash: "a58413191be9eb3d88d3e91e89042a32643cd7942ed053e7c409ba6fae3e2c6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.ParseLog"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dccfaf8a7896fa95cb71699e863e5f7c471137c8949afdef400e55e100c2082e"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-log"
+  content_hash: "3ad9bffbb68be361df759331e7bf9dfa1ee280e4eb13a48a0ebae20f187d1396"
+  source_hash: "a58413191be9eb3d88d3e91e89042a32643cd7942ed053e7c409ba6fae3e2c6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestLogParseRoundTripAndInspection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1d363b0af4dae061f16bbe990eb60b53ff9261ce047c37d285bb29a2a626ab57"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-log"
+  content_hash: "3ad9bffbb68be361df759331e7bf9dfa1ee280e4eb13a48a0ebae20f187d1396"
+  source_hash: "a58413191be9eb3d88d3e91e89042a32643cd7942ed053e7c409ba6fae3e2c6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestFormatAndParseLogRoundTripRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c0eb1a286944130e96e26659e07e8d0aeacfee69e476f5517f96f83692614dba"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-log"
+  content_hash: "3ad9bffbb68be361df759331e7bf9dfa1ee280e4eb13a48a0ebae20f187d1396"
+  source_hash: "a58413191be9eb3d88d3e91e89042a32643cd7942ed053e7c409ba6fae3e2c6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-replay"
+  content_hash: "088b66279d8f33aeab6a587be7c55090d2dcf63f794b89863095ab99ec5cfd79"
+  source_hash: "e05b6ee7543479883144ad2855708023245f7e192a6c5cf731147298193ed70d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Replay"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4d4259da073df4c045f7a5b32f876403915d0cbb7059a15b4c32a15efbced579"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-replay"
+  content_hash: "088b66279d8f33aeab6a587be7c55090d2dcf63f794b89863095ab99ec5cfd79"
+  source_hash: "e05b6ee7543479883144ad2855708023245f7e192a6c5cf731147298193ed70d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-replay"
+  content_hash: "088b66279d8f33aeab6a587be7c55090d2dcf63f794b89863095ab99ec5cfd79"
+  source_hash: "e05b6ee7543479883144ad2855708023245f7e192a6c5cf731147298193ed70d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestOracleBisectStartClassifyLogReplayAndResetParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "785c74ecba1c145ec508b2af2d046aefbc608389e5096aa5509ff4f5b6702cd9"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-guarantee"
+  content_hash: "4dd25c8e41608b43d9c298df2038d94a87f187df80f5515bfcdc7a465b077997"
+  source_hash: "55798564d5a65e9ecfd99507175ddc6d9bf54f43faba7157d3fa6e645a278700"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Start"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a28184fbf7731b0b48ab65c29a0031e8284bfb401ee8f8ae2bbd97c8ffc772b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-guarantee"
+  content_hash: "4dd25c8e41608b43d9c298df2038d94a87f187df80f5515bfcdc7a465b077997"
+  source_hash: "55798564d5a65e9ecfd99507175ddc6d9bf54f43faba7157d3fa6e645a278700"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Replay"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4d4259da073df4c045f7a5b32f876403915d0cbb7059a15b4c32a15efbced579"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-guarantee"
+  content_hash: "4dd25c8e41608b43d9c298df2038d94a87f187df80f5515bfcdc7a465b077997"
+  source_hash: "55798564d5a65e9ecfd99507175ddc6d9bf54f43faba7157d3fa6e645a278700"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-result"
+  content_hash: "496d8fd400a837197283f9226a7aee57ce60f5a3dfb5057ada07acdee704534c"
+  source_hash: "90e936f683aa820b0c550e7902461f43ddf1b9f59e8af038ba18613c27611395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TransitionOutcome"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c54a7dc2f3cd4ad41bef2dc60e8313f57f07b6e60ce695fd68bbb242a5e6fba0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-result"
+  content_hash: "496d8fd400a837197283f9226a7aee57ce60f5a3dfb5057ada07acdee704534c"
+  source_hash: "90e936f683aa820b0c550e7902461f43ddf1b9f59e8af038ba18613c27611395"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-outcomes"
+  content_hash: "baa5a66be593fd9996a38064f7e92956c104644bd9cbeb52e8ff2646c6502885"
+  source_hash: "42ca4a45862a821a4af49f9508e96c4a8aadd4c16ebfe9d978ec673d48b73f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.ErrorKind"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "85ae686924559477d8c339cd759b8324e96e743bc460a7e0be23b9ac5b022bbc"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-outcomes"
+  content_hash: "baa5a66be593fd9996a38064f7e92956c104644bd9cbeb52e8ff2646c6502885"
+  source_hash: "42ca4a45862a821a4af49f9508e96c4a8aadd4c16ebfe9d978ec673d48b73f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestErrorsNilGuardsIsAndUnwrap"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1b4c84424f5e5452a07374867f6f7fcb99bd4d5e4498f52d2da90d74d10ed6e0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-precedence"
+  content_hash: "613701817442fedbeb5b0c4d9fac896cc2df143b6c4078fe13c1c677b0eb9d31"
+  source_hash: "95ced265611f29c0a100b943430bc26c9507070749b904651b8281467e7b5fb8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Start"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2a28184fbf7731b0b48ab65c29a0031e8284bfb401ee8f8ae2bbd97c8ffc772b"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-precedence"
+  content_hash: "613701817442fedbeb5b0c4d9fac896cc2df143b6c4078fe13c1c677b0eb9d31"
+  source_hash: "95ced265611f29c0a100b943430bc26c9507070749b904651b8281467e7b5fb8"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-live"
+  content_hash: "dc6be279ab310f8bda7df64e657ab259515bf0e2157ede27ad1ace0c15176aa3"
+  source_hash: "6b5e7960009633967ec17d0597168b9e348dbe8810489bfb916e3f395af69dbc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.Run"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c438e5a8f370a4eaf2349e35e2948e984b813b1bc4fb079c441d7715bc0937f5"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-live"
+  content_hash: "dc6be279ab310f8bda7df64e657ab259515bf0e2157ede27ad1ace0c15176aa3"
+  source_hash: "6b5e7960009633967ec17d0597168b9e348dbe8810489bfb916e3f395af69dbc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestVirtualAndStatefulRunEquivalenceRapid"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e0e6f7df5fd427c35a2e0eaa95ba9415321024361f8a73dae80c993be106d5ce"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-cancel"
+  content_hash: "992b8b3c90e748c084ab1ee2e0696aedb98c1f116fcf9acaa75576341f2345a5"
+  source_hash: "2240ffb656cc4140c693870fc8efbe7aa34a2c8a9f932eda73e97b2db8da2bcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.CanceledError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8319477272580a37290f1dca8d605770bf77c6d0add98b45f5a2545daab730de"
+}
+
+bindings {
+  requirement_id: "REQ-bisect-cancel"
+  content_hash: "992b8b3c90e748c084ab1ee2e0696aedb98c1f116fcf9acaa75576341f2345a5"
+  source_hash: "2240ffb656cc4140c693870fc8efbe7aa34a2c8a9f932eda73e97b2db8da2bcf"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/porcelain/bisect.TestBareSkipRangeInvalidateResetWhenFoundReplayAndRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9bc55982a3fbd4a1451b6718c2c4b3d605d6328a7185bff28a1e69be614418c0"
+}

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/greatliontech/semrel/refs/heads/main/config.schema.json
+version: v0
+prefix: v
+development: true
+patchTypes:
+  - fix
+  - perf
+minorTypes:
+  - feat

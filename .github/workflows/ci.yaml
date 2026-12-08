@@ -1,0 +1,123 @@
+name: CI
+
+# Automatic push / pull_request triggers are commented out while greatliontech/git-go
+# remains private; uncomment them alongside release.yaml's workflow_run trigger when
+# transitioning to public visibility.
+on:
+  # push:
+  #   branches:
+  #     - main
+  # pull_request:
+  workflow_dispatch:
+
+# Successive PR pushes supersede (per-ref group); main is keyed per-event and
+# per-SHA so manual workflow_dispatch runs never cancel a releasable push run
+# and every main commit retains its own verdict for release.yaml.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref == 'refs/heads/main' && format('{0}-{1}', github.event_name, github.sha) || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    uses: greatliontech/actions/.github/workflows/go-gate.yml@main
+    with:
+      go-version: "1.27.4"
+      pre: |
+        unformatted="$(gofmt -l .)"
+        if [ -n "$unformatted" ]; then
+          printf '%s\n' "$unformatted" >&2
+          exit 1
+        fi
+        go mod tidy -diff
+        pub_pkgs_out="$(go list ./... | grep -Ev '/internal(/|$)')"
+        pub_pkgs=()
+        while IFS= read -r pkg; do
+          [ -n "$pkg" ] && pub_pkgs+=("$pkg")
+        done <<< "$pub_pkgs_out"
+        if [ -z "${pub_pkgs[0]:-}" ]; then
+          echo "no public packages discovered" >&2
+          exit 1
+        fi
+        for os in linux darwin freebsd windows; do
+          for arch in amd64 arm64; do
+            CGO_ENABLED=0 GOOS=$os GOARCH=$arch go vet "${pub_pkgs[@]}"
+          done
+        done
+      vet-tags: gitgo_oracle
+      short: true
+      short-timeout: 5m
+      full-timeout: 20m
+      test-job-minutes: 45
+      race: true
+      race-p: 2
+      race-timeout: 30m
+      race-job-minutes: 60
+      records: true
+      stipulator-version: v0.78.0
+
+  examples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GOTOOLCHAIN: local
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.27.4"
+          cache-dependency-path: |
+            go.sum
+            examples/*/go.sum
+      - name: Vet and test standalone example modules
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          moddirs=()
+          for d in "$root"/examples/*/; do
+            [ -f "${d}go.mod" ] && moddirs+=("$d")
+          done
+          if [ -z "${moddirs[0]:-}" ]; then
+            echo "no standalone example modules discovered" >&2
+            exit 1
+          fi
+          (cd "$tmp" && go work init "$root" "${moddirs[@]}")
+          for moddir in "${moddirs[@]}"; do
+            GOWORK="$tmp/go.work" go -C "$moddir" vet ./...
+            GOWORK="$tmp/go.work" go -C "$moddir" test -race -count=1 ./...
+          done
+
+  cross-os:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      GOTOOLCHAIN: local
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.27.4"
+      - name: Vet and run short test suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          pub_pkgs_out="$(GOOS=linux go list ./... | grep -Ev '/internal(/|$)')"
+          pub_pkgs=()
+          while IFS= read -r pkg; do
+            pkg="${pkg%$'\r'}"
+            [ -n "$pkg" ] && pub_pkgs+=("$pkg")
+          done <<< "$pub_pkgs_out"
+          if [ -z "${pub_pkgs[0]:-}" ]; then
+            echo "no public packages discovered" >&2
+            exit 1
+          fi
+          go vet "${pub_pkgs[@]}"
+          go test -short -count=1 -timeout=20m "${pub_pkgs[@]}"

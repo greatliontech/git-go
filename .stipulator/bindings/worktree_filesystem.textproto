@@ -1,0 +1,1642 @@
+# proto-file: stipulator/v1/manifest.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-filesystem-confined"
+  content_hash: "e565e08095ed12490e6d79083d731ae2c1984f6120003af933f7f56031002097"
+  source_hash: "354e5541c8894a57fedd1e4afcc1d19f1007c2e43d7a45c526d1b1526de57773"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.ValidatePath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f0e80c8a06200b04afa8294859fcb3a7d7454676d7215f8e42c4d2534b1979aa"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-confined"
+  content_hash: "e565e08095ed12490e6d79083d731ae2c1984f6120003af933f7f56031002097"
+  source_hash: "354e5541c8894a57fedd1e4afcc1d19f1007c2e43d7a45c526d1b1526de57773"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e90dba07385e52dbb64605923dfcbf90b5515b0d1f2e1b90477142f4dc6d219d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-confined"
+  content_hash: "e565e08095ed12490e6d79083d731ae2c1984f6120003af933f7f56031002097"
+  source_hash: "354e5541c8894a57fedd1e4afcc1d19f1007c2e43d7a45c526d1b1526de57773"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "119b8bf8e28b3feab1a8e3d4fb96f3b73bc2e461fe643beb0e790f6574677dbf"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-confined"
+  content_hash: "e565e08095ed12490e6d79083d731ae2c1984f6120003af933f7f56031002097"
+  source_hash: "354e5541c8894a57fedd1e4afcc1d19f1007c2e43d7a45c526d1b1526de57773"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestConfinementAndSymlinksConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f6f0aba799f439dc7d170520a21bcbd485df5aab7f5726447f81754f8e1b93f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-escape"
+  content_hash: "76269b4078d62f4ebcada2995c8d712036cf72360a73b983a8947b5d617d8949"
+  source_hash: "6da0840543c84fb91deb8b3e81d8bac050b592fe1a9b3f1848312f1eb0f7c11e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Lstat"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5fb916f28db1664cfa227782e8044993212dbc34a534f3e1f120ee2780dbc889"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-escape"
+  content_hash: "76269b4078d62f4ebcada2995c8d712036cf72360a73b983a8947b5d617d8949"
+  source_hash: "6da0840543c84fb91deb8b3e81d8bac050b592fe1a9b3f1848312f1eb0f7c11e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Lstat"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "622cf2060bd3f095c53a6f15d175a01dc4bb490d830cdc59f82fccd7bee8e347"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-escape"
+  content_hash: "76269b4078d62f4ebcada2995c8d712036cf72360a73b983a8947b5d617d8949"
+  source_hash: "6da0840543c84fb91deb8b3e81d8bac050b592fe1a9b3f1848312f1eb0f7c11e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestConfinementAndSymlinksConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f6f0aba799f439dc7d170520a21bcbd485df5aab7f5726447f81754f8e1b93f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-final-link"
+  content_hash: "8df7e13dd440eb33d3f63591f1e33891f6d501f65699d17a33c51f659840a22e"
+  source_hash: "e229316787e4bc08f673e3b9eb5aff1bb2d1b3a38e8ad31ec66a45b79289e314"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Lstat"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5fb916f28db1664cfa227782e8044993212dbc34a534f3e1f120ee2780dbc889"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-final-link"
+  content_hash: "8df7e13dd440eb33d3f63591f1e33891f6d501f65699d17a33c51f659840a22e"
+  source_hash: "e229316787e4bc08f673e3b9eb5aff1bb2d1b3a38e8ad31ec66a45b79289e314"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Readlink"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "2653269ab5bb13c047bb9be83dedc434c4132a4c579c336d50f9327309c47529"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-final-link"
+  content_hash: "8df7e13dd440eb33d3f63591f1e33891f6d501f65699d17a33c51f659840a22e"
+  source_hash: "e229316787e4bc08f673e3b9eb5aff1bb2d1b3a38e8ad31ec66a45b79289e314"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Lstat"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "622cf2060bd3f095c53a6f15d175a01dc4bb490d830cdc59f82fccd7bee8e347"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-final-link"
+  content_hash: "8df7e13dd440eb33d3f63591f1e33891f6d501f65699d17a33c51f659840a22e"
+  source_hash: "e229316787e4bc08f673e3b9eb5aff1bb2d1b3a38e8ad31ec66a45b79289e314"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Readlink"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "056d8b5f62e8f41397d21277846a55d405ea0986c3021a18195a246597f0541d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-final-link"
+  content_hash: "8df7e13dd440eb33d3f63591f1e33891f6d501f65699d17a33c51f659840a22e"
+  source_hash: "e229316787e4bc08f673e3b9eb5aff1bb2d1b3a38e8ad31ec66a45b79289e314"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestConfinementAndSymlinksConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f6f0aba799f439dc7d170520a21bcbd485df5aab7f5726447f81754f8e1b93f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-write-through-link"
+  content_hash: "ef826c9b3c10c0fe79f7d0f2651d7034fdab40055e7b1590dcfe7bb2d2a14421"
+  source_hash: "eee454842c6b2941a2ed37a0244f8a1d29394c8a58b5bb55f481e5ea6db8dded"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.PublishFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4a7015aa3da250cf54f49bf447cfc9ed6dc04e84f8739b4e08a37a33aaa26d51"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-write-through-link"
+  content_hash: "ef826c9b3c10c0fe79f7d0f2651d7034fdab40055e7b1590dcfe7bb2d2a14421"
+  source_hash: "eee454842c6b2941a2ed37a0244f8a1d29394c8a58b5bb55f481e5ea6db8dded"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.PublishFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dde290362e9192b9a5c7ad0daa49d700faa2994362ff86756277e708f29ab396"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-write-through-link"
+  content_hash: "ef826c9b3c10c0fe79f7d0f2651d7034fdab40055e7b1590dcfe7bb2d2a14421"
+  source_hash: "eee454842c6b2941a2ed37a0244f8a1d29394c8a58b5bb55f481e5ea6db8dded"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.SetOpenFileModTime"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5cd2e01e39a0d1c8192917f02e3e3d45dc97e56ad20b17d6b896da50a8d8e475"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-write-through-link"
+  content_hash: "ef826c9b3c10c0fe79f7d0f2651d7034fdab40055e7b1590dcfe7bb2d2a14421"
+  source_hash: "eee454842c6b2941a2ed37a0244f8a1d29394c8a58b5bb55f481e5ea6db8dded"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestConfinementAndSymlinksConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f6f0aba799f439dc7d170520a21bcbd485df5aab7f5726447f81754f8e1b93f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-no-write-through-link"
+  content_hash: "ef826c9b3c10c0fe79f7d0f2651d7034fdab40055e7b1590dcfe7bb2d2a14421"
+  source_hash: "eee454842c6b2941a2ed37a0244f8a1d29394c8a58b5bb55f481e5ea6db8dded"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCommitAndPublishFenceAndNoSymlinkFollowModTime"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04452547c80bf71e99c79232e3cb39cb5020e039e4b05e11e89a9aaec428ae8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.IsStrictDescendant"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "eef84244fb5137afc14dfe3e25772290c16e98e2df6a62434d22f2c91c25f0a5"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.IsPathWithinRoot"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b866e9adbd783fe51b1fe4258c9d50c9fe1b9938829b9f709c45226e740580b5"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.ResolveAncestorSymlinks"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "50dd063a2ee47d2b26c03b5c7f00b78d61801dd5b1702f600804f7c92b0ca3d3"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.ResolveWithinRoots"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "35badd8c412a29e2e4a7fc8202e44e5405d20455a26f4fafdfd9b570675a007b"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.TestIsPathWithinRootAndStrictDescendantRootBoundary"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5601b919aa68623180bf351c07e989f176eb19c1fc63a32d3f9ad0ecc7de8e70"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.TestResolveWithinRootsAndSymlinkBounds"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "abc38f9c4d9c79c6bda53c3070ca65aef09c4bb2eaaf33372f9153f45d2135ed"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.TestResolveAncestorSymlinksPoliciesAndCancellation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e2de8775c94adb9ce24717b531ffe4744f9413064c7ecff61cd0d95bebf0800d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-boundary-confinement"
+  content_hash: "848f206245df592252e38fb524dd4b02a87eae7907d59b18e5a07d5c78f03862"
+  source_hash: "a875caf3a9de83555f9d3c58cfc194afe1236b4ee438c7a862b51241bccca87d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.TestIsPathWithinRootRapidProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "36b6ffbed5db85ff33c6c04f3f5898324eb180cdf5e774cebe12ea93512fee36"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read"
+  content_hash: "2c6795007658f961acff5284b422a3ec21c0c765ccb8cb6481138c993a3c28d4"
+  source_hash: "5688beb41dae77b7f48e43658911a913eb594069cb04560ceab12ede0eb7ff53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e90dba07385e52dbb64605923dfcbf90b5515b0d1f2e1b90477142f4dc6d219d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read"
+  content_hash: "2c6795007658f961acff5284b422a3ec21c0c765ccb8cb6481138c993a3c28d4"
+  source_hash: "5688beb41dae77b7f48e43658911a913eb594069cb04560ceab12ede0eb7ff53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.ReadFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "707cf91260dba7ef851e8cfe11173e103b85e83f9c1214deb02fbef830fc6e2b"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read"
+  content_hash: "2c6795007658f961acff5284b422a3ec21c0c765ccb8cb6481138c993a3c28d4"
+  source_hash: "5688beb41dae77b7f48e43658911a913eb594069cb04560ceab12ede0eb7ff53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Open"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "119b8bf8e28b3feab1a8e3d4fb96f3b73bc2e461fe643beb0e790f6574677dbf"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read"
+  content_hash: "2c6795007658f961acff5284b422a3ec21c0c765ccb8cb6481138c993a3c28d4"
+  source_hash: "5688beb41dae77b7f48e43658911a913eb594069cb04560ceab12ede0eb7ff53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.ReadFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "071b92ea41b16af4b3bd9b75f21f0fdc8a3c9834323d837f05decbf115ac9065"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read"
+  content_hash: "2c6795007658f961acff5284b422a3ec21c0c765ccb8cb6481138c993a3c28d4"
+  source_hash: "5688beb41dae77b7f48e43658911a913eb594069cb04560ceab12ede0eb7ff53"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestConfinementAndSymlinksConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f6f0aba799f439dc7d170520a21bcbd485df5aab7f5726447f81754f8e1b93f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-list"
+  content_hash: "adac8026dd2e43b5ca646524c0b0ae2c6f7358d3728b63b0082280b191933592"
+  source_hash: "15747b3f9fb1585ef62a6508a9cc8c97b9a1b2c87f89ea0e21f20c7dc4e8703c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.ReadDir"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c3f37ca75c00b38752bf1c921c89c3b6ff377bd1b411011cdc9c1c3bd90537dd"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-list"
+  content_hash: "adac8026dd2e43b5ca646524c0b0ae2c6f7358d3728b63b0082280b191933592"
+  source_hash: "15747b3f9fb1585ef62a6508a9cc8c97b9a1b2c87f89ea0e21f20c7dc4e8703c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.ReadDir"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4d650bfb76bde685c7f21ab9ce046f3e06bff84c804c01d3d92daef69f186651"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-list"
+  content_hash: "adac8026dd2e43b5ca646524c0b0ae2c6f7358d3728b63b0082280b191933592"
+  source_hash: "15747b3f9fb1585ef62a6508a9cc8c97b9a1b2c87f89ea0e21f20c7dc4e8703c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestReadOnlyTimestampsHardlinksAndReadDirParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a632e9519c4ec351bc09194468df5ccffa204da82e3b2881bb1a63bba057bead"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b790a358442b714ec7a0acc5889ebc4df89ab1cc568d9961f846669dd788fa29"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.WriteStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "767e3c12bedc12e0b5a2aa52332ef6a746ed6fc04718e494263496ad704dc8e7"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.WriteStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dadf64cf0ed39cc7cd201d8429db790d3ad854c0ed3822ad1260742c7a617d42"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TempFile.PublishIfAbsent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0baedf5cdca3e2eb378720d1412d484e68297ab4def3a60d69c20d23641fc10"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-only"
+  content_hash: "ca59ae62fcd572fe4431ca3be94ee5aa9a76df465edb3e8554d6c412b1b3efd0"
+  source_hash: "3daaabf3385e15b88a6fd187edf41e2ab62502f4ea36f4a4379ea463d5071745"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPublishIfAbsentConcurrentRacers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b614cbcce61cde83cf8b6603e298e8723eb9cec8b68a4b809323390262fd61df"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-parents"
+  content_hash: "a634e74491c9c25627c6f52d403ab727a52dc10b9c26d6400bd4c8c2ba59a459"
+  source_hash: "43af4450fb7f0d508433c7713654cebce6acbccc765fc736e412c0ae7f1becaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.MkdirAll"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ddc28c324e0c2f40aee286307879c77e833dd05ce3d645436b449323183ef840"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-parents"
+  content_hash: "a634e74491c9c25627c6f52d403ab727a52dc10b9c26d6400bd4c8c2ba59a459"
+  source_hash: "43af4450fb7f0d508433c7713654cebce6acbccc765fc736e412c0ae7f1becaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.MkdirAll"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cc4e0a6d308349c4d4af14d5706a185e6aacaef20a8ac24c015dd73dca969609"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-parents"
+  content_hash: "a634e74491c9c25627c6f52d403ab727a52dc10b9c26d6400bd4c8c2ba59a459"
+  source_hash: "43af4450fb7f0d508433c7713654cebce6acbccc765fc736e412c0ae7f1becaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.EnsureDir"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "09eea7efc08aebdd311828609d56070e4a5d169dd558ef9eb0b7bdfb59721e49"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-parents"
+  content_hash: "a634e74491c9c25627c6f52d403ab727a52dc10b9c26d6400bd4c8c2ba59a459"
+  source_hash: "43af4450fb7f0d508433c7713654cebce6acbccc765fc736e412c0ae7f1becaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-create-parents"
+  content_hash: "a634e74491c9c25627c6f52d403ab727a52dc10b9c26d6400bd4c8c2ba59a459"
+  source_hash: "43af4450fb7f0d508433c7713654cebce6acbccc765fc736e412c0ae7f1becaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.TestSharedPermAndEnsureDir"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e7c6d6d7b365562bbb5c8063f70c2d632ee156cdeae60ce11630333a50a072c1"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-remove-moment"
+  content_hash: "200fc05924659e455b602bfd18a19d748239357b5a3aeeb22f3cc444b4f7f01f"
+  source_hash: "0cc0a2646f7682bc8c168a6ec1f6b52219999cc1852d7cb1bb437fb822a4ea27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Remove"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "661c74f4d8ef68816028a7fe8640bb215eed510dc7c23c4e061da1367ba32b05"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-remove-moment"
+  content_hash: "200fc05924659e455b602bfd18a19d748239357b5a3aeeb22f3cc444b4f7f01f"
+  source_hash: "0cc0a2646f7682bc8c168a6ec1f6b52219999cc1852d7cb1bb437fb822a4ea27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Remove"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1036f5d72b00e9928f4069b3d4dc2027ee1fddc38b09ed40e8c45e06c637c65f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-remove-moment"
+  content_hash: "200fc05924659e455b602bfd18a19d748239357b5a3aeeb22f3cc444b4f7f01f"
+  source_hash: "0cc0a2646f7682bc8c168a6ec1f6b52219999cc1852d7cb1bb437fb822a4ea27"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestReadOnlyTimestampsHardlinksAndReadDirParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a632e9519c4ec351bc09194468df5ccffa204da82e3b2881bb1a63bba057bead"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-durable"
+  content_hash: "31c6aa901b67cb84600e4a0f2c9ddb3c02035efff0d69f6ebee3ed79b73eb612"
+  source_hash: "197f21475c31dd91184a476c9127f072c372ec9836e135638331353d2532a68c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-durable"
+  content_hash: "31c6aa901b67cb84600e4a0f2c9ddb3c02035efff0d69f6ebee3ed79b73eb612"
+  source_hash: "197f21475c31dd91184a476c9127f072c372ec9836e135638331353d2532a68c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.PublishFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4a7015aa3da250cf54f49bf447cfc9ed6dc04e84f8739b4e08a37a33aaa26d51"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-durable"
+  content_hash: "31c6aa901b67cb84600e4a0f2c9ddb3c02035efff0d69f6ebee3ed79b73eb612"
+  source_hash: "197f21475c31dd91184a476c9127f072c372ec9836e135638331353d2532a68c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/fsio.SyncDir"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ddf61b0cb5cb75658ae046d0ce22215a1064193c5fba4855edd3fb9336a0546a"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-durable"
+  content_hash: "31c6aa901b67cb84600e4a0f2c9ddb3c02035efff0d69f6ebee3ed79b73eb612"
+  source_hash: "197f21475c31dd91184a476c9127f072c372ec9836e135638331353d2532a68c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-read"
+  content_hash: "405bdd75a4863e2006dc7b8a7f111dad2bd7dd45f8e53f3431ce8d6be1b6e73a"
+  source_hash: "5a9bc026df49d7663ca3dbf1dd8f98e6e0f1de31f2229d8ecf38f2dee6c38f6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.Lstat"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "5fb916f28db1664cfa227782e8044993212dbc34a534f3e1f120ee2780dbc889"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-read"
+  content_hash: "405bdd75a4863e2006dc7b8a7f111dad2bd7dd45f8e53f3431ce8d6be1b6e73a"
+  source_hash: "5a9bc026df49d7663ca3dbf1dd8f98e6e0f1de31f2229d8ecf38f2dee6c38f6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.Lstat"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "622cf2060bd3f095c53a6f15d175a01dc4bb490d830cdc59f82fccd7bee8e347"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-read"
+  content_hash: "405bdd75a4863e2006dc7b8a7f111dad2bd7dd45f8e53f3431ce8d6be1b6e73a"
+  source_hash: "5a9bc026df49d7663ca3dbf1dd8f98e6e0f1de31f2229d8ecf38f2dee6c38f6b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestReadOnlyTimestampsHardlinksAndReadDirParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a632e9519c4ec351bc09194468df5ccffa204da82e3b2881bb1a63bba057bead"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-set"
+  content_hash: "69fd95eae98e24f38efb40fbf24ddaab3b8dd2dcfbb2b0817d10215b53fe24ea"
+  source_hash: "ee91c0d62a9aba34ad54063f4dd2785a17fb687a79eff57ae1fd96cc73c12b09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.SetModTime"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "bdf49666ab532d6822760cd6812f32a6d7149370c2d0851a7accf671356a2eb0"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-set"
+  content_hash: "69fd95eae98e24f38efb40fbf24ddaab3b8dd2dcfbb2b0817d10215b53fe24ea"
+  source_hash: "ee91c0d62a9aba34ad54063f4dd2785a17fb687a79eff57ae1fd96cc73c12b09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.SetModTime"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "46627f3e70bb7cb37bd0c01158386f70467d4b32cb75cd7b27ae4ab52f037ebc"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-set"
+  content_hash: "69fd95eae98e24f38efb40fbf24ddaab3b8dd2dcfbb2b0817d10215b53fe24ea"
+  source_hash: "ee91c0d62a9aba34ad54063f4dd2785a17fb687a79eff57ae1fd96cc73c12b09"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestReadOnlyTimestampsHardlinksAndReadDirParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a632e9519c4ec351bc09194468df5ccffa204da82e3b2881bb1a63bba057bead"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-initial"
+  content_hash: "9b5d48b800543134064810d6b0d19a892ed198a4685e8fb204f09e0f380cc94c"
+  source_hash: "47cfdd527daaa605f7cd7210bd3e8a74aebd3f4869fb44cce264cfa8b0f2af36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-initial"
+  content_hash: "9b5d48b800543134064810d6b0d19a892ed198a4685e8fb204f09e0f380cc94c"
+  source_hash: "47cfdd527daaa605f7cd7210bd3e8a74aebd3f4869fb44cce264cfa8b0f2af36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b790a358442b714ec7a0acc5889ebc4df89ab1cc568d9961f846669dd788fa29"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-initial"
+  content_hash: "9b5d48b800543134064810d6b0d19a892ed198a4685e8fb204f09e0f380cc94c"
+  source_hash: "47cfdd527daaa605f7cd7210bd3e8a74aebd3f4869fb44cce264cfa8b0f2af36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.SetInitialModTime"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "211d2e65201ec0103802838bc540ec0d1e5cca36c2daa3b4a1f1f9d9641fffb3"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-initial"
+  content_hash: "9b5d48b800543134064810d6b0d19a892ed198a4685e8fb204f09e0f380cc94c"
+  source_hash: "47cfdd527daaa605f7cd7210bd3e8a74aebd3f4869fb44cce264cfa8b0f2af36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-timestamp-initial"
+  content_hash: "9b5d48b800543134064810d6b0d19a892ed198a4685e8fb204f09e0f380cc94c"
+  source_hash: "47cfdd527daaa605f7cd7210bd3e8a74aebd3f4869fb44cce264cfa8b0f2af36"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read-only-mark"
+  content_hash: "65cc220cd4ffce307caa87af6904220cc00625f51d45d550f2dcc070fc245f27"
+  source_hash: "38d6ee1298ef64fadecf2f4cc57fc3943bd9c4ba850c88104a8b864d13160305"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read-only-mark"
+  content_hash: "65cc220cd4ffce307caa87af6904220cc00625f51d45d550f2dcc070fc245f27"
+  source_hash: "38d6ee1298ef64fadecf2f4cc57fc3943bd9c4ba850c88104a8b864d13160305"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b790a358442b714ec7a0acc5889ebc4df89ab1cc568d9961f846669dd788fa29"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read-only-mark"
+  content_hash: "65cc220cd4ffce307caa87af6904220cc00625f51d45d550f2dcc070fc245f27"
+  source_hash: "38d6ee1298ef64fadecf2f4cc57fc3943bd9c4ba850c88104a8b864d13160305"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestReadOnlyTimestampsHardlinksAndReadDirParity"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a632e9519c4ec351bc09194468df5ccffa204da82e3b2881bb1a63bba057bead"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-read-only-mark"
+  content_hash: "65cc220cd4ffce307caa87af6904220cc00625f51d45d550f2dcc070fc245f27"
+  source_hash: "38d6ee1298ef64fadecf2f4cc57fc3943bd9c4ba850c88104a8b864d13160305"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestOSTreeUmaskSharedPerm"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d2afeb16dc78d029db028df840cfe0b3a507539d134885c79c5c93b6922e6fa2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.WriteStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "767e3c12bedc12e0b5a2aa52332ef6a746ed6fc04718e494263496ad704dc8e7"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.WriteStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "dadf64cf0ed39cc7cd201d8429db790d3ad854c0ed3822ad1260742c7a617d42"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWriteStreamAndPublishStreamSemantics"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b5493affda5cc495e951e6ceabe4e381884f2f24faa66eb4f498b543d69a68d7"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TempFile.PublishIfAbsent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0baedf5cdca3e2eb378720d1412d484e68297ab4def3a60d69c20d23641fc10"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-add-atomic"
+  content_hash: "c457212112bc651199ed11bf28c17302c1039be895f591a1ab06e616cde40699"
+  source_hash: "a3bfdd65738780a791a8dc1034fa628655c6877e0a61292b9262b7d12ac3fb50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPublishIfAbsentConcurrentRacers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b614cbcce61cde83cf8b6603e298e8723eb9cec8b68a4b809323390262fd61df"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-owned"
+  content_hash: "faf739fafea24d97ec1656f52cba08029760b3e5d59e3a32b5bd63ef26a34e1f"
+  source_hash: "e4758ff65f31cc38e01c503b653fe008b800462411cb973fb804708b2992e0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-owned"
+  content_hash: "faf739fafea24d97ec1656f52cba08029760b3e5d59e3a32b5bd63ef26a34e1f"
+  source_hash: "e4758ff65f31cc38e01c503b653fe008b800462411cb973fb804708b2992e0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Rollback"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "32593382c6fc25cf041ad5af0229ff40527be2ad53b395d8384ed8092d06df20"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-owned"
+  content_hash: "faf739fafea24d97ec1656f52cba08029760b3e5d59e3a32b5bd63ef26a34e1f"
+  source_hash: "e4758ff65f31cc38e01c503b653fe008b800462411cb973fb804708b2992e0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestOwnedCleanupPreservesCompetingReplacement"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4b18fe973bbceb1909f9617b28669cedb27cff5f5b6d47b96451b54ab88cd6c8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-owned"
+  content_hash: "faf739fafea24d97ec1656f52cba08029760b3e5d59e3a32b5bd63ef26a34e1f"
+  source_hash: "e4758ff65f31cc38e01c503b653fe008b800462411cb973fb804708b2992e0b9"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestOSTreeUmaskSharedPerm"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d2afeb16dc78d029db028df840cfe0b3a507539d134885c79c5c93b6922e6fa2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-failure"
+  content_hash: "4fe89b52eec8824e85a743f3496c3a561bedcdd54837fe51def018e49f7e2fb6"
+  source_hash: "bbac25b21868ea1e6296a61c0c69bc02b4d71bd2c922528802b0a10fc47e2121"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-failure"
+  content_hash: "4fe89b52eec8824e85a743f3496c3a561bedcdd54837fe51def018e49f7e2fb6"
+  source_hash: "bbac25b21868ea1e6296a61c0c69bc02b4d71bd2c922528802b0a10fc47e2121"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Rollback"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "32593382c6fc25cf041ad5af0229ff40527be2ad53b395d8384ed8092d06df20"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-failure"
+  content_hash: "4fe89b52eec8824e85a743f3496c3a561bedcdd54837fe51def018e49f7e2fb6"
+  source_hash: "bbac25b21868ea1e6296a61c0c69bc02b4d71bd2c922528802b0a10fc47e2121"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cleanup-failure"
+  content_hash: "4fe89b52eec8824e85a743f3496c3a561bedcdd54837fe51def018e49f7e2fb6"
+  source_hash: "bbac25b21868ea1e6296a61c0c69bc02b4d71bd2c922528802b0a10fc47e2121"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestOwnedCleanupPreservesCompetingReplacement"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4b18fe973bbceb1909f9617b28669cedb27cff5f5b6d47b96451b54ab88cd6c8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.PublishFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4a7015aa3da250cf54f49bf447cfc9ed6dc04e84f8739b4e08a37a33aaa26d51"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.PublishStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "27c3718d99514572d468a2ee70513ab3f8a85bfae48a595b9c60e9026b4f89cc"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.PublishStream"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cfcacaf28882656fad58cd51ccca025c6b0a235dcb20031980c0e4071e5d0625"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWriteStreamAndPublishStreamSemantics"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b5493affda5cc495e951e6ceabe4e381884f2f24faa66eb4f498b543d69a68d7"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TempFile.Publish"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84ca5d53cec6953f692a4ec9700075f1c0cb275d2fa6119ac79123234afdbb5c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.WriteAtomic"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "347c1ef88b64fe4c8890504863ba474ae2bc02600405d66184e609b63aa211e9"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCommitAndPublishFenceAndNoSymlinkFollowModTime"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "e04452547c80bf71e99c79232e3cb39cb5020e039e4b05e11e89a9aaec428ae8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-bytes"
+  content_hash: "becfa83c8bbbdd29ea1b94a1daaf23e6a64eb415d7346e1da227fed2382eac83"
+  source_hash: "085f825abef14262e626a024f3047672ce3c1c34a22919547dfadc9df5edd169"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestOSTreeUmaskSharedPerm"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d2afeb16dc78d029db028df840cfe0b3a507539d134885c79c5c93b6922e6fa2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-rename"
+  content_hash: "a33575a1cd5d3c1a9f6deabc97cd8899d438c2fe0c7957aa9ddd151d3ad41356"
+  source_hash: "3dcee8bf4b465d4fa2e48f4575f28c1e22d822610740a31e1b6eb173d80afcb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.PublishFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4a7015aa3da250cf54f49bf447cfc9ed6dc04e84f8739b4e08a37a33aaa26d51"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-rename"
+  content_hash: "a33575a1cd5d3c1a9f6deabc97cd8899d438c2fe0c7957aa9ddd151d3ad41356"
+  source_hash: "3dcee8bf4b465d4fa2e48f4575f28c1e22d822610740a31e1b6eb173d80afcb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-rename"
+  content_hash: "a33575a1cd5d3c1a9f6deabc97cd8899d438c2fe0c7957aa9ddd151d3ad41356"
+  source_hash: "3dcee8bf4b465d4fa2e48f4575f28c1e22d822610740a31e1b6eb173d80afcb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TempFile.Publish"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84ca5d53cec6953f692a4ec9700075f1c0cb275d2fa6119ac79123234afdbb5c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-rename"
+  content_hash: "a33575a1cd5d3c1a9f6deabc97cd8899d438c2fe0c7957aa9ddd151d3ad41356"
+  source_hash: "3dcee8bf4b465d4fa2e48f4575f28c1e22d822610740a31e1b6eb173d80afcb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-rename"
+  content_hash: "a33575a1cd5d3c1a9f6deabc97cd8899d438c2fe0c7957aa9ddd151d3ad41356"
+  source_hash: "3dcee8bf4b465d4fa2e48f4575f28c1e22d822610740a31e1b6eb173d80afcb5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestConfinementAndSymlinksConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "1f6f0aba799f439dc7d170520a21bcbd485df5aab7f5726447f81754f8e1b93f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.PublishFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4a7015aa3da250cf54f49bf447cfc9ed6dc04e84f8739b4e08a37a33aaa26d51"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TempFile.Publish"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84ca5d53cec6953f692a4ec9700075f1c0cb275d2fa6119ac79123234afdbb5c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCancelBeforeCommitCleansUpLock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ce6635a6a330525cd1bc20851cab05882b8eafdf4cc2e4d262e6356364e7498c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.CreateTempPath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f893728be4a6f9f36d61856c1e28eb355ef5f3903ad25fe5ea11715db7b50aa9"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestAcquireNoSyncDirAndWaitBackoff"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe25336450d18f1e09da71b161235af366fd8d6ac3819e426844713a4b9b58aa"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-durable"
+  content_hash: "f39793b5118ed775821c62c54a6399ddf723dbc36356752235617b874ab028c0"
+  source_hash: "e2e1d7edca0ede2407c91a3a10789d126febd3d845f94e7cbcf15c61f0b828d3"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestTempOptionsSuffixNoSyncDirAndCreateTempPath"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "536c88434823c1860959ac317ed55270bb94142a0b2c5ef1cdec29fc290d4bd5"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-abandon"
+  content_hash: "7edc5026f2cb1afa89ebb250ede90d1a826e35d0d62300240b9c8fb89ebf718b"
+  source_hash: "cd6b76c63d222df68afccb25a9c67e7305883055f3e5813dd7c11ba0ae8f7c9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-abandon"
+  content_hash: "7edc5026f2cb1afa89ebb250ede90d1a826e35d0d62300240b9c8fb89ebf718b"
+  source_hash: "cd6b76c63d222df68afccb25a9c67e7305883055f3e5813dd7c11ba0ae8f7c9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-abandon"
+  content_hash: "7edc5026f2cb1afa89ebb250ede90d1a826e35d0d62300240b9c8fb89ebf718b"
+  source_hash: "cd6b76c63d222df68afccb25a9c67e7305883055f3e5813dd7c11ba0ae8f7c9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCancelBeforeCommitCleansUpLock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ce6635a6a330525cd1bc20851cab05882b8eafdf4cc2e4d262e6356364e7498c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-abandon"
+  content_hash: "7edc5026f2cb1afa89ebb250ede90d1a826e35d0d62300240b9c8fb89ebf718b"
+  source_hash: "cd6b76c63d222df68afccb25a9c67e7305883055f3e5813dd7c11ba0ae8f7c9a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-unknown"
+  content_hash: "dc27741515e6d1d01fe3743672b65d388445fb67d621f6837135412908620740"
+  source_hash: "91ed80213b70822a9c2b1e3878025724f4b1999afd57a359865beb44717340de"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-unknown"
+  content_hash: "dc27741515e6d1d01fe3743672b65d388445fb67d621f6837135412908620740"
+  source_hash: "91ed80213b70822a9c2b1e3878025724f4b1999afd57a359865beb44717340de"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.OutcomeUnknownError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e0b8763f302bc618353835ea64e142b42cf26ebd859669c37fb2e924ff765f95"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-unknown"
+  content_hash: "dc27741515e6d1d01fe3743672b65d388445fb67d621f6837135412908620740"
+  source_hash: "91ed80213b70822a9c2b1e3878025724f4b1999afd57a359865beb44717340de"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCancelBeforeCommitCleansUpLock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ce6635a6a330525cd1bc20851cab05882b8eafdf4cc2e4d262e6356364e7498c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-unknown"
+  content_hash: "dc27741515e6d1d01fe3743672b65d388445fb67d621f6837135412908620740"
+  source_hash: "91ed80213b70822a9c2b1e3878025724f4b1999afd57a359865beb44717340de"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-late-cancel"
+  content_hash: "fba52401a31f4c0d39b74f5e2c242dd19010f56812760224bc653f724d0febb1"
+  source_hash: "7f75c70407991354f16ef74de9b71a7e4d6e835263006bf3c51bbb0df4a82aa2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-late-cancel"
+  content_hash: "fba52401a31f4c0d39b74f5e2c242dd19010f56812760224bc653f724d0febb1"
+  source_hash: "7f75c70407991354f16ef74de9b71a7e4d6e835263006bf3c51bbb0df4a82aa2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-late-cancel"
+  content_hash: "fba52401a31f4c0d39b74f5e2c242dd19010f56812760224bc653f724d0febb1"
+  source_hash: "7f75c70407991354f16ef74de9b71a7e4d6e835263006bf3c51bbb0df4a82aa2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCancelBeforeCommitCleansUpLock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ce6635a6a330525cd1bc20851cab05882b8eafdf4cc2e4d262e6356364e7498c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-publish-late-cancel"
+  content_hash: "fba52401a31f4c0d39b74f5e2c242dd19010f56812760224bc653f724d0febb1"
+  source_hash: "7f75c70407991354f16ef74de9b71a7e4d6e835263006bf3c51bbb0df4a82aa2"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-create"
+  content_hash: "0f490aa3c8953e244fd9606f785115d35656c9708edaaff26799dd40c3a83c54"
+  source_hash: "e4ec88dcf73a73b1baafa7a924c6b2c7c2f20590cc2a698887aa6bfa127ad83b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Acquire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e2beb24c4937d50f0c4190c2197b27507da1c4cf391fd70dad2d794fbb5b5a2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-create"
+  content_hash: "0f490aa3c8953e244fd9606f785115d35656c9708edaaff26799dd40c3a83c54"
+  source_hash: "e4ec88dcf73a73b1baafa7a924c6b2c7c2f20590cc2a698887aa6bfa127ad83b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDScoped"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "78d973118072b59d9fb4d69d41b3caf5e863b16ec7adc4b577b380d09d14c2f1"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-create"
+  content_hash: "0f490aa3c8953e244fd9606f785115d35656c9708edaaff26799dd40c3a83c54"
+  source_hash: "e4ec88dcf73a73b1baafa7a924c6b2c7c2f20590cc2a698887aa6bfa127ad83b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59f149335d2d5f829d1250fa378a28d7e045b4b83a07a85c1485a90ce313b522"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-create"
+  content_hash: "0f490aa3c8953e244fd9606f785115d35656c9708edaaff26799dd40c3a83c54"
+  source_hash: "e4ec88dcf73a73b1baafa7a924c6b2c7c2f20590cc2a698887aa6bfa127ad83b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-create"
+  content_hash: "0f490aa3c8953e244fd9606f785115d35656c9708edaaff26799dd40c3a83c54"
+  source_hash: "e4ec88dcf73a73b1baafa7a924c6b2c7c2f20590cc2a698887aa6bfa127ad83b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPIDLockFencingAndStaleRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "469552bca57aea4dc259479b352fc5587e969ced028a399b487aba027e0fe48a"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-wait"
+  content_hash: "c3fbe3baf6082b34a62b79fc9cf9e183452f140b51936208d4b766fe65012489"
+  source_hash: "a3ac62cce05ad45d8597def26b2da93b65518320e45bcb736db75882a96f57ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Acquire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e2beb24c4937d50f0c4190c2197b27507da1c4cf391fd70dad2d794fbb5b5a2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-wait"
+  content_hash: "c3fbe3baf6082b34a62b79fc9cf9e183452f140b51936208d4b766fe65012489"
+  source_hash: "a3ac62cce05ad45d8597def26b2da93b65518320e45bcb736db75882a96f57ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDScoped"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "78d973118072b59d9fb4d69d41b3caf5e863b16ec7adc4b577b380d09d14c2f1"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-wait"
+  content_hash: "c3fbe3baf6082b34a62b79fc9cf9e183452f140b51936208d4b766fe65012489"
+  source_hash: "a3ac62cce05ad45d8597def26b2da93b65518320e45bcb736db75882a96f57ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59f149335d2d5f829d1250fa378a28d7e045b4b83a07a85c1485a90ce313b522"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-wait"
+  content_hash: "c3fbe3baf6082b34a62b79fc9cf9e183452f140b51936208d4b766fe65012489"
+  source_hash: "a3ac62cce05ad45d8597def26b2da93b65518320e45bcb736db75882a96f57ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.WaitPIDLockAbsent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "573d43cbd6b3a517ddb9208e4499bdd4c5ed07eeff9bd56a44968dc617a733f4"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-wait"
+  content_hash: "c3fbe3baf6082b34a62b79fc9cf9e183452f140b51936208d4b766fe65012489"
+  source_hash: "a3ac62cce05ad45d8597def26b2da93b65518320e45bcb736db75882a96f57ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-wait"
+  content_hash: "c3fbe3baf6082b34a62b79fc9cf9e183452f140b51936208d4b766fe65012489"
+  source_hash: "a3ac62cce05ad45d8597def26b2da93b65518320e45bcb736db75882a96f57ea"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPIDLockFencingAndStaleRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "469552bca57aea4dc259479b352fc5587e969ced028a399b487aba027e0fe48a"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-done"
+  content_hash: "d8579a23fd27fe26003de93451dc72b3d18b0de75beba2c8781cf417f90ea7ec"
+  source_hash: "a66b03e6de0cc2dfc359ba4b85bc70d6e3d875675e45e47392e255fed5a6ae1b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Commit"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d93a534e9e1683552b41429311f8b391fd17abe549d1522f470023863a041658"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-done"
+  content_hash: "d8579a23fd27fe26003de93451dc72b3d18b0de75beba2c8781cf417f90ea7ec"
+  source_hash: "a66b03e6de0cc2dfc359ba4b85bc70d6e3d875675e45e47392e255fed5a6ae1b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.FileLock.Rollback"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "32593382c6fc25cf041ad5af0229ff40527be2ad53b395d8384ed8092d06df20"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-done"
+  content_hash: "d8579a23fd27fe26003de93451dc72b3d18b0de75beba2c8781cf417f90ea7ec"
+  source_hash: "a66b03e6de0cc2dfc359ba4b85bc70d6e3d875675e45e47392e255fed5a6ae1b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.PIDLock.Release"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8f0c685156c071d0f1028faf69b32107ffe476ceb4f44ab864eef7d22cfef735"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-done"
+  content_hash: "d8579a23fd27fe26003de93451dc72b3d18b0de75beba2c8781cf417f90ea7ec"
+  source_hash: "a66b03e6de0cc2dfc359ba4b85bc70d6e3d875675e45e47392e255fed5a6ae1b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-done"
+  content_hash: "d8579a23fd27fe26003de93451dc72b3d18b0de75beba2c8781cf417f90ea7ec"
+  source_hash: "a66b03e6de0cc2dfc359ba4b85bc70d6e3d875675e45e47392e255fed5a6ae1b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPIDLockFencingAndStaleRecovery"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "469552bca57aea4dc259479b352fc5587e969ced028a399b487aba027e0fe48a"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-leftovers"
+  content_hash: "d77dd82469517af44c812e04d7fdbf90e948db5b390fc211ff9183ea4dc07048"
+  source_hash: "49092245762e8480fb76b15d1ebe245dd9de401b620667076081c3e85cfe5789"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Acquire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e2beb24c4937d50f0c4190c2197b27507da1c4cf391fd70dad2d794fbb5b5a2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-leftovers"
+  content_hash: "d77dd82469517af44c812e04d7fdbf90e948db5b390fc211ff9183ea4dc07048"
+  source_hash: "49092245762e8480fb76b15d1ebe245dd9de401b620667076081c3e85cfe5789"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59f149335d2d5f829d1250fa378a28d7e045b4b83a07a85c1485a90ce313b522"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-leftovers"
+  content_hash: "d77dd82469517af44c812e04d7fdbf90e948db5b390fc211ff9183ea4dc07048"
+  source_hash: "49092245762e8480fb76b15d1ebe245dd9de401b620667076081c3e85cfe5789"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestFileLockAcquireWaitCommitAndLeftoverPreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f552f7ef2238d4c0201f302e5b47a5ab756d085dea082dbaab9121125fac61d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-leftovers"
+  content_hash: "d77dd82469517af44c812e04d7fdbf90e948db5b390fc211ff9183ea4dc07048"
+  source_hash: "49092245762e8480fb76b15d1ebe245dd9de401b620667076081c3e85cfe5789"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.WaitPIDLockAbsent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "573d43cbd6b3a517ddb9208e4499bdd4c5ed07eeff9bd56a44968dc617a733f4"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-leftovers"
+  content_hash: "d77dd82469517af44c812e04d7fdbf90e948db5b390fc211ff9183ea4dc07048"
+  source_hash: "49092245762e8480fb76b15d1ebe245dd9de401b620667076081c3e85cfe5789"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestWaitPIDLockAbsentConcurrentWithAcquireDoesNotUnlinkLiveHolder"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "73283937dd56fc9032bed1d14e572f805220a4cc4bb955f4ef6f5bba60580c10"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-leftovers"
+  content_hash: "d77dd82469517af44c812e04d7fdbf90e948db5b390fc211ff9183ea4dc07048"
+  source_hash: "49092245762e8480fb76b15d1ebe245dd9de401b620667076081c3e85cfe5789"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPIDLockSerializationAndNonRegularErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4cfb2ec9d0432d48992ebc5ef1c457288f71acc9fea4d66269ff8a979b9fd75b"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OutsideRootError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c28d5c749b17955615be9d0508556af7b2c016e585bcf796600295c23d72a6d6"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.NoEntryError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "42fef0e2b365d21217df8a5dab9e01c85b6dc34d6fd4b8e9b1dbc4455a3a6fd3"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.EntryExistsError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "38f2ba9c8340ac7373a56d74faf97cbc7b4aad2d86d9bdc53729ca8c948d248e"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.StorageFailureError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "603fb2f67ab2e9914129411c0bf5ad8e6ef6b8d04f700b35a01318e6b9ede577"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OutcomeUnknownError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "05b6ef7dfc553970fa8a8c81fb08cca2cd06b1e1850ac76589ae4a63adc5aa9d"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestErrorKindsDistinct"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4224decbeb2a447947ffa1ef45d8623593dc6bc8e70a469fb8ab873535fcb67f"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-kinds"
+  content_hash: "720c253cbc4075f416c95b746b8ff471f4f147e717fd68cafb660dc9f6e3a498"
+  source_hash: "f66770f137fec573061dd9e30c04b72ac2d4553ab057efe51d034eef0ad454a4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestCrossPackageErrorSentinelDistinctness"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a3bfe88421b48b44d2d7a0db085550b93d9f6bfb54e6b030ec8e742777f7cbd1"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-classify"
+  content_hash: "98fe161468b3782976cc6c889d3c88b9aebe68be105125ac481c7f71650f7d3e"
+  source_hash: "76a986def0366d3a7e88cb92efa35739510be12301b47032a1b1b468460088a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Classify"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d41c82ba7ce555dec80eb612b1be5083afa89f085522f3301f2df2ca0d6119b4"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-classify"
+  content_hash: "98fe161468b3782976cc6c889d3c88b9aebe68be105125ac481c7f71650f7d3e"
+  source_hash: "76a986def0366d3a7e88cb92efa35739510be12301b47032a1b1b468460088a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Classification.CombinedCause"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8494045dac2ce5bd067f0c791c42c28550c0bda7ea357b78c8b57ccb84a2c9d1"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-lock-classify"
+  content_hash: "98fe161468b3782976cc6c889d3c88b9aebe68be105125ac481c7f71650f7d3e"
+  source_hash: "76a986def0366d3a7e88cb92efa35739510be12301b47032a1b1b468460088a0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestClassifyPrecedenceAndOSCausePreservation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f7aae1e26a4a6ed6662c3299613560511934dc252a3104a914b3218cba764335"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-path-first"
+  content_hash: "a4dc37697158f89381ce41bd0cd779cc44f3d54cff3f80000d5bc5b9c18ae9c9"
+  source_hash: "bcf9278bb47b81036610314ef0e2fb118ef8f09a28091eca1dc0d2113acce788"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.ValidatePath"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f0e80c8a06200b04afa8294859fcb3a7d7454676d7215f8e42c4d2534b1979aa"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-path-first"
+  content_hash: "a4dc37697158f89381ce41bd0cd779cc44f3d54cff3f80000d5bc5b9c18ae9c9"
+  source_hash: "bcf9278bb47b81036610314ef0e2fb118ef8f09a28091eca1dc0d2113acce788"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.ReadFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "707cf91260dba7ef851e8cfe11173e103b85e83f9c1214deb02fbef830fc6e2b"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-path-first"
+  content_hash: "a4dc37697158f89381ce41bd0cd779cc44f3d54cff3f80000d5bc5b9c18ae9c9"
+  source_hash: "bcf9278bb47b81036610314ef0e2fb118ef8f09a28091eca1dc0d2113acce788"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.ReadFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "071b92ea41b16af4b3bd9b75f21f0fdc8a3c9834323d837f05decbf115ac9065"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-path-first"
+  content_hash: "a4dc37697158f89381ce41bd0cd779cc44f3d54cff3f80000d5bc5b9c18ae9c9"
+  source_hash: "bcf9278bb47b81036610314ef0e2fb118ef8f09a28091eca1dc0d2113acce788"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestAdmissionPrecedenceConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01015c65bcfcf90d0ef7b6f888deb4d800d6a5e3e7118eec87658ee9d3ec4c59"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cancel"
+  content_hash: "71c9f973829023a1236540eed177b64320c60752c2c16cb66ef610dd1caf2786"
+  source_hash: "b693191a209d8b41665e919a54b370eebba05a3a2ac86f6f21afa87d37995f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.ReadFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "707cf91260dba7ef851e8cfe11173e103b85e83f9c1214deb02fbef830fc6e2b"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cancel"
+  content_hash: "71c9f973829023a1236540eed177b64320c60752c2c16cb66ef610dd1caf2786"
+  source_hash: "b693191a209d8b41665e919a54b370eebba05a3a2ac86f6f21afa87d37995f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.ReadFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "071b92ea41b16af4b3bd9b75f21f0fdc8a3c9834323d837f05decbf115ac9065"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cancel"
+  content_hash: "71c9f973829023a1236540eed177b64320c60752c2c16cb66ef610dd1caf2786"
+  source_hash: "b693191a209d8b41665e919a54b370eebba05a3a2ac86f6f21afa87d37995f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.Acquire"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e2beb24c4937d50f0c4190c2197b27507da1c4cf391fd70dad2d794fbb5b5a2"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cancel"
+  content_hash: "71c9f973829023a1236540eed177b64320c60752c2c16cb66ef610dd1caf2786"
+  source_hash: "b693191a209d8b41665e919a54b370eebba05a3a2ac86f6f21afa87d37995f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestAdmissionPrecedenceConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01015c65bcfcf90d0ef7b6f888deb4d800d6a5e3e7118eec87658ee9d3ec4c59"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-cancel"
+  content_hash: "71c9f973829023a1236540eed177b64320c60752c2c16cb66ef610dd1caf2786"
+  source_hash: "b693191a209d8b41665e919a54b370eebba05a3a2ac86f6f21afa87d37995f1e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestCancelBeforeCommitCleansUpLock"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "ce6635a6a330525cd1bc20851cab05882b8eafdf4cc2e4d262e6356364e7498c"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.OSTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ed85acb56b960b72bad4bbdda934cb6a048dbe243062cec95475227e0f2862b8"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.MemTree.AddFile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b790a358442b714ec7a0acc5889ebc4df89ab1cc568d9961f846669dd788fa29"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TempFile.PublishIfAbsent"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0baedf5cdca3e2eb378720d1412d484e68297ab4def3a60d69c20d23641fc10"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.AcquirePIDLock"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "59f149335d2d5f829d1250fa378a28d7e045b4b83a07a85c1485a90ce313b522"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/filetree.TestWritableEntryAddConformance"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fe8366e71ca0a5a36667ed20229d1d7eff695e97b524d200774348f958ef9bee"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPublishIfAbsentConcurrentRacers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "b614cbcce61cde83cf8b6603e298e8723eb9cec8b68a4b809323390262fd61df"
+}
+
+bindings {
+  requirement_id: "REQ-filesystem-concurrent"
+  content_hash: "c1de25302ecffe6201a7117ab7eafd0ce73deb53d06b594f0d41be08a6a8b1a2"
+  source_hash: "bd4cf2967d7187630cdd23ac0876be77c544850ff9ba4844f6711fefdb3b4eaa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/lib/lockfile.TestPIDLockSerializationAndNonRegularErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "4cfb2ec9d0432d48992ebc5ef1c457288f71acc9fea4d66269ff8a979b9fd75b"
+}

@@ -1,0 +1,1965 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-checkout-options-plain"
+  content_hash: "b943bea47140b15c590facf5e22f48056ba839968eda2a45096275b87dba02be"
+  source_hash: "da33c415c6c84247565d1a4e22b346bd2f5c25784f2d8e8276c9744b70da5d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CheckoutOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ad11becf7c77ca0b2fc3b9ac93c2655914a606eeb4075ed455d39b35124c8b55"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-options-plain"
+  content_hash: "b943bea47140b15c590facf5e22f48056ba839968eda2a45096275b87dba02be"
+  source_hash: "da33c415c6c84247565d1a4e22b346bd2f5c25784f2d8e8276c9744b70da5d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultCheckoutOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a603881a41f0d4af9624d2bb25e33020ef18ce4817f290a1a3d4f3ada7629de8"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-options-plain"
+  content_hash: "b943bea47140b15c590facf5e22f48056ba839968eda2a45096275b87dba02be"
+  source_hash: "da33c415c6c84247565d1a4e22b346bd2f5c25784f2d8e8276c9744b70da5d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-options-plain"
+  content_hash: "b943bea47140b15c590facf5e22f48056ba839968eda2a45096275b87dba02be"
+  source_hash: "da33c415c6c84247565d1a4e22b346bd2f5c25784f2d8e8276c9744b70da5d01"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestWorktreeOperationsStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e3367db92124c7bc89521f39915e00edef58866d96422fd1cdf886e5f8bedd0c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-plan-first"
+  content_hash: "751f71ec38facee5534d51cc2047aa3a9df9a6b0561c543b40e550e385e1c25e"
+  source_hash: "93c90a2f5c596431225a7185d6f36ad94f3091977efe555760a42665d4db5a82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-plan-first"
+  content_hash: "751f71ec38facee5534d51cc2047aa3a9df9a6b0561c543b40e550e385e1c25e"
+  source_hash: "93c90a2f5c596431225a7185d6f36ad94f3091977efe555760a42665d4db5a82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-plan-first"
+  content_hash: "751f71ec38facee5534d51cc2047aa3a9df9a6b0561c543b40e550e385e1c25e"
+  source_hash: "93c90a2f5c596431225a7185d6f36ad94f3091977efe555760a42665d4db5a82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-plan-first"
+  content_hash: "751f71ec38facee5534d51cc2047aa3a9df9a6b0561c543b40e550e385e1c25e"
+  source_hash: "93c90a2f5c596431225a7185d6f36ad94f3091977efe555760a42665d4db5a82"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-from-base"
+  content_hash: "763e3ae27823ee4bbaf74793060893a5d31e0d813ab69e986967e5129ce6ef99"
+  source_hash: "cb2e5bfa5958d1d13964adbf91ea57a64f2dd7918bd098606681143bc74d21c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-from-base"
+  content_hash: "763e3ae27823ee4bbaf74793060893a5d31e0d813ab69e986967e5129ce6ef99"
+  source_hash: "cb2e5bfa5958d1d13964adbf91ea57a64f2dd7918bd098606681143bc74d21c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-from-base"
+  content_hash: "763e3ae27823ee4bbaf74793060893a5d31e0d813ab69e986967e5129ce6ef99"
+  source_hash: "cb2e5bfa5958d1d13964adbf91ea57a64f2dd7918bd098606681143bc74d21c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-from-base"
+  content_hash: "763e3ae27823ee4bbaf74793060893a5d31e0d813ab69e986967e5129ce6ef99"
+  source_hash: "cb2e5bfa5958d1d13964adbf91ea57a64f2dd7918bd098606681143bc74d21c1"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+  clause_ordinal: 3
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutTwoTreeRapidProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "709e901d852a3b39a9d621f467bfe0f1b8ec402e7076107a2498ec935e251bb9"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutTwoTreeRapidProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "709e901d852a3b39a9d621f467bfe0f1b8ec402e7076107a2498ec935e251bb9"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-checkout-rules"
+  content_hash: "dd28be7cf99ca6f7ccf8a39c9824d79b73b719f27549fa75e8b791edd3cf6f3f"
+  source_hash: "c805038ff90a57d84aaa1aa532a5f5420c5d3d7ead3745f89d7243911e006e37"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutTwoTreeRapidProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "709e901d852a3b39a9d621f467bfe0f1b8ec402e7076107a2498ec935e251bb9"
+  clause_ordinal: 3
+}
+
+bindings {
+  requirement_id: "REQ-checkout-keep-local"
+  content_hash: "0dd534d06337a83f30691bc8d311c5abb061d40d14b5f99efebba46ed7124e25"
+  source_hash: "6b49b4875b4b5c32da6ff1cda7e4790f1f1d30cf528ba3ede3d426e8aecf4fe6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-keep-local"
+  content_hash: "0dd534d06337a83f30691bc8d311c5abb061d40d14b5f99efebba46ed7124e25"
+  source_hash: "6b49b4875b4b5c32da6ff1cda7e4790f1f1d30cf528ba3ede3d426e8aecf4fe6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-keep-local"
+  content_hash: "0dd534d06337a83f30691bc8d311c5abb061d40d14b5f99efebba46ed7124e25"
+  source_hash: "6b49b4875b4b5c32da6ff1cda7e4790f1f1d30cf528ba3ede3d426e8aecf4fe6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-keep-local"
+  content_hash: "0dd534d06337a83f30691bc8d311c5abb061d40d14b5f99efebba46ed7124e25"
+  source_hash: "6b49b4875b4b5c32da6ff1cda7e4790f1f1d30cf528ba3ede3d426e8aecf4fe6"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-mode-rules"
+  content_hash: "a9f549949192b5b03033a0ea660973f248c75e5ffd3c99c95fc9c70163c17752"
+  source_hash: "eca5203086a7ad348e18c547492e497e8afb7558109b53e04651de79d27fbd6c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-mode-rules"
+  content_hash: "a9f549949192b5b03033a0ea660973f248c75e5ffd3c99c95fc9c70163c17752"
+  source_hash: "eca5203086a7ad348e18c547492e497e8afb7558109b53e04651de79d27fbd6c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-mode-rules"
+  content_hash: "a9f549949192b5b03033a0ea660973f248c75e5ffd3c99c95fc9c70163c17752"
+  source_hash: "eca5203086a7ad348e18c547492e497e8afb7558109b53e04651de79d27fbd6c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-mode-rules"
+  content_hash: "a9f549949192b5b03033a0ea660973f248c75e5ffd3c99c95fc9c70163c17752"
+  source_hash: "eca5203086a7ad348e18c547492e497e8afb7558109b53e04651de79d27fbd6c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-checkout-mode-rules"
+  content_hash: "a9f549949192b5b03033a0ea660973f248c75e5ffd3c99c95fc9c70163c17752"
+  source_hash: "eca5203086a7ad348e18c547492e497e8afb7558109b53e04651de79d27fbd6c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-checkout-mode-rules"
+  content_hash: "a9f549949192b5b03033a0ea660973f248c75e5ffd3c99c95fc9c70163c17752"
+  source_hash: "eca5203086a7ad348e18c547492e497e8afb7558109b53e04651de79d27fbd6c"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+  clause_ordinal: 3
+}
+
+bindings {
+  requirement_id: "REQ-checkout-empty-target"
+  content_hash: "3409becd886bc76cc50ffe95d079f6da4127494d3e5530af4bf6c1a876d1002d"
+  source_hash: "27ad42d8200832352dc290592a4f2071099965825b279100c2461c25e1e96cef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-empty-target"
+  content_hash: "3409becd886bc76cc50ffe95d079f6da4127494d3e5530af4bf6c1a876d1002d"
+  source_hash: "27ad42d8200832352dc290592a4f2071099965825b279100c2461c25e1e96cef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-empty-target"
+  content_hash: "3409becd886bc76cc50ffe95d079f6da4127494d3e5530af4bf6c1a876d1002d"
+  source_hash: "27ad42d8200832352dc290592a4f2071099965825b279100c2461c25e1e96cef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-empty-target"
+  content_hash: "3409becd886bc76cc50ffe95d079f6da4127494d3e5530af4bf6c1a876d1002d"
+  source_hash: "27ad42d8200832352dc290592a4f2071099965825b279100c2461c25e1e96cef"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflicts-listed"
+  content_hash: "a9f333dc1f896c5daa10a3ae52e05919703f94041e32a9856e0d0cc5a95116cc"
+  source_hash: "dd3a1420111a86e906e3fc9c91903f3b80300700499c098bf0f2beb6edb2ba00"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflicts-listed"
+  content_hash: "a9f333dc1f896c5daa10a3ae52e05919703f94041e32a9856e0d0cc5a95116cc"
+  source_hash: "dd3a1420111a86e906e3fc9c91903f3b80300700499c098bf0f2beb6edb2ba00"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflicts-listed"
+  content_hash: "a9f333dc1f896c5daa10a3ae52e05919703f94041e32a9856e0d0cc5a95116cc"
+  source_hash: "dd3a1420111a86e906e3fc9c91903f3b80300700499c098bf0f2beb6edb2ba00"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflicts-listed"
+  content_hash: "a9f333dc1f896c5daa10a3ae52e05919703f94041e32a9856e0d0cc5a95116cc"
+  source_hash: "dd3a1420111a86e906e3fc9c91903f3b80300700499c098bf0f2beb6edb2ba00"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflict-refuses"
+  content_hash: "0d5eadc5bebec2825f0f6adeff509280bbdc132a030bb16b1b651cd3b061922c"
+  source_hash: "1dc2c16bd9bef8af03118787c00d2f6ef745ee5645a513712b6d5f671aefe86a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflict-refuses"
+  content_hash: "0d5eadc5bebec2825f0f6adeff509280bbdc132a030bb16b1b651cd3b061922c"
+  source_hash: "1dc2c16bd9bef8af03118787c00d2f6ef745ee5645a513712b6d5f671aefe86a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflict-refuses"
+  content_hash: "0d5eadc5bebec2825f0f6adeff509280bbdc132a030bb16b1b651cd3b061922c"
+  source_hash: "1dc2c16bd9bef8af03118787c00d2f6ef745ee5645a513712b6d5f671aefe86a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conflict-refuses"
+  content_hash: "0d5eadc5bebec2825f0f6adeff509280bbdc132a030bb16b1b651cd3b061922c"
+  source_hash: "1dc2c16bd9bef8af03118787c00d2f6ef745ee5645a513712b6d5f671aefe86a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-ignored"
+  content_hash: "727ed2d61deee6d7e8c29ea835a9fa329586d38b98eac69e7042d0619b75c175"
+  source_hash: "47295631112037ab5a66a297e5b40c953ee77b69a3836afb58b8b52d64f4d950"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-ignored"
+  content_hash: "727ed2d61deee6d7e8c29ea835a9fa329586d38b98eac69e7042d0619b75c175"
+  source_hash: "47295631112037ab5a66a297e5b40c953ee77b69a3836afb58b8b52d64f4d950"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-ignored"
+  content_hash: "727ed2d61deee6d7e8c29ea835a9fa329586d38b98eac69e7042d0619b75c175"
+  source_hash: "47295631112037ab5a66a297e5b40c953ee77b69a3836afb58b8b52d64f4d950"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-ignored"
+  content_hash: "727ed2d61deee6d7e8c29ea835a9fa329586d38b98eac69e7042d0619b75c175"
+  source_hash: "47295631112037ab5a66a297e5b40c953ee77b69a3836afb58b8b52d64f4d950"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe"
+  content_hash: "24509ac67c6ee8e41fd359ac1dd212b8781c4647436e792789df5b74812843be"
+  source_hash: "28207a189aeaa0be793b7ae192c343d1aa11b3021a898c3e4df4703ccfd4f4b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe"
+  content_hash: "24509ac67c6ee8e41fd359ac1dd212b8781c4647436e792789df5b74812843be"
+  source_hash: "28207a189aeaa0be793b7ae192c343d1aa11b3021a898c3e4df4703ccfd4f4b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe"
+  content_hash: "24509ac67c6ee8e41fd359ac1dd212b8781c4647436e792789df5b74812843be"
+  source_hash: "28207a189aeaa0be793b7ae192c343d1aa11b3021a898c3e4df4703ccfd4f4b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe"
+  content_hash: "24509ac67c6ee8e41fd359ac1dd212b8781c4647436e792789df5b74812843be"
+  source_hash: "28207a189aeaa0be793b7ae192c343d1aa11b3021a898c3e4df4703ccfd4f4b5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-no-link-write"
+  content_hash: "32dab64ad6430b1349bd12d5aa46441fb47c36fcf31c1936aabc570976c1a028"
+  source_hash: "9e563d029db6d610678b9c45344abb7be9cef0186572a6a3a5eddc00855e0403"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-no-link-write"
+  content_hash: "32dab64ad6430b1349bd12d5aa46441fb47c36fcf31c1936aabc570976c1a028"
+  source_hash: "9e563d029db6d610678b9c45344abb7be9cef0186572a6a3a5eddc00855e0403"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-no-link-write"
+  content_hash: "32dab64ad6430b1349bd12d5aa46441fb47c36fcf31c1936aabc570976c1a028"
+  source_hash: "9e563d029db6d610678b9c45344abb7be9cef0186572a6a3a5eddc00855e0403"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-no-link-write"
+  content_hash: "32dab64ad6430b1349bd12d5aa46441fb47c36fcf31c1936aabc570976c1a028"
+  source_hash: "9e563d029db6d610678b9c45344abb7be9cef0186572a6a3a5eddc00855e0403"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-not-representable"
+  content_hash: "f0b3768243122e252b29f7bc90ad87878d44445769665d542ae129d18f53896d"
+  source_hash: "e908c8b4877c2a4292773be96dbbd4e8d7504545bc24c64b6deb9139b9a52d84"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-not-representable"
+  content_hash: "f0b3768243122e252b29f7bc90ad87878d44445769665d542ae129d18f53896d"
+  source_hash: "e908c8b4877c2a4292773be96dbbd4e8d7504545bc24c64b6deb9139b9a52d84"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-not-representable"
+  content_hash: "f0b3768243122e252b29f7bc90ad87878d44445769665d542ae129d18f53896d"
+  source_hash: "e908c8b4877c2a4292773be96dbbd4e8d7504545bc24c64b6deb9139b9a52d84"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-not-representable"
+  content_hash: "f0b3768243122e252b29f7bc90ad87878d44445769665d542ae129d18f53896d"
+  source_hash: "e908c8b4877c2a4292773be96dbbd4e8d7504545bc24c64b6deb9139b9a52d84"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unheld-properties"
+  content_hash: "82a1e3d624587248794926142ee241d17cc4f3f468120448d3df53d2ff983b5c"
+  source_hash: "8fec623ca20a54bbb5ece24d71a404c113aebf5533efb3568e27fdb161b6787d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unheld-properties"
+  content_hash: "82a1e3d624587248794926142ee241d17cc4f3f468120448d3df53d2ff983b5c"
+  source_hash: "8fec623ca20a54bbb5ece24d71a404c113aebf5533efb3568e27fdb161b6787d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unheld-properties"
+  content_hash: "82a1e3d624587248794926142ee241d17cc4f3f468120448d3df53d2ff983b5c"
+  source_hash: "8fec623ca20a54bbb5ece24d71a404c113aebf5533efb3568e27fdb161b6787d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unheld-properties"
+  content_hash: "82a1e3d624587248794926142ee241d17cc4f3f468120448d3df53d2ff983b5c"
+  source_hash: "8fec623ca20a54bbb5ece24d71a404c113aebf5533efb3568e27fdb161b6787d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-bound"
+  content_hash: "ecbe1353363860d4511408126c01a27aac1c0c1841583e17db5757b6c85b5937"
+  source_hash: "523b4b7a0f08e2f17af864717717a162878fc49e8d3b5776553ec13e6d7079f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-bound"
+  content_hash: "ecbe1353363860d4511408126c01a27aac1c0c1841583e17db5757b6c85b5937"
+  source_hash: "523b4b7a0f08e2f17af864717717a162878fc49e8d3b5776553ec13e6d7079f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-bound"
+  content_hash: "ecbe1353363860d4511408126c01a27aac1c0c1841583e17db5757b6c85b5937"
+  source_hash: "523b4b7a0f08e2f17af864717717a162878fc49e8d3b5776553ec13e6d7079f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-bound"
+  content_hash: "ecbe1353363860d4511408126c01a27aac1c0c1841583e17db5757b6c85b5937"
+  source_hash: "523b4b7a0f08e2f17af864717717a162878fc49e8d3b5776553ec13e6d7079f7"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch"
+  content_hash: "ca2d879f05066336a35e3e3d4e24b2d341919c22d6ee720a79129afc56d9d057"
+  source_hash: "6dac5f0ca1790340539d928a37255b0b9ee3e4f228d08511aebc0709eb403a65"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch"
+  content_hash: "ca2d879f05066336a35e3e3d4e24b2d341919c22d6ee720a79129afc56d9d057"
+  source_hash: "6dac5f0ca1790340539d928a37255b0b9ee3e4f228d08511aebc0709eb403a65"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch"
+  content_hash: "ca2d879f05066336a35e3e3d4e24b2d341919c22d6ee720a79129afc56d9d057"
+  source_hash: "6dac5f0ca1790340539d928a37255b0b9ee3e4f228d08511aebc0709eb403a65"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch"
+  content_hash: "ca2d879f05066336a35e3e3d4e24b2d341919c22d6ee720a79129afc56d9d057"
+  source_hash: "6dac5f0ca1790340539d928a37255b0b9ee3e4f228d08511aebc0709eb403a65"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch-preflight"
+  content_hash: "c8ea384ab74b4e29ae06f3032e9933a081bc22bb547ebde12a89e3bea8973fc5"
+  source_hash: "f4c97973e0e9fd50eb26c2ec8385cfee153b0ed69dcfb4754012345ad3b04ea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch-preflight"
+  content_hash: "c8ea384ab74b4e29ae06f3032e9933a081bc22bb547ebde12a89e3bea8973fc5"
+  source_hash: "f4c97973e0e9fd50eb26c2ec8385cfee153b0ed69dcfb4754012345ad3b04ea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch-preflight"
+  content_hash: "c8ea384ab74b4e29ae06f3032e9933a081bc22bb547ebde12a89e3bea8973fc5"
+  source_hash: "f4c97973e0e9fd50eb26c2ec8385cfee153b0ed69dcfb4754012345ad3b04ea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-promisor-prefetch-preflight"
+  content_hash: "c8ea384ab74b4e29ae06f3032e9933a081bc22bb547ebde12a89e3bea8973fc5"
+  source_hash: "f4c97973e0e9fd50eb26c2ec8385cfee153b0ed69dcfb4754012345ad3b04ea0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.SubmoduleCheckoutHandler"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "17abca20379a6fe0c512f6d27abeefff3e262e7c4cf51b536407ebb8d12a69a7"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestWorktreeOperationsStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e3367db92124c7bc89521f39915e00edef58866d96422fd1cdf886e5f8bedd0c"
+  clause_ordinal: 1
+}
+
+bindings {
+  requirement_id: "REQ-checkout-submodule-seam"
+  content_hash: "1ee84445c5e824d441888a01e07bc6c4152097c4cf2a027d45f3a5c4c6cf8834"
+  source_hash: "54084e9dd4f92d809d8d8b7229786b6b3201e8ce0cb629cc0920a5a251ba45b0"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestWorktreeOperationsStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e3367db92124c7bc89521f39915e00edef58866d96422fd1cdf886e5f8bedd0c"
+  clause_ordinal: 2
+}
+
+bindings {
+  requirement_id: "REQ-checkout-write-whole"
+  content_hash: "ac47528d55eb62fa1bc1f308f38e2a7cd5620008baba7a2260ecf9e75f5f252b"
+  source_hash: "6f50fbb3298422258587ed6e4177041613629b483728daf5ae9d50e0a10b7d0b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-write-whole"
+  content_hash: "ac47528d55eb62fa1bc1f308f38e2a7cd5620008baba7a2260ecf9e75f5f252b"
+  source_hash: "6f50fbb3298422258587ed6e4177041613629b483728daf5ae9d50e0a10b7d0b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-write-whole"
+  content_hash: "ac47528d55eb62fa1bc1f308f38e2a7cd5620008baba7a2260ecf9e75f5f252b"
+  source_hash: "6f50fbb3298422258587ed6e4177041613629b483728daf5ae9d50e0a10b7d0b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-write-whole"
+  content_hash: "ac47528d55eb62fa1bc1f308f38e2a7cd5620008baba7a2260ecf9e75f5f252b"
+  source_hash: "6f50fbb3298422258587ed6e4177041613629b483728daf5ae9d50e0a10b7d0b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interference"
+  content_hash: "8466c7950f94add80183fdbfa19ada2f9911fa506602a32732b929dff3899942"
+  source_hash: "dcdff938dbd639870102d5826cfe88d18307c9bbeaf97d4c3bac24a59261adca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interference"
+  content_hash: "8466c7950f94add80183fdbfa19ada2f9911fa506602a32732b929dff3899942"
+  source_hash: "dcdff938dbd639870102d5826cfe88d18307c9bbeaf97d4c3bac24a59261adca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interference"
+  content_hash: "8466c7950f94add80183fdbfa19ada2f9911fa506602a32732b929dff3899942"
+  source_hash: "dcdff938dbd639870102d5826cfe88d18307c9bbeaf97d4c3bac24a59261adca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interference"
+  content_hash: "8466c7950f94add80183fdbfa19ada2f9911fa506602a32732b929dff3899942"
+  source_hash: "dcdff938dbd639870102d5826cfe88d18307c9bbeaf97d4c3bac24a59261adca"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-order"
+  content_hash: "d9653febcbe7dece4c9763414fe45f29bbdfa51c7a261bbb2b7a8e9176fea0af"
+  source_hash: "6ec18156c8634dc17d5c39f1dae1518d0170f4f6ce1e13ceb0f83e0cc6edd194"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-order"
+  content_hash: "d9653febcbe7dece4c9763414fe45f29bbdfa51c7a261bbb2b7a8e9176fea0af"
+  source_hash: "6ec18156c8634dc17d5c39f1dae1518d0170f4f6ce1e13ceb0f83e0cc6edd194"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-order"
+  content_hash: "d9653febcbe7dece4c9763414fe45f29bbdfa51c7a261bbb2b7a8e9176fea0af"
+  source_hash: "6ec18156c8634dc17d5c39f1dae1518d0170f4f6ce1e13ceb0f83e0cc6edd194"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-order"
+  content_hash: "d9653febcbe7dece4c9763414fe45f29bbdfa51c7a261bbb2b7a8e9176fea0af"
+  source_hash: "6ec18156c8634dc17d5c39f1dae1518d0170f4f6ce1e13ceb0f83e0cc6edd194"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-base"
+  content_hash: "ba971acf995bde8fe4d03f24b622cfdf2cccaad17c5348f535b10d7f15309e11"
+  source_hash: "d1fd2420f7251f35efe87c67186dcdcff738b5a36ad47b8a5ea27a6f84fcd783"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-base"
+  content_hash: "ba971acf995bde8fe4d03f24b622cfdf2cccaad17c5348f535b10d7f15309e11"
+  source_hash: "d1fd2420f7251f35efe87c67186dcdcff738b5a36ad47b8a5ea27a6f84fcd783"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-base"
+  content_hash: "ba971acf995bde8fe4d03f24b622cfdf2cccaad17c5348f535b10d7f15309e11"
+  source_hash: "d1fd2420f7251f35efe87c67186dcdcff738b5a36ad47b8a5ea27a6f84fcd783"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-base"
+  content_hash: "ba971acf995bde8fe4d03f24b622cfdf2cccaad17c5348f535b10d7f15309e11"
+  source_hash: "d1fd2420f7251f35efe87c67186dcdcff738b5a36ad47b8a5ea27a6f84fcd783"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conversions"
+  content_hash: "282cd0a2f68379b3df805ed8603b43e62e47e82a125bd10f359885dc95a894a5"
+  source_hash: "5d41bc920ded88b309eade9c98d47db5dbda788fb225e0cdf9264ac69a0a56a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conversions"
+  content_hash: "282cd0a2f68379b3df805ed8603b43e62e47e82a125bd10f359885dc95a894a5"
+  source_hash: "5d41bc920ded88b309eade9c98d47db5dbda788fb225e0cdf9264ac69a0a56a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conversions"
+  content_hash: "282cd0a2f68379b3df805ed8603b43e62e47e82a125bd10f359885dc95a894a5"
+  source_hash: "5d41bc920ded88b309eade9c98d47db5dbda788fb225e0cdf9264ac69a0a56a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-conversions"
+  content_hash: "282cd0a2f68379b3df805ed8603b43e62e47e82a125bd10f359885dc95a894a5"
+  source_hash: "5d41bc920ded88b309eade9c98d47db5dbda788fb225e0cdf9264ac69a0a56a5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-read-only"
+  content_hash: "e22451b11321b5c547217e820fed09ebc8ec273c96045efbf61846c6c8aeec3b"
+  source_hash: "ddc660025120a22afdd677eae9a3c3a592c153c4d982e1d844edd74f8b5c10ae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ReadOnlyRule"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "569b616c07e24c6c097e2a92f81febc4929e322b3b9802fb21913e62ef9cc884"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-read-only"
+  content_hash: "e22451b11321b5c547217e820fed09ebc8ec273c96045efbf61846c6c8aeec3b"
+  source_hash: "ddc660025120a22afdd677eae9a3c3a592c153c4d982e1d844edd74f8b5c10ae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-read-only"
+  content_hash: "e22451b11321b5c547217e820fed09ebc8ec273c96045efbf61846c6c8aeec3b"
+  source_hash: "ddc660025120a22afdd677eae9a3c3a592c153c4d982e1d844edd74f8b5c10ae"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-head-separate"
+  content_hash: "a3aa900e3b6896f9b693933c98c5a8c0cb2ebb829afb91add4a864c630ce7471"
+  source_hash: "63beabd0a48d4671d8b2579b00d9d8b375a21ad6c55df3ff5b578d68bbfacfe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-head-separate"
+  content_hash: "a3aa900e3b6896f9b693933c98c5a8c0cb2ebb829afb91add4a864c630ce7471"
+  source_hash: "63beabd0a48d4671d8b2579b00d9d8b375a21ad6c55df3ff5b578d68bbfacfe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-head-separate"
+  content_hash: "a3aa900e3b6896f9b693933c98c5a8c0cb2ebb829afb91add4a864c630ce7471"
+  source_hash: "63beabd0a48d4671d8b2579b00d9d8b375a21ad6c55df3ff5b578d68bbfacfe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-head-separate"
+  content_hash: "a3aa900e3b6896f9b693933c98c5a8c0cb2ebb829afb91add4a864c630ce7471"
+  source_hash: "63beabd0a48d4671d8b2579b00d9d8b375a21ad6c55df3ff5b578d68bbfacfe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-head-separate"
+  content_hash: "a3aa900e3b6896f9b693933c98c5a8c0cb2ebb829afb91add4a864c630ce7471"
+  source_hash: "63beabd0a48d4671d8b2579b00d9d8b375a21ad6c55df3ff5b578d68bbfacfe5"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/internal/arch.TestWorktreeOperationsStructuralContracts"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e3367db92124c7bc89521f39915e00edef58866d96422fd1cdf886e5f8bedd0c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-switch"
+  content_hash: "93b1db7577b7a4def4c212f1a75bd35f2d0f78896708fa8d4a777d0ec8053f77"
+  source_hash: "9fbdea831138a2c8df3953658ce9b12c054ea2b2e5c681a8b6f47b3ce7494f04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.SwitchOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e1d59199c83b9171718320fe35ef19528e958bf335f1b59a03ee150440476915"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-switch"
+  content_hash: "93b1db7577b7a4def4c212f1a75bd35f2d0f78896708fa8d4a777d0ec8053f77"
+  source_hash: "9fbdea831138a2c8df3953658ce9b12c054ea2b2e5c681a8b6f47b3ce7494f04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Switch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "890246ae52079264b5f406deeb4a35d134e877cd360f287f51512d0de4fc509e"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-switch"
+  content_hash: "93b1db7577b7a4def4c212f1a75bd35f2d0f78896708fa8d4a777d0ec8053f77"
+  source_hash: "9fbdea831138a2c8df3953658ce9b12c054ea2b2e5c681a8b6f47b3ce7494f04"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-switch-undo"
+  content_hash: "47b2c3c431d02fe5ac0b6850a349d35cf30f9bba6ce91233de931a223a3e945d"
+  source_hash: "bb7638f37693a823677e72e007a480c3e8c9f134119ab162e35e28940e48ab50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.SwitchOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e1d59199c83b9171718320fe35ef19528e958bf335f1b59a03ee150440476915"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-switch-undo"
+  content_hash: "47b2c3c431d02fe5ac0b6850a349d35cf30f9bba6ce91233de931a223a3e945d"
+  source_hash: "bb7638f37693a823677e72e007a480c3e8c9f134119ab162e35e28940e48ab50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Switch"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "890246ae52079264b5f406deeb4a35d134e877cd360f287f51512d0de4fc509e"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-switch-undo"
+  content_hash: "47b2c3c431d02fe5ac0b6850a349d35cf30f9bba6ce91233de931a223a3e945d"
+  source_hash: "bb7638f37693a823677e72e007a480c3e8c9f134119ab162e35e28940e48ab50"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-atomic"
+  content_hash: "e38fa0ae3686c9d1d1762dd6f7ab9d2132762805dc378cc58764719f55d3b1f1"
+  source_hash: "457521889eaaca885cf079df1fa603e0b6a4d10cbee05cb958e06c5c9faccfcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-atomic"
+  content_hash: "e38fa0ae3686c9d1d1762dd6f7ab9d2132762805dc378cc58764719f55d3b1f1"
+  source_hash: "457521889eaaca885cf079df1fa603e0b6a4d10cbee05cb958e06c5c9faccfcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-atomic"
+  content_hash: "e38fa0ae3686c9d1d1762dd6f7ab9d2132762805dc378cc58764719f55d3b1f1"
+  source_hash: "457521889eaaca885cf079df1fa603e0b6a4d10cbee05cb958e06c5c9faccfcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-atomic"
+  content_hash: "e38fa0ae3686c9d1d1762dd6f7ab9d2132762805dc378cc58764719f55d3b1f1"
+  source_hash: "457521889eaaca885cf079df1fa603e0b6a4d10cbee05cb958e06c5c9faccfcc"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-resumable"
+  content_hash: "41cda80c83c2a594f0600de24ef52d480d89b79c49fcde0899fab74d06fbf96b"
+  source_hash: "57fe2e86d2edceefa032a1caf9dcdf67e12ced1b65c90a0ce5758023af6d4c3e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-resumable"
+  content_hash: "41cda80c83c2a594f0600de24ef52d480d89b79c49fcde0899fab74d06fbf96b"
+  source_hash: "57fe2e86d2edceefa032a1caf9dcdf67e12ced1b65c90a0ce5758023af6d4c3e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-resumable"
+  content_hash: "41cda80c83c2a594f0600de24ef52d480d89b79c49fcde0899fab74d06fbf96b"
+  source_hash: "57fe2e86d2edceefa032a1caf9dcdf67e12ced1b65c90a0ce5758023af6d4c3e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-resumable"
+  content_hash: "41cda80c83c2a594f0600de24ef52d480d89b79c49fcde0899fab74d06fbf96b"
+  source_hash: "57fe2e86d2edceefa032a1caf9dcdf67e12ced1b65c90a0ce5758023af6d4c3e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interrupted"
+  content_hash: "7cbc8746f5e10108b1e70967775106e6a444388d8796c31072bdfae920ee1d02"
+  source_hash: "22fbbd4be12e6f046b2ff4e1dde7f45f0c8881335ffb78bbee0d1b765841b9b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interrupted"
+  content_hash: "7cbc8746f5e10108b1e70967775106e6a444388d8796c31072bdfae920ee1d02"
+  source_hash: "22fbbd4be12e6f046b2ff4e1dde7f45f0c8881335ffb78bbee0d1b765841b9b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interrupted"
+  content_hash: "7cbc8746f5e10108b1e70967775106e6a444388d8796c31072bdfae920ee1d02"
+  source_hash: "22fbbd4be12e6f046b2ff4e1dde7f45f0c8881335ffb78bbee0d1b765841b9b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-interrupted"
+  content_hash: "7cbc8746f5e10108b1e70967775106e6a444388d8796c31072bdfae920ee1d02"
+  source_hash: "22fbbd4be12e6f046b2ff4e1dde7f45f0c8881335ffb78bbee0d1b765841b9b4"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse"
+  content_hash: "0a56d2e4df23cbcbfb1e48a0f0999032a16121b86e194b9ddae14850af26653f"
+  source_hash: "1bd3dff382c3dd236568022925588256c8fca7d4a834b33846fddbad43b58a4e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.SparseMatcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d04b8bf136361edbbf006b49b8d180bda3e613db64797013d4b420b1c5d9ab4b"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse"
+  content_hash: "0a56d2e4df23cbcbfb1e48a0f0999032a16121b86e194b9ddae14850af26653f"
+  source_hash: "1bd3dff382c3dd236568022925588256c8fca7d4a834b33846fddbad43b58a4e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse"
+  content_hash: "0a56d2e4df23cbcbfb1e48a0f0999032a16121b86e194b9ddae14850af26653f"
+  source_hash: "1bd3dff382c3dd236568022925588256c8fca7d4a834b33846fddbad43b58a4e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse"
+  content_hash: "0a56d2e4df23cbcbfb1e48a0f0999032a16121b86e194b9ddae14850af26653f"
+  source_hash: "1bd3dff382c3dd236568022925588256c8fca7d4a834b33846fddbad43b58a4e"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse-widen"
+  content_hash: "abdde35391904e6bce1e65dd8ea3e03341a1bcda422144798ba42e89d6c60f2a"
+  source_hash: "9ca4a26b954e26b0a3cec037b0199cd5aacd448d93d37abf613442e6f1f2a477"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.SparseMatcher"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d04b8bf136361edbbf006b49b8d180bda3e613db64797013d4b420b1c5d9ab4b"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse-widen"
+  content_hash: "abdde35391904e6bce1e65dd8ea3e03341a1bcda422144798ba42e89d6c60f2a"
+  source_hash: "9ca4a26b954e26b0a3cec037b0199cd5aacd448d93d37abf613442e6f1f2a477"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse-widen"
+  content_hash: "abdde35391904e6bce1e65dd8ea3e03341a1bcda422144798ba42e89d6c60f2a"
+  source_hash: "9ca4a26b954e26b0a3cec037b0199cd5aacd448d93d37abf613442e6f1f2a477"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-sparse-widen"
+  content_hash: "abdde35391904e6bce1e65dd8ea3e03341a1bcda422144798ba42e89d6c60f2a"
+  source_hash: "9ca4a26b954e26b0a3cec037b0199cd5aacd448d93d37abf613442e6f1f2a477"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export"
+  content_hash: "d6370a24a1b0fb66cbfdabc4a699261f25c565fce22c4d61426b3177f6bf6c03"
+  source_hash: "1549cc3ae2d0f1e57c07bb3c821d77d77cabe13455f47d177cd0fb44be5f852d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6cbf3827e6261f32ad1f1ad1f744e181a40bf94c5c8982d608e2a89204a7dba8"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export"
+  content_hash: "d6370a24a1b0fb66cbfdabc4a699261f25c565fce22c4d61426b3177f6bf6c03"
+  source_hash: "1549cc3ae2d0f1e57c07bb3c821d77d77cabe13455f47d177cd0fb44be5f852d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e80cd9ac0f41e7da972d0def302a021793e773c568249a0448c0d2f6a9992765"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export"
+  content_hash: "d6370a24a1b0fb66cbfdabc4a699261f25c565fce22c4d61426b3177f6bf6c03"
+  source_hash: "1549cc3ae2d0f1e57c07bb3c821d77d77cabe13455f47d177cd0fb44be5f852d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ebf21aee9eccb2542e18416febdc799fdeb4189b5b49f9457a6c19dc0bb9e10"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export"
+  content_hash: "d6370a24a1b0fb66cbfdabc4a699261f25c565fce22c4d61426b3177f6bf6c03"
+  source_hash: "1549cc3ae2d0f1e57c07bb3c821d77d77cabe13455f47d177cd0fb44be5f852d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-occupied"
+  content_hash: "b4632f50950f11c70c6cbb006137884041155649d1859a6373dd9127ab944dd5"
+  source_hash: "dc7e92c08e3cf48600dcb40b37709d63d59da3c10aea228999f35d0f817d8bfa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6cbf3827e6261f32ad1f1ad1f744e181a40bf94c5c8982d608e2a89204a7dba8"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-occupied"
+  content_hash: "b4632f50950f11c70c6cbb006137884041155649d1859a6373dd9127ab944dd5"
+  source_hash: "dc7e92c08e3cf48600dcb40b37709d63d59da3c10aea228999f35d0f817d8bfa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e80cd9ac0f41e7da972d0def302a021793e773c568249a0448c0d2f6a9992765"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-occupied"
+  content_hash: "b4632f50950f11c70c6cbb006137884041155649d1859a6373dd9127ab944dd5"
+  source_hash: "dc7e92c08e3cf48600dcb40b37709d63d59da3c10aea228999f35d0f817d8bfa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ebf21aee9eccb2542e18416febdc799fdeb4189b5b49f9457a6c19dc0bb9e10"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-occupied"
+  content_hash: "b4632f50950f11c70c6cbb006137884041155649d1859a6373dd9127ab944dd5"
+  source_hash: "dc7e92c08e3cf48600dcb40b37709d63d59da3c10aea228999f35d0f817d8bfa"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-adds"
+  content_hash: "3391247a6eca83724103f66a7f0e93cc910b0b7cb70cec7de0735362aa74e6df"
+  source_hash: "d0ded97c949499728a4accffe83a1e3a6a653b7ac1102963b5e8a5ba19b7092a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6cbf3827e6261f32ad1f1ad1f744e181a40bf94c5c8982d608e2a89204a7dba8"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-adds"
+  content_hash: "3391247a6eca83724103f66a7f0e93cc910b0b7cb70cec7de0735362aa74e6df"
+  source_hash: "d0ded97c949499728a4accffe83a1e3a6a653b7ac1102963b5e8a5ba19b7092a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e80cd9ac0f41e7da972d0def302a021793e773c568249a0448c0d2f6a9992765"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-adds"
+  content_hash: "3391247a6eca83724103f66a7f0e93cc910b0b7cb70cec7de0735362aa74e6df"
+  source_hash: "d0ded97c949499728a4accffe83a1e3a6a653b7ac1102963b5e8a5ba19b7092a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ebf21aee9eccb2542e18416febdc799fdeb4189b5b49f9457a6c19dc0bb9e10"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-adds"
+  content_hash: "3391247a6eca83724103f66a7f0e93cc910b0b7cb70cec7de0735362aa74e6df"
+  source_hash: "d0ded97c949499728a4accffe83a1e3a6a653b7ac1102963b5e8a5ba19b7092a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-order"
+  content_hash: "886b799d3f135b7bd92ab59edc63e848b9d11ef8c272f899bf6ce8a15d4302ff"
+  source_hash: "06cf1f72ecebb758aac419877c1853c8e24805d9828e9b9dab84b025e5193aad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6cbf3827e6261f32ad1f1ad1f744e181a40bf94c5c8982d608e2a89204a7dba8"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-order"
+  content_hash: "886b799d3f135b7bd92ab59edc63e848b9d11ef8c272f899bf6ce8a15d4302ff"
+  source_hash: "06cf1f72ecebb758aac419877c1853c8e24805d9828e9b9dab84b025e5193aad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e80cd9ac0f41e7da972d0def302a021793e773c568249a0448c0d2f6a9992765"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-order"
+  content_hash: "886b799d3f135b7bd92ab59edc63e848b9d11ef8c272f899bf6ce8a15d4302ff"
+  source_hash: "06cf1f72ecebb758aac419877c1853c8e24805d9828e9b9dab84b025e5193aad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ebf21aee9eccb2542e18416febdc799fdeb4189b5b49f9457a6c19dc0bb9e10"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-order"
+  content_hash: "886b799d3f135b7bd92ab59edc63e848b9d11ef8c272f899bf6ce8a15d4302ff"
+  source_hash: "06cf1f72ecebb758aac419877c1853c8e24805d9828e9b9dab84b025e5193aad"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-stepwise"
+  content_hash: "d142da42475ef62a7112e41a3b9cafd202b50ae6f3b79cd6a65cbac6655b158f"
+  source_hash: "24301d88f3f80fce43f7d181444f166ed4c846e0a167251095b68cd4f79cf29d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6cbf3827e6261f32ad1f1ad1f744e181a40bf94c5c8982d608e2a89204a7dba8"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-stepwise"
+  content_hash: "d142da42475ef62a7112e41a3b9cafd202b50ae6f3b79cd6a65cbac6655b158f"
+  source_hash: "24301d88f3f80fce43f7d181444f166ed4c846e0a167251095b68cd4f79cf29d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.DefaultExportOptions"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e80cd9ac0f41e7da972d0def302a021793e773c568249a0448c0d2f6a9992765"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-stepwise"
+  content_hash: "d142da42475ef62a7112e41a3b9cafd202b50ae6f3b79cd6a65cbac6655b158f"
+  source_hash: "24301d88f3f80fce43f7d181444f166ed4c846e0a167251095b68cd4f79cf29d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.ExportTree"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0ebf21aee9eccb2542e18416febdc799fdeb4189b5b49f9457a6c19dc0bb9e10"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-export-stepwise"
+  content_hash: "d142da42475ef62a7112e41a3b9cafd202b50ae6f3b79cd6a65cbac6655b158f"
+  source_hash: "24301d88f3f80fce43f7d181444f166ed4c846e0a167251095b68cd4f79cf29d"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-outcomes"
+  content_hash: "9685bd563319437cdfdbd4732a94ed4b822a73e5c9692a6e7555c5a606a45964"
+  source_hash: "ce8d3946499f5ee53c2e252e733cc2d2367a07540111e2798a836f70d4ff6b48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-outcomes"
+  content_hash: "9685bd563319437cdfdbd4732a94ed4b822a73e5c9692a6e7555c5a606a45964"
+  source_hash: "ce8d3946499f5ee53c2e252e733cc2d2367a07540111e2798a836f70d4ff6b48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-outcomes"
+  content_hash: "9685bd563319437cdfdbd4732a94ed4b822a73e5c9692a6e7555c5a606a45964"
+  source_hash: "ce8d3946499f5ee53c2e252e733cc2d2367a07540111e2798a836f70d4ff6b48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-outcomes"
+  content_hash: "9685bd563319437cdfdbd4732a94ed4b822a73e5c9692a6e7555c5a606a45964"
+  source_hash: "ce8d3946499f5ee53c2e252e733cc2d2367a07540111e2798a836f70d4ff6b48"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-truthful"
+  content_hash: "f9097247290a9a97606c831c0a947c50b9a2e7d2641fd2e2de4ce28dd476096b"
+  source_hash: "749039678ff9ceb7cf3cfb35f25d5de4a17fc2ec749fb1b52735418b8326dc42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-truthful"
+  content_hash: "f9097247290a9a97606c831c0a947c50b9a2e7d2641fd2e2de4ce28dd476096b"
+  source_hash: "749039678ff9ceb7cf3cfb35f25d5de4a17fc2ec749fb1b52735418b8326dc42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-truthful"
+  content_hash: "f9097247290a9a97606c831c0a947c50b9a2e7d2641fd2e2de4ce28dd476096b"
+  source_hash: "749039678ff9ceb7cf3cfb35f25d5de4a17fc2ec749fb1b52735418b8326dc42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-truthful"
+  content_hash: "f9097247290a9a97606c831c0a947c50b9a2e7d2641fd2e2de4ce28dd476096b"
+  source_hash: "749039678ff9ceb7cf3cfb35f25d5de4a17fc2ec749fb1b52735418b8326dc42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-truthful"
+  content_hash: "f9097247290a9a97606c831c0a947c50b9a2e7d2641fd2e2de4ce28dd476096b"
+  source_hash: "749039678ff9ceb7cf3cfb35f25d5de4a17fc2ec749fb1b52735418b8326dc42"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutTwoTreeRapidProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "709e901d852a3b39a9d621f467bfe0f1b8ec402e7076107a2498ec935e251bb9"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-kinds"
+  content_hash: "c90f46d1f8ecb485eed8960774a0ea90c9917c21e5a2e2d5325a527826b3797a"
+  source_hash: "ac8629a3bff475e441e7ee9e3ca970d5e4a6b5dea0a3120446137b0ce363b25f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CheckoutConflictError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0c8cec0ca554b273afa982c5558f42ac089d5d4574b4f13cb3761eb63fa4a63"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-kinds"
+  content_hash: "c90f46d1f8ecb485eed8960774a0ea90c9917c21e5a2e2d5325a527826b3797a"
+  source_hash: "ac8629a3bff475e441e7ee9e3ca970d5e4a6b5dea0a3120446137b0ce363b25f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.StalePlanError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1b6609b5ac03bd89aef1a5f1cabbd4d5adebe6cc16c175255a4a5693d6b7db98"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-kinds"
+  content_hash: "c90f46d1f8ecb485eed8960774a0ea90c9917c21e5a2e2d5325a527826b3797a"
+  source_hash: "ac8629a3bff475e441e7ee9e3ca970d5e4a6b5dea0a3120446137b0ce363b25f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.NotRepresentableError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c7fc89223e802c3dabda4aa40ce8c7cb260c700331a646632faf8156b1ef71b3"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-kinds"
+  content_hash: "c90f46d1f8ecb485eed8960774a0ea90c9917c21e5a2e2d5325a527826b3797a"
+  source_hash: "ac8629a3bff475e441e7ee9e3ca970d5e4a6b5dea0a3120446137b0ce363b25f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-kinds"
+  content_hash: "c90f46d1f8ecb485eed8960774a0ea90c9917c21e5a2e2d5325a527826b3797a"
+  source_hash: "ac8629a3bff475e441e7ee9e3ca970d5e4a6b5dea0a3120446137b0ce363b25f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestErrorKindsAndStructuredErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "38aec6ca8f9c58bf58a24f23888c6842ef69fd3f3555eabeeb52f513ec98aac5"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-error-data"
+  content_hash: "ed87c44c923d0439376570ff65ede024fa96ac28eedbad1280c05034875fafd4"
+  source_hash: "f47e51eb4745e233b6f75ac119f90ba63eacd07be6d9aa2b97f26a048c0597bd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.CheckoutConflictError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c0c8cec0ca554b273afa982c5558f42ac089d5d4574b4f13cb3761eb63fa4a63"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-error-data"
+  content_hash: "ed87c44c923d0439376570ff65ede024fa96ac28eedbad1280c05034875fafd4"
+  source_hash: "f47e51eb4745e233b6f75ac119f90ba63eacd07be6d9aa2b97f26a048c0597bd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.StalePlanError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1b6609b5ac03bd89aef1a5f1cabbd4d5adebe6cc16c175255a4a5693d6b7db98"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-error-data"
+  content_hash: "ed87c44c923d0439376570ff65ede024fa96ac28eedbad1280c05034875fafd4"
+  source_hash: "f47e51eb4745e233b6f75ac119f90ba63eacd07be6d9aa2b97f26a048c0597bd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.NotRepresentableError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "c7fc89223e802c3dabda4aa40ce8c7cb260c700331a646632faf8156b1ef71b3"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-error-data"
+  content_hash: "ed87c44c923d0439376570ff65ede024fa96ac28eedbad1280c05034875fafd4"
+  source_hash: "f47e51eb4745e233b6f75ac119f90ba63eacd07be6d9aa2b97f26a048c0597bd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutRulesConflictsIgnoredAndStalePlan"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "51f3b40daed2e728f995e5cb2db604e77b86fe579a979cf9c68fc9dda2ff0581"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-error-data"
+  content_hash: "ed87c44c923d0439376570ff65ede024fa96ac28eedbad1280c05034875fafd4"
+  source_hash: "f47e51eb4745e233b6f75ac119f90ba63eacd07be6d9aa2b97f26a048c0597bd"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestErrorKindsAndStructuredErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "38aec6ca8f9c58bf58a24f23888c6842ef69fd3f3555eabeeb52f513ec98aac5"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel"
+  content_hash: "ded3f5405284c0ae6240baed49f385ab008482ec00b03c24d91beebe45b9beda"
+  source_hash: "64b1cb6e79feae05e2d548d94a21859bd29cee32a1ac43985d037383d440d149"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel"
+  content_hash: "ded3f5405284c0ae6240baed49f385ab008482ec00b03c24d91beebe45b9beda"
+  source_hash: "64b1cb6e79feae05e2d548d94a21859bd29cee32a1ac43985d037383d440d149"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel"
+  content_hash: "ded3f5405284c0ae6240baed49f385ab008482ec00b03c24d91beebe45b9beda"
+  source_hash: "64b1cb6e79feae05e2d548d94a21859bd29cee32a1ac43985d037383d440d149"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel"
+  content_hash: "ded3f5405284c0ae6240baed49f385ab008482ec00b03c24d91beebe45b9beda"
+  source_hash: "64b1cb6e79feae05e2d548d94a21859bd29cee32a1ac43985d037383d440d149"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe-before-change"
+  content_hash: "fda2a28fe91f084bdd009cdfec85b61c93a742f161710b39c3b7efa22b62d00a"
+  source_hash: "b605177780490442e956479ce63eed85465a60a47d471c631c037cbe7d36594f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe-before-change"
+  content_hash: "fda2a28fe91f084bdd009cdfec85b61c93a742f161710b39c3b7efa22b62d00a"
+  source_hash: "b605177780490442e956479ce63eed85465a60a47d471c631c037cbe7d36594f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe-before-change"
+  content_hash: "fda2a28fe91f084bdd009cdfec85b61c93a742f161710b39c3b7efa22b62d00a"
+  source_hash: "b605177780490442e956479ce63eed85465a60a47d471c631c037cbe7d36594f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-unsafe-before-change"
+  content_hash: "fda2a28fe91f084bdd009cdfec85b61c93a742f161710b39c3b7efa22b62d00a"
+  source_hash: "b605177780490442e956479ce63eed85465a60a47d471c631c037cbe7d36594f"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel-late"
+  content_hash: "becdc243d943bf6ca8edcfe5440ff2f0d96234bc5823ed17ff7c628085d81591"
+  source_hash: "9fe2a9684a7709d14cbeb037c8348c8e286bd98c02160ad541b22941c27e516a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel-late"
+  content_hash: "becdc243d943bf6ca8edcfe5440ff2f0d96234bc5823ed17ff7c628085d81591"
+  source_hash: "9fe2a9684a7709d14cbeb037c8348c8e286bd98c02160ad541b22941c27e516a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel-late"
+  content_hash: "becdc243d943bf6ca8edcfe5440ff2f0d96234bc5823ed17ff7c628085d81591"
+  source_hash: "9fe2a9684a7709d14cbeb037c8348c8e286bd98c02160ad541b22941c27e516a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-cancel-late"
+  content_hash: "becdc243d943bf6ca8edcfe5440ff2f0d96234bc5823ed17ff7c628085d81591"
+  source_hash: "9fe2a9684a7709d14cbeb037c8348c8e286bd98c02160ad541b22941c27e516a"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-live"
+  content_hash: "a016c1cd86d1781e8554ef7db8194fd993bcac7d81c0cec53336855fa14f9357"
+  source_hash: "c8999787ad11b8b04314c5d709692726e75ce2ad849eafdc428d17cafbe9842b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-live"
+  content_hash: "a016c1cd86d1781e8554ef7db8194fd993bcac7d81c0cec53336855fa14f9357"
+  source_hash: "c8999787ad11b8b04314c5d709692726e75ce2ad849eafdc428d17cafbe9842b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-live"
+  content_hash: "a016c1cd86d1781e8554ef7db8194fd993bcac7d81c0cec53336855fa14f9357"
+  source_hash: "c8999787ad11b8b04314c5d709692726e75ce2ad849eafdc428d17cafbe9842b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-live"
+  content_hash: "a016c1cd86d1781e8554ef7db8194fd993bcac7d81c0cec53336855fa14f9357"
+  source_hash: "c8999787ad11b8b04314c5d709692726e75ce2ad849eafdc428d17cafbe9842b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutUnsafeRepresentableSparsePromisorSwitchResetRestoreAndExport"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8f682171edc1f5210692b3c02468e478692c90eb05a295f03e91696c5947a94c"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-concurrent"
+  content_hash: "77eeb01c0175d578bc5d4a5192eb1175489a94967c50af3f8c83d92a2926542c"
+  source_hash: "6c8763979a7d35e78e2d983c172ec2faa8372da4e77b8a6d843edf466810753b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.PlanCheckout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7d585bef07c7a8b825fa5bd1fb64744448f2ce69a6c90a6accfd9194e3d8ad97"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-concurrent"
+  content_hash: "77eeb01c0175d578bc5d4a5192eb1175489a94967c50af3f8c83d92a2926542c"
+  source_hash: "6c8763979a7d35e78e2d983c172ec2faa8372da4e77b8a6d843edf466810753b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.ApplyCheckoutPlan"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "078fe133b63ba548d77d6f65f3a474a9ed2f0ed8df61a65c236f86a255b0c0be"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-concurrent"
+  content_hash: "77eeb01c0175d578bc5d4a5192eb1175489a94967c50af3f8c83d92a2926542c"
+  source_hash: "6c8763979a7d35e78e2d983c172ec2faa8372da4e77b8a6d843edf466810753b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.Worktree.Checkout"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "ce3725d28d74acf19be0b494c80c77b5258fa34dd869587e05e8f3f8041274bb"
+}
+
+bindings {
+  requirement_id: "REQ-checkout-concurrent"
+  content_hash: "77eeb01c0175d578bc5d4a5192eb1175489a94967c50af3f8c83d92a2926542c"
+  source_hash: "6c8763979a7d35e78e2d983c172ec2faa8372da4e77b8a6d843edf466810753b"
+  backend: "go"
+  symbol: "github.com/greatliontech/git-go/worktree.TestCheckoutTwoTreeRapidProperties"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "709e901d852a3b39a9d621f467bfe0f1b8ec402e7076107a2498ec935e251bb9"
+}
