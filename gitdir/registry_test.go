@@ -44,7 +44,7 @@ func TestRegistryMainLinkedReachabilityLocksAndPayloadRouting(t *testing.T) {
 	)
 
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 
 	mainWTPath := filepath.Join(root, "main-wt")
 	commonDir := filepath.Join(mainWTPath, ".git")
@@ -301,7 +301,7 @@ func TestRegistryInquirePruneAndNativeComparison(t *testing.T) {
 	)
 
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 	bareDir := filepath.Join(root, "repo.git")
 	createMinimalGitDir(t, bareDir, "[core]\n\trepositoryformatversion = 0\n\tbare = true\n")
 
@@ -875,7 +875,7 @@ func TestRegistryListOptionsZeroSidecarFiles(t *testing.T) {
 	)
 
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 	repoDir := filepath.Join(root, "repo")
 	repo, err := gitdir.Init(ctx, repoDir, gitdir.DefaultInitOptions())
 	if err != nil {

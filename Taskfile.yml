@@ -86,7 +86,13 @@ tasks:
         root="$PWD"
         tmp="$(mktemp -d)"
         trap 'rm -rf "$tmp"' EXIT
-        (cd "$tmp" && go work init "$root" "$root"/examples/*/)
+        moddirs=()
+        for d in "$root"/examples/*/; do
+          if [ -f "${d}go.mod" ]; then
+            moddirs+=("$d")
+          fi
+        done
+        (cd "$tmp" && go work init "${moddirs[@]}" && go work edit -replace "github.com/greatliontech/git-go=$root")
         for moddir in ./examples/*/; do
           [ -f "${moddir}go.mod" ] || continue
           GOWORK="$tmp/go.work" go -C "$moddir" vet ./...

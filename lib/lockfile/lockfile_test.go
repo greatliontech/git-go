@@ -583,14 +583,17 @@ func TestCompanionLockPathAndLifecycle(t *testing.T) {
 	_ = os.Remove(pidPath)
 
 	// 4. Out-of-band inode replacement of owned ~pid.lock is preserved on Commit and Rollback.
+	// Replace via sibling rename while pidPath still exists so ext4 cannot reuse
+	// the freed inode number after createCompanionPIDFile closed its descriptor.
 	flReplaced, err := Acquire(ctx, target, AcquireOptions{CompanionPID: 3131})
 	if err != nil {
 		t.Fatal(err)
 	}
-	if err := os.Remove(pidPath); err != nil {
+	replPID := pidPath + ".repl"
+	if err := os.WriteFile(replPID, []byte("pid 6262\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(pidPath, []byte("pid 6262\n"), 0o644); err != nil {
+	if err := fsio.RenameReplace(replPID, pidPath); err != nil {
 		t.Fatal(err)
 	}
 	if err := flReplaced.Rollback(); err != nil {

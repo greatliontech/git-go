@@ -668,6 +668,109 @@ func TestPlainValueOptionsZeroVsDefaultAndCaseSensitivity(t *testing.T) {
 	}); !errors.Is(err, reference.ErrCaseConflict) {
 		t.Fatalf("CaseInsensitive batch case collision = %v, want ErrCaseConflict", err)
 	}
+	// Case-rename batch (delete lowercase + create uppercase in same batch) must
+	// defer the creation lock on case-insensitive stores so APFS/NTFS do not
+	// self-deadlock with ErrLockHeld. Verify DeferredLock and on-disk lock state
+	// in PhasePrepared so this invariant is enforced even on case-sensitive Linux.
+	if _, err := ciStore.Update(ctx, reference.Batch{
+		Updates: []reference.Update{
+			{Name: reference.MustNewName("refs/heads/casebranch"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+		},
+	}); err != nil {
+		t.Fatalf("seed refs/heads/casebranch: %v", err)
+	}
+	var createDeferred, deleteDeferred bool
+	var preparedLocks []string
+	if _, err := ciStore.Update(ctx, reference.Batch{
+		Updates: []reference.Update{
+			{Name: reference.MustNewName("refs/heads/CaseBranch"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)},
+			{Name: reference.MustNewName("refs/heads/casebranch"), Old: reference.ExpectID(c1), New: reference.Delete()},
+		},
+		Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+			if ev.Phase == reference.PhasePrepared {
+				createDeferred = ev.Updates[0].DeferredLock
+				deleteDeferred = ev.Updates[1].DeferredLock
+				if ents, rErr := os.ReadDir(filepath.Join(root, "refs", "heads")); rErr == nil {
+					for _, ent := range ents {
+						if strings.HasSuffix(ent.Name(), ".lock") {
+							preparedLocks = append(preparedLocks, ent.Name())
+						}
+					}
+				}
+			}
+			return nil
+		}),
+	}); err != nil {
+		t.Fatalf("CaseInsensitive case-rename batch failed: %v", err)
+	}
+	if !createDeferred || deleteDeferred {
+		t.Fatalf("PhasePrepared deferred = (create=%v, delete=%v), want (true, false)", createDeferred, deleteDeferred)
+	}
+	if !slices.Equal(preparedLocks, []string{"casebranch.lock"}) {
+		t.Fatalf("PhasePrepared held locks = %v, want [casebranch.lock] only", preparedLocks)
+	}
+	if _, err := os.Stat(filepath.Join(root, "refs", "heads", "CaseBranch")); err != nil {
+		t.Fatalf("expected CaseBranch loose ref: %v", err)
+	}
+	// Check exact casing via Each (Lookup alone folds on APFS/NTFS).
+	var seenNames []string
+	if err := ciStore.Each(ctx, "refs/heads/", func(ent reference.Ref) error {
+		if strings.EqualFold(ent.Name, "refs/heads/casebranch") {
+			seenNames = append(seenNames, ent.Name)
+		}
+		return nil
+	}); err != nil {
+		t.Fatalf("Each after case-rename: %v", err)
+	}
+	if len(seenNames) != 1 || seenNames[0] != "refs/heads/CaseBranch" {
+		t.Fatalf("Each after case-rename = %v, want [refs/heads/CaseBranch]", seenNames)
+	}
+	// Verify reverse case-rename (delete uppercase + create lowercase) and Partial colliding batch.
+	var revCreateDeferred, revDeleteDeferred bool
+	if _, err := ciStore.Update(ctx, reference.Batch{
+		Updates: []reference.Update{
+			{Name: reference.MustNewName("refs/heads/CaseBranch"), Old: reference.ExpectID(c2), New: reference.Delete()},
+			{Name: reference.MustNewName("refs/heads/casebranch"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+		},
+		Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+			if ev.Phase == reference.PhasePrepared {
+				revDeleteDeferred = ev.Updates[0].DeferredLock
+				revCreateDeferred = ev.Updates[1].DeferredLock
+			}
+			return nil
+		}),
+	}); err != nil {
+		t.Fatalf("CaseInsensitive reverse case-rename failed: %v", err)
+	}
+	if !revCreateDeferred || revDeleteDeferred {
+		t.Fatalf("reverse PhasePrepared deferred = (create=%v, delete=%v), want (true, false)", revCreateDeferred, revDeleteDeferred)
+	}
+	var partialLocks []string
+	partRes, err := ciStore.Update(ctx, reference.Batch{
+		Partial: true,
+		Updates: []reference.Update{
+			{Name: reference.MustNewName("refs/heads/PartCase"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			{Name: reference.MustNewName("refs/heads/partcase"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)},
+		},
+		Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+			if ev.Phase == reference.PhasePrepared {
+				if ents, rErr := os.ReadDir(filepath.Join(root, "refs", "heads")); rErr == nil {
+					for _, ent := range ents {
+						if strings.HasSuffix(ent.Name(), ".lock") {
+							partialLocks = append(partialLocks, ent.Name())
+						}
+					}
+				}
+			}
+			return nil
+		}),
+	})
+	if err != nil {
+		t.Fatalf("CaseInsensitive Partial colliding batch err = %v", err)
+	}
+	if !slices.Equal(partialLocks, []string{"PartCase.lock"}) || !partRes.Outcomes[0].Applied || !partRes.Outcomes[1].Rejected || !errors.Is(partRes.Outcomes[1].Err, reference.ErrCaseConflict) {
+		t.Fatalf("Partial colliding outcomes = %+v (locks=%v)", partRes.Outcomes, partialLocks)
+	}
 
 	// DefaultOptions() enables packed-refs reading and packing.
 	defStore, err := reffiles.Open(ctx, root, object.SHA1, reffiles.DefaultOptions())

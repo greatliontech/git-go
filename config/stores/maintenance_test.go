@@ -126,7 +126,7 @@ func TestResolveMaintenanceRepoPathAndConfigEditor(t *testing.T) {
 	)
 	ctx := context.Background()
 
-	tmp := t.TempDir()
+	tmp := realTempDir(t)
 	wtRoot := filepath.Join(tmp, "worktree")
 	gitDir := filepath.Join(tmp, "bare.git")
 	if err := os.MkdirAll(wtRoot, 0o755); err != nil {

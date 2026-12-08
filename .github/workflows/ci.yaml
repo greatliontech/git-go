@@ -76,13 +76,15 @@ jobs:
           trap 'rm -rf "$tmp"' EXIT
           moddirs=()
           for d in "$root"/examples/*/; do
-            [ -f "${d}go.mod" ] && moddirs+=("$d")
+            if [ -f "${d}go.mod" ]; then
+              moddirs+=("$d")
+            fi
           done
           if [ -z "${moddirs[0]:-}" ]; then
             echo "no standalone example modules discovered" >&2
             exit 1
           fi
-          (cd "$tmp" && go work init "$root" "${moddirs[@]}")
+          (cd "$tmp" && go work init "${moddirs[@]}" && go work edit -replace "github.com/greatliontech/git-go=$root")
           for moddir in "${moddirs[@]}"; do
             GOWORK="$tmp/go.work" go -C "$moddir" vet ./...
             GOWORK="$tmp/go.work" go -C "$moddir" test -race -count=1 ./...

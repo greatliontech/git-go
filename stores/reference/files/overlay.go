@@ -344,10 +344,66 @@ func ApplyOverlayBatchWithLog(
 			}
 		}
 
+		deleteTargets := make(map[string]bool)
+		for targetName, idx := range firstUpdateByTarget {
+			if refBatch.Updates[idx].New.Kind() == reference.UpdateDelete {
+				deleteTargets[targetName] = true
+			}
+		}
+		// Identify deletion targets on the same physical store that case-conflict
+		// with a non-delete TrackedSymref secondary-log target: both must defer so
+		// neither holds a case-aliased lock across the other's step in deleteSteps.
+		symrefConflictDeletes := make(map[string]bool)
+		if hasTracked {
+			symStr := trackedSymref.String()
+			if !deleteTargets[symStr] && slices.Contains(neededRefs, symStr) {
+				symRaw := r.rawOwner(symStr)
+				if symRaw.shared.caseInsensitive {
+					for delName := range deleteTargets {
+						if symRaw.samePhysicalStore(r.rawOwner(delName)) && reference.HasCaseConflict(symStr, delName) {
+							symrefConflictDeletes[delName] = true
+						}
+					}
+				}
+			}
+		}
+		hasCaseLockConflict := func(ts *Store, refName string) bool {
+			if !ts.shared.caseInsensitive {
+				return false
+			}
+			if symrefConflictDeletes[refName] {
+				return true
+			}
+			// Defer non-deletion targets that case-conflict with a deletion target
+			// on the same physical store so deletions lock, run, and release first
+			// before creations acquire case-aliased paths on case-insensitive filesystems.
+			if !deleteTargets[refName] {
+				for delName := range deleteTargets {
+					if ts.samePhysicalStore(r.rawOwner(delName)) && reference.HasCaseConflict(refName, delName) {
+						return true
+					}
+				}
+			}
+			// Defer any ref that case-conflicts with a lock already held by this
+			// batch on the same physical store so case-insensitive filesystems do
+			// not self-collide with ErrLockHeld before locked planning reports
+			// ErrCaseConflict.
+			for heldName := range heldRefLocks {
+				if ts.samePhysicalStore(r.rawOwner(heldName)) && reference.HasCaseConflict(heldName, refName) {
+					return true
+				}
+			}
+			return false
+		}
+
 		for _, refName := range neededRefs {
 			ts := r.owner(refName)
 			lRel, ok := looseRel(refName)
 			if !ok || ts.isExcludedRaw(refName) {
+				continue
+			}
+			if hasCaseLockConflict(ts, refName) {
+				deferredLocks[refName] = true
 				continue
 			}
 			parentRel := relParent(lRel)

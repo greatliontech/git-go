@@ -3,6 +3,7 @@ package git_test
 import (
 	"context"
 	"net/http/httptest"
+	"path/filepath"
 	"testing"
 
 	"github.com/greatliontech/git-go"
@@ -11,6 +12,16 @@ import (
 	"github.com/greatliontech/git-go/reference"
 	"github.com/greatliontech/git-go/transport"
 )
+
+func realTempDir(t testing.TB) string {
+	t.Helper()
+	dir := t.TempDir()
+	real, err := filepath.EvalSymlinks(dir)
+	if err != nil {
+		return dir
+	}
+	return real
+}
 
 func seedBareRootRepo(t *testing.T, dir string) object.ID {
 	t.Helper()

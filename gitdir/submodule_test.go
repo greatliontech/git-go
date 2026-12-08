@@ -22,7 +22,7 @@ import (
 func TestInspectSubmoduleWorktreePathAndModulesScan(t *testing.T) {
 	t.Parallel()
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 
 	// 1. Missing path.
 	insp, err := gitdir.InspectSubmoduleWorktreePath(ctx, root, "sub/missing")
@@ -328,7 +328,7 @@ func TestSubmoduleRepoConfigForeignCheckMoveAndDepopulate(t *testing.T) {
 
 func TestCanonicalizeAndJoinSubmoduleHostPathProperty(t *testing.T) {
 	t.Parallel()
-	root := t.TempDir()
+	root := realTempDir(t)
 	realDir := filepath.Join(root, "real")
 	if err := os.MkdirAll(realDir, 0o755); err != nil {
 		t.Fatal(err)

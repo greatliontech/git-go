@@ -43,7 +43,7 @@ func TestResolveStorageDirAndStandaloneSubdirResolver(t *testing.T) {
 		t.Fatalf("ResolveStorageDir(escaping subdir, canceledCtx) = %v, want ErrInvalidRepositoryInput", err)
 	}
 
-	bareDir := filepath.Join(t.TempDir(), "remote-bare.git")
+	bareDir := filepath.Join(realTempDir(t), "remote-bare.git")
 	initOpts := gitdir.DefaultInitOptions()
 	initOpts.Bare = true
 	repo, err := gitdir.Init(ctx, bareDir, initOpts)

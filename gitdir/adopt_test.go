@@ -413,7 +413,7 @@ func TestAdoptionHardLinkCopyFallbackAlternatesAndSourceImmutability(t *testing.
 	)
 
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 
 	// Create two alternate stores: one shared between explicit Alternates and source alternates,
 	// and one inherited exclusively from source's relative `objects/info/alternates`.
@@ -655,7 +655,7 @@ func TestAdoptionMidCopyMutationAndCorruptPackMetadata(t *testing.T) {
 	for _, linkMode := range []HardLinkMode{HardLinkNever, HardLinkFallback, HardLinkRequire} {
 		t.Run(fmt.Sprintf("mutate_hardlink_%s", linkMode), func(t *testing.T) {
 			t.Parallel()
-			mutSrc := filepath.Join(t.TempDir(), "mut-src.git")
+			mutSrc := filepath.Join(realTempDir(t), "mut-src.git")
 			rSrc, looseID, _, _ := seedSourceRepoForAdoption(t, mutSrc, object.SHA1, true, "")
 			_ = Close(rSrc)
 
@@ -663,7 +663,7 @@ func TestAdoptionMidCopyMutationAndCorruptPackMetadata(t *testing.T) {
 			loosePath := filepath.Join(mutSrc, "objects", hex[:2], hex[2:])
 			mutated := false
 
-			mutTarget := filepath.Join(t.TempDir(), "mut-target.git")
+			mutTarget := filepath.Join(realTempDir(t), "mut-target.git")
 			opts := DefaultInitOptions()
 			opts.Bare = true
 			opts.Adoption = AdoptionOptions{
@@ -695,7 +695,7 @@ func TestAdoptionMidCopyMutationAndCorruptPackMetadata(t *testing.T) {
 	}
 
 	// 2. Concurrent mutation of source `objects/info/alternates` fails with *StorageFailureError!
-	altMutSrc := filepath.Join(t.TempDir(), "alt-mut-src.git")
+	altMutSrc := filepath.Join(realTempDir(t), "alt-mut-src.git")
 	rAltSrc, _, _, _ := seedSourceRepoForAdoption(t, altMutSrc, object.SHA1, true, "")
 	_ = Close(rAltSrc)
 	altFile := filepath.Join(altMutSrc, "objects", "info", "alternates")
@@ -707,7 +707,7 @@ func TestAdoptionMidCopyMutationAndCorruptPackMetadata(t *testing.T) {
 	optsAltMut.Adoption = AdoptionOptions{
 		SourceDir: altMutSrc,
 	}
-	if _, err := initWithHooks(ctx, filepath.Join(t.TempDir(), "alt-mut-dst.git"), optsAltMut, initHooks{
+	if _, err := initWithHooks(ctx, filepath.Join(realTempDir(t), "alt-mut-dst.git"), optsAltMut, initHooks{
 		adopt: adoptHooks{
 			afterSourceStat: func(srcPath string) {
 				if srcPath == altFile {

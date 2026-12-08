@@ -61,7 +61,7 @@ func TestResolveExactOverridesWorktreeSettingsAndHelpers(t *testing.T) {
 		t.Fatalf("Resolve(cancelled) = %v, want context.Canceled", err)
 	}
 
-	root := t.TempDir()
+	root := realTempDir(t)
 	parentRepo := filepath.Join(root, ".git")
 	createMinimalGitDir(t, parentRepo, "[core]\n\trepositoryformatversion = 0\n\tbare = false\n")
 

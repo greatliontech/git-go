@@ -1127,7 +1127,7 @@ func TestInitAtomicRenamePrecheckConcurrentOccupantCleanupFailureAndLateCancel(t
 
 	// 5. Late cancellation AFTER final recognition move (`REQ-repository-directory-create-late-cancel` vs `REQ-repository-directory-create-unknown`).
 	lateOKCtx, lateOKCancel := context.WithCancel(ctx)
-	lateOKTarget := filepath.Join(t.TempDir(), "late-cancel-ok.git")
+	lateOKTarget := filepath.Join(realTempDir(t), "late-cancel-ok.git")
 	lateOKOpts := DefaultInitOptions()
 	lateOKOpts.Bare = true
 	lateRepo, err := initWithHooks(lateOKCtx, lateOKTarget, lateOKOpts, initHooks{
@@ -1141,7 +1141,7 @@ func TestInitAtomicRenamePrecheckConcurrentOccupantCleanupFailureAndLateCancel(t
 	_ = Close(lateRepo)
 
 	lateUnknownCtx, lateUnknownCancel := context.WithCancel(ctx)
-	lateUnknownTarget := filepath.Join(t.TempDir(), "late-cancel-unknown.git")
+	lateUnknownTarget := filepath.Join(realTempDir(t), "late-cancel-unknown.git")
 	lateUnknownOpts := DefaultInitOptions()
 	lateUnknownOpts.Bare = true
 	if _, err := initWithHooks(lateUnknownCtx, lateUnknownTarget, lateUnknownOpts, initHooks{

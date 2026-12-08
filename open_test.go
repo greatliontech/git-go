@@ -24,7 +24,7 @@ func TestInitDiscoverAndOpenHermeticFacade(t *testing.T) {
 	)
 
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 	repoDir := filepath.Join(root, "demo")
 
 	initOpts := git.DefaultInitOptions()

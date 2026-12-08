@@ -3,6 +3,8 @@ package reffiles_test
 import (
 	"context"
 	"errors"
+	"os"
+	"path/filepath"
 	"testing"
 
 	"github.com/greatliontech/git-go/lib/opt"
@@ -328,5 +330,113 @@ func TestFilesOptInSymrefAndCustomSymrefTransfer(t *testing.T) {
 	}
 	if wtVal, err := privWT.Lookup(ctx, wtHead); err != nil || !wtVal.IsSymbolic() || wtVal.Target() != main {
 		t.Fatalf("Transfer did not retarget privWT WT_HEAD: (%v, %v)", wtVal, err)
+	}
+}
+
+func TestApplyOverlayBatchCaseInsensitiveLockDeferral(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+	c1 := oid(t, object.SHA1, '3')
+	c2 := oid(t, object.SHA1, '4')
+
+	// 1. Distinct physical stores (overlay vs base) do NOT defer locks across
+	// separate roots even when both are CaseInsensitive and names differ only by case.
+	ovDir := t.TempDir()
+	baseDir := t.TempDir()
+	ovStore, err := reffiles.Open(ctx, ovDir, object.SHA1, reffiles.Options{
+		CaseSensitivity: reffiles.CaseInsensitive,
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	baseStore, err := reffiles.Open(ctx, baseDir, object.SHA1, reffiles.Options{
+		CaseSensitivity: reffiles.CaseInsensitive,
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	isOv := func(raw string) bool { return raw == "refs/heads/SplitCase" }
+	var ovDef, baseDef bool
+	res, err := reffiles.ApplyOverlayBatch(ctx, ovStore, baseStore, isOv, nil, reference.Batch{
+		Partial: true,
+		Updates: []reference.Update{
+			{Name: reference.MustNewName("refs/heads/SplitCase"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			{Name: reference.MustNewName("refs/heads/splitcase"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)},
+		},
+		Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+			if ev.Phase == reference.PhasePrepared {
+				ovDef = ev.Updates[0].DeferredLock
+				baseDef = ev.Updates[1].DeferredLock
+			}
+			return nil
+		}),
+	})
+	if err != nil {
+		t.Fatalf("ApplyOverlayBatch distinct-store Partial: %v", err)
+	}
+	if ovDef || baseDef {
+		t.Fatalf("distinct physical stores unexpectedly deferred locks: ov=%v base=%v", ovDef, baseDef)
+	}
+	if !res.Outcomes[0].Applied || !res.Outcomes[1].Rejected || !errors.Is(res.Outcomes[1].Err, reference.ErrCaseConflict) {
+		t.Fatalf("distinct physical stores outcomes = %+v", res.Outcomes)
+	}
+
+	// 2. Non-delete TrackedSymref case-conflicting with a deletion target on the
+	// same physical store defers both locks so deleteSteps never self-deadlocks
+	// when acquiring the secondary TrackedSymref lock during an earlier delete.
+	// Use distinct leaf names under case-colliding parent dirs so APFS/NTFS
+	// lstat on symLower does not alias symName's loose file.
+	symDir := t.TempDir()
+	symName := reference.MustNewName("refs/heads/SymDir/ptr")
+	symLower := reference.MustNewName("refs/heads/symdir/other")
+	refA := reference.MustNewName("refs/heads/a")
+	symStore, err := reffiles.Open(ctx, symDir, object.SHA1, reffiles.Options{
+		CaseSensitivity: reffiles.CaseInsensitive,
+		TrackedSymref:   symName,
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	// Seed refs/heads/a, refs/heads/Sym -> refs/heads/a, and refs/heads/sym in
+	// packed-refs (avoiding loose APFS/NTFS file collision during setup).
+	if _, err := symStore.Update(ctx, reference.Batch{
+		Updates: []reference.Update{
+			{Name: refA, Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			{Name: symName, NoDeref: true, Old: reference.ExpectNoRef(), New: reference.SetSymbolic(refA)},
+		},
+	}); err != nil {
+		t.Fatalf("seed symStore: %v", err)
+	}
+	packedBody := c2.String() + " " + symLower.String() + "\n"
+	if err := os.WriteFile(filepath.Join(symDir, "packed-refs"), []byte(packedBody), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	// Re-open with packed-refs enabled so symLower is visible in snapshot.
+	symStorePacked, err := reffiles.Open(ctx, symDir, object.SHA1, reffiles.Options{
+		CaseSensitivity:  reffiles.CaseInsensitive,
+		TrackedSymref:    symName,
+		EnablePackedRefs: true,
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	var delADeferred, delSymLowerDeferred bool
+	if _, err := symStorePacked.UpdateWithLog(ctx, reflog.Batch{
+		Updates: []reflog.BatchUpdate{
+			{Name: refA, Old: reference.ExpectID(c1), New: reference.Delete(), Log: opt.Of(reflog.Input{Committer: testIdent(75), Message: "del a"})},
+			{Name: symLower, Old: reference.ExpectID(c2), New: reference.Delete()},
+		},
+		Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+			if ev.Phase == reference.PhasePrepared {
+				delADeferred = ev.Updates[0].DeferredLock
+				delSymLowerDeferred = ev.Updates[1].DeferredLock
+			}
+			return nil
+		}),
+	}); err != nil {
+		t.Fatalf("UpdateWithLog(delete a + delete sym with TrackedSymref=Sym) failed: %v", err)
+	}
+	if delADeferred || !delSymLowerDeferred {
+		t.Fatalf("TrackedSymref conflict deferred = (delA=%v, delSymLower=%v), want (false, true)", delADeferred, delSymLowerDeferred)
 	}
 }

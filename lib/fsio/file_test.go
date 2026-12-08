@@ -169,14 +169,17 @@ func TestIdentityFencingModTimeHardlinksAndSync(t *testing.T) {
 	_ = os.Remove(hardPath)
 
 	// Close f before out-of-band replacement so NTFS does not enter DELETE_PENDING;
-	// open-FD POSIX replacement is additionally covered in file_unix_test.go.
+	// replace via sibling rename while path still exists so ext4 cannot reuse the
+	// freed inode number. Open-FD POSIX replacement is additionally covered in
+	// file_unix_test.go.
 	if err := f.Close(); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.Remove(path); err != nil {
+	replPath := path + ".repl"
+	if err := os.WriteFile(replPath, []byte("competitor"), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(path, []byte("competitor"), 0o644); err != nil {
+	if err := RenameReplace(replPath, path); err != nil {
 		t.Fatal(err)
 	}
 	if err := VerifyOwnedIdentity(path, id); !errors.Is(err, ErrBrokenFence) {

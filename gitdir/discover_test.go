@@ -57,7 +57,7 @@ func TestDiscoverWalkPrecedenceCeilingsDevicesAndTrustOrder(t *testing.T) {
 	}
 
 	// 2. Walk upward from deep nested subdirectory finds <root>/.git.
-	base := t.TempDir()
+	base := realTempDir(t)
 	worktreeRoot := filepath.Join(base, "project")
 	dotGitDir := filepath.Join(worktreeRoot, ".git")
 	setupTestGitDir(t, dotGitDir, "[core]\n\trepositoryformatversion = 0\n\tbare = false\n")

@@ -299,7 +299,9 @@ func TestResolveAncestorSymlinksPoliciesAndCancellation(t *testing.T) {
 	}
 
 	// OSSymlinkResolver enforces exact MaxSymlinkHops (40 succeeds, 41 fails even when target exists).
-	hopDir := filepath.Join(realDir, "hops")
+	// Anchor hopDir under canonReal so OS temp-dir symlinks (e.g. /var -> /private/var)
+	// do not consume one of the 40 test hops.
+	hopDir := filepath.Join(canonReal, "hops")
 	if err := os.MkdirAll(hopDir, 0o755); err != nil {
 		t.Fatal(err)
 	}

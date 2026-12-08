@@ -464,10 +464,13 @@ func TestPublishIfAbsentHardLinkFallbackAndCrossDeviceRejection(t *testing.T) {
 		t.Fatal(err)
 	}
 	existed, fenceErr := fenceTmp.publishIfAbsentWithLinkFn(ctx, bystanderTarget, func(oldp, _ string) error {
-		if err := os.Remove(oldp); err != nil {
+		// Replace via sibling rename while oldp still exists so ext4 cannot reuse
+		// the freed inode number after publishIfAbsent closed t.file.
+		repl := oldp + ".repl"
+		if err := os.WriteFile(repl, []byte("intruder-stage"), 0o600); err != nil {
 			return err
 		}
-		return os.WriteFile(oldp, []byte("intruder-stage"), 0o600)
+		return fsio.RenameReplace(repl, oldp)
 	})
 	if existed || !errors.Is(fenceErr, ErrStorageFailure) || !errors.Is(fenceErr, ErrBrokenFence) || errors.Is(fenceErr, fsio.ErrBrokenFence) {
 		t.Fatalf("source fence mismatch = (%v, %v), want ErrBrokenFence without fsio.ErrBrokenFence", existed, fenceErr)

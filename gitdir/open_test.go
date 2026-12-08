@@ -112,7 +112,7 @@ func TestOpenSuccessFormatsBackendsLeftoversReadOnlyAndReplacements(t *testing.T
 		for _, backend := range []gitdir.RefBackend{gitdir.RefBackendFiles, gitdir.RefBackendReftable} {
 			t.Run(format.String()+"_"+backend.String(), func(t *testing.T) {
 				t.Parallel()
-				wtRoot := filepath.Join(t.TempDir(), "repo")
+				wtRoot := filepath.Join(realTempDir(t), "repo")
 				dotGit := filepath.Join(wtRoot, ".git")
 
 				cfg := "[core]\n\trepositoryformatversion = 1\n\tbare = false\n[extensions]\n\tobjectFormat = " +
@@ -482,8 +482,8 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 	_ = gitdir.Close(admittedRepo)
 
 	// (b) Symlinked payload root (both internal and external) refused with filetree.ErrOutsideRoot (`REQ-repository-directory-ref-confinement`)!
-	symPayloadGit := filepath.Join(t.TempDir(), "sym-payload.git")
-	realTargetRefs := filepath.Join(t.TempDir(), "real-target-refs")
+	symPayloadGit := filepath.Join(realTempDir(t), "sym-payload.git")
+	realTargetRefs := filepath.Join(realTempDir(t), "real-target-refs")
 	if err := os.MkdirAll(filepath.Join(realTargetRefs, "refs"), 0o755); err != nil {
 		t.Fatal(err)
 	}
@@ -504,7 +504,7 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 	// Missing external payload root with nil TreeSupplier fails with filetree.ErrOutsideRoot
 	// BEFORE touching disk (rather than ErrNoRepository)!
 	missingPayloadPath := filepath.Join(realTempDir(t), "does-not-exist-payload")
-	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+missingPayloadPath+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(missingPayloadPath, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	noSupplierOpts := gitdir.DefaultOpenOptions()
@@ -513,11 +513,11 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 		t.Fatalf("Open(missing payload with nil TreeSupplier) = %v, want filetree.ErrOutsideRoot before touching disk", err)
 	}
 
-	extSymLink := filepath.Join(t.TempDir(), "ext-sym-refs")
+	extSymLink := filepath.Join(realTempDir(t), "ext-sym-refs")
 	if err := os.Symlink(realTargetRefs, extSymLink); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+extSymLink+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(extSymLink, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	if _, err := gitdir.Open(ctx, symPayloadGit, allowAllOpts); !errors.Is(err, filetree.ErrOutsideRoot) {
@@ -525,7 +525,7 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 	}
 
 	// (c) Missing payload root and absent real reference-store HEAD fail with repository.ErrNoRepository without creating dirs!
-	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+missingPayloadPath+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(missingPayloadPath, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	if _, err := gitdir.Open(ctx, symPayloadGit, allowAllOpts); !errors.Is(err, repository.ErrNoRepository) {
@@ -548,7 +548,7 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(symPayloadGit, "HEAD"), []byte(gitdir.DummyRecognitionHead), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+confinedSub+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(confinedSub, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 
@@ -579,14 +579,14 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 	_ = gitdir.Close(narrowedRepo)
 
 	// Payload root exists, <gitDir>/HEAD has DummyRecognitionHead, but payload root lacks real HEAD -> ErrNoRepository!
-	headlessPayload := filepath.Join(t.TempDir(), "headless-payload")
+	headlessPayload := filepath.Join(realTempDir(t), "headless-payload")
 	if err := os.MkdirAll(filepath.Join(headlessPayload, "refs"), 0o755); err != nil {
 		t.Fatal(err)
 	}
 	if err := os.WriteFile(filepath.Join(symPayloadGit, "HEAD"), []byte(gitdir.DummyRecognitionHead), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+headlessPayload+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(symPayloadGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(headlessPayload, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	if _, err := gitdir.Open(ctx, symPayloadGit, allowAllOpts); !errors.Is(err, repository.ErrNoRepository) {
@@ -594,7 +594,7 @@ func TestOpenAdmissionTrustFormatMismatchAndConfinement(t *testing.T) {
 	}
 
 	// Reftable stack exists without real HEAD record -> ErrNoRepository!
-	headlessReftableGit := filepath.Join(t.TempDir(), "headless-reftable.git")
+	headlessReftableGit := filepath.Join(realTempDir(t), "headless-reftable.git")
 	createMinimalGitDir(t, headlessReftableGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = reftable\n")
 	if err := os.WriteFile(filepath.Join(headlessReftableGit, "HEAD"), []byte(gitdir.DummyRecognitionHead), 0o644); err != nil {
 		t.Fatal(err)
@@ -824,14 +824,14 @@ func TestLayoutOpenPreConfigTrustCandidateAndPostTrustRevalidation(t *testing.T)
 	ctx := context.Background()
 
 	// (a) Untrusted repo with core.worktree = /safe/path in .git/config CANNOT spoof TrustFunc during Layout.Open!
-	spoofRoot := t.TempDir()
+	spoofRoot := realTempDir(t)
 	untrustedDir := filepath.Join(spoofRoot, "untrusted-dir")
 	safeDir := filepath.Join(spoofRoot, "safe-dir")
 	if err := os.MkdirAll(safeDir, 0o755); err != nil {
 		t.Fatal(err)
 	}
 	untrustedGit := filepath.Join(untrustedDir, ".git")
-	createMinimalGitDir(t, untrustedGit, "[core]\n\trepositoryformatversion = 0\n\tbare = false\n\tworktree = "+safeDir+"\n")
+	createMinimalGitDir(t, untrustedGit, "[core]\n\trepositoryformatversion = 0\n\tbare = false\n\tworktree = "+strings.ReplaceAll(safeDir, `\`, `\\`)+"\n")
 
 	discLayout, err := gitdir.Discover(ctx, untrustedDir, gitdir.DefaultDiscoverOptions())
 	if err != nil {
@@ -859,7 +859,7 @@ func TestLayoutOpenPreConfigTrustCandidateAndPostTrustRevalidation(t *testing.T)
 	}
 
 	// (b) Symlinked .git -> /admin/repo-dir with core.bare = true keeps InPlaceDiscovery == false on Layout.Open!
-	symRoot := t.TempDir()
+	symRoot := realTempDir(t)
 	adminRepoDir := filepath.Join(symRoot, "admin", "repo-dir")
 	containingWorkDir := filepath.Join(symRoot, "work")
 	if err := os.MkdirAll(containingWorkDir, 0o755); err != nil {
@@ -894,7 +894,7 @@ func TestLayoutOpenPreConfigTrustCandidateAndPostTrustRevalidation(t *testing.T)
 	}
 
 	// (c) Post-trust revalidation on Layout.Open: changed core.bare and invalid config.worktree syntax are revalidated!
-	revalRoot := filepath.Join(t.TempDir(), "reval-repo")
+	revalRoot := filepath.Join(realTempDir(t), "reval-repo")
 	revalGit := filepath.Join(revalRoot, ".git")
 	createMinimalGitDir(t, revalGit, "[core]\n\trepositoryformatversion = 1\n\tbare = false\n[extensions]\n\tworktreeConfig = true\n")
 	revalLayout, err := gitdir.Discover(ctx, revalRoot, gitdir.DefaultDiscoverOptions())
@@ -1052,14 +1052,14 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 
 	// 1. Absolute refStorage payload traversing a symlink inside CommonDir (`files://<commonDir>/escape/missing`
 	// where `<commonDir>/escape -> /outside`) MUST fail immediately with filetree.ErrOutsideRoot (not ErrNoRepository)!
-	adminRoot := t.TempDir()
+	adminRoot := realTempDir(t)
 	outsideTarget := filepath.Join(adminRoot, "outside-unconsented")
 	if err := os.MkdirAll(outsideTarget, 0o755); err != nil {
 		t.Fatal(err)
 	}
 	absAdminGit := filepath.Join(adminRoot, "repo.git")
 	absEscapeMissing := filepath.Join(absAdminGit, "escape", "missing")
-	createMinimalGitDir(t, absAdminGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+absEscapeMissing+"\n")
+	createMinimalGitDir(t, absAdminGit, "[core]\n\trepositoryformatversion = 1\n\tbare = true\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(absEscapeMissing, `\`, `\\`)+"\n")
 	if err := os.Symlink(outsideTarget, filepath.Join(absAdminGit, "escape")); err != nil {
 		t.Fatal(err)
 	}
@@ -1077,7 +1077,7 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 		t.Fatal(err)
 	}
 	subWTEscape := filepath.Join(subWT, "escape", "missing")
-	if err := os.WriteFile(filepath.Join(absAdminGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = false\n\tworktree = "+subWT+"\n[extensions]\n\trefStorage = files://"+subWTEscape+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(absAdminGit, "config"), []byte("[core]\n\trepositoryformatversion = 1\n\tbare = false\n\tworktree = "+strings.ReplaceAll(subWT, `\`, `\\`)+"\n[extensions]\n\trefStorage = files://"+strings.ReplaceAll(subWTEscape, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	if _, err := gitdir.Open(ctx, absAdminGit, gitdir.DefaultOpenOptions()); !errors.Is(err, filetree.ErrOutsideRoot) {
@@ -1086,7 +1086,7 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 
 	// 2. Exact Resolve(ctx, gitDir, DefaultResolveOptions()) with core.worktree = wt-old followed by editing
 	// <gitDir>/config to core.bare = true or core.worktree = wt-new revalidates Bare and WorktreeRoot on Layout.Open!
-	exactRevalRoot := t.TempDir()
+	exactRevalRoot := realTempDir(t)
 	wtOld := filepath.Join(exactRevalRoot, "wt-old")
 	wtNew := filepath.Join(exactRevalRoot, "wt-new")
 	for _, d := range []string{wtOld, wtNew} {
@@ -1095,7 +1095,7 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 		}
 	}
 	exactAdmin := filepath.Join(exactRevalRoot, "admin.git")
-	createMinimalGitDir(t, exactAdmin, "[core]\n\trepositoryformatversion = 0\n\tbare = false\n\tworktree = "+wtOld+"\n")
+	createMinimalGitDir(t, exactAdmin, "[core]\n\trepositoryformatversion = 0\n\tbare = false\n\tworktree = "+strings.ReplaceAll(wtOld, `\`, `\\`)+"\n")
 
 	exactLayout, err := gitdir.Resolve(ctx, exactAdmin, gitdir.DefaultResolveOptions())
 	if err != nil {
@@ -1106,7 +1106,7 @@ func TestAbsoluteAdminSymlinkPayloadExactRevalidationAndAccessBoundarySymlinkEsc
 	}
 
 	// Edit <gitDir>/config to core.worktree = wt-new -> Layout.Open must report WorktreeRoot == wtNew!
-	if err := os.WriteFile(filepath.Join(exactAdmin, "config"), []byte("[core]\n\trepositoryformatversion = 0\n\tbare = false\n\tworktree = "+wtNew+"\n"), 0o644); err != nil {
+	if err := os.WriteFile(filepath.Join(exactAdmin, "config"), []byte("[core]\n\trepositoryformatversion = 0\n\tbare = false\n\tworktree = "+strings.ReplaceAll(wtNew, `\`, `\\`)+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	repoNewWT, err := exactLayout.Open(ctx, gitdir.DefaultOpenOptions())

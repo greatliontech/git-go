@@ -271,7 +271,7 @@ func TestCrossTierAuthenticatedCloneAndCopyWithEarlyExitAndRefusingHelpers(t *te
 
 func TestCrossTierHermeticEnvironmentIsolationUnderHostileProcessEnv(t *testing.T) {
 	ctx := context.Background()
-	root := t.TempDir()
+	root := realTempDir(t)
 
 	bareDir := filepath.Join(root, "hermetic-origin.git")
 	seedID := seedBareRootRepo(t, bareDir)
