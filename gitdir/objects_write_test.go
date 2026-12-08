@@ -543,7 +543,7 @@ func TestUpdateInfoPacksOrderForceLockAndSyncDurability(t *testing.T) {
 	}
 
 	// 4. Unreadable objectsDir (0o111 while pack/ and info/ remain 0o755) fails post-commit SyncDir(objectsDir) with ErrOutcomeUnknown.
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		if err := os.Chmod(objectsDir, 0o111); err != nil {
 			t.Fatal(err)
 		}

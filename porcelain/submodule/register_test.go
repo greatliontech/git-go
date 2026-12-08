@@ -340,17 +340,18 @@ func TestInitAddDeinitSetURLSetBranchAndMigrate(t *testing.T) {
 		t.Fatal(err)
 	}
 
+	concTarget := parent.Target.WithLockWaitBound(10 * time.Second)
 	var wg sync.WaitGroup
 	errs := make(chan error, 2)
 	wg.Add(2)
 	go func() {
 		defer wg.Done()
-		_, e := submodule.SetURL(ctx, parent.Target, submodule.SetURLOptions{Path: "mods/b", URL: upB.Dir})
+		_, e := submodule.SetURL(ctx, concTarget, submodule.SetURLOptions{Path: "mods/b", URL: upB.Dir})
 		errs <- e
 	}()
 	go func() {
 		defer wg.Done()
-		_, e := submodule.SetBranch(ctx, parent.Target, submodule.SetBranchOptions{Path: "mods/b", Branch: "main"})
+		_, e := submodule.SetBranch(ctx, concTarget, submodule.SetBranchOptions{Path: "mods/b", Branch: "main"})
 		errs <- e
 	}()
 	wg.Wait()
@@ -360,9 +361,17 @@ func TestInitAddDeinitSetURLSetBranchAndMigrate(t *testing.T) {
 			t.Fatalf("concurrent SetURL/SetBranch failed: %v", e)
 		}
 	}
-	finalGM, _ := os.ReadFile(filepath.Join(parent.Dir, ".gitmodules"))
-	if !strings.Contains(string(finalGM), "branch = main") || !strings.Contains(string(finalGM), upB.Dir) {
-		t.Fatalf("concurrent SetURL/SetBranch lost edit in .gitmodules:\n%s", string(finalGM))
+	finalGM, err := os.ReadFile(filepath.Join(parent.Dir, ".gitmodules"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	parsedGM, err := rulesub.ParseDeclarations(finalGM, rulesub.ParseOptions{})
+	if err != nil {
+		t.Fatalf("ParseDeclarations(finalGM): %v\n%s", err, string(finalGM))
+	}
+	modBDecl, ok := parsedGM.ByPath("mods/b")
+	if !ok || modBDecl.Branch != "main" || modBDecl.URL != upB.Dir {
+		t.Fatalf("concurrent SetURL/SetBranch lost edit in .gitmodules (found=%v, decl=%+v, want branch=%q url=%q):\n%s", ok, modBDecl, "main", upB.Dir, string(finalGM))
 	}
 
 	// 11. `Init` with `submodule.active` configured skips unselected inactive undeclared/unsafe gitlinks,

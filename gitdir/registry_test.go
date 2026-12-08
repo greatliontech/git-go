@@ -6,6 +6,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"runtime"
 	"slices"
 	"sync"
 	"testing"
@@ -278,9 +279,17 @@ func TestRegistryMainLinkedReachabilityLocksAndPayloadRouting(t *testing.T) {
 	if err != nil || snap.Present {
 		t.Fatalf("ReadIndex(absent) = (%+v, %v)", snap, err)
 	}
-	// Remove registration directory and verify LockIndex refuses with worktree.ErrNotRegistered!
-	if err := os.RemoveAll(wtOKReg); err != nil {
-		t.Fatal(err)
+	// Withdraw registration and verify LockIndex refuses with worktree.ErrNotRegistered!
+	// On Windows, okWT.IndexStore() holds a confined *os.Root on wtOKReg, so mark it
+	// removing rather than deleting the live directory under the open handle.
+	if runtime.GOOS == "windows" {
+		if err := os.WriteFile(filepath.Join(wtOKReg, "removing"), nil, 0o644); err != nil {
+			t.Fatal(err)
+		}
+	} else {
+		if err := os.RemoveAll(wtOKReg); err != nil {
+			t.Fatal(err)
+		}
 	}
 	if _, err := okWT.IndexStore().LockIndex(ctx, 0); !errors.Is(err, worktree.ErrNotRegistered) {
 		t.Fatalf("LockIndex after registration withdrawal = %v, want worktree.ErrNotRegistered", err)

@@ -57,9 +57,9 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 		{Kind: rulesub.UpdateKind(99)},
 		{Kind: rulesub.UpdateCommand, Command: ""},
 	} {
-		if _, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{
-			Mode: badMode,
-		}); !errors.Is(err, rulesub.ErrLifecycleRefused) {
+		badModeOpts := submodule.DefaultUpdateOptions()
+		badModeOpts.Mode = badMode
+		if _, err := submodule.Update(ctx, parent.Target, badModeOpts); !errors.Is(err, rulesub.ErrLifecycleRefused) {
 			t.Fatalf("Update(Mode=%v) = %v, want ErrLifecycleRefused", badMode, err)
 		}
 	}
@@ -96,10 +96,10 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 
 	//   - With `Init: true`, `Update` initializes, clones from `../upstream` resolved against parent path,
 	//     and EVEN THOUGH `.gitmodules` says `update = none`, a newly created repository is ALWAYS checked out (`REQ-submodule-update`)!
-	updCreate, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{
-		Init:      true,
-		Committer: testAuthor(),
-	})
+	createOpts := submodule.DefaultUpdateOptions()
+	createOpts.Init = true
+	createOpts.Committer = testAuthor()
+	updCreate, err := submodule.Update(ctx, parent.Target, createOpts)
 	if err != nil {
 		t.Fatalf("Update(Init+create): %v", err)
 	}
@@ -131,18 +131,18 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}
 
 	// With `Nofetch: true`, missing `c3` fails without network/fetch.
-	if _, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{
-		Mode:    rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Nofetch: true,
-	}); !errors.Is(err, object.ErrNotFound) {
+	nofetchOpts := submodule.DefaultUpdateOptions()
+	nofetchOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	nofetchOpts.Nofetch = true
+	if _, err := submodule.Update(ctx, parent.Target, nofetchOpts); !errors.Is(err, object.ErrNotFound) {
 		t.Fatalf("Update(Nofetch missing commit) = %v, want object.ErrNotFound", err)
 	}
 
 	// Without `Nofetch`, `Update` fetches `c3` by ID and checks it out!
-	updFetch, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer: testAuthor(),
-	})
+	fetchOpts := submodule.DefaultUpdateOptions()
+	fetchOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	fetchOpts.Committer = testAuthor()
+	updFetch, err := submodule.Update(ctx, parent.Target, fetchOpts)
 	if err != nil {
 		t.Fatalf("Update(fetch by ID): (%T) %v (steps=%+v)", err, err, updFetch.Steps)
 	}
@@ -181,7 +181,9 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := submodule.Update(ctx, targetWithCmd, submodule.UpdateOptions{Force: true}); err != nil {
+	forceOpts := submodule.DefaultUpdateOptions()
+	forceOpts.Force = true
+	if _, err := submodule.Update(ctx, targetWithCmd, forceOpts); err != nil {
 		t.Fatalf("Update(configured !custom-hook): %v", err)
 	}
 	if ranCmd != "custom-hook" || ranArg != c3.ID().String() {
@@ -304,10 +306,10 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}, worktree.DirectSetOptions{LockWaitBound: time.Second}); err != nil {
 		t.Fatal(err)
 	}
-	rbUpd, err := submodule.Update(ctx, stratParent.Target, submodule.UpdateOptions{
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateRebase},
-		Committer: testAuthor(),
-	})
+	rbOpts := submodule.DefaultUpdateOptions()
+	rbOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateRebase}
+	rbOpts.Committer = testAuthor()
+	rbUpd, err := submodule.Update(ctx, stratParent.Target, rbOpts)
 	if err != nil {
 		t.Fatalf("Update(Rebase): %v", err)
 	}
@@ -317,11 +319,11 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 
 	// Advance stratUp again (`sc3`) and run `Update{Remote: true, Mode: UpdateMerge}`!
 	sc3 := writeRepoFileAndCommit(t, stratUp, "up2.txt", "from-upstream-2\n", "sc3")
-	mgUpd, err := submodule.Update(ctx, stratParent.Target, submodule.UpdateOptions{
-		Remote:    true,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateMerge},
-		Committer: testAuthor(),
-	})
+	mgOpts := submodule.DefaultUpdateOptions()
+	mgOpts.Remote = true
+	mgOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateMerge}
+	mgOpts.Committer = testAuthor()
+	mgUpd, err := submodule.Update(ctx, stratParent.Target, mgOpts)
 	if err != nil {
 		t.Fatalf("Update(Remote+Merge): %v", err)
 	}
@@ -333,12 +335,12 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	if _, err := submodule.SetBranch(ctx, stratParent.Target, submodule.SetBranchOptions{Path: "mod", Branch: "."}); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := submodule.Update(ctx, stratParent.Target, submodule.UpdateOptions{
-		Remote:    true,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Nofetch:   true,
-		Committer: testAuthor(),
-	}); err != nil {
+	dotBranchOpts := submodule.DefaultUpdateOptions()
+	dotBranchOpts.Remote = true
+	dotBranchOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	dotBranchOpts.Nofetch = true
+	dotBranchOpts.Committer = testAuthor()
+	if _, err := submodule.Update(ctx, stratParent.Target, dotBranchOpts); err != nil {
 		t.Fatalf("Update(Remote+Nofetch with branch='.'): %v", err)
 	}
 	if _, err := stratParent.Repo.References().Update(worktree.WithOwnUpdate(ctx, stratParent.Worktree), reference.Batch{
@@ -348,10 +350,10 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := submodule.Update(ctx, stratParent.Target, submodule.UpdateOptions{
-		Remote:  true,
-		Nofetch: true,
-	}); !errors.Is(err, rulesub.ErrLifecycleRefused) {
+	detachedOpts := submodule.DefaultUpdateOptions()
+	detachedOpts.Remote = true
+	detachedOpts.Nofetch = true
+	if _, err := submodule.Update(ctx, stratParent.Target, detachedOpts); !errors.Is(err, rulesub.ErrLifecycleRefused) {
 		t.Fatalf("Update(Remote with branch='.' on detached superproject HEAD) = %v, want ErrLifecycleRefused", err)
 	}
 
@@ -364,7 +366,7 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	// 5a. Preflight missing-url on first submodule fails BEFORE cloning second submodule onto disk (`Jobs: 2` == `Jobs: 1`).
 	preFailParent := newOnDiskRepoFixture(t, filepath.Join(root, "par-prefail"), object.SHA1)
 	writeRepoFileAndCommit(t, preFailParent, "README.md", "p\n", "p0")
-	badGM := "[submodule \"sub0\"]\n\tpath = sub0\n[submodule \"sub1\"]\n\tpath = sub1\n\turl = " + parChildB.Dir + "\n"
+	badGM := "[submodule \"sub0\"]\n\tpath = sub0\n[submodule \"sub1\"]\n\tpath = sub1\n\turl = " + filepath.ToSlash(parChildB.Dir) + "\n"
 	stageGitlinkAndGitmodules(t, preFailParent, "sub0", ca.ID(), badGM)
 	stageGitlinkAndGitmodules(t, preFailParent, "sub1", cb.ID(), badGM)
 	if err := preFailParent.CfgStore.SetSubmoduleValues(ctx, rulesub.ValuesPatch{
@@ -382,11 +384,11 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := submodule.Update(ctx, preFailParent.Target, submodule.UpdateOptions{
-		Jobs:      2,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer: testAuthor(),
-	}); !errors.Is(err, rulesub.ErrLifecycleRefused) {
+	preFailOpts := submodule.DefaultUpdateOptions()
+	preFailOpts.Jobs = 2
+	preFailOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	preFailOpts.Committer = testAuthor()
+	if _, err := submodule.Update(ctx, preFailParent.Target, preFailOpts); !errors.Is(err, rulesub.ErrLifecycleRefused) {
 		t.Fatalf("Update(Jobs=2 missing-url preflight) = %v, want ErrLifecycleRefused", err)
 	}
 	if _, sErr := os.Stat(filepath.Join(preFailParent.Dir, ".git", "modules", "sub1")); !errors.Is(sErr, os.ErrNotExist) {
@@ -396,16 +398,16 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	// 5b. Happy path `Jobs: 2` + `gitdir.RefBackendReftable` populates both submodules with reftable backends.
 	parOKParent := newOnDiskRepoFixture(t, filepath.Join(root, "par-ok"), object.SHA1)
 	writeRepoFileAndCommit(t, parOKParent, "README.md", "p\n", "p0")
-	okGM := "[submodule \"sub0\"]\n\tpath = sub0\n\turl = " + parChildA.Dir + "\n\tupdate = checkout\n[submodule \"sub1\"]\n\tpath = sub1\n\turl = " + parChildB.Dir + "\n\tupdate = checkout\n"
+	okGM := "[submodule \"sub0\"]\n\tpath = sub0\n\turl = " + filepath.ToSlash(parChildA.Dir) + "\n\tupdate = checkout\n[submodule \"sub1\"]\n\tpath = sub1\n\turl = " + filepath.ToSlash(parChildB.Dir) + "\n\tupdate = checkout\n"
 	stageGitlinkAndGitmodules(t, parOKParent, "sub0", ca.ID(), okGM)
 	stageGitlinkAndGitmodules(t, parOKParent, "sub1", cb.ID(), okGM)
-	parRes, err := submodule.Update(ctx, parOKParent.Target, submodule.UpdateOptions{
-		Init:       true,
-		Jobs:       2,
-		RefBackend: gitdir.RefBackendReftable,
-		Mode:       rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer:  testAuthor(),
-	})
+	parOpts := submodule.DefaultUpdateOptions()
+	parOpts.Init = true
+	parOpts.Jobs = 2
+	parOpts.RefBackend = gitdir.RefBackendReftable
+	parOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	parOpts.Committer = testAuthor()
+	parRes, err := submodule.Update(ctx, parOKParent.Target, parOpts)
 	if err != nil {
 		t.Fatalf("Update(Jobs=2, RefBackendReftable): %v", err)
 	}
@@ -452,12 +454,12 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}
 
 	// `Mode: UpdateNone` overrides `.gitmodules` `update = checkout`: fetches `cb2` into `sub1` without moving `sub1` HEAD!
-	noneRes, err := submodule.Update(ctx, parOKParent.Target, submodule.UpdateOptions{
-		Selector:  onlySub1,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateNone},
-		Filter:    revision.FilterBlobNone(),
-		Committer: testAuthor(),
-	})
+	noneOpts := submodule.DefaultUpdateOptions()
+	noneOpts.Selector = onlySub1
+	noneOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateNone}
+	noneOpts.Filter = revision.FilterBlobNone()
+	noneOpts.Committer = testAuthor()
+	noneRes, err := submodule.Update(ctx, parOKParent.Target, noneOpts)
 	if err != nil {
 		t.Fatalf("Update(Mode=UpdateNone, Selector=sub1): %v", err)
 	}
@@ -466,10 +468,10 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	}
 
 	// Filter + FilterSpec mutual exclusion refused before side effects!
-	if _, err := submodule.Update(ctx, parOKParent.Target, submodule.UpdateOptions{
-		Filter:     revision.FilterBlobNone(),
-		FilterSpec: "blob:none",
-	}); !errors.Is(err, rulesub.ErrLifecycleRefused) {
+	filterBothOpts := submodule.DefaultUpdateOptions()
+	filterBothOpts.Filter = revision.FilterBlobNone()
+	filterBothOpts.FilterSpec = "blob:none"
+	if _, err := submodule.Update(ctx, parOKParent.Target, filterBothOpts); !errors.Is(err, rulesub.ErrLifecycleRefused) {
 		t.Fatalf("Update(Filter+FilterSpec) = %v, want ErrLifecycleRefused", err)
 	}
 
@@ -477,15 +479,15 @@ func TestUpdateStrategiesCreationFetchCommandSafetyAndSync(t *testing.T) {
 	partFailParent := newOnDiskRepoFixture(t, filepath.Join(root, "par-partfail"), object.SHA1)
 	writeRepoFileAndCommit(t, partFailParent, "README.md", "p\n", "p0")
 	missingOrigin := filepath.Join(root, "nonexistent-origin.git")
-	partGM := "[submodule \"sub0\"]\n\tpath = sub0\n\turl = " + missingOrigin + "\n[submodule \"sub1\"]\n\tpath = sub1\n\turl = " + parChildB.Dir + "\n"
+	partGM := "[submodule \"sub0\"]\n\tpath = sub0\n\turl = " + filepath.ToSlash(missingOrigin) + "\n[submodule \"sub1\"]\n\tpath = sub1\n\turl = " + filepath.ToSlash(parChildB.Dir) + "\n"
 	stageGitlinkAndGitmodules(t, partFailParent, "sub0", ca.ID(), partGM)
 	stageGitlinkAndGitmodules(t, partFailParent, "sub1", cb.ID(), partGM)
-	partRes, partErr := submodule.Update(ctx, partFailParent.Target, submodule.UpdateOptions{
-		Init:      true,
-		Jobs:      2,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer: testAuthor(),
-	})
+	partOpts := submodule.DefaultUpdateOptions()
+	partOpts.Init = true
+	partOpts.Jobs = 2
+	partOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	partOpts.Committer = testAuthor()
+	partRes, partErr := submodule.Update(ctx, partFailParent.Target, partOpts)
 	if partErr == nil {
 		t.Fatal("expected partial worker failure when sub0 origin is missing")
 	}
@@ -563,12 +565,12 @@ func TestUpdateSchemePolicyCancellationAndCredentialProgramUnwrap(t *testing.T) 
 
 	// 1. Update with Init=true clones both submodules at c1; then creating c2 in childOrigin and advancing gitlink to c2
 	//    while overriding UpdateOptions.Dial.SchemePolicy to deny "file" blocks the fetch into the existing child!
-	if _, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{
-		Init:      true,
-		Jobs:      2,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer: testAuthor(),
-	}); err != nil {
+	initUpdOpts := submodule.DefaultUpdateOptions()
+	initUpdOpts.Init = true
+	initUpdOpts.Jobs = 2
+	initUpdOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	initUpdOpts.Committer = testAuthor()
+	if _, err := submodule.Update(ctx, parent.Target, initUpdOpts); err != nil {
 		t.Fatalf("initial Update: %v", err)
 	}
 	c2 := writeRepoFileAndCommit(t, childOrigin, "f.txt", "v2\n", "c2\n")
@@ -577,11 +579,11 @@ func TestUpdateSchemePolicyCancellationAndCredentialProgramUnwrap(t *testing.T) 
 	denyDial := transport.DefaultDialOptions()
 	denyDial.URLPolicy = urlpolicy.AllowAll()
 	denyDial.SchemePolicy = transport.SchemePolicyFunc(func(transport.SchemeCheckRequest) bool { return false })
-	if _, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Dial:      denyDial,
-		Committer: testAuthor(),
-	}); !errors.Is(err, transport.ErrCarrierFailure) {
+	denyUpdOpts := submodule.DefaultUpdateOptions()
+	denyUpdOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	denyUpdOpts.Dial = denyDial
+	denyUpdOpts.Committer = testAuthor()
+	if _, err := submodule.Update(ctx, parent.Target, denyUpdOpts); !errors.Is(err, transport.ErrCarrierFailure) {
 		t.Fatalf("Update(fetch into existing child with denying SchemePolicy) = %v, want ErrCarrierFailure", err)
 	}
 
@@ -596,12 +598,12 @@ func TestUpdateSchemePolicyCancellationAndCredentialProgramUnwrap(t *testing.T) 
 			cancelRun()
 			return nil, nil, clCtx.Err()
 		}))
-		_, cErr := submodule.Update(runCtx, cancelTgt, submodule.UpdateOptions{
-			Init:      true,
-			Jobs:      jobs,
-			Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-			Committer: testAuthor(),
-		})
+		cancelUpdOpts := submodule.DefaultUpdateOptions()
+		cancelUpdOpts.Init = true
+		cancelUpdOpts.Jobs = jobs
+		cancelUpdOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+		cancelUpdOpts.Committer = testAuthor()
+		_, cErr := submodule.Update(runCtx, cancelTgt, cancelUpdOpts)
 		cancelRun()
 		if !errors.Is(cErr, context.Canceled) {
 			t.Fatalf("Update(mid-flight cancel, Jobs=%d) = %v, want context.Canceled", jobs, cErr)
@@ -629,11 +631,11 @@ func TestUpdateSchemePolicyCancellationAndCredentialProgramUnwrap(t *testing.T) 
 		return credParent.CfgStore.OpenChildStore(commonDir, gitDir)
 	})
 	credTgt := credParent.Target.WithCloner(submodule.NewTransportCloner(credClOpts))
-	_, err := submodule.Update(ctx, credTgt, submodule.UpdateOptions{
-		Init:      true,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer: testAuthor(),
-	})
+	clonerUpdOpts := submodule.DefaultUpdateOptions()
+	clonerUpdOpts.Init = true
+	clonerUpdOpts.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+	clonerUpdOpts.Committer = testAuthor()
+	_, err := submodule.Update(ctx, credTgt, clonerUpdOpts)
 	var gotCred *credential.SourceFailedError
 	if !errors.Is(err, credential.ErrSourceFailed) || !errors.As(err, &gotCred) || gotCred.Source != "sub-cred" {
 		t.Fatalf("submodule.Update(SourceFailedError) = %v, want unwrap *credential.SourceFailedError", err)
@@ -648,11 +650,7 @@ func TestUpdateSchemePolicyCancellationAndCredentialProgramUnwrap(t *testing.T) 
 		}),
 	})
 	progTgt := credParent.Target.WithCloner(submodule.NewTransportCloner(progClOpts))
-	_, err = submodule.Update(ctx, progTgt, submodule.UpdateOptions{
-		Init:      true,
-		Mode:      rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout},
-		Committer: testAuthor(),
-	})
+	_, err = submodule.Update(ctx, progTgt, clonerUpdOpts)
 	var gotProg *transport.ProgramRefusedError
 	if !errors.Is(err, transport.ErrProgramRefused) || !errors.As(err, &gotProg) || gotProg.Program != "ssh" {
 		t.Fatalf("submodule.Update(ProgramRefusedError) = %v, want unwrap *transport.ProgramRefusedError", err)

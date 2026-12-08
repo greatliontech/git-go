@@ -324,7 +324,7 @@ func TestRegistryAddFilesReftablePayloadRelativeAndWorktreeConfig(t *testing.T) 
 
 			// 4. Second add with same basename infers suffix `1`, with RelativePaths: true and persistent LockReason!
 			subParent := filepath.Join(root, "nested")
-			wt2Path := filepath.Join(subParent, ".  weird*..?.lock.lock")
+			wt2Path := filepath.Join(subParent, wt1DirName)
 			_, reg2, err := reg.Add(ctx, AddOptions{
 				Path:          wt2Path,
 				Commit:        emptyCommit.ID(),
@@ -1323,7 +1323,7 @@ func TestRegistryRepairCoordinationAndRapid(t *testing.T) {
 				errCh <- err
 				return
 			}
-			if _, err := reg.ListRegistrations(ctx); err != nil {
+			if _, err := reg.ListRegistrationsWithOptions(ctx, ListOptions{WaitBound: 5 * time.Second}); err != nil {
 				errCh <- err
 				return
 			}
@@ -1800,17 +1800,28 @@ func TestRegistryHoldOrderIsolationConfinementAndZeroCutoff(t *testing.T) {
 	// 6. Zero `time.Time{}` cutoff in `Prune` admits epoch-zero (`1970-01-01T00:00:00Z`)
 	// indexes while retaining `1970-01-01T00:00:01Z` (`REQ-worktree-directory-prune-select`).
 	wtEpoch0 := filepath.Join(root, "wt-epoch0")
-	_, regEpoch0, err := reg.Add(ctx, AddOptions{Path: wtEpoch0, ID: "wt-epoch0", Commit: emptyCommit.ID()})
+	wtEpoch0Obj, regEpoch0, err := reg.Add(ctx, AddOptions{Path: wtEpoch0, ID: "wt-epoch0", Commit: emptyCommit.ID()})
 	if err != nil {
 		t.Fatal(err)
 	}
 	wtEpoch1 := filepath.Join(root, "wt-epoch1")
-	_, regEpoch1, err := reg.Add(ctx, AddOptions{Path: wtEpoch1, ID: "wt-epoch1", Commit: emptyCommit.ID()})
+	wtEpoch1Obj, regEpoch1, err := reg.Add(ctx, AddOptions{Path: wtEpoch1, ID: "wt-epoch1", Commit: emptyCommit.ID()})
 	if err != nil {
 		t.Fatal(err)
 	}
-	_ = os.RemoveAll(wtEpoch0)
-	_ = os.RemoveAll(wtEpoch1)
+	for _, pair := range []struct {
+		p  string
+		wt *worktree.Worktree
+	}{{wtEpoch0, wtEpoch0Obj}, {wtEpoch1, wtEpoch1Obj}} {
+		if c, ok := pair.wt.Workspace().(interface{ Close() error }); ok {
+			if err := c.Close(); err != nil {
+				t.Fatalf("close workspace %s: %v", pair.p, err)
+			}
+		}
+		if err := os.RemoveAll(pair.p); err != nil {
+			t.Fatalf("RemoveAll(%s): %v", pair.p, err)
+		}
+	}
 	t0 := time.Unix(0, 0).UTC()
 	t1 := time.Unix(1, 0).UTC()
 	if err := os.Chtimes(filepath.Join(regEpoch0.GitDir, "index"), t0, t0); err != nil {

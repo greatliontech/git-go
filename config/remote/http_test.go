@@ -158,9 +158,9 @@ func TestTranslateSchemePolicyCookiesAndHTTPSettings(t *testing.T) {
 	userAgent = team-agent
 	extraHeader = ""
 	extraHeader = X-Team: 3
-	sslCAInfo = `+fix.certPath+`
-	sslCert = `+fix.certPath+`
-	sslKey = `+fix.keyPath+`
+	sslCAInfo = `+strings.ReplaceAll(fix.certPath, `\`, `\\`)+`
+	sslCert = `+strings.ReplaceAll(fix.certPath, `\`, `\\`)+`
+	sslKey = `+strings.ReplaceAll(fix.keyPath, `\`, `\\`)+`
 	pinnedPubkey = `+pinStr+`
 [http "https://["]
 	userAgent = malformed-pattern-skipped

@@ -214,6 +214,7 @@ func TestAbsorbRemoveAndMoveLifecycles(t *testing.T) {
 	}, worktree.DirectSetOptions{LockWaitBound: time.Second}); err != nil {
 		t.Fatal(err)
 	}
+	_ = gitdir.Close(embedChild.Repo)
 	mvEmbed, err := submodule.Move(ctx, cleanParent.Target, submodule.MoveOptions{
 		OldPath: "raw-embed",
 		NewPath: "relocated-embed",
@@ -260,6 +261,7 @@ func TestAbsorbRemoveAndMoveLifecycles(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(inPlaceWithGrand.Dir, "grand", ".git"), []byte("gitdir: "+absOldGrandGitDir+"\n"), 0o644); err != nil {
 		t.Fatal(err)
 	}
+	_ = gitdir.Close(inPlaceWithGrand.Repo)
 
 	if _, err := submodule.Add(ctx, nestParent.Target, submodule.AddOptions{
 		URL:  "https://example.com/child.git",
@@ -285,7 +287,7 @@ func TestAbsorbRemoveAndMoveLifecycles(t *testing.T) {
 	if err != nil {
 		t.Fatalf("LookupGitDir(grand after parent Absorb): %v", err)
 	}
-	if strings.Contains(newGrandMap.Mapping, "/child/.git/") {
+	if strings.Contains(filepath.ToSlash(newGrandMap.Mapping), "/child/.git/") {
 		t.Fatalf("expected submodule.grand.gitdir rewritten out of relocated in-place .git, got %q", newGrandMap.Mapping)
 	}
 }
@@ -316,7 +318,9 @@ func TestRemoveCheckStagedVsLocalDirtinessProperty(t *testing.T) {
 			rt.Fatal(err)
 		}
 		commitStagedWorktree(t, parent, "baseline at c1")
-		if _, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{Mode: rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}}); err != nil {
+		updCheckout := submodule.DefaultUpdateOptions()
+		updCheckout.Mode = rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}
+		if _, err := submodule.Update(ctx, parent.Target, updCheckout); err != nil {
 			rt.Fatal(err)
 		}
 
@@ -332,7 +336,7 @@ func TestRemoveCheckStagedVsLocalDirtinessProperty(t *testing.T) {
 			}
 			if !localDiff {
 				// Keep child HEAD equal to staged index (`c2`) so `localChanged == false` while `stagedChanged == true`!
-				if _, err := submodule.Update(ctx, parent.Target, submodule.UpdateOptions{Mode: rulesub.UpdateStrategy{Kind: rulesub.UpdateCheckout}}); err != nil {
+				if _, err := submodule.Update(ctx, parent.Target, updCheckout); err != nil {
 					rt.Fatal(err)
 				}
 			}

@@ -5,6 +5,7 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 
@@ -117,7 +118,7 @@ func TestCheckHeadSignatureBoundaries(t *testing.T) {
 	if ok, err := gitdir.CheckHeadSignature(overlongPath); err != nil || ok {
 		t.Fatalf("ENAMETOOLONG HEAD = (%v, %v), want (false, nil)", ok, err)
 	}
-	if os.Geteuid() != 0 {
+	if runtime.GOOS != "windows" && os.Geteuid() != 0 {
 		noPermDir := filepath.Join(dir, "unreadable-dotgit")
 		if err := os.MkdirAll(noPermDir, 0o755); err != nil {
 			t.Fatal(err)

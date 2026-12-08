@@ -304,6 +304,8 @@ func mapNTStatus(err error) error {
 		return windows.ERROR_FILE_NOT_FOUND
 	case windows.STATUS_OBJECT_PATH_NOT_FOUND:
 		return windows.ERROR_PATH_NOT_FOUND
+	case windows.STATUS_DELETE_PENDING:
+		return windows.ERROR_DELETE_PENDING
 	default:
 		return st.Errno()
 	}
@@ -326,6 +328,36 @@ func isWinNotExistOrNotDir(err error) bool {
 		errors.Is(err, windows.ERROR_DIRECTORY) ||
 		errors.Is(err, windows.ERROR_INVALID_NAME) ||
 		isWinNoFollowOrLoopErr(err)
+}
+
+func isWinParentGoneErr(err error) bool {
+	return errors.Is(err, os.ErrNotExist) ||
+		errors.Is(err, syscall.ENOENT) ||
+		errors.Is(err, syscall.ENOTDIR) ||
+		errors.Is(err, windows.ERROR_FILE_NOT_FOUND) ||
+		errors.Is(err, windows.ERROR_PATH_NOT_FOUND) ||
+		errors.Is(err, windows.ERROR_DIRECTORY) ||
+		errors.Is(err, windows.ERROR_DELETE_PENDING)
+}
+
+func isWinOpenedParentAccessDenied(parent, root *os.Root, err error) bool {
+	if parent == root || !errors.Is(err, windows.ERROR_ACCESS_DENIED) {
+		return false
+	}
+	var sf *StorageFailureError
+	return errors.As(err, &sf) && sf.Op == "openat-parent"
+}
+
+func isWinDirDeletePending(parent, root *os.Root, err error) bool {
+	return errors.Is(err, windows.ERROR_DELETE_PENDING) || isWinOpenedParentAccessDenied(parent, root, err)
+}
+
+func isTransientWinParentRetryErr(err error) bool {
+	if errors.Is(err, windows.ERROR_DELETE_PENDING) {
+		return true
+	}
+	var ne *NoEntryError
+	return errors.As(err, &ne) && ne.Reason != "leading component is not a directory"
 }
 
 func isWinExistOrDirNotEmpty(err error) bool {
@@ -1181,6 +1213,18 @@ func (t *OSTree) openOrCreateDir(parent *os.Root, comp, origPath string, create,
 					}
 					return nil, false, &NoEntryError{Path: origPath, Reason: "leading component is not a directory"}
 				}
+			} else if isWinDirDeletePending(parent, t.root, lErr) {
+				return nil, false, &StorageFailureError{Path: origPath, Op: "mkdirat", Err: windows.ERROR_DELETE_PENDING}
+			} else if errors.Is(err, windows.ERROR_ACCESS_DENIED) && errors.Is(lErr, ErrNoEntry) {
+				// A delete-pending directory can finish disappearing between Mkdir and lstatAtRoot.
+				if retryErr := parent.Mkdir(comp, 0o777); retryErr == nil {
+					created = true
+				} else if !isWinExistOrDirNotEmpty(retryErr) {
+					if _, lErr2 := lstatAtRoot(parent, comp, origPath); isWinDirDeletePending(parent, t.root, lErr2) {
+						return nil, false, &StorageFailureError{Path: origPath, Op: "mkdirat", Err: windows.ERROR_DELETE_PENDING}
+					}
+					return nil, false, &StorageFailureError{Path: origPath, Op: "mkdirat", Err: retryErr}
+				}
 			} else {
 				return nil, false, &StorageFailureError{Path: origPath, Op: "mkdirat", Err: err}
 			}
@@ -1191,6 +1235,9 @@ func (t *OSTree) openOrCreateDir(parent *os.Root, comp, origPath string, create,
 	if stErr != nil {
 		if errors.Is(stErr, ErrNoEntry) {
 			return nil, false, &NoEntryError{Path: origPath, Reason: "missing parent directory"}
+		}
+		if isWinDirDeletePending(parent, t.root, stErr) {
+			return nil, false, &StorageFailureError{Path: origPath, Op: "lstatat", Err: windows.ERROR_DELETE_PENDING}
 		}
 		return nil, false, stErr
 	}
@@ -1214,10 +1261,20 @@ func (t *OSTree) openOrCreateDir(parent *os.Root, comp, origPath string, create,
 				return nil, false, &OutsideRootError{Path: origPath, Reason: "leading component is a symbolic link"}
 			}
 			return nil, false, &EntryExistsError{Path: origPath}
+		} else if isWinDirDeletePending(parent, t.root, lErr) {
+			return nil, false, &StorageFailureError{Path: origPath, Op: "openat-dir", Err: windows.ERROR_DELETE_PENDING}
+		} else if errors.Is(lErr, ErrNoEntry) {
+			return nil, false, &NoEntryError{Path: origPath, Reason: "missing parent directory"}
 		}
 		return nil, false, mapEntryErr(origPath, "openat-dir", oErr)
 	}
 	if openedInfo, lErr := lstatAtRoot(next, "", origPath); lErr != nil {
+		if errors.Is(lErr, windows.ERROR_ACCESS_DENIED) {
+			if _, pErr := lstatAtRoot(parent, comp, origPath); isWinDirDeletePending(parent, t.root, pErr) {
+				_ = next.Close()
+				return nil, false, &StorageFailureError{Path: origPath, Op: "openat-dir", Err: windows.ERROR_DELETE_PENDING}
+			}
+		}
 		_ = next.Close()
 		return nil, false, lErr
 	} else if openedInfo.DeviceID != info.DeviceID || openedInfo.Inode != info.Inode {
@@ -1845,8 +1902,10 @@ func (t *OSTree) LockFile(ctx context.Context, path string, opts LockOptions) (F
 	var (
 		heldParent *os.Root
 		ownsParent bool
-		targetBase string
 	)
+	targetBase := parts[len(parts)-1]
+	lockBase := targetBase + ".lock"
+	lockPath := path + ".lock"
 	closeHeldParent := func() {
 		if ownsParent && heldParent != nil {
 			_ = heldParent.Close()
@@ -1864,23 +1923,34 @@ func (t *OSTree) LockFile(ctx context.Context, path string, opts LockOptions) (F
 			}
 			dup, dErr := parentRoot.OpenRoot(".")
 			if dErr != nil {
+				if parentRoot != t.root && errors.Is(dErr, windows.ERROR_ACCESS_DENIED) {
+					return &StorageFailureError{Path: path, Op: "dup-parent-root", Err: windows.ERROR_DELETE_PENDING}
+				}
 				return &StorageFailureError{Path: path, Op: "dup-parent-root", Err: dErr}
 			}
 			heldParent = dup
 			ownsParent = true
-			targetBase = base
 			return nil
 		})
 	}
-	if wErr := resolveParent(); wErr != nil {
-		return nil, wErr
+	isParentAccessGone := func(oErr error) bool {
+		if isWinParentGoneErr(oErr) {
+			return true
+		}
+		if !errors.Is(oErr, windows.ERROR_ACCESS_DENIED) {
+			return false
+		}
+		// Opening inside a concurrently removed (delete-pending) parent
+		// directory fails with ERROR_ACCESS_DENIED and lstatAtRoot also fails
+		// opening "." on heldParent (distinct from ErrNoEntry on a readable
+		// parent and lockBase-level ERROR_DELETE_PENDING).
+		_, lErr := lstatAtRoot(heldParent, lockBase, lockPath)
+		return lErr != nil && !errors.Is(lErr, ErrNoEntry) && !errors.Is(lErr, windows.ERROR_DELETE_PENDING)
 	}
-
-	lockBase := targetBase + ".lock"
-	lockPath := path + ".lock"
 
 	start := time.Now()
 	backoff := time.Millisecond
+	retriedLockVanish := false
 	for {
 		if cErr := ctx.Err(); cErr != nil {
 			closeHeldParent()
@@ -1890,13 +1960,38 @@ func (t *OSTree) LockFile(ctx context.Context, path string, opts LockOptions) (F
 			closeHeldParent()
 			return nil, clsErr
 		}
+		if heldParent == nil {
+			if rErr := resolveParent(); rErr != nil {
+				if opts.CreateParents && len(parts) > 1 && isTransientWinParentRetryErr(rErr) {
+					ok, wErr := waitLockStep(ctx, start, opts.WaitBound, &backoff)
+					if wErr != nil {
+						return nil, wErr
+					}
+					if ok {
+						retriedLockVanish = false
+						continue
+					}
+				}
+				return nil, rErr
+			}
+		}
 		f, oErr := heldParent.OpenFile(
 			lockBase,
 			os.O_WRONLY|os.O_CREATE|os.O_EXCL|syscall.FILE_FLAG_OPEN_REPARSE_POINT,
 			0o666,
 		)
-		if isWinNotExistOrNotDir(oErr) && opts.CreateParents {
+		if opts.CreateParents && len(parts) > 1 && oErr != nil && !isWinNoFollowOrLoopErr(oErr) && isParentAccessGone(oErr) {
 			if rErr := resolveParent(); rErr != nil {
+				if isTransientWinParentRetryErr(rErr) {
+					ok, wErr := waitLockStep(ctx, start, opts.WaitBound, &backoff)
+					if wErr != nil {
+						return nil, wErr
+					}
+					if ok {
+						retriedLockVanish = false
+						continue
+					}
+				}
 				return nil, rErr
 			}
 			f, oErr = heldParent.OpenFile(
@@ -1904,6 +1999,18 @@ func (t *OSTree) LockFile(ctx context.Context, path string, opts LockOptions) (F
 				os.O_WRONLY|os.O_CREATE|os.O_EXCL|syscall.FILE_FLAG_OPEN_REPARSE_POINT,
 				0o666,
 			)
+			if oErr != nil && !isWinNoFollowOrLoopErr(oErr) && isParentAccessGone(oErr) {
+				closeHeldParent()
+				ok, wErr := waitLockStep(ctx, start, opts.WaitBound, &backoff)
+				if wErr != nil {
+					return nil, wErr
+				}
+				if ok {
+					retriedLockVanish = false
+					continue
+				}
+				return nil, mapEntryErr(lockPath, "openat-lock", oErr)
+			}
 		}
 		if oErr == nil {
 			if clsErr := t.checkOpen(lockPath, "openat-lock"); clsErr != nil {
@@ -1971,21 +2078,30 @@ func (t *OSTree) LockFile(ctx context.Context, path string, opts LockOptions) (F
 				closeHeldParent()
 				return nil, &EntryExistsError{Path: lockPath}
 			}
-		} else if errors.Is(oErr, windows.ERROR_ACCESS_DENIED) && errors.Is(lErr, ErrNoEntry) {
+		} else if errors.Is(oErr, windows.ERROR_ACCESS_DENIED) && !errors.Is(lErr, windows.ERROR_DELETE_PENDING) {
+			if errors.Is(lErr, ErrNoEntry) && !retriedLockVanish {
+				// A delete-pending lock file held briefly by another waiter can
+				// finish disappearing between OpenFile and lstatAtRoot; retry once
+				// immediately so a genuinely read-only parent still fails without waiting.
+				retriedLockVanish = true
+				continue
+			}
 			closeHeldParent()
 			return nil, &StorageFailureError{Path: lockPath, Op: "openat-lock", Err: oErr}
 		}
+		retriedLockVanish = false
 		if t.onLockContended != nil {
 			t.onLockContended()
 		}
+		// Release heldParent before sleeping so concurrent parent pruning on
+		// Windows is not kept delete-pending while this goroutine waits.
+		closeHeldParent()
 
 		ok, wErr := waitLockStep(ctx, start, opts.WaitBound, &backoff)
 		if wErr != nil {
-			closeHeldParent()
 			return nil, wErr
 		}
 		if !ok {
-			closeHeldParent()
 			return nil, &LockHeldError{Path: lockPath}
 		}
 	}

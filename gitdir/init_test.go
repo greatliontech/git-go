@@ -987,7 +987,7 @@ func TestInitAtomicRenamePrecheckConcurrentOccupantCleanupFailureAndLateCancel(t
 	ctx := context.Background()
 
 	// 1. Missing atomic rename capability fails BEFORE Populate runs (`REQ-repository-directory-create-container`).
-	noRenameTarget := filepath.Join(t.TempDir(), "no-rename.git")
+	noRenameTarget := filepath.Join(realTempDir(t), "no-rename.git")
 	populateRan := false
 	noRenameOpts := DefaultInitOptions()
 	noRenameOpts.Bare = true
