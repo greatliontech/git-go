@@ -507,7 +507,7 @@ func (s *Store) readDecodedWithWait(ctx context.Context, waitBound time.Duration
 
 func (s *Store) readConsistentIndexBytes(ctx context.Context, waitBound time.Duration) ([]byte, filetree.EntryInfo, bool, error) {
 	fileName := s.fileName()
-	deadline := time.Now().Add(waitBound)
+	var deadline time.Time
 	for attempt := 0; ; attempt++ {
 		if err := ctx.Err(); err != nil {
 			return nil, filetree.EntryInfo{}, false, err
@@ -534,7 +534,7 @@ func (s *Store) readConsistentIndexBytes(ctx context.Context, waitBound time.Dur
 		data, readErr := s.tree.ReadFile(ctx, fileName)
 		if readErr != nil {
 			if errors.Is(readErr, filetree.ErrNoEntry) {
-				if waitErr := waitForReadRetry(ctx, fileName, waitBound, deadline); waitErr != nil {
+				if waitErr := waitForReadRetry(ctx, fileName, waitBound, &deadline, true); waitErr != nil {
 					return nil, filetree.EntryInfo{}, false, waitErr
 				}
 				continue
@@ -545,7 +545,7 @@ func (s *Store) readConsistentIndexBytes(ctx context.Context, waitBound time.Dur
 		infoAfter, err := s.tree.Lstat(ctx, fileName)
 		if err != nil {
 			if errors.Is(err, filetree.ErrNoEntry) {
-				if waitErr := waitForReadRetry(ctx, fileName, waitBound, deadline); waitErr != nil {
+				if waitErr := waitForReadRetry(ctx, fileName, waitBound, &deadline, true); waitErr != nil {
 					return nil, filetree.EntryInfo{}, false, waitErr
 				}
 				continue
@@ -554,7 +554,7 @@ func (s *Store) readConsistentIndexBytes(ctx context.Context, waitBound time.Dur
 		}
 
 		if !sameIndexFileSnapshot(infoBefore, infoAfter, len(data)) {
-			if waitErr := waitForReadRetry(ctx, fileName, waitBound, deadline); waitErr != nil {
+			if waitErr := waitForReadRetry(ctx, fileName, waitBound, &deadline, false); waitErr != nil {
 				return nil, filetree.EntryInfo{}, false, waitErr
 			}
 			continue
@@ -582,11 +582,36 @@ func sameIndexFileSnapshot(before, after filetree.EntryInfo, readLen int) bool {
 	return true
 }
 
-func waitForReadRetry(ctx context.Context, fileName string, waitBound time.Duration, deadline time.Time) error {
-	if waitBound <= 0 || !time.Now().Before(deadline) {
+func waitForReadRetry(
+	ctx context.Context,
+	fileName string,
+	waitBound time.Duration,
+	deadline *time.Time,
+	sleepOnFirst bool,
+) error {
+	if err := ctx.Err(); err != nil {
+		return err
+	}
+	if waitBound <= 0 {
 		return &index.LockHeldError{Path: fileName}
 	}
-	sleepDur := min(2*time.Millisecond, time.Until(deadline))
+	now := time.Now()
+	var sleepDur time.Duration
+	if deadline.IsZero() {
+		// Anchor the retry wait bound when mid-read displacement is first
+		// observed so slow initial file I/O does not consume the retry budget
+		// before a single retry can run.
+		*deadline = now.Add(waitBound)
+		if !sleepOnFirst {
+			return nil
+		}
+		sleepDur = min(2*time.Millisecond, waitBound)
+	} else {
+		if !now.Before(*deadline) {
+			return &index.LockHeldError{Path: fileName}
+		}
+		sleepDur = min(2*time.Millisecond, deadline.Sub(now))
+	}
 	timer := time.NewTimer(sleepDur)
 	defer timer.Stop()
 	select {
