@@ -436,7 +436,8 @@ func (s *Store) cleanupSingleTransferTemp(
 				_ = lk.Rollback()
 			}
 		}
-		removeEmptyCreatedDirs(createdLockDirList)
+		_ = removeEmptyCreatedDirs(createdLockDirList, createdLockSync)
+		createdLockDirList = nil
 		srcOwner.pruneEmptyLooseDirs(relParent(srcLooseRel), createdLockSync)
 		dstOwner.pruneEmptyLooseDirs(relParent(dstLooseRel), createdLockSync)
 		_, _ = syncTrackedDirs(createdLockSync)
@@ -608,8 +609,7 @@ func (s *Store) cleanupSingleTransferTemp(
 				}
 				srcLock = nil
 			}
-			removeEmptyCreatedDirs(createdLockDirList)
-			createdLockDirList = nil
+			createdLockDirList = removeEmptyCreatedDirs(createdLockDirList, rfSync)
 			srcOwner.pruneEmptyLooseDirs(relParent(srcLooseRel), rfSync)
 			srcOwner.pruneEmptyLogDirs(relParent(srcLogRel), rfSync)
 		}

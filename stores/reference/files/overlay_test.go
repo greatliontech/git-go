@@ -440,3 +440,284 @@ func TestApplyOverlayBatchCaseInsensitiveLockDeferral(t *testing.T) {
 		t.Fatalf("TrackedSymref conflict deferred = (delA=%v, delSymLower=%v), want (false, true)", delADeferred, delSymLowerDeferred)
 	}
 }
+
+func TestApplyOverlayBatchCleansEmptyCreatedDirs(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+	c1 := oid(t, object.SHA1, '1')
+	c2 := oid(t, object.SHA1, '2')
+
+	assertMissing := func(t *testing.T, root, rel string) {
+		t.Helper()
+		if _, err := os.Stat(filepath.Join(root, filepath.FromSlash(rel))); !errors.Is(err, os.ErrNotExist) {
+			t.Fatalf("expected %q to be absent, stat err = %v", rel, err)
+		}
+	}
+	assertDirExists := func(t *testing.T, root, rel string) {
+		t.Helper()
+		fi, err := os.Stat(filepath.Join(root, filepath.FromSlash(rel)))
+		if err != nil || !fi.IsDir() {
+			t.Fatalf("expected directory %q to exist, fi=%v err=%v", rel, fi, err)
+		}
+	}
+
+	t.Run("mixed_mutating_and_verify_only", func(t *testing.T) {
+		t.Parallel()
+		root := t.TempDir()
+		s, err := reffiles.Open(ctx, root, object.SHA1, reffiles.Options{})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := s.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/ok"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+				{Name: reference.MustNewName("refs/heads/ghost/deep/check"), Old: reference.ExpectNoRef(), New: reference.Unchanged()},
+			},
+		}); err != nil {
+			t.Fatalf("Update: %v", err)
+		}
+		if v, err := s.Lookup(ctx, reference.MustNewName("refs/heads/ok")); err != nil || v.TargetID() != c1 {
+			t.Fatalf("Lookup(ok) = (%v, %v), want %s", v, err, c1)
+		}
+		assertMissing(t, root, "refs/heads/ghost")
+	})
+
+	t.Run("mixed_partial_mutating_and_rejected", func(t *testing.T) {
+		t.Parallel()
+		root := t.TempDir()
+		s, err := reffiles.Open(ctx, root, object.SHA1, reffiles.Options{})
+		if err != nil {
+			t.Fatal(err)
+		}
+		res, err := s.Update(ctx, reference.Batch{
+			Partial: true,
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/ok"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+				{Name: reference.MustNewName("refs/heads/rej/deep/ref"), Old: reference.ExpectID(c2), New: reference.SetDirect(c1)},
+			},
+		})
+		if err != nil {
+			t.Fatalf("Update(Partial): %v", err)
+		}
+		if !res.Outcomes[0].Applied || !res.Outcomes[1].Rejected || !errors.Is(res.Outcomes[1].Err, reference.ErrNotExist) {
+			t.Fatalf("unexpected outcomes = %+v", res.Outcomes)
+		}
+		assertMissing(t, root, "refs/heads/rej")
+	})
+
+	t.Run("packed_delete_under_preexisting_dir_with_verify_only_child", func(t *testing.T) {
+		t.Parallel()
+		// Proves non-mutating empty created dirs are cleaned up BEFORE mutating
+		// steps run: refs/heads/existing preexists (not in createdPreApply), so
+		// deleteSteps' pruneEmptyLooseDirs("refs/heads/existing") can prune it
+		// only if refs/heads/existing/parent/child from the verify-only lock was
+		// already removed before deleteSteps ran.
+		root := t.TempDir()
+		if err := os.MkdirAll(filepath.Join(root, "refs", "heads", "existing"), 0o755); err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(filepath.Join(root, "packed-refs"), []byte(c1.String()+" refs/heads/existing/parent\n"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+		s, err := reffiles.Open(ctx, root, object.SHA1, reffiles.Options{EnablePackedRefs: true})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := s.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/existing/parent"), Old: reference.ExpectID(c1), New: reference.Delete()},
+				{Name: reference.MustNewName("refs/heads/existing/parent/child/grand"), Old: reference.ExpectNoRef(), New: reference.Unchanged()},
+			},
+		}); err != nil {
+			t.Fatalf("Update(packed delete + verify-only child): %v", err)
+		}
+		assertMissing(t, root, "refs/heads/existing")
+	})
+
+	t.Run("retain_empty_dir_preserves_preexisting_but_cleans_lock_scaffolding", func(t *testing.T) {
+		t.Parallel()
+		retainTags := func(relPath string) bool {
+			return relPath == "refs" || relPath == "refs/tags"
+		}
+		// Subcase A: refs/tags did NOT exist before deleting packed-only refs/tags/v1;
+		// lock-scaffolding dir created during the batch is cleaned up.
+		rootA := t.TempDir()
+		if err := os.WriteFile(filepath.Join(rootA, "packed-refs"), []byte(c1.String()+" refs/tags/v1\n"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+		sA, err := reffiles.Open(ctx, rootA, object.SHA1, reffiles.Options{
+			EnablePackedRefs: true,
+			RetainEmptyDir:   retainTags,
+		})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := sA.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/tags/v1"), Old: reference.ExpectID(c1), New: reference.Delete()},
+			},
+		}); err != nil {
+			t.Fatalf("Update(packed delete with RetainEmptyDir): %v", err)
+		}
+		assertMissing(t, rootA, "refs/tags")
+
+		// Subcase B: refs/tags ALREADY existed before deleting loose refs/tags/v1;
+		// RetainEmptyDir preserves it.
+		rootB := t.TempDir()
+		sB, err := reffiles.Open(ctx, rootB, object.SHA1, reffiles.Options{
+			RetainEmptyDir: retainTags,
+		})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := sB.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/tags/v1"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			},
+		}); err != nil {
+			t.Fatal(err)
+		}
+		if _, err := sB.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/tags/v1"), Old: reference.ExpectID(c1), New: reference.Delete()},
+			},
+		}); err != nil {
+			t.Fatalf("Update(loose delete with preexisting RetainEmptyDir): %v", err)
+		}
+		assertDirExists(t, rootB, "refs/tags")
+	})
+
+	t.Run("overlay_and_base_multi_store_cleanup", func(t *testing.T) {
+		t.Parallel()
+		ovRoot := t.TempDir()
+		baseRoot := t.TempDir()
+		ovStore, err := reffiles.Open(ctx, ovRoot, object.SHA1, reffiles.Options{})
+		if err != nil {
+			t.Fatal(err)
+		}
+		baseStore, err := reffiles.Open(ctx, baseRoot, object.SHA1, reffiles.Options{})
+		if err != nil {
+			t.Fatal(err)
+		}
+		isOv := func(raw string) bool {
+			return raw == "refs/worktree/ghost/deep/check"
+		}
+		res, err := reffiles.ApplyOverlayBatch(ctx, ovStore, baseStore, isOv, nil, reference.Batch{
+			Partial: true,
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/ok"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+				{Name: reference.MustNewName("refs/worktree/ghost/deep/check"), Old: reference.ExpectNoRef(), New: reference.Unchanged()},
+				{Name: reference.MustNewName("refs/heads/rej/deep/ref"), Old: reference.ExpectID(c2), New: reference.SetDirect(c1)},
+			},
+		})
+		if err != nil {
+			t.Fatalf("ApplyOverlayBatch: %v", err)
+		}
+		if !res.Outcomes[0].Applied || !res.Outcomes[1].Applied || !res.Outcomes[2].Rejected {
+			t.Fatalf("unexpected outcomes = %+v", res.Outcomes)
+		}
+		assertMissing(t, ovRoot, "refs/worktree")
+		assertMissing(t, baseRoot, "refs/heads/rej")
+	})
+
+	t.Run("shared_new_ancestor_preserves_mutating_branch", func(t *testing.T) {
+		t.Parallel()
+		root := t.TempDir()
+		s, err := reffiles.Open(ctx, root, object.SHA1, reffiles.Options{})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := s.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/shared/mut"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+				{Name: reference.MustNewName("refs/heads/shared/nonmut/check"), Old: reference.ExpectNoRef(), New: reference.Unchanged()},
+			},
+		}); err != nil {
+			t.Fatalf("Update: %v", err)
+		}
+		assertDirExists(t, root, "refs/heads/shared")
+		assertMissing(t, root, "refs/heads/shared/nonmut")
+	})
+
+	t.Run("preexisting_empty_dir_preserved", func(t *testing.T) {
+		t.Parallel()
+		root := t.TempDir()
+		pre := filepath.Join(root, "refs", "heads", "preexisting", "empty")
+		if err := os.MkdirAll(pre, 0o755); err != nil {
+			t.Fatal(err)
+		}
+		s, err := reffiles.Open(ctx, root, object.SHA1, reffiles.Options{})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := s.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/ok"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+				{Name: reference.MustNewName("refs/heads/preexisting/empty/sub/check"), Old: reference.ExpectNoRef(), New: reference.Unchanged()},
+			},
+		}); err != nil {
+			t.Fatalf("Update: %v", err)
+		}
+		assertMissing(t, root, "refs/heads/preexisting/empty/sub")
+		assertDirExists(t, root, "refs/heads/preexisting/empty")
+	})
+
+	t.Run("mid_batch_step_failure_cleans_preapply_and_deferred_dirs", func(t *testing.T) {
+		t.Parallel()
+		// Subcase A: pre-apply locked second step fails after first step succeeds.
+		rootA := t.TempDir()
+		sA, err := reffiles.Open(ctx, rootA, object.SHA1, reffiles.Options{EnablePackedRefs: true})
+		if err != nil {
+			t.Fatal(err)
+		}
+		_, err = sA.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/a"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+				{Name: reference.MustNewName("refs/heads/stepfail/deep/ref"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)},
+			},
+			Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+				if ev.Phase == reference.PhasePrepared {
+					return os.WriteFile(filepath.Join(rootA, "packed-refs"), []byte(c1.String()+" refs/heads/stepfail/deep/ref\n"), 0o644)
+				}
+				return nil
+			}),
+		})
+		if !errors.Is(err, reference.ErrAlreadyExists) {
+			t.Fatalf("subcase A err = %v, want ErrAlreadyExists", err)
+		}
+		if v, lErr := sA.Lookup(ctx, reference.MustNewName("refs/heads/a")); lErr != nil || v.TargetID() != c1 {
+			t.Fatalf("subcase A Lookup(a) = (%v, %v), want %s", v, lErr, c1)
+		}
+		assertMissing(t, rootA, "refs/heads/stepfail")
+
+		// Subcase B: deferred second step creates dirs in executeSetStep and then fails.
+		rootB := t.TempDir()
+		sB, err := reffiles.Open(ctx, rootB, object.SHA1, reffiles.Options{EnablePackedRefs: true})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if _, err := sB.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/stepfail"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			},
+		}); err != nil {
+			t.Fatal(err)
+		}
+		_, err = sB.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/stepfail"), Old: reference.ExpectID(c1), New: reference.Delete()},
+				{Name: reference.MustNewName("refs/heads/stepfail/deep/ref"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c2)},
+			},
+			Callback: reference.TransactionHookFunc(func(_ context.Context, ev reference.TransactionEvent) error {
+				if ev.Phase == reference.PhasePrepared {
+					return os.WriteFile(filepath.Join(rootB, "packed-refs"), []byte(c1.String()+" refs/heads/stepfail/deep/ref\n"), 0o644)
+				}
+				return nil
+			}),
+		})
+		if !errors.Is(err, reference.ErrAlreadyExists) {
+			t.Fatalf("subcase B err = %v, want ErrAlreadyExists", err)
+		}
+		assertMissing(t, rootB, "refs/heads/stepfail")
+	})
+}

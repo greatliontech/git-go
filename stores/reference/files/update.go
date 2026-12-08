@@ -203,6 +203,7 @@ func (r *batchRouter) executeSetStep(
 	heldRefLocks map[string]hostLock,
 	wasDeferred bool,
 	initialSyncDirs map[hostDirKey]struct{},
+	createdDirs *[]hostDirKey,
 	appliedUpdates []reference.Update,
 	laterSetSteps []int,
 	planned reflog.PlannedBatch,
@@ -265,7 +266,7 @@ func (r *batchRouter) executeSetStep(
 				Cause:   fsio.NotDirError("mkdir", ancDisp),
 			}
 		}
-		if mkErr := ts.ensureDirTracking(ctx, parentRel, stepSync); mkErr != nil {
+		if mkErr := ts.ensureDirTrackingCreated(ctx, parentRel, stepSync, createdDirs); mkErr != nil {
 			if ancRel, obstructed := ts.hasNonDirAncestorBelow(parentRel); obstructed && ts.isMemberPath(ancRel, false) && !ts.isExcludedRaw(ancRel) {
 				return &reference.NameConflictError{
 					Name:        tName,
@@ -311,7 +312,7 @@ func (r *batchRouter) executeSetStep(
 					}
 				}
 				secParentRel := relParent(secLooseRel)
-				if mkErr := secStore.ensureDirTracking(ctx, secParentRel, stepSync); mkErr != nil {
+				if mkErr := secStore.ensureDirTrackingCreated(ctx, secParentRel, stepSync, createdDirs); mkErr != nil {
 					return attachStepBatchErr(mkErr, u, idx, appliedUpdates, secStore.displayPath(secParentRel))
 				}
 				secLockDisp := secStore.displayLockPath(secLooseRel)

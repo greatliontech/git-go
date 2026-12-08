@@ -351,9 +351,9 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 			delete(heldLocks, k)
 		}
 		if !mutatedTransfer {
-			removeEmptyCreatedDirs(createdSymrefDirs)
+			_ = removeEmptyCreatedDirs(createdSymrefDirs, nil)
 			createdSymrefDirs = nil
-			removeEmptyCreatedDirs(createdPreTransferDirs)
+			_ = removeEmptyCreatedDirs(createdPreTransferDirs, nil)
 			createdPreTransferDirs = nil
 		}
 	}
@@ -650,8 +650,7 @@ func (s *Store) Transfer(ctx context.Context, opts TransferOptions) (TransferRes
 					_ = symLk.Rollback()
 					delete(heldLocks, symrefKey)
 				}
-				removeEmptyCreatedDirs(createdSymrefDirs)
-				createdSymrefDirs = nil
+				createdSymrefDirs = removeEmptyCreatedDirs(createdSymrefDirs, syncSet)
 				symrefStore.pruneEmptyLooseDirs(relParent(symrefLooseRel), syncSet)
 			}
 			checkSymref = false

@@ -338,3 +338,67 @@ func TestSelfMigrationIdentityAndRootHistoryValidator(t *testing.T) {
 		}
 	})
 }
+
+func TestDeleteHistoryCleansEmptyLockDirs(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+	c1 := oid(t, object.SHA1, '1')
+
+	// Seed a packed-only ref with a reflog and no loose refs/heads/sub/ directory.
+	setupPacked := func(t *testing.T) (string, *reffiles.Store, reference.Name) {
+		t.Helper()
+		root := t.TempDir()
+		name := reference.MustNewName("refs/heads/sub/deep/branch")
+		s, err := reffiles.Open(ctx, root, object.SHA1, reffiles.Options{EnablePackedRefs: true})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if err := reflog.Apply(ctx, s, reflog.BatchUpdate{
+			Name: name,
+			New:  reference.SetDirect(c1),
+			Log:  opt.Of(reflog.Input{Committer: testIdent(10), Message: "init"}),
+		}); err != nil {
+			t.Fatal(err)
+		}
+		if _, err := s.PackRefs(ctx, reffiles.PackOptions{Prune: true}); err != nil {
+			t.Fatal(err)
+		}
+		if _, err := os.Stat(filepath.Join(root, "refs", "heads", "sub")); !errors.Is(err, os.ErrNotExist) {
+			t.Fatalf("expected loose refs/heads/sub pruned after PackRefs, err = %v", err)
+		}
+		return root, s, name
+	}
+
+	t.Run("noop_empty_selection_cleans_created_lock_dirs", func(t *testing.T) {
+		t.Parallel()
+		root, s, name := setupPacked(t)
+		if _, err := s.DeleteHistory(ctx, reflog.DeleteRequest{
+			Name:      name,
+			Predicate: func(int, reflog.Entry) bool { return false },
+		}); err != nil {
+			t.Fatalf("DeleteHistory(no-op): %v", err)
+		}
+		if _, err := os.Stat(filepath.Join(root, "refs", "heads", "sub")); !errors.Is(err, os.ErrNotExist) {
+			t.Fatalf("expected refs/heads/sub absent after no-op DeleteHistory, err = %v", err)
+		}
+	})
+
+	t.Run("log_lock_held_error_cleans_created_lock_dirs", func(t *testing.T) {
+		t.Parallel()
+		root, s, name := setupPacked(t)
+		logLockPath := filepath.Join(root, "logs", "refs", "heads", "sub", "deep", "branch.lock")
+		if err := os.WriteFile(logLockPath, []byte("held"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+		_, err := s.DeleteHistory(ctx, reflog.DeleteRequest{
+			Name:      name,
+			Predicate: func(int, reflog.Entry) bool { return true },
+		})
+		if !errors.Is(err, reference.ErrLockHeld) {
+			t.Fatalf("DeleteHistory(held log lock) = %v, want ErrLockHeld", err)
+		}
+		if _, err := os.Stat(filepath.Join(root, "refs", "heads", "sub")); !errors.Is(err, os.ErrNotExist) {
+			t.Fatalf("expected refs/heads/sub absent after log-lock failure, err = %v", err)
+		}
+	})
+}

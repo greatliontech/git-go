@@ -600,28 +600,47 @@ func (s *Store) deleteHistoryUnderCoord(
 		}
 	}
 
+	cleanupCreatedBestEffort := func() {
+		if len(createdLockDirs) == 0 {
+			return
+		}
+		cleanupSync := make(map[hostDirKey]struct{})
+		_ = removeEmptyCreatedDirs(createdLockDirs, cleanupSync)
+		createdLockDirs = nil
+		if len(cleanupSync) > 0 {
+			_, _ = syncTrackedDirs(cleanupSync)
+		}
+	}
 	if mkErr := s.ensureDirTrackingCreated(ctx, relParent(lockTargetRel), syncSet, &createdLockDirs); mkErr != nil {
-		removeEmptyCreatedDirs(createdLockDirs)
+		cleanupCreatedBestEffort()
 		return reflog.Result{}, mkErr
 	}
 	refLock, acqErr := s.acquireLockRel(ctx, lockTargetRel, looseTimeout)
 	if acqErr != nil {
-		removeEmptyCreatedDirs(createdLockDirs)
+		cleanupCreatedBestEffort()
 		return reflog.Result{}, translateAcquireError(acqErr, s.displayLockPath(lockTargetRel), req.Name)
 	}
 	refLocked := true
-	mutatedLogOrRef := false
-	unlockRef := func() {
+	unlockRefInto := func(syncTarget map[hostDirKey]struct{}) {
 		if refLocked {
 			refLocked = false
 			_ = refLock.Rollback()
-			if !mutatedLogOrRef {
-				removeEmptyCreatedDirs(createdLockDirs)
-				createdLockDirs = nil
-			}
+		}
+		if len(createdLockDirs) > 0 {
+			_ = removeEmptyCreatedDirs(createdLockDirs, syncTarget)
+			createdLockDirs = nil
 		}
 	}
-	defer unlockRef()
+	defer func() {
+		if !refLocked && len(createdLockDirs) == 0 {
+			return
+		}
+		cleanupSync := make(map[hostDirKey]struct{})
+		unlockRefInto(cleanupSync)
+		if len(cleanupSync) > 0 {
+			_, _ = syncTrackedDirs(cleanupSync)
+		}
+	}()
 
 	if err := reference.CheckCoordinationHold(ctx, s.shared.coordOwner, false); err != nil {
 		return reflog.Result{}, err
@@ -694,6 +713,7 @@ func (s *Store) deleteHistoryUnderCoord(
 
 	// Whole-log removal.
 	if req.RemoveAll {
+		mutatedLogOrRef := false
 		if err := reference.CheckCoordinationHold(ctx, s.shared.coordOwner, false); err != nil {
 			return res, err
 		}
@@ -716,13 +736,13 @@ func (s *Store) deleteHistoryUnderCoord(
 			res.LogExists = false
 			res.CompletedSteps = append(res.CompletedSteps, reflog.Step{Kind: "remove-log", Name: req.Name, Applied: true})
 		}
-		unlockRef()
+		unlockRefInto(syncSet)
 		if mutatedLogOrRef {
 			s.pruneEmptyLooseDirs(relParent(lRel), syncSet)
 			s.pruneEmptyLogDirs(relParent(lgRel), syncSet)
-			if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
-				return res, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
-			}
+		}
+		if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
+			return res, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
 		}
 		return res, nil
 	}
@@ -742,12 +762,14 @@ func (s *Store) deleteHistoryUnderCoord(
 	}
 
 	if len(selectedSet) == 0 {
-		unlockRef()
+		unlockRefInto(syncSet)
+		if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
+			return res, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
+		}
 		res.Rewritten = slices.Clone(curEntries)
 		return res, nil
 	}
 
-	mutatedLogOrRef = true
 	ordinals := make([]int, 0, len(selectedSet))
 	for ord := range selectedSet {
 		ordinals = append(ordinals, ord)
@@ -811,7 +833,7 @@ func (s *Store) deleteHistoryUnderCoord(
 	// <loose-path>.lock.
 	if len(retained) == 0 && req.DeleteRefIfEmpty {
 		if err := reference.CheckCoordinationHold(ctx, s.shared.coordOwner, false); err != nil {
-			unlockRef()
+			unlockRefInto(syncSet)
 			if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
 				return res, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
 			}
@@ -832,7 +854,7 @@ func (s *Store) deleteHistoryUnderCoord(
 		res.LogExists = false
 		res.CompletedSteps = append(res.CompletedSteps, reflog.Step{Kind: "delete-log", Name: req.Name, Applied: true})
 
-		unlockRef()
+		unlockRefInto(syncSet)
 		s.pruneEmptyLooseDirs(relParent(lRel), syncSet)
 		s.pruneEmptyLogDirs(relParent(lgRel), syncSet)
 		if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
@@ -843,7 +865,7 @@ func (s *Store) deleteHistoryUnderCoord(
 
 	if req.UpdateTip && len(retained) > 0 && refExists && !effRef.Broken && effRef.Value.IsDirect() && !retained[0].NewID.IsNull() {
 		if err := reference.CheckCoordinationHold(ctx, s.shared.coordOwner, false); err != nil {
-			unlockRef()
+			unlockRefInto(syncSet)
 			if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
 				return res, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}
 			}
@@ -863,7 +885,7 @@ func (s *Store) deleteHistoryUnderCoord(
 		res.CompletedSteps = append(res.CompletedSteps, reflog.Step{Kind: "update-tip", Name: req.Name, Applied: true})
 	}
 
-	unlockRef()
+	unlockRefInto(syncSet)
 	s.pruneEmptyLooseDirs(relParent(lRel), syncSet)
 	if fDir, sErr := syncTrackedDirs(syncSet); sErr != nil {
 		return res, &reference.OutcomeUnknownError{Subject: fDir, Cause: sErr}

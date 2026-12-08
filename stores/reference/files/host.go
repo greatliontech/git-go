@@ -909,9 +909,6 @@ func ensureDirTrackingHost(
 			curRel = curRel + "/" + p
 		}
 		didCreate, err := host.ensureDirStep(bg, curRel)
-		if err != nil {
-			return err
-		}
 		if didCreate {
 			if !recordedParent && syncSet != nil {
 				syncSet[hostDirKey{host: host, relDir: parentRel}] = struct{}{}
@@ -924,13 +921,21 @@ func ensureDirTrackingHost(
 				syncSet[hostDirKey{host: host, relDir: curRel}] = struct{}{}
 			}
 		}
+		if err != nil {
+			return err
+		}
 	}
 	return nil
 }
 
-func removeEmptyCreatedDirs(created []hostDirKey) {
+// removeEmptyCreatedDirs removes still-empty directories from created in
+// deepest-first order, dropping removed entries from syncSet (when non-nil)
+// and recording their surviving parent directories for sync. It returns any
+// entries from created that could not be removed (for example because they
+// still hold an active lock file).
+func removeEmptyCreatedDirs(created []hostDirKey, syncSet map[hostDirKey]struct{}) []hostDirKey {
 	if len(created) == 0 {
-		return
+		return nil
 	}
 	dirs := slices.Clone(created)
 	slices.SortFunc(dirs, func(a, b hostDirKey) int {
@@ -943,9 +948,26 @@ func removeEmptyCreatedDirs(created []hostDirKey) {
 		return strings.Compare(a.host.orderKey(), b.host.orderKey())
 	})
 	bg := context.Background()
+	seen := make(map[hostDirKey]struct{}, len(dirs))
+	var remaining []hostDirKey
 	for _, d := range dirs {
-		_ = d.host.removeEmptyDir(bg, d.relDir)
+		if _, dup := seen[d]; dup {
+			continue
+		}
+		seen[d] = struct{}{}
+		err := d.host.removeEmptyDir(bg, d.relDir)
+		if err == nil || errors.Is(err, os.ErrNotExist) || errors.Is(err, filetree.ErrNoEntry) {
+			if syncSet != nil {
+				delete(syncSet, d)
+				if err == nil {
+					syncSet[hostDirKey{host: d.host, relDir: relParent(d.relDir)}] = struct{}{}
+				}
+			}
+			continue
+		}
+		remaining = append(remaining, d)
 	}
+	return remaining
 }
 
 func syncTrackedDirs(syncSet map[hostDirKey]struct{}) (string, error) {

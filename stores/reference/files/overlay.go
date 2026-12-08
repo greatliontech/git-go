@@ -260,14 +260,13 @@ func ApplyOverlayBatchWithLog(
 	defer releaseCoord()
 
 	var (
-		heldRefLocks      = make(map[string]hostLock)
-		deferredLocks     = make(map[string]bool)
-		packedLock        hostLock
-		syncDirs          = make(map[hostDirKey]struct{})
-		createdPreApply   []hostDirKey
-		mutatedAnyStorage bool
+		heldRefLocks    = make(map[string]hostLock)
+		deferredLocks   = make(map[string]bool)
+		packedLock      hostLock
+		syncDirs        = make(map[hostDirKey]struct{})
+		createdPreApply []hostDirKey
 	)
-	releaseAllLocks := func() {
+	rollbackAllLocks := func() {
 		if packedLock != nil {
 			_ = packedLock.Rollback()
 			packedLock = nil
@@ -276,9 +275,16 @@ func ApplyOverlayBatchWithLog(
 			_ = lk.Rollback()
 			delete(heldRefLocks, k)
 		}
-		if !mutatedAnyStorage {
-			removeEmptyCreatedDirs(createdPreApply)
+	}
+	releaseAllLocks := func() {
+		rollbackAllLocks()
+		if len(createdPreApply) > 0 {
+			cleanupSync := make(map[hostDirKey]struct{})
+			_ = removeEmptyCreatedDirs(createdPreApply, cleanupSync)
 			createdPreApply = nil
+			if len(cleanupSync) > 0 {
+				_, _ = syncTrackedDirs(cleanupSync)
+			}
 		}
 	}
 	defer releaseAllLocks()
@@ -647,6 +653,10 @@ func ApplyOverlayBatchWithLog(
 			delete(heldRefLocks, rn)
 		}
 	}
+	// Immediately remove empty directories created solely for verify-only or
+	// Partial-rejected lock targets before mutating steps run, dropping removed
+	// paths from syncDirs while retaining surviving parent directories for sync.
+	createdPreApply = removeEmptyCreatedDirs(createdPreApply, syncDirs)
 
 	var appliedUpdates []reference.Update
 	curOutcomes := slices.Clone(planned.Outcomes)
@@ -668,9 +678,6 @@ func ApplyOverlayBatchWithLog(
 	}
 
 	// Execute deletion steps in ascending TargetName order.
-	if len(deleteSteps) > 0 || len(setSteps) > 0 {
-		mutatedAnyStorage = true
-	}
 	for dPos, idx := range deleteSteps {
 		if err := r.checkCoordinationHold(ctx); err != nil {
 			return failStepwise(err)
@@ -697,7 +704,7 @@ func ApplyOverlayBatchWithLog(
 			parentRel := relParent(lRel)
 			if _, obstructed := ts.hasNonDirAncestorBelow(parentRel); !obstructed {
 				stepSync := make(map[hostDirKey]struct{})
-				if mkErr := ts.ensureDirTracking(ctx, parentRel, stepSync); mkErr != nil {
+				if mkErr := ts.ensureDirTrackingCreated(ctx, parentRel, stepSync, &createdPreApply); mkErr != nil {
 					return failStepwise(&reference.BatchStorageFailureError{
 						Path:    lDisp,
 						Update:  reference.CloneUpdatePtr(u),
@@ -783,7 +790,7 @@ func ApplyOverlayBatchWithLog(
 					secParentRel := relParent(secLooseRel)
 					if _, obstructed := secStore.hasNonDirAncestorBelow(secParentRel); !obstructed {
 						secDirSync := make(map[hostDirKey]struct{})
-						if mkErr := secStore.ensureDirTracking(ctx, secParentRel, secDirSync); mkErr != nil {
+						if mkErr := secStore.ensureDirTrackingCreated(ctx, secParentRel, secDirSync, &createdPreApply); mkErr != nil {
 							return failStepwise(&reference.BatchStorageFailureError{
 								Path:    secStore.displayPath(secLooseRel),
 								Update:  reference.CloneUpdatePtr(u),
@@ -1050,6 +1057,7 @@ func ApplyOverlayBatchWithLog(
 			heldRefLocks,
 			deferredLocks[planned.Outcomes[idx].Target.String()],
 			syncDirs,
+			&createdPreApply,
 			appliedUpdates,
 			setSteps[pos+1:],
 			planned,
@@ -1062,6 +1070,14 @@ func ApplyOverlayBatchWithLog(
 		appliedUpdates = append(appliedUpdates, reference.CloneUpdate(refBatch.Updates[idx]))
 	}
 
+	// Release any remaining locks and clean up empty lock-scaffolding
+	// directories before the final checked directory sync so surviving
+	// parent-directory sync failures are never swallowed on success.
+	rollbackAllLocks()
+	if len(createdPreApply) > 0 {
+		_ = removeEmptyCreatedDirs(createdPreApply, syncDirs)
+		createdPreApply = nil
+	}
 	if _, sErr := syncTrackedDirs(syncDirs); sErr != nil {
 		return failStepwise(&reference.BatchOutcomeUnknownError{
 			Subject: base.errRootPath(),
@@ -1069,8 +1085,6 @@ func ApplyOverlayBatchWithLog(
 			Cause:   sErr,
 		})
 	}
-
-	releaseAllLocks()
 
 	noteErr := sess.Commit(ctx, planned.TxUpdates)
 	return reflog.BatchResult{

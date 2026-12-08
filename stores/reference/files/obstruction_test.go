@@ -9,6 +9,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/greatliontech/git-go/lib/filetree"
 	"github.com/greatliontech/git-go/lib/opt"
 	"github.com/greatliontech/git-go/object"
 	"github.com/greatliontech/git-go/reference"
@@ -163,4 +164,111 @@ func TestStepwiseUpdateObstructionsDeferredLocksAndLogRestore(t *testing.T) {
 			t.Fatalf("foo history after log-write failure = (%+v, %v), want [base log]", gotHist, hErr)
 		}
 	}
+}
+
+type descLockInterceptTree struct {
+	filetree.Tree
+	target string
+	onLock func(ctx context.Context, path string, opts filetree.LockOptions) (filetree.FileLock, error)
+}
+
+func (d *descLockInterceptTree) LockFile(ctx context.Context, path string, opts filetree.LockOptions) (filetree.FileLock, error) {
+	if path == d.target && d.onLock != nil {
+		return d.onLock(ctx, path, opts)
+	}
+	return d.Tree.LockFile(ctx, path, opts)
+}
+
+func TestLeftoverLogDescendantLockFailureCleansLooseDirs(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+	c1 := oid(t, object.SHA1, '1')
+	c2 := oid(t, object.SHA1, '2')
+
+	const descTarget = "refs/heads/obs/sub/bar"
+
+	seedMemTree := func(t *testing.T) filetree.Tree {
+		t.Helper()
+		mem := filetree.NewMem(filetree.MemOptions{})
+		if err := mem.MkdirAll(ctx, "logs/refs/heads/obs/sub"); err != nil {
+			t.Fatal(err)
+		}
+		if err := mem.PublishFile(ctx, "logs/refs/heads/obs/sub/bar", nil, filetree.WriteOptions{}); err != nil {
+			t.Fatal(err)
+		}
+		return mem
+	}
+
+	t.Run("lock_held", func(t *testing.T) {
+		t.Parallel()
+		mem := seedMemTree(t)
+		intercepted := false
+		tr := &descLockInterceptTree{
+			Tree:   mem,
+			target: descTarget,
+			onLock: func(ctx context.Context, path string, _ filetree.LockOptions) (filetree.FileLock, error) {
+				if _, err := mem.Lstat(ctx, "refs/heads/obs/sub"); err != nil {
+					t.Errorf("expected refs/heads/obs/sub created before descendant LockFile, err = %v", err)
+				}
+				intercepted = true
+				return nil, &filetree.LockHeldError{Path: path + ".lock"}
+			},
+		}
+		s, err := reffiles.OpenTree(ctx, tr, object.SHA1, reffiles.Options{EnablePackedRefs: true})
+		if err != nil {
+			t.Fatal(err)
+		}
+		_, err = s.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/obs"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			},
+		})
+		if !intercepted {
+			t.Fatalf("descendant LockFile interceptor was never reached; err = %v", err)
+		}
+		if !errors.Is(err, reference.ErrLockHeld) {
+			t.Fatalf("Update(leftover log descendant lock held) = %v, want ErrLockHeld", err)
+		}
+		if _, stErr := mem.Lstat(ctx, "refs/heads/obs"); !errors.Is(stErr, filetree.ErrNoEntry) {
+			t.Fatalf("expected loose refs/heads/obs cleaned up after lock failure, lstat err = %v", stErr)
+		}
+	})
+
+	t.Run("descendant_exists", func(t *testing.T) {
+		t.Parallel()
+		mem := seedMemTree(t)
+		intercepted := false
+		tr := &descLockInterceptTree{
+			Tree:   mem,
+			target: descTarget,
+			onLock: func(ctx context.Context, path string, opts filetree.LockOptions) (filetree.FileLock, error) {
+				if _, err := mem.Lstat(ctx, "refs/heads/obs/sub"); err != nil {
+					t.Errorf("expected refs/heads/obs/sub created before descendant LockFile, err = %v", err)
+				}
+				if err := mem.PublishFile(ctx, "packed-refs", []byte(c2.String()+" "+descTarget+"\n"), filetree.WriteOptions{}); err != nil {
+					return nil, err
+				}
+				intercepted = true
+				return mem.LockFile(ctx, path, opts)
+			},
+		}
+		s, err := reffiles.OpenTree(ctx, tr, object.SHA1, reffiles.Options{EnablePackedRefs: true})
+		if err != nil {
+			t.Fatal(err)
+		}
+		_, err = s.Update(ctx, reference.Batch{
+			Updates: []reference.Update{
+				{Name: reference.MustNewName("refs/heads/obs"), Old: reference.ExpectNoRef(), New: reference.SetDirect(c1)},
+			},
+		})
+		if !intercepted {
+			t.Fatalf("descendant LockFile interceptor was never reached; err = %v", err)
+		}
+		if !errors.Is(err, reference.ErrNameConflict) {
+			t.Fatalf("Update(leftover log racing packed descendant) = %v, want ErrNameConflict", err)
+		}
+		if _, stErr := mem.Lstat(ctx, "refs/heads/obs"); !errors.Is(stErr, filetree.ErrNoEntry) {
+			t.Fatalf("expected loose refs/heads/obs cleaned up after descendant name conflict, lstat err = %v", stErr)
+		}
+	})
 }

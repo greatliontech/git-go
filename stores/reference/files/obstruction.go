@@ -281,22 +281,38 @@ func (s *Store) prepareLooseAndLogPathsBeforeInstall(
 							continue
 						}
 						rem := max(time.Until(deadline), 0)
-						if mkErr := s.ensureDirTracking(ctx, relParent(descLooseRel), stepSync); mkErr != nil {
+						var descCreated []hostDirKey
+						cleanupDescCreated := func() {
+							if len(descCreated) == 0 {
+								return
+							}
+							cleanupSync := make(map[hostDirKey]struct{})
+							_ = removeEmptyCreatedDirs(descCreated, cleanupSync)
+							descCreated = nil
+							if len(cleanupSync) > 0 {
+								_, _ = syncTrackedDirs(cleanupSync)
+							}
+						}
+						if mkErr := s.ensureDirTrackingCreated(ctx, relParent(descLooseRel), stepSync, &descCreated); mkErr != nil {
+							_ = removeEmptyCreatedDirs(descCreated, stepSync)
 							retryPrep = true
 							break
 						}
 						descLockDisp := s.displayLockPath(descLooseRel)
 						descLock, acqErr := s.acquireLockRel(ctx, descLooseRel, rem)
 						if acqErr != nil {
+							cleanupDescCreated()
 							return attachStepBatchErr(translateAcquireError(acqErr, descLockDisp, tName), u, idx, appliedUpdates, descLockDisp)
 						}
 						_, descExists, _, _, chkErr := s.readCurrentAndRawUnderLock(ctx, descRel, descLooseRel)
 						if chkErr != nil {
 							_ = descLock.Rollback()
+							cleanupDescCreated()
 							return attachStepBatchErr(chkErr, u, idx, appliedUpdates, s.displayPath(descLooseRel))
 						}
 						if descExists {
 							_ = descLock.Rollback()
+							cleanupDescCreated()
 							return &reference.NameConflictError{
 								Name:        tName,
 								Conflicting: reference.RawName(descRel),
@@ -307,6 +323,7 @@ func (s *Store) prepareLooseAndLogPathsBeforeInstall(
 						}
 						if _, rmErr := s.shared.host.removeFile(ctx, descLogRel); rmErr != nil {
 							_ = descLock.Rollback()
+							cleanupDescCreated()
 							if errors.Is(rmErr, reference.ErrOutcomeUnknown) {
 								return &reference.BatchOutcomeUnknownError{
 									Subject: tName.String(),
@@ -327,6 +344,7 @@ func (s *Store) prepareLooseAndLogPathsBeforeInstall(
 						stepSync[hostDirKey{host: s.shared.host, relDir: relParent(descLogRel)}] = struct{}{}
 						_ = descLock.Rollback()
 						// Prune any empty loose dirs created just to take descLock.
+						_ = removeEmptyCreatedDirs(descCreated, stepSync)
 						pruneEmptySubdirsBelowHost(s.shared.host, lRel, relParent(descLooseRel), stepSync)
 					}
 					if !retryPrep {
