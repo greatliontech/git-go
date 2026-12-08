@@ -1,5 +1,5 @@
-github.com/greatliontech/git-go v0.3.2 h1:20GE9rO5Axen7OXljgLgM+evhgGfTdZWhRvCJUnq4+o=
-github.com/greatliontech/git-go v0.3.2/go.mod h1:wzXaTHbOOxVQbMb3dMpB6vEvCC1OR8Ejyir54atVjvQ=
+github.com/greatliontech/git-go v0.1.0 h1:8VI18GiiscJQXhPCSZ4X18bCi2YGEYas27e1ZJcT/+Q=
+github.com/greatliontech/git-go v0.1.0/go.mod h1:57flaWGAH2w9pgPz1o7eRQI3jI+b1cCOc6cuOfH5Xdc=
 github.com/greatliontech/stipulator/stipulate v0.1.0 h1:HZ4MnlDswQDa9T8Je+m+avajnHVA4iCWDEKJMEGcarc=
 github.com/greatliontech/stipulator/stipulate v0.1.0/go.mod h1:j7D1PnMS8A/9b/eUB8tzuz0LpKtndcO7KRA64PzbYB4=
 github.com/klauspost/cpuid/v2 v2.3.0 h1:S4CRMLnYUhGeDFDqkGriYKdfoFlDnMtqTiI/sFzhA9Y=

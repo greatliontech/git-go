@@ -2,7 +2,7 @@ module github.com/greatliontech/git-go/examples/custom-index-and-ref-topologies
 
 go 1.26.0
 
-require github.com/greatliontech/git-go v0.3.2
+require github.com/greatliontech/git-go v0.1.0
 
 require (
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect

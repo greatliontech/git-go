@@ -4,8 +4,8 @@ github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50 h1:PlNWJRxu5APSV0pWqf
 github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
-github.com/greatliontech/git-go v0.3.2 h1:20GE9rO5Axen7OXljgLgM+evhgGfTdZWhRvCJUnq4+o=
-github.com/greatliontech/git-go v0.3.2/go.mod h1:wzXaTHbOOxVQbMb3dMpB6vEvCC1OR8Ejyir54atVjvQ=
+github.com/greatliontech/git-go v0.1.0 h1:8VI18GiiscJQXhPCSZ4X18bCi2YGEYas27e1ZJcT/+Q=
+github.com/greatliontech/git-go v0.1.0/go.mod h1:57flaWGAH2w9pgPz1o7eRQI3jI+b1cCOc6cuOfH5Xdc=
 github.com/greatliontech/stipulator/stipulate v0.1.0 h1:HZ4MnlDswQDa9T8Je+m+avajnHVA4iCWDEKJMEGcarc=
 github.com/greatliontech/stipulator/stipulate v0.1.0/go.mod h1:j7D1PnMS8A/9b/eUB8tzuz0LpKtndcO7KRA64PzbYB4=
 github.com/hashicorp/golang-lru/v2 v2.0.7 h1:a+bsQ5rvGLjzHuww6tVxozPZFVghXaHOwFs4luLUK2k=

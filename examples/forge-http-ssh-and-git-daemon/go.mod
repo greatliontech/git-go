@@ -3,7 +3,7 @@ module github.com/greatliontech/git-go/examples/forge-http-ssh-and-git-daemon
 go 1.26.0
 
 require (
-	github.com/greatliontech/git-go v0.3.2
+	github.com/greatliontech/git-go v0.1.0
 	golang.org/x/crypto v0.57.0
 )
 

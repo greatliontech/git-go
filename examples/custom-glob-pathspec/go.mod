@@ -3,7 +3,7 @@ module github.com/greatliontech/git-go/examples/custom-glob-pathspec
 go 1.26.5
 
 require (
-	github.com/greatliontech/git-go v0.3.2
+	github.com/greatliontech/git-go v0.1.0
 	github.com/greatliontech/glob v0.3.0
 )
 

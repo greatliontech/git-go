@@ -3,7 +3,7 @@ module github.com/greatliontech/git-go/examples/hybrid-repo-assembly
 go 1.26.0
 
 require (
-	github.com/greatliontech/git-go v0.3.2
+	github.com/greatliontech/git-go v0.1.0
 	modernc.org/sqlite v1.64.0
 )
 

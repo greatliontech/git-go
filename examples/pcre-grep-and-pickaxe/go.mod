@@ -3,7 +3,7 @@ module github.com/greatliontech/git-go/examples/pcre-grep-and-pickaxe
 go 1.26.0
 
 require (
-	github.com/greatliontech/git-go v0.3.2
+	github.com/greatliontech/git-go v0.1.0
 	github.com/greatliontech/pcre-go v0.1.0
 )
 
